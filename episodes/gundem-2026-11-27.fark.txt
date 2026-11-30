@@ -1,0 +1,97 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-11-27.mp3
+
+beklenen 1316 kelime | duyulan 1316 kelime | eşleşme %95.3
+sayı ifadesi: metinde 169, duyulanda 105  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...göer moskova barış karşılığında
+      metin  : donbas
+      duyulan: dombass
+  REPLACE  ...yanaşmıyor ukrayna devlet başkanı
+      metin  : volodimir
+      duyulan: volodymyr
+  REPLACE  ...körfez de tansiyon düşmüyor
+      metin  : kuveyt te
+      duyulan: kuwait de
+  REPLACE  ...talyan teknisyen hayatını kaybetti
+      metin  : kuveyt
+      duyulan: kuwait
+  REPLACE  ...de piyasaları doğrudan etkiliyor
+      metin  : gazze de
+      duyulan: gazete
+  REPLACE  ...yaparken türkiye ve katar
+      metin  : ateşkesin
+      duyulan: ateşkesi nin
+  REPLACE  ...aşamalarıyla uygulanmasına destek verdiklerini
+      metin  : yineledi
+      duyulan: yeniledi
+  REPLACE  ...el değiştirmesine yönelik ihracat
+      metin  : denetimleriyle
+      duyulan: denetimleri ile
+  REPLACE  ...giderek karmaşıklaştığını şirketlerin birbirini
+      metin  : finanse
+      duyulan: finance
+  REPLACE  ...kazanıyor new york valisi
+      metin  : kathy hochul
+      duyulan: cate hawkins
+  REPLACE  ...robotu içeren oyuncakları yıl
+      metin  : süreyle
+      duyulan: süer ile
+  REPLACE  ...oyuncakları yasaklayan eyalet oldu
+      metin  : öte
+      duyulan: yöte
+  REPLACE  ...eyaletin başsavcısı sohbet uygulaması
+      metin  : character
+      duyulan: karakter
+  REPLACE  ...güçlü yükselişe işaret etti
+      metin  : esenpi
+      duyulan: s p
+  INSERT   ...almanya nın dax endeksi
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...yönlü seyrediyor abd ham
+      metin  : petrolü
+      duyulan: petrolu
+  REPLACE  ...abd ham petrolü wti
+      metin  : ın
+      duyulan: in
+  REPLACE  ...da bist endeksi dün
+      metin  : düşüşle
+      duyulan: düşüşte
+  REPLACE  ...türkiye cumhuriyet merkez bankası
+      metin  : dün
+      duyulan: gün
+  REPLACE  ...ağırlıklı ortalama fonlama maliyetinin
+      metin  : altısından
+      duyulan: sından ına
+  REPLACE  ...mahkeme tutukluluğun makul süreyi
+      metin  : aştığı
+      duyulan: açtığı
+  REPLACE  ...ancak hak ihlali bulunmadığına
+      metin  : dörde
+      duyulan: e
+  INSERT   ...verdi i mamoğlu mart
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...dairesi nin başkanı murat
+      metin  : öztürkten
+      duyulan: öztürk
+  INSERT   ...söz konusu karar kasım
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...deprem kaydedildi muğla nın
+      metin  : ilçesi ile
+      duyulan: ilçesiyle
+  REPLACE  ...başta olmak üzeer bölgede
+      metin  : sağanak
+      duyulan: sanak
+  REPLACE  ...bildiriyor gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 29 kelime | duyulup metinde OLMAYAN: 35
+bölme/birleşme farkı (hata değil, elendi): 20
+
+duyulan metin: gundem-2026-11-27.duyulan.txt
