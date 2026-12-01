@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-01.mp3
+
+beklenen 2004 kelime | duyulan 2022 kelime | eşleşme %96.7
+sayı ifadesi: metinde 261, duyulanda 207  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...dondurucu verir hikaye şubat
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...başlıyor evrimsel biyolog richard
+      metin  : lenski
+      duyulan: lansky
+  REPLACE  ...richard lenski o sırada
+      metin  : kaliforniya
+      duyulan: california
+  REPLACE  ...sırada kaliforniya üniversitesi nin
+      metin  : irvine
+      duyulan: irwin
+  REPLACE  ...için binlerce yıl gerekir
+      metin  : lenski
+      duyulan: lansky
+  INSERT   ...bakterileri ayrı şişeye paylaştırdı
+      metin  : (yok)
+      duyulan: do
+  INSERT   ...araştırmacı her şişeden sıvının
+      metin  : (yok)
+      duyulan: ini
+  REPLACE  ...örnek alıp dondurdu e
+      metin  : koli
+      duyulan: coli
+  INSERT   ...ve sonuçlar gelmeye başladı
+      metin  : (yok)
+      duyulan: do
+  REPLACE  ...yollar izleyebildiğine dair güçlü
+      metin  : işaretti
+      duyulan: işaer etti
+  INSERT   ...şişeden herkesi şaşırtana kadar
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...bulanıklaşıyorsa en olası açıklama
+      metin  : dışarıdan
+      duyulan: dışardan
+  REPLACE  ...glikoz bu sıvının tek
+      metin  : bileşeni
+      duyulan: birleşeni
+  REPLACE  ...neden dokunamıyorlardı çünkü e
+      metin  : koli
+      duyulan: coli
+  REPLACE  ...o kadar kararlıdır ki
+      metin  : mikrobiyologlar
+      duyulan: mikrobiologlar
+  REPLACE  ...mikrobiyologlar uzun süer e
+      metin  : koli
+      duyulan: coli
+  REPLACE  ...büyük olasılıkla elinizde e
+      metin  : koli
+      duyulan: coli
+  REPLACE  ...ortamda sitrat kullanabilen e
+      metin  : koli
+      duyulan: coli
+  REPLACE  ...kimliğine işlenmiş sınırdı ara
+      metin  : eksi
+      duyulan: teki
+  REPLACE  ...bu sınırı aşmıştı üstelik
+      metin  : dışarıdan
+      duyulan: dışardan
+  REPLACE  ...sahneye genç araştırmacı çıkıyor
+      metin  : lenski
+      duyulan: lansky
+  REPLACE  ...işe yaradı blount ara
+      metin  : eksi
+      duyulan: ün
+  REPLACE  ...izini sürdüğünde ilk sitrat
+      metin  : yiyicilerin
+      duyulan: yiyecilerin
+  REPLACE  ...mekanizmasını da aydınlattı e
+      metin  : koli nin
+      duyulan: colinin
+  REPLACE  ...zaten vardı bu gene
+      metin  : citt
+      duyulan: cidde
+  REPLACE  ...yana eklenmişti bu kopyalanma
+      metin  : citt
+      duyulan: cidde
+  REPLACE  ...da sitrat kullanımını iyileştirdi
+      metin  : biyologlar
+      duyulan: biologlar
+  INSERT   ...süreci aşamada tarif ediyor
+      metin  : (yok)
+      duyulan: el
+  REPLACE  ...dünya da değişti sitrat
+      metin  : yiyicilerin
+      duyulan: yiğicilerin
+  REPLACE  ...yaşadı sonraki çalışmalar sitrat
+      metin  : yiyicilerin
+      duyulan: yiğicilerin
+  REPLACE  ...ortasına götürdü paleontolog stephen
+      metin  : jay
+      duyulan: j
+  REPLACE  ...gerçekten geri saramazsınız ama
+      metin  : lenski
+      duyulan: lansky
+  REPLACE  ...yapmaya izin veriyordu blount
+      metin  : un
+      duyulan: ın
+  REPLACE  ...mı doğmuştu öyleyze ara
+      metin  : eksi
+      duyulan: ün
+  REPLACE  ...büyük sayıda denendiğinde sitrat
+      metin  : yiyicileri
+      duyulan: yiğicileri
+  REPLACE  ...yeniden bulabilecekti blount ara
+      metin  : eksi
+      duyulan: ün
+  REPLACE  ...sonrasından alınan örneklerde sitrat
+      metin  : yiyiciler
+      duyulan: yiğiciler
+  REPLACE  ...sonucun anlamı şuydu ara
+      metin  : eksi
+      duyulan: ün
+  INSERT   ...sahneye ulaşabiliyordu bu bulgu
+      metin  : (yok)
+      duyulan: de
+  ... ve 15 fark daha
+
+metinde olup DUYULMAYAN: 43 kelime | duyulup metinde OLMAYAN: 61
+bölme/birleşme farkı (hata değil, elendi): 9
+
+duyulan metin: bilim-2026-12-01.duyulan.txt

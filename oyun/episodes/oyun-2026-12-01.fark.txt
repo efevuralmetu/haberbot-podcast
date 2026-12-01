@@ -1,0 +1,118 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-01.mp3
+
+beklenen 1741 kelime | duyulan 1737 kelime | eşleşme %96.4
+sayı ifadesi: metinde 216, duyulanda 159  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...eylül
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...benzemiyordu kıvrımlı parlak cam
+      metin  : elyafından
+      duyulan: el yapından
+  REPLACE  ...nde öğrenciyken oynadığı spacewar
+      metin  : adlı
+      duyulan: nautla
+  REPLACE  ...oyunda kalmıştı bu oyun
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...daki oyun makinesi üreticisi
+      metin  : nutting
+      duyulan: nothing
+  REPLACE  ...üreticisi nutting associates yani
+      metin  : nutting
+      duyulan: nothing
+  INSERT   ...şirketi üstlendi bilgisayar uzayı
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...ve öğrenciler olduğunu sıradan
+      metin  : insanınsa
+      duyulan: insanın ize
+  REPLACE  ...şirketiyle yollarını ayırdı ve
+      metin  : dabney le
+      duyulan: dubna ile
+  REPLACE  ...dolarla yani toplam dolarlık
+      metin  : sermayeyle
+      duyulan: sermaye ile
+  REPLACE  ...toplam dolarlık sermayeyle başladılar
+      metin  : önce
+      duyulan: lönce
+  REPLACE  ...sermayeyle başladılar önce şirkete
+      metin  : syzygy
+      duyulan: czg
+  REPLACE  ...önüne sınav olarak kondu
+      metin  : allan
+      duyulan: alan
+  REPLACE  ...önce bushnel ve dabney
+      metin  : le
+      duyulan: ile
+  REPLACE  ...birlikte kayıt cihazları üreten
+      metin  : ampex
+      duyulan: unpex
+  REPLACE  ...ortada aslında hiçbir sipariş
+      metin  : olmadığıydı
+      duyulan: olmadıydı
+  REPLACE  ...de önemli mayıs ında
+      metin  : kaliforniya
+      duyulan: california
+  REPLACE  ...yapılmıştı bu konsolu mühendis
+      metin  : ralf ber
+      duyulan: ralph baer
+  REPLACE  ...kalıyordu bu aslında devrenin
+      metin  : eksiğiydi
+      duyulan: eksiydi
+  REPLACE  ...için çamaşırhanelerde kullanılan türden
+      metin  : jeton
+      duyulan: ceton
+  REPLACE  ...yer de özenle seçildi
+      metin  : kaliforniya
+      duyulan: california
+  REPLACE  ...göbeğinde mütevazı bar vardı
+      metin  : andy capp
+      duyulan: endicap
+  REPLACE  ...capp s tavern yani
+      metin  : andy capp
+      duyulan: endicap
+  REPLACE  ...yerlerden barın işletmecisi bil
+      metin  : gattis
+      duyulan: gatiss
+  REPLACE  ...sonunda pong un prototipi
+      metin  : andy capp
+      duyulan: endicap
+  REPLACE  ...telefonu çaldı arayan bil
+      metin  : gattis
+      duyulan: gatiss
+  REPLACE  ...atari nin kaderini değiştirdi
+      metin  : bushnel
+      duyulan: boşnel
+  REPLACE  ...nın sonucu da ortadaydı
+      metin  : bushnel
+      duyulan: boşnel
+  REPLACE  ...ortadaydı bushnel ize andy
+      metin  : capp in meyhanesi nde
+      duyulan: cup ın meyhanesinde
+  INSERT   ...sürdürmek yerine uzlaşmayı seçti
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...fikir yoktan var olmamıştı
+      metin  : ralf ber in
+      duyulan: ralph verin
+  INSERT   ...çipe sığdırmanın yolunu buldu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ilk büyük şirketi oldu
+      metin  : arcade
+      duyulan: arçade
+  REPLACE  ...ısınma alıştırması araladı andy
+      metin  : capp
+      duyulan: cup
+  REPLACE  ...ilk o an anlıyor
+      metin  : nöron oyun da
+      duyulan: neuron oyunda
+
+metinde olup DUYULMAYAN: 43 kelime | duyulup metinde OLMAYAN: 44
+bölme/birleşme farkı (hata değil, elendi): 12
+
+duyulan metin: oyun-2026-12-01.duyulan.txt

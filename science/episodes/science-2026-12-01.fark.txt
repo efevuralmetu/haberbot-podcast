@@ -1,0 +1,85 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-01.mp3
+
+beklenen 2992 kelime | duyulan 2981 kelime | eşleşme %99.0
+sayı ifadesi: metinde 169, duyulanda 137  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...works out to roughly
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...in every flask about
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...and froze it e
+      metin  : coli
+      duyulan: dulcoli
+  REPLACE  ...held the population called
+      metin  : ara minus
+      duyulan: era
+  REPLACE  ...not intruders they weer
+      metin  : ara minus
+      duyulan: era
+  REPLACE  ...its ingredient it also
+      metin  : contained
+      duyulan: contains
+  REPLACE  ...yor hands not e
+      metin  : coli strains
+      duyulan: gauterolyl listening trains
+  DELETE   ...the bacteria in ara
+      metin  : minus
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...of his dissertation to
+      metin  : unravelling
+      duyulan: unraveling
+  DELETE   ...frozen samples of ara
+      metin  : minus
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...mechanism behind this transformation
+      metin  : e coli
+      duyulan: gully
+  REPLACE  ...this gene is called
+      metin  : citt
+      duyulan: citate
+  DELETE   ...stayed silent in ara
+      metin  : minus
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...this duplication placed the
+      metin  : citt
+      duyulan: cit
+  REPLACE  ...the switch of a
+      metin  : neighbouring
+      duyulan: neighboring
+  DELETE   ...what happened in ara
+      metin  : minus
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...then a sample of
+      metin  : ara minus
+      duyulan: ra
+  REPLACE  ...from different generations of
+      metin  : ara minus
+      duyulan: ra
+  REPLACE  ...in the history of
+      metin  : ara minus
+      duyulan: ra
+  REPLACE  ...be tested and the
+      metin  : answer
+      duyulan: answers
+  REPLACE  ...under different conditions e
+      metin  : coli
+      duyulan: goli
+  REPLACE  ...indirect traces in natuer
+      metin  : ara
+      duyulan: era
+  REPLACE  ...his former student jeffrey
+      metin  : barrick
+      duyulan: baric
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 32 kelime | duyulup metinde OLMAYAN: 21
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: science-2026-12-01.duyulan.txt

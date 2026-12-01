@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-01.mp3
+
+beklenen 3029 kelime | duyulan 3043 kelime | eşleşme %95.6
+sayı ifadesi: metinde 337, duyulanda 261  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...söküp attı ve kumun
+      metin  : mısır
+      duyulan: nısır
+  REPLACE  ...ana adanın batı kıyısındaki
+      metin  : skeyl körfezi nde
+      duyulan: skeil körfezinde
+  REPLACE  ...skeyl körfezi nde yerlilerin
+      metin  : skerrabra
+      duyulan: skellabra
+  REPLACE  ...sahibi körfeze tepeden bakan
+      metin  : skeyl
+      duyulan: skeil
+  REPLACE  ...malikanesinin sahibi william watt
+      metin  : tı
+      duyulan: ı
+  INSERT   ...anlayınca kazdırmaya başladı ve
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...çok eski yerleşim vardı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sessizliği yine fırtına bozdu
+      metin  : skeyl
+      duyulan: de skeil
+  REPLACE  ...başında bulunan avustralya doğumlu
+      metin  : veer
+      duyulan: vera
+  INSERT   ...gordon childe oldu childe
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...childe çalışmaya başladı ve
+      metin  : (yok)
+      duyulan: a
+  REPLACE  ...tek yapı gibiydi childe
+      metin  : ın
+      duyulan: in
+  REPLACE  ...eşyalarla birlikte ayakta kalmıştı
+      metin  : skara brey
+      duyulan: scarab ray
+  REPLACE  ...uzanan ve taşla örülmüş
+      metin  : drenaj
+      duyulan: direnaj
+  REPLACE  ...düşünülür bu doğruysa skara
+      metin  : brey
+      duyulan: brae
+  REPLACE  ...süer yerinde kaldı skara
+      metin  : brey
+      duyulan: brae
+  REPLACE  ...neyin içine gömüldükleridir skara
+      metin  : brey
+      duyulan: brae
+  REPLACE  ...kil gibi sertleşir skara
+      metin  : brey
+      duyulan: brae
+  REPLACE  ...tutuluyor deniz kabukluları toplanıyordu
+      metin  : kıyıya
+      duyulan: kıya
+  REPLACE  ...özgü türdendir uzmanların grooved
+      metin  : waer
+      duyulan: wear
+  REPLACE  ...skoçya nın kuzeydoğusunda skara
+      metin  : brey
+      duyulan: braide
+  REPLACE  ...dair sorularda hala susuyor
+      metin  : childe
+      duyulan: çel de
+  REPLACE  ...köy ne zaman yaşanmıştı
+      metin  : childe ın
+      duyulan: çilde yin
+  REPLACE  ...ve sıralama kurulurdu skara
+      metin  : brey
+      duyulan: brae
+  REPLACE  ...olduğunu metalin bilinmediği neolitik
+      metin  : çağa
+      duyulan: çağ
+  REPLACE  ...ait olduğunu düşündürürdü ama
+      metin  : childe
+      duyulan: çilde
+  REPLACE  ...nın en ücra köşelerinden
+      metin  : childe ın
+      duyulan: çilde yin
+  REPLACE  ...geç döneme milattan önce
+      metin  : binyılın
+      duyulan: yılın
+  REPLACE  ...olduğu ve sakinlerinin roma
+      metin  : çağı
+      duyulan: çağ
+  INSERT   ...yaşadığını söylediği piktler olabileceğiydi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kitabın adında bile skara
+      metin  : brey
+      duyulan: brae
+  REPLACE  ...köyü diye anıyordu burada
+      metin  : childe a
+      duyulan: çilde
+  REPLACE  ...a haksızlık etmemek gerekir
+      metin  : childe
+      duyulan: çilde
+  REPLACE  ...boyu arkeologlar yetiştirdi skara
+      metin  : brey
+      duyulan: brae
+  REPLACE  ...araç yoktu o araç
+      metin  : childe ın
+      duyulan: çiled in
+  REPLACE  ...yaklaşık yıl sonra geldi
+      metin  : kırkların
+      duyulan: ların
+  REPLACE  ...merkezden geç kalmamıştı skara
+      metin  : brey
+      duyulan: brae
+  INSERT   ...brey nin sırası ve
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...örnekler topladı sonuçlar childe
+      metin  : ın
+      duyulan: in
+  REPLACE  ...yıl geriye itti skara
+      metin  : brey
+      duyulan: brae
+  ... ve 47 fark daha
+
+metinde olup DUYULMAYAN: 96 kelime | duyulup metinde OLMAYAN: 103
+bölme/birleşme farkı (hata değil, elendi): 23
+
+duyulan metin: arkeoloji-2026-12-01.duyulan.txt

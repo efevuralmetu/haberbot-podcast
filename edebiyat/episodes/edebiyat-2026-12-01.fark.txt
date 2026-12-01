@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-01.mp3
+
+beklenen 2123 kelime | duyulan 2111 kelime | eşleşme %91.9
+sayı ifadesi: metinde 255, duyulanda 204  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...fazla dürüst anlatmaktı eylül
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...uzun bıyıklı yaşında genç
+      metin  : güstav flober
+      duyulan: gustave flaubert
+  REPLACE  ...karşısında yakın var şair
+      metin  : lui buye
+      duyulan: louis bouye
+  REPLACE  ...lui buye ve yazar
+      metin  : maksim dü kan flober
+      duyulan: maxime ducan flaubert
+  REPLACE  ...geçen tanrılar canavarlar sapkın
+      metin  : mezhepler
+      duyulan: meshepler
+  REPLACE  ...ve görkemli düzyazı okuma
+      metin  : dü kan
+      duyulan: ducan
+  REPLACE  ...akşam saat toplam saat
+      metin  : flober
+      duyulan: flaubert
+  REPLACE  ...gecesi gece yarısına doğru
+      metin  : flober
+      duyulan: flaubert
+  REPLACE  ...düşünüyorsunuz cevabı buye verir
+      metin  : dü kan
+      duyulan: ducan
+  REPLACE  ...asla sözünü etmemelisin bu
+      metin  : flober
+      duyulan: flaubert
+  REPLACE  ...gün bahçede ya da
+      metin  : dü kan
+      duyulan: ducan
+  REPLACE  ...taşra hekiminin hikayesini adı
+      metin  : öjen
+      duyulan: öcen
+  REPLACE  ...adı öjen delamar dır
+      metin  : flober
+      duyulan: flaubert
+  REPLACE  ...in babasının öğrencilerinden olmuş
+      metin  : ry
+      duyulan: rey
+  REPLACE  ...bu sahne neredeyze tamamen
+      metin  : dü kan
+      duyulan: ducan
+  REPLACE  ...her zaman temkinle okur
+      metin  : dü kan
+      duyulan: ducan
+  REPLACE  ...okur dü kan ile
+      metin  : flober
+      duyulan: flaubert
+  REPLACE  ...onlarca yıl sonra yazılmıştı
+      metin  : delamar
+      duyulan: delemar
+  REPLACE  ...tartışmalıdır ama şu kesindir
+      metin  : flober
+      duyulan: flaubert
+  REPLACE  ...okumadan yaralı çıkmış ardından
+      metin  : dü kan
+      duyulan: ducan
+  REPLACE  ...kitabın da odası olacaktır
+      metin  : flober
+      duyulan: flaubert
+  REPLACE  ...tuhaflık gibi görünebilir ama
+      metin  : flober
+      duyulan: flaubert
+  REPLACE  ...sonunda fransız düzyazısını değiştirecekti
+      metin  : flober
+      duyulan: flaubert
+  INSERT   ...romanın ilk satırlarını eylül
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...eylül yazar konu kendi
+      metin  : deyişiyle
+      duyulan: değişiyle
+  REPLACE  ...aşık romantiktir şimdi ize
+      metin  : normandiya
+      duyulan: normandia
+  REPLACE  ...evli sıkılan kadını anlatacaktır
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...anlatacaktır romanın erkek kahramanı
+      metin  : şarl bovari
+      duyulan: charles bovary
+  REPLACE  ...dö sante dir bu
+      metin  : unvanın türkçede
+      duyulan: invanın türkçe de
+  REPLACE  ...sınıf sağlık görevlisi demektir
+      metin  : flober
+      duyulan: flaubert
+  REPLACE  ...demektir flober in babası
+      metin  : aşil kleofas flober
+      duyulan: achille clofas flaubert
+  REPLACE  ...ruan daki büyük hastanenin
+      metin  : başcerrahıydı güstav
+      duyulan: başçerrahıydı gustav
+  REPLACE  ...o hastanenin içinde büyümüş
+      metin  : morg
+      duyulan: mor
+  REPLACE  ...en yüksek basamağını tanımıştı
+      metin  : şarl
+      duyulan: charles
+  REPLACE  ...sıradan ve beceriksiz adam
+      metin  : şarl
+      duyulan: charles
+  REPLACE  ...çapkın toprak sahibi olan
+      metin  : rodolf
+      duyulan: rodolphe
+  REPLACE  ...olan rodolf ile yaşadığı
+      metin  : ilişkiyle rodolf
+      duyulan: ilişki ile rodolphe
+  REPLACE  ...yıllar sonra leon ile
+      metin  : ruan
+      duyulan: rowan
+  REPLACE  ...bu arada tüccar olan
+      metin  : lörö
+      duyulan: loro
+  REPLACE  ...avuç arseniği ağzına doldurur
+      metin  : romanın
+      duyulan: romamın
+  ... ve 74 fark daha
+
+metinde olup DUYULMAYAN: 161 kelime | duyulup metinde OLMAYAN: 146
+bölme/birleşme farkı (hata değil, elendi): 11
+
+duyulan metin: edebiyat-2026-12-01.duyulan.txt

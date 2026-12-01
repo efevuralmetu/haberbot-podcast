@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-01.mp3
+
+beklenen 2713 kelime | duyulan 2701 kelime | eşleşme %96.3
+sayı ifadesi: metinde 225, duyulanda 206  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...balık tutulmayacak bu yasak
+      metin  : tanrı ile
+      duyulan: tanrıyla
+  REPLACE  ...hayır cumartesi günü kimse
+      metin  : ağ
+      duyulan: ağa
+  REPLACE  ...bedenen dönüşüm olarak okudu
+      metin  : tabiin
+      duyulan: tabii
+  REPLACE  ...tabiin neslinin büyük alimlerinden
+      metin  : mücahid ize
+      duyulan: mücahitse
+  REPLACE  ...her durum boşluktur her
+      metin  : boşluk da
+      duyulan: boşlukta
+  REPLACE  ...iç savaştan yeni çıkmıştır
+      metin  : oidipus
+      duyulan: oydipus
+  REPLACE  ...un oğlu eteokles ile
+      metin  : polineikes
+      duyulan: polyneikes
+  REPLACE  ...ölmüştür tahta geçen dayıları
+      metin  : kreon
+      duyulan: creon
+  REPLACE  ...gömülecek şeher ordu getiren
+      metin  : polineikes
+      duyulan: polyneikes
+  REPLACE  ...gömmeye kalkarsa ölümle cezalandırılacak
+      metin  : sofokles
+      duyulan: sophocles
+  REPLACE  ...sofokles in yaklaşık olarak
+      metin  : mö
+      duyulan: milötvek i
+  REPLACE  ...yılında sahnelendiği düşünülen antigone
+      metin  : tragedyası
+      duyulan: tracedeası
+  REPLACE  ...törenleri yapar yakalanır ve
+      metin  : kreon
+      duyulan: creon
+  REPLACE  ...en çok alıntılanan sahnelerinden
+      metin  : kreon
+      duyulan: creon
+  REPLACE  ...yazılmamış ve sarsılmaz yasalarını
+      metin  : çiğneyecek
+      duyulan: çiğniyecek
+  REPLACE  ...kimse bilmez i ki
+      metin  : taraf da
+      duyulan: tarafta
+  REPLACE  ...antigone bu trajik figürdür
+      metin  : kreon
+      duyulan: creon
+  REPLACE  ...antigone mağarada canını alır
+      metin  : kreon
+      duyulan: creon
+  REPLACE  ...alır kreon un oğlu
+      metin  : haimon
+      duyulan: haemon
+  REPLACE  ...oğlu haimon ardından ölür
+      metin  : kreon
+      duyulan: creon
+  REPLACE  ...oğlunun ölüm haberini alınca
+      metin  : kreon
+      duyulan: creon
+  REPLACE  ...durum var orada yazılı
+      metin  : kurala
+      duyulan: kuralı
+  REPLACE  ...kavramıyla yapar yunanca terim
+      metin  : epieykeya dır türkçede
+      duyulan: epi ekeyadır türkçe de
+  DELETE   ...en olgun örneklerinden sayılır
+      metin  : peki bu kitaplarda ne vardı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...vardı daha yüzyılda buhari
+      metin  : hadis derlemesine kitabü l
+      duyulan: hadislerlemesine kitab ül
+  REPLACE  ...zirvesi ize yüzyılda geldi
+      metin  : dımaşklı
+      duyulan: dimaşklı
+  REPLACE  ...dımaşklı alim i bn
+      metin  : teymiyye
+      duyulan: i teymiye
+  INSERT   ...ve öğrencisi i bn
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...i bn kayyim el
+      metin  : cevziyye hiyele
+      duyulan: cevziye hiyel e
+  INSERT   ...reddiyeler yazdılar i bn
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...ama ticaret kredisiz dönmez
+      metin  : öyleyze
+      duyulan: öçleyze
+  REPLACE  ...sonra bana dirhem ödemeyi
+      metin  : taahhüt
+      duyulan: tahüt
+  REPLACE  ...fıkıh literatüründe bu işlem
+      metin  : ine
+      duyulan: yine
+  REPLACE  ...yer almıştır eleştirmenler burada
+      metin  : peygamber e
+      duyulan: peygambeer
+  REPLACE  ...dikkat çekiyordu buhari ve
+      metin  : müslim in
+      duyulan: müslüman
+  REPLACE  ...yağ eritildiğinde artık iç
+      metin  : yağı
+      duyulan: yağ
+  REPLACE  ...şleyişleri genellikle muamele i
+      metin  : şer iyye
+      duyulan: şeriye
+  REPLACE  ...yapı üzerine kuruluydu şeyhülislam
+      metin  : ebussuud
+      duyulan: ebu suud
+  REPLACE  ...dayandığını kaldırılmalarının hayır kurumlarını
+      metin  : çökerteceğini
+      duyulan: çökerteceğine
+  REPLACE  ...i mam diye tanınan
+      metin  : mehmed
+      duyulan: mehmet
+  ... ve 10 fark daha
+
+metinde olup DUYULMAYAN: 67 kelime | duyulup metinde OLMAYAN: 65
+bölme/birleşme farkı (hata değil, elendi): 22
+
+duyulan metin: felsefe-2026-12-01.duyulan.txt

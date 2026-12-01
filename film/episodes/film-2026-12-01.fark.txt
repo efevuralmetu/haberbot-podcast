@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-01.mp3
+
+beklenen 1820 kelime | duyulan 1815 kelime | eşleşme %93.1
+sayı ifadesi: metinde 165, duyulanda 133  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...çekmeye karar verdi haziran
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...olan dev film stüdyosu
+      metin  : çineçitta
+      duyulan: çinecitta
+  REPLACE  ...salonlarda şimdi çamaşırlar asılıyor
+      metin  : battaniyeler
+      duyulan: vatdaniyeler
+  REPLACE  ...seriliyor çocuklar koşturuyordu roberto
+      metin  : rosellini
+      duyulan: rossellini
+  REPLACE  ...adamları vardı bunlardan don
+      metin  : cuzeppe
+      duyulan: giuseppe
+  INSERT   ...taşıdığı gerekçesiyle yakalanmış nisan
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kurşuna dizilmişti diğeri don
+      metin  : piyetro pappagallo
+      duyulan: pietro papagallo
+  REPLACE  ...hikayesi henüz çok tazeydi
+      metin  : rosellini
+      duyulan: rossellini
+  REPLACE  ...filmdi ama masaya senarist
+      metin  : serco
+      duyulan: serko
+  REPLACE  ...direniş lideri sıradan kadın
+      metin  : o
+      duyulan: do
+  REPLACE  ...genç isim daha katıldı
+      metin  : federiko
+      duyulan: federico
+  REPLACE  ...askerlerinin karikatürlerini çizerek sağlıyordu
+      metin  : rosellini
+      duyulan: rossellini
+  REPLACE  ...için düşünülen oyuncu aldo
+      metin  : fabritsi ydi
+      duyulan: fabrizzi idi
+  REPLACE  ...aldo fabritsi ydi ve
+      metin  : fabritsi
+      duyulan: fabrizzi
+  REPLACE  ...seçim ilk bakışta tuhaftı
+      metin  : fabritsi
+      duyulan: fabrizzi
+  REPLACE  ...konuşan adam olarak tanıyordu
+      metin  : rosellini
+      duyulan: rossellini
+  REPLACE  ...dizilecek rahibi oynamasını istiyordu
+      metin  : fabritsi
+      duyulan: fabrizzi
+  REPLACE  ...etti filmdeki adı don
+      metin  : piyetro
+      duyulan: pietro
+  REPLACE  ...kaderi morozini den geliyordu
+      metin  : senaryo
+      duyulan: senario
+  REPLACE  ...senaryo amidey fellini ve
+      metin  : rosellini
+      duyulan: rossellini
+  REPLACE  ...son kışında geçiyordu mühendis
+      metin  : corco manfredi
+      duyulan: corcoman freddy
+  REPLACE  ...arıyordu kapısını açan matbaacı
+      metin  : françesko ydu françesko
+      duyulan: francesco idi francesco
+  REPLACE  ...da mahallenin rahibi don
+      metin  : piyetro ydu
+      duyulan: pietro idi
+  INSERT   ...kuşatılmış şehirden geliyordu ağustos
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...şehri nin kapıları kapalıyken
+      metin  : rosellini
+      duyulan: rossellini
+  REPLACE  ...yer şehir merkezinde via
+      metin  : delyi avinyonezi
+      duyulan: delii avignonesi
+  REPLACE  ...via delyi avinyonezi yani
+      metin  : avinyonezi sokağı nda
+      duyulan: avignonesi sokağında
+  REPLACE  ...yatırımcılar değişti ödemeler gecikti
+      metin  : rosellini
+      duyulan: rossellini
+  INSERT   ...sürdürdüğü anlatılır çekimler ocak
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...bu kargaşanın ortasında don
+      metin  : piyetro
+      duyulan: pietro
+  REPLACE  ...ender gülümseten anlarından ve
+      metin  : fabritsi
+      duyulan: fabrizzi
+  REPLACE  ...direniş lideri manfredi yi
+      metin  : marçello palyero
+      duyulan: marcello pagliaro
+  REPLACE  ...palyero oynuyordu gestapo subayı
+      metin  : bergmann
+      duyulan: bergman
+  REPLACE  ...bergmann rolüne ize hari
+      metin  : fayst
+      duyulan: faist
+  REPLACE  ...adlı avusturyalı dansçı seçilmişti
+      metin  : bergmann
+      duyulan: bergman
+  REPLACE  ...vardır marina yı oynayan
+      metin  : marya miki
+      duyulan: maria mickey
+  REPLACE  ...gösterir ve elbette anna
+      metin  : manyani
+      duyulan: manniani
+  REPLACE  ...elbette anna manyani vardı
+      metin  : manyani
+      duyulan: manniani
+  REPLACE  ...hafif filmlerde tanınan oyuncuydu
+      metin  : rosellini makyajsız
+      duyulan: rossellini makyaysız
+  REPLACE  ...umutlu hem korkulu kadındır
+      metin  : manyani
+      duyulan: manniani
+  ... ve 44 fark daha
+
+metinde olup DUYULMAYAN: 105 kelime | duyulup metinde OLMAYAN: 102
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: film-2026-12-01.duyulan.txt

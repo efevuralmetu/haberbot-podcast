@@ -1,0 +1,58 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-01.mp3
+
+beklenen 1566 kelime | duyulan 1566 kelime | eşleşme %96.4
+sayı ifadesi: metinde 127, duyulanda 115  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...yamaçlara çarpar soğur ve
+      metin  : vadiyi
+      duyulan: vadi
+  REPLACE  ...neredeyze tek adımın içinde
+      metin  : sis
+      duyulan: siz
+  REPLACE  ...kime ait olduğu kuşaktan
+      metin  : kuşağa
+      duyulan: kuşağı
+  INSERT   ...gelir göç yolunu düşünün
+      metin  : (yok)
+      duyulan: em
+  REPLACE  ...kaplanırdı şimdi çoğunun üstünde
+      metin  : sac
+      duyulan: sak
+  REPLACE  ...kalan ayrandan peynirin ve
+      metin  : çökeleğe
+      duyulan: çökeleye
+  INSERT   ...kapıyı sert biçimde kapattı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...özel dükkanları ve işletmeleri
+      metin  : devletleştirmesiyle
+      duyulan: devretleştirmesiyle
+  REPLACE  ...dönüş için biriktirilmiş gibidir
+      metin  : ve yayla
+      duyulan: veya ile
+  REPLACE  ...nişanı gibi takıyor yazın
+      metin  : doruğu
+      duyulan: doru
+  REPLACE  ...dağınık yıldız gibi görünür
+      metin  : sis
+      duyulan: siz
+  REPLACE  ...farklı zeminde ayakta duruyor
+      metin  : kaçkar dağları
+      duyulan: kaçgardağları te
+  REPLACE  ...artık yaz manzarasının parçası
+      metin  : ayder
+      duyulan: aydar
+  REPLACE  ...dedelerinin yayla evini onarıyor
+      metin  : puşiyi
+      duyulan: puşiği
+  REPLACE  ...unutmamış olarak yeniden açacak
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 15 kelime | duyulup metinde OLMAYAN: 17
+bölme/birleşme farkı (hata değil, elendi): 21
+
+duyulan metin: seyahat-2026-12-01.duyulan.txt

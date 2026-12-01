@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-01.mp3
+
+beklenen 3375 kelime | duyulan 3392 kelime | eşleşme %93.8
+sayı ifadesi: metinde 379, duyulanda 278  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...şövalye kral derlerdi bu
+      metin  : unvanı
+      duyulan: invanı
+  REPLACE  ...çıktığı yılında henüz yaşındayken
+      metin  : marinyano
+      duyulan: marignano
+  REPLACE  ...i sviçreli mızrakçıları yenmiş
+      metin  : dükalığı nı
+      duyulan: ducalığını
+  REPLACE  ...kolay tutulan yer değildi
+      metin  : lombardiya
+      duyulan: lombardia
+  REPLACE  ...kapısı da buradaydı bu
+      metin  : lombardiya
+      duyulan: lombardia
+  REPLACE  ...ve i spanya kralı
+      metin  : karl karl
+      duyulan: kalp karr
+  INSERT   ...kan döken yeri olmuştu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...başladı fransızlar yu kaybetti
+      metin  : bikokka
+      duyulan: de bicocca
+  REPLACE  ...fransa nın başkomutanı yani
+      metin  : konnetabl burbon dükü şarl
+      duyulan: connetab bourbon düküşar
+  REPLACE  ...kralla ve kraliçe anne
+      metin  : luiz dö savua
+      duyulan: louize de savoie
+  INSERT   ...miras davası yüzünden bozuşmuştu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...duruyordu yazında imparatorluk ordusu
+      metin  : burbon
+      duyulan: bourbon
+  REPLACE  ...imparatorluk ordusu burbon ve
+      metin  : peskara
+      duyulan: pescara
+  REPLACE  ...markisi fernando davalos komutasında
+      metin  : provans
+      duyulan: provence
+  REPLACE  ...geri çekilen düşmanın peşinden
+      metin  : alpler i aştı
+      duyulan: elpleri açtı
+  REPLACE  ...ilk büyük kararını verdi
+      metin  : dağınık haldeki
+      duyulan: dağını kaldeki
+  REPLACE  ...pavia şehrine yöneldi pavia
+      metin  : tiçino
+      duyulan: ticino
+  INSERT   ...nokta kalmazdı ordusu ekim
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...komutan antonio de leyva
+      metin  : ydı
+      duyulan: idi
+  REPLACE  ...spanyol du leyva gut
+      metin  : hastasıydı
+      duyulan: hastası idi
+  REPLACE  ...denedi şehrin yanını koruyan
+      metin  : tiçino
+      duyulan: ticino
+  REPLACE  ...kuşatma tarafın da sabrını
+      metin  : sınayan
+      duyulan: sınıyan
+  REPLACE  ...bastırdı ve askerlerine dağıttı
+      metin  : pavia
+      duyulan: pavya
+  REPLACE  ...toparlandı napoli genel valisi
+      metin  : şarl dö lanua peskara
+      duyulan: charles de lanoua pescara
+  REPLACE  ...dö lanua peskara ve
+      metin  : burbon
+      duyulan: bourbon
+  REPLACE  ...yeni ordu kurmaya çalışıyordu
+      metin  : burbon
+      duyulan: bourbon
+  REPLACE  ...alman piyade komutanı georg
+      metin  : fon frundsberg
+      duyulan: von frunzberg
+  REPLACE  ...çıktı ve şubat başında
+      metin  : pavia
+      duyulan: pavya
+  REPLACE  ...şehrin kuzeyindeki tuhaf yerdeydi
+      metin  : viskonti
+      duyulan: visconti
+  INSERT   ...tuhaf yerdeydi viskonti ailesinin
+      metin  : (yok)
+      duyulan: yıl
+  REPLACE  ...bu köşkü ve parkı
+      metin  : karargah
+      duyulan: kararga
+  REPLACE  ...da duvarı yıkarak girebilirdi
+      metin  : şubadın
+      duyulan: şubat ın
+  REPLACE  ...devriyeler çatıştı i ki
+      metin  : taraf da
+      duyulan: tarafta
+  REPLACE  ...talyan yüzbaşılarından covanni de
+      metin  : mediçi
+      duyulan: medici
+  REPLACE  ...yaralandı ve askerleriyle birlikte
+      metin  : piyaçenza
+      duyulan: piacenza
+  REPLACE  ...deki graubünden bölgesinin kapısında
+      metin  : kiyavenna
+      duyulan: chiavenna
+  REPLACE  ...ordudan ayrılıp evlerine döndüler
+      metin  : albany nin
+      duyulan: albain in
+  REPLACE  ...sıkıntısı daha da büyüktü
+      metin  : lanua un
+      duyulan: lanoua nın
+  REPLACE  ...gelmezse dağılacaklarını açıkça söylüyordu
+      metin  : peskara
+      duyulan: pescara
+  REPLACE  ...mirabello köşküydü köşk alınırsa
+      metin  : pavia daki
+      duyulan: paviyadaki
+  ... ve 82 fark daha
+
+metinde olup DUYULMAYAN: 157 kelime | duyulup metinde OLMAYAN: 173
+bölme/birleşme farkı (hata değil, elendi): 28
+
+duyulan metin: tarih-2026-12-01.duyulan.txt

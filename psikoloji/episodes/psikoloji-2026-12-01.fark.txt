@@ -1,0 +1,70 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-01.mp3
+
+beklenen 1244 kelime | duyulan 1253 kelime | eşleşme %98.1
+sayı ifadesi: metinde 141, duyulanda 124  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...tasarlayan sosyal psikolog stephen
+      metin  : worchel
+      duyulan: warchil
+  REPLACE  ...kadar netti i ki
+      metin  : kurabiyelik
+      duyulan: kurabiyeli
+  REPLACE  ...ilginç kısmı ize aşamasıydı
+      metin  : worchel in
+      duyulan: warchil ın
+  REPLACE  ...grup kurabiyeyi baştan beri
+      metin  : kurabiyeyle
+      duyulan: kurabiye ile
+  REPLACE  ...bizim gözümüzde almış gibidir
+      metin  : worchel
+      duyulan: warchel
+  REPLACE  ...belki de en derini
+      metin  : altmışlarda
+      duyulan: larda
+  REPLACE  ...derini altmışlarda psikolog jack
+      metin  : brehm
+      duyulan: bram
+  INSERT   ...kavanozun gözünüzün önünde boşalması
+      metin  : (yok)
+      duyulan: don
+  INSERT   ...o görünmez diğer katılımcılar
+      metin  : (yok)
+      duyulan: teki
+  REPLACE  ...sonra sıradan görünmeye başlar
+      metin  : öte
+      duyulan: ötte
+  INSERT   ...konuda yapılan ilginç çalışma
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...virginia üniversitesi nden erin
+      metin  : whitchurch
+      duyulan: richards
+  REPLACE  ...çok çekim bu belirsiz
+      metin  : grupta
+      duyulan: grup da
+  REPLACE  ...gibi kendine çekiyor ekonomist
+      metin  : sendil
+      duyulan: sandil
+  REPLACE  ...kavanozu boşaltıyor diye sormak
+      metin  : worchel
+      duyulan: borçel
+  REPLACE  ...da kıtlığın sunamadığı şeyler
+      metin  : not da
+      duyulan: nota
+  REPLACE  ...değişen tek şey bakan
+      metin  : gözdü
+      duyulan: gözlü
+  REPLACE  ...son ikisiymiş gibi bakabilmektir
+      metin  : nöron
+      duyulan: neuron
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 17 kelime | duyulup metinde OLMAYAN: 24
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: psikoloji-2026-12-01.duyulan.txt
