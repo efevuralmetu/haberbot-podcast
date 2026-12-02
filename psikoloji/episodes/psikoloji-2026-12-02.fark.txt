@@ -1,0 +1,61 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-02.mp3
+
+beklenen 1221 kelime | duyulan 1224 kelime | eşleşme %97.7
+sayı ifadesi: metinde 138, duyulanda 112  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...gözün az önce neye
+      metin  : baktığıydı
+      duyulan: baktıydı
+  REPLACE  ...yılında amerikalı psikologlar douglas
+      metin  : kenrick
+      duyulan: kendrick
+  REPLACE  ...psikologlar douglas kenrick ve
+      metin  : sara gutierres
+      duyulan: sarah gutierrez
+  REPLACE  ...gözün az önce neye
+      metin  : alıştığıydı kenrick
+      duyulan: alıştıydı kendrick
+  INSERT   ...adım daha ileri gitti
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kısmı ize sanatla ilgili
+      metin  : nötr
+      duyulan: nötrü
+  REPLACE  ...yılında kanadalı araştırma ekibi
+      metin  : rhonda
+      duyulan: ronda
+  REPLACE  ...ancak kıyas ilkesinin kendisi
+      metin  : locke
+      duyulan: lok
+  INSERT   ...asıl mesele burada başlıyor
+      metin  : (yok)
+      duyulan: deki
+  INSERT   ...kavram var karşılaştırma düzeyi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...var karşılaştırma düzeyi john
+      metin  : tibo
+      duyulan: thibault
+  REPLACE  ...john tibo ve harold
+      metin  : kelley
+      duyulan: kelly
+  REPLACE  ...hissi sadece geçiş anıdır
+      metin  : ilık
+      duyulan: i lik
+  REPLACE  ...gerçeğin kendisi gibi sunuyor
+      metin  : locke un
+      duyulan: loi kun
+  REPLACE  ...insana saniye fazladan bakmak
+      metin  : ölçeği
+      duyulan: ölçeyi
+  REPLACE  ...her gün yeniden seçilebilir
+      metin  : nöron psikoloji de
+      duyulan: neuron psikolojide
+
+metinde olup DUYULMAYAN: 18 kelime | duyulup metinde OLMAYAN: 21
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: psikoloji-2026-12-02.duyulan.txt

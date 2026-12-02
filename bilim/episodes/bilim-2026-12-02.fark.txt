@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-02.mp3
+
+beklenen 2027 kelime | duyulan 2041 kelime | eşleşme %95.9
+sayı ifadesi: metinde 322, duyulanda 256  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...olduğunu kanıtladı bu cevap
+      metin  : yıllık
+      duyulan: yüzyıllık
+  REPLACE  ...soruyu yılında japon matematikçi
+      metin  : soiçi
+      duyulan: soycu
+  REPLACE  ...harcarsınız mesela yüksekliği olan
+      metin  : eşkenar
+      duyulan: eşkener
+  REPLACE  ...yani yaklaşık macar matematikçi
+      metin  : yulius pal
+      duyulan: julius paul de
+  REPLACE  ...bölgenin içinde kalıyorsa bu
+      metin  : eşkenar
+      duyulan: eşkener
+  REPLACE  ...pi bölü yani yaklaşık
+      metin  : eşkenar
+      duyulan: eşkener
+  REPLACE  ...olması rus matematikçi abram
+      metin  : bezikoviç
+      duyulan: bezikovic
+  REPLACE  ...uzun süer fark edilmedi
+      metin  : bezikoviç
+      duyulan: bezikovic
+  REPLACE  ...sovyetler nden ayrılıp önce
+      metin  : kopenhag a
+      duyulan: copenhagen
+  INSERT   ...bulmacayı kökünden çözdüğünü gördü
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...şekil çıkar alman matematikçi
+      metin  : oskar
+      duyulan: oscar
+  REPLACE  ...araya gelince iğne devasa
+      metin  : labirentte
+      duyulan: labirente
+  REPLACE  ...bunun bedeli de var
+      metin  : tabii
+      duyulan: tabi
+  INSERT   ...her yöne uzatıyor ama
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...miktar yer yer oysa
+      metin  : bezikoviç
+      duyulan: bezikovic
+  REPLACE  ...kümeleri alanları olanlara da
+      metin  : bezikoviç
+      duyulan: bezikovic
+  REPLACE  ...boyut katsa boyut arada
+      metin  : yerdeyze
+      duyulan: yerde ize
+  REPLACE  ...titiz biçimine alman matematikçi
+      metin  : feliks hausdorf
+      duyulan: felix hausdorff
+  REPLACE  ...feliks hausdorf un adıyla
+      metin  : hausdorf
+      duyulan: hausdorff
+  REPLACE  ...soru netleşiyor alanı olan
+      metin  : bezikoviç
+      duyulan: bezikovic
+  INSERT   ...olmalı diye düşünmeye itiyor
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...diye düşünmeye itiyor roy
+      metin  : davies
+      duyulan: davis
+  INSERT   ...uzantısı gibi duruyor önemi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...frekanslarına ayırmanın temeli olan
+      metin  : furiye
+      duyulan: fourier
+  REPLACE  ...kanıtladı ve kanıtının kalbinde
+      metin  : bezikoviç
+      duyulan: bezikovic
+  REPLACE  ...daha da büyükleri örneğin
+      metin  : furiye
+      duyulan: fourier
+  INSERT   ...ilerleme son derece yavaştı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...son derece yavaştı thomas
+      metin  : wolff
+      duyulan: wolf
+  REPLACE  ...gösterdi hedef sonraki yıllarda
+      metin  : nets
+      duyulan: net
+  REPLACE  ...sonraki yıllarda nets katz
+      metin  : i zabella vaba
+      duyulan: isabella waba
+  INSERT   ...belli boyut tanımları için
+      metin  : (yok)
+      duyulan: in
+  INSERT   ...çok az üstüne itebildi
+      metin  : (yok)
+      duyulan: ki da
+  REPLACE  ...itebildi katz ve joshua
+      metin  : zahl
+      duyulan: zah
+  REPLACE  ...joshua zahl hausdorf boyutu
+      metin  : için de
+      duyulan: içinde i
+  REPLACE  ...da başka yerden geldi
+      metin  : zeev dvir
+      duyulan: ki de zev divir
+  INSERT   ...kilit yerinde duruyordu şubat
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...york üniversitesi nden hong
+      metin  : vang
+      duyulan: wang
+  REPLACE  ...kolumbiyası üniversitesi nden joshua
+      metin  : zahl
+      duyulan: zah
+  REPLACE  ...adım olarak nitelendirdi peki
+      metin  : vang
+      duyulan: wang
+  INSERT   ...özel biçimde istiflenmesi gerekir
+      metin  : (yok)
+      duyulan: en
+  ... ve 18 fark daha
+
+metinde olup DUYULMAYAN: 55 kelime | duyulup metinde OLMAYAN: 69
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: bilim-2026-12-02.duyulan.txt

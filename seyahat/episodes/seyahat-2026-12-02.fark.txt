@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-02.mp3
+
+beklenen 1677 kelime | duyulan 1681 kelime | eşleşme %96.2
+sayı ifadesi: metinde 248, duyulanda 142  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...kilometer ötede olan köyde
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...haritayı açın ve güney
+      metin  : atlantiğin
+      duyulan: atlantin in
+  REPLACE  ...bu nokta tristan da
+      metin  : kunya
+      duyulan: konya
+  DELETE   ...seas yani denizin edinburgh
+      metin  : ı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...edinburgh ı bu görkemli
+      metin  : ad
+      duyulan: at de
+  INSERT   ...adayı ilk gören avrupalı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...buradan geçen portekizli denizci
+      metin  : triştaun
+      duyulan: trishdown
+  REPLACE  ...portekizli denizci triştaun da
+      metin  : kunya ydı
+      duyulan: cunyaydı
+  INSERT   ...ama karaya çıkamadı sonraki
+      metin  : (yok)
+      duyulan: yıl
+  REPLACE  ...ada yolunu şaşıran gemilerin
+      metin  : fok
+      duyulan: folk
+  REPLACE  ...hikayesi ize beklenmedik yerden
+      metin  : napolyon
+      duyulan: napoleon
+  INSERT   ...yerden napolyon dan başlıyor
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...başlıyor vaterlo dan sonra
+      metin  : napolyon saint
+      duyulan: napoleon st
+  INSERT   ...olarak kullanmasından çekindi ve
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...kadın yoktu anlatılana göer
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...anlatılana göer gemi kaptanı
+      metin  : saint
+      duyulan: st
+  INSERT   ...daha binmeyen denizcilerden gelir
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...batan gemiden kurtulan hollandalı
+      metin  : piter hrun
+      duyulan: peter hurun
+  INSERT   ...uyup green adını aldı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...talya nın liguria kıyısındaki
+      metin  : kamolyi
+      duyulan: camorra
+  REPLACE  ...batısındaki patates tarlaları adalıların
+      metin  : deyişiyle
+      duyulan: değişiyle
+  INSERT   ...inanılmaz derecede dayanıklı kılar
+      metin  : (yok)
+      duyulan: in
+  INSERT   ...gerçekten uyanacağını görmemişti ekim
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yarık büyümüştü ve artık
+      metin  : lav
+      duyulan: laf
+  REPLACE  ...kısa mola şaşkın gazeteciler
+      metin  : flaş
+      duyulan: flash
+  REPLACE  ...anda dünyanın gündemindeydi cape
+      metin  : town
+      duyulan: horn
+  REPLACE  ...doğusunda açılan yarıktan akan
+      metin  : lav
+      duyulan: lava
+  REPLACE  ...geçimini sağlayan konserve fabrikası
+      metin  : lavın
+      duyulan: lava
+  REPLACE  ...büyük çoğunluğu ayakta kaldı
+      metin  : lav
+      duyulan: lava
+  INSERT   ...dek kaybedilmiş yerdi kasım
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yerleştirildi ardından southampton yakınlarında
+      metin  : calshot
+      duyulan: kalshat
+  REPLACE  ...kıyı köyündeki eski hava
+      metin  : üssünün
+      duyulan: üstünün
+  INSERT   ...sadece kendilerine ait bulmuyorlardı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ama aşılmaz değildi haber
+      metin  : calshot a
+      duyulan: kalşota
+  REPLACE  ...birlikte geldi adadaki soyadı
+      metin  : patterson
+      duyulan: paterson
+  REPLACE  ...etmeye giriştiler limana verdikleri
+      metin  : ad
+      duyulan: at
+  REPLACE  ...hava üssü köyünün adıydı
+      metin  : calshot
+      duyulan: kalşat
+  INSERT   ...hala adanın kaldırabileceği kadar
+      metin  : (yok)
+      duyulan: kiki de
+  DELETE   ...kararlarıyla çevrelerindeki denizin yaklaşık
+      metin  : kilometrekarelik
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...denizin yaklaşık kilometrekarelik bölümünü
+      metin  : atlantiğin
+      duyulan: atlantin
+  ... ve 3 fark daha
+
+metinde olup DUYULMAYAN: 33 kelime | duyulup metinde OLMAYAN: 46
+bölme/birleşme farkı (hata değil, elendi): 16
+
+duyulan metin: seyahat-2026-12-02.duyulan.txt

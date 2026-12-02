@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-02.mp3
+
+beklenen 1557 kelime | duyulan 1556 kelime | eşleşme %94.9
+sayı ifadesi: metinde 242, duyulanda 175  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...şubat
+      metin  : (yok)
+      duyulan: nın
+  REPLACE  ...kırmızı ferrari enzo saatte
+      metin  : kilometreyle
+      duyulan: km ile
+  INSERT   ...nasıl doğduğuna bakmamız gerekiyor
+      metin  : (yok)
+      duyulan: dodokus
+  REPLACE  ...açıyor vitrinde avuç içine
+      metin  : sığan
+      duyulan: sığın
+  INSERT   ...dünyanın neresinde olduğunu biliyor
+      metin  : (yok)
+      duyulan: ki
+  DELETE   ...şirketin avrupa kolu gizmondo
+      metin  : europe
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...en görünür i sveçli
+      metin  : karl frir
+      duyulan: carl freer
+  REPLACE  ...avrupa operasyonlarını yöneten stefan
+      metin  : eriksson
+      duyulan: ericsson
+  DELETE   ...i ddianın arkasında gerçekten
+      metin  : ciddi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...cihazın kalbinde samsung un
+      metin  : megahertz
+      duyulan: mhz
+  REPLACE  ...zamanlama ize cüretkar nintendo
+      metin  : ds
+      duyulan: diğisi
+  REPLACE  ...reklam şirket buna smart
+      metin  : adds
+      duyulan: ads
+  REPLACE  ...çağı başlamadan oyun konsoluna
+      metin  : yerleştirilmeye
+      duyulan: değiştirilmeye
+  REPLACE  ...o günlerin kurlarıyla nintendo
+      metin  : ds in
+      duyulan: diyesi
+  INSERT   ...ı devreye sokuyor nisan
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...hizmeti hiçbir zaman gerçekten
+      metin  : çalıştırılmıyor
+      duyulan: değiştirilmiyor
+  REPLACE  ...peki oyunlar her konsolun
+      metin  : kaderini
+      duyulan: kaderinin
+  REPLACE  ...i ngilteer nin kuzeyindeki
+      metin  : köklü
+      duyulan: kökli
+  REPLACE  ...kuzeyindeki köklü oyun stüdyolarından
+      metin  : warthog
+      duyulan: vartog
+  REPLACE  ...ömrü boyunca avrupa da
+      metin  : piyasaya
+      duyulan: mağazaya
+  DELETE   ...duruyor gizmondo nun yöneticileri
+      metin  : bu
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...halıda ünlüler poz veriyor
+      metin  : regent
+      duyulan: regen
+  REPLACE  ...sporlarına da sponsor oluyor
+      metin  : lö man
+      duyulan: t teki loman
+  REPLACE  ...direksiyondaki pilotlardan de stefan
+      metin  : eriksson
+      duyulan: ericsson
+  REPLACE  ...ayrıntı değil şirket yöneticilerinin
+      metin  : tutkusu
+      duyulan: su
+  REPLACE  ...amerikan sermaye piyasaları kurulu
+      metin  : sec e
+      duyulan: seswitch
+  REPLACE  ...sec e yani borsa
+      metin  : denetim
+      duyulan: ekim
+  DELETE   ...ay boyunca toplam dolar
+      metin  : net zarar
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...reklamsız ve navigasyon yazılımlı
+      metin  : paket
+      duyulan: devlet
+  REPLACE  ...çok alışveriş merkezlerindeki küçük
+      metin  : stantlarda
+      duyulan: standlarda
+  REPLACE  ...neredeyze hiç var olmuyor
+      metin  : öte yandan
+      duyulan: lüteyan dan
+  REPLACE  ...i sveç gazetesi stefan
+      metin  : eriksson ile
+      duyulan: ericsson
+  REPLACE  ...suç örgütüyle ilişkilendiriyor haber
+      metin  : eriksson
+      duyulan: ericsson
+  REPLACE  ...ilişkilendiriyor haber eriksson un
+      metin  : doksanlarda
+      duyulan: larda
+  REPLACE  ...cezaevinde yattığını ortaya koyuyor
+      metin  : eriksson
+      duyulan: ericsson
+  DELETE   ...ayrılıyor böylece şirketin dışarıya
+      metin  : verdiği
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...netleşmiyor şirketin tasfiyesini üstlenen
+      metin  : yetkililer
+      duyulan: askililer
+  INSERT   ...boyunca aşan satışa ulaşacak
+      metin  : (yok)
+      duyulan: ki
+  INSERT   ...satışa ulaşacak yılı bitip
+      metin  : (yok)
+      duyulan: ı
+  INSERT   ...oyun bitmiş durumda şubat
+      metin  : (yok)
+      duyulan: da
+  ... ve 28 fark daha
+
+metinde olup DUYULMAYAN: 70 kelime | duyulup metinde OLMAYAN: 70
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: oyun-2026-12-02.duyulan.txt

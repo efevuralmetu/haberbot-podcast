@@ -1,0 +1,115 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-02.mp3
+
+beklenen 2966 kelime | duyulan 2956 kelime | eşleşme %98.9
+sayı ifadesi: metinde 180, duyulanda 150  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...by the japanese mathematician
+      metin  : sōichi
+      duyulan: soichi
+  DELETE   ...pi over or roughly
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...root of or roughly
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the hungarian mathematician julius
+      metin  : pál
+      duyulan: pal
+  REPLACE  ...deltoid s area is
+      metin  : pi
+      duyulan: π
+  DELETE   ...pi over or roughly
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the russian mathematician abram
+      metin  : besicovitch
+      duyulan: besikovich
+  REPLACE  ...time it went unnoticed
+      metin  : besicovitch
+      duyulan: besikovich
+  DELETE   ...the area to be
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...other the german mathematician
+      metin  : oskar
+      duyulan: oscar
+  REPLACE  ...a trick discovered by
+      metin  : pál
+      duyulan: pal
+  REPLACE  ...aer known today as
+      metin  : pál
+      duyulan: pal
+  REPLACE  ...perron tree together with
+      metin  : pál
+      duyulan: pal
+  REPLACE  ...every direction but in
+      metin  : frederick
+      duyulan: frederic
+  REPLACE  ...room yet the object
+      metin  : besicovitch
+      duyulan: bisekovich
+  REPLACE  ...with area aer called
+      metin  : besicovitch
+      duyulan: bisekovich
+  REPLACE  ...line segment if you
+      metin  : halve
+      duyulan: have
+  DELETE   ...the dimension in space
+      metin  : too
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...direction yet have volume
+      metin  : besicovitch
+      duyulan: besikovich
+  REPLACE  ...reaching in every direction
+      metin  : described
+      duyulan: describe
+  REPLACE  ...extremely slow in thomas
+      metin  : wolff
+      duyulan: wolfe
+  DELETE   ...least over that is
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...people such as nets
+      metin  : katz izabella łaba
+      duyulan: cats isabella waba
+  DELETE   ...bound just slightly above
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...definitions of dimension in
+      metin  : katz
+      duyulan: cats
+  DELETE   ...zahl managed to beat
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...in the gap between
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...from somewheer else in
+      metin  : zeev dvir
+      duyulan: z f deaver
+  DELETE   ...long unbreakable wal of
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...those who together with
+      metin  : katz
+      duyulan: cats
+  DELETE   ...but stubborn step beyond
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...working a different problem
+      metin  : besicovitch
+      duyulan: besikovich
+  REPLACE  ...a ful dimensions thick
+      metin  : fefferman
+      duyulan: pfeffermann
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron bulim
+
+metinde olup DUYULMAYAN: 38 kelime | duyulup metinde OLMAYAN: 28
+bölme/birleşme farkı (hata değil, elendi): 0
+
+duyulan metin: science-2026-12-02.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-02.mp3
+
+beklenen 1851 kelime | duyulan 1859 kelime | eşleşme %96.4
+sayı ifadesi: metinde 237, duyulanda 178  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...için önemli abdülhak hamid
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...şiirinin dünyasına girdi babası
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...dönünce devlet memuriyetine girdi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...dolu adamdı fatma ize
+      metin  : sükunetiydi yetmişlerin
+      duyulan: sükuneti idi lerin
+  INSERT   ...şiirde yeni yollar deniyordu
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ama hayatını kazandığı yer
+      metin  : dışişleriydi
+      duyulan: dış işleriydi da
+  REPLACE  ...çalıştı sonra karadeniz kıyısındaki
+      metin  : poti ye
+      duyulan: potia
+  INSERT   ...a konsolos olarak gönderildi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yolu deniz yoluydu kızıldeniz
+      metin  : süveyş
+      duyulan: süveş
+  REPLACE  ...vapur doğu akdeniz kıyısındaki
+      metin  : beyruda
+      duyulan: beyrut a
+  REPLACE  ...günlerce mezarın başından ayrılamadı
+      metin  : yas
+      duyulan: yaz
+  REPLACE  ...en ünlü ağıtlarından doğacaktı
+      metin  : yas
+      duyulan: yaz
+  INSERT   ...yazdığı şiirler aynı yıl
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...yer ne yar kaldı
+      metin  : (yok)
+      duyulan: ştaş
+  REPLACE  ...divan edebiyatında mersiye denen
+      metin  : ağıt
+      duyulan: ağır
+  REPLACE  ...dille çoğu zaman kamusal
+      metin  : yas
+      duyulan: yaz
+  REPLACE  ...alışık olduğu şey değildi
+      metin  : makber
+      duyulan: macbair
+  REPLACE  ...ize daha da büyüktü
+      metin  : makber
+      duyulan: macbair
+  REPLACE  ...i şte bu çelişkiler
+      metin  : makber
+      duyulan: macbair
+  INSERT   ...i edebiyat meselesine dönüştürdü
+      metin  : (yok)
+      duyulan: ler
+  REPLACE  ...meselesine dönüştürdü türk edebiyatında
+      metin  : eski ile
+      duyulan: eskiyle
+  REPLACE  ...tanınmış isimlerinden muallim naci
+      metin  : ydi
+      duyulan: idi
+  REPLACE  ...duyguyu ve düşünceyi özgürce
+      metin  : taşıması
+      duyulan: nasıl
+  REPLACE  ...hamid in yakın recaizade
+      metin  : mahmut
+      duyulan: mahmud
+  REPLACE  ...yakın recaizade mahmut ekrem
+      metin  : di makber
+      duyulan: idi macbair
+  REPLACE  ...kalıba sokmadan söyleyebiliyordu gençler
+      metin  : makber
+      duyulan: macbair
+  REPLACE  ...burada tarafsız göz önemli
+      metin  : makber
+      duyulan: macbair
+  REPLACE  ...kusursuzluğunda değil açtığı kapıdaydı
+      metin  : makber
+      duyulan: macbair
+  REPLACE  ...artık düşünülemez şey değildi
+      metin  : yas
+      duyulan: yaz
+  REPLACE  ...arada hayat devam ediyordu
+      metin  : makber
+      duyulan: macbair
+  REPLACE  ...orada i ngiliz kadınla
+      metin  : nelly
+      duyulan: nel
+  REPLACE  ...ile evlendi sonraki yıllarda
+      metin  : lahey de
+      duyulan: la hayde
+  REPLACE  ...yıllarda lahey de ardından
+      metin  : brüksel
+      duyulan: bruksel
+  REPLACE  ...brüksel de görev yaptı
+      metin  : brüksel
+      duyulan: bruksel
+  REPLACE  ...makamına kadar yükseldi yani
+      metin  : makber
+      duyulan: macbair
+  REPLACE  ...kendi zamanının şiirini bölen
+      metin  : ağıt
+      duyulan: ağat
+  REPLACE  ...devleti nin son yıllarını
+      metin  : meşrutiyedi
+      duyulan: meşrutiyeti
+  INSERT   ...gördü makber i yazdığında
+      metin  : (yok)
+      duyulan: lu
+  REPLACE  ...sadeleşen türkçe arapça ve
+      metin  : farsçayla
+      duyulan: farsça ile
+  REPLACE  ...büyük şair deniyordu bu
+      metin  : unvan
+      duyulan: ünvan
+  ... ve 5 fark daha
+
+metinde olup DUYULMAYAN: 38 kelime | duyulup metinde OLMAYAN: 54
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: edebiyat-2026-12-02.duyulan.txt

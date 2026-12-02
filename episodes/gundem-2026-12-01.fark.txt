@@ -1,0 +1,100 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-01.mp3
+
+beklenen 1191 kelime | duyulan 1201 kelime | eşleşme %95.7
+sayı ifadesi: metinde 171, duyulanda 91  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...çağının en değerli şirketlerinden
+      metin  : (yok)
+      duyulan: mi
+  REPLACE  ...olduğu iddialarını ve nvidia
+      metin  : çiplerinin
+      duyulan: çiftlerinin
+  REPLACE  ...diplomasi hareketlendi devlet başkanı
+      metin  : volodimir zelenskiy
+      duyulan: volodymyr zelensky
+  REPLACE  ...kuzey koer lideri kim
+      metin  : cong
+      duyulan: kong
+  REPLACE  ...bugün çin devlet başkanı
+      metin  : şi cinping
+      duyulan: xi jinping
+  REPLACE  ...gerekçesiyle rusya sınırını ay
+      metin  : süreyle
+      duyulan: süer ile
+  REPLACE  ...ize eski cumhurbaşkanı nikola
+      metin  : sarkozi
+      duyulan: sarkozy
+  INSERT   ...cumhurbaşkanı nikola sarkozi nin
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...açtığı davaya openai karşı
+      metin  : dava ile
+      duyulan: davayla
+  REPLACE  ...musk ın şirketi xai
+      metin  : ın
+      duyulan: nin
+  REPLACE  ...hisselerinin öncülüğünde yükselişle kapattı
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...kasımın tamamında nasdaq yaklaşık
+      metin  : esenpi
+      duyulan: s p
+  INSERT   ...yıllık tahvil faizi de
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...enflasyonunu aralık ta saat
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...saat duyuracak anadolu ajansı
+      metin  : finans ın ekonomistle
+      duyulan: finansı n ekonomiste
+  INSERT   ...olan yıllık enflasyonun ize
+      metin  : (yok)
+      duyulan: a
+  INSERT   ...sonu tahminini daha önce
+      metin  : (yok)
+      duyulan: den e
+  INSERT   ...tahminini daha önce yükseltmişti
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...na geçmişti şu anda
+      metin  : yargıtay da temyiz
+      duyulan: yargıtayda temiz
+  REPLACE  ...tamamlanmadan yapılacak kurultayın yeni
+      metin  : başvuruyla
+      duyulan: başvuru ile
+  INSERT   ...yönelik eylemler gerekçesiyle yıl
+      metin  : (yok)
+      duyulan: er
+  REPLACE  ...tbmm ye ulaştı ve
+      metin  : anayasa ile
+      duyulan: anayasayla
+  REPLACE  ...edildi aynı soruşturma kapsamında
+      metin  : chp
+      duyulan: si a çp
+  REPLACE  ...cumhurbaşkanı recep tayyip erdoğan
+      metin  : de
+      duyulan: tepede
+  REPLACE  ...washington büyükelçiliği ile askeri
+      metin  : ataşeliğini
+      duyulan: ateşeleyini
+  REPLACE  ...başlıca konular şunlar jensen
+      metin  : huang
+      duyulan: hwang
+  REPLACE  ...şunlar jensen huang ın
+      metin  : konger deki
+      duyulan: kongredeki
+  REPLACE  ...ize önümüzdeki pazartesi başlıyor
+      metin  : ziraat
+      duyulan: zira
+  REPLACE  ...görülebilecek gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 30 kelime | duyulup metinde OLMAYAN: 41
+bölme/birleşme farkı (hata değil, elendi): 10
+
+duyulan metin: gundem-2026-12-01.duyulan.txt

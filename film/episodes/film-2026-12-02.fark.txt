@@ -1,0 +1,115 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-02.mp3
+
+beklenen 1798 kelime | duyulan 1801 kelime | eşleşme %96.9
+sayı ifadesi: metinde 196, duyulanda 153  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...dilde en iyi film
+      metin  : oscar ını
+      duyulan: oskarını
+  INSERT   ...renkli filmi gişede çökmüş
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...oğluna verdiği söylenen ders
+      metin  : herkesçe
+      duyulan: herkese
+  REPLACE  ...kurosawa nın kahramanı hidetora
+      metin  : i çimonci ninse
+      duyulan: ichimonji nin ize
+  REPLACE  ...düzenin dağılması demekti senaryo
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...almasını sağladı ve kurosawa
+      metin  : kagemuşa
+      duyulan: de kagemush a
+  REPLACE  ...ize fransız açtı yapımcı
+      metin  : serj
+      duyulan: serzi
+  REPLACE  ...yapımcı serj silberman luis
+      metin  : bunyuel
+      duyulan: buñuel
+  REPLACE  ...risk almaktan korkmayan kurosawa
+      metin  : yla
+      duyulan: ile
+  INSERT   ...alevler içindeki kaleydi çekimler
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...nın en vahşi yerlerindeydi
+      metin  : kyuşu
+      duyulan: koyushu
+  REPLACE  ...en ünlü tarihi kalesi
+      metin  : himeci
+      duyulan: himeji
+  REPLACE  ...yanına almamıştır taro ve
+      metin  : ortanca oğul ciro
+      duyulan: ortancaoğul jiro
+  REPLACE  ...kurosawa japon geleneksel tiyatrosu
+      metin  : no
+      duyulan: noh
+  REPLACE  ...maskeye yazgısını önceden taşıyan
+      metin  : figüer
+      duyulan: figuer
+  REPLACE  ...filmin başka figürleri de
+      metin  : no
+      duyulan: noh
+  REPLACE  ...taro nun karısı kaede
+      metin  : ki rolü
+      duyulan: hirolu
+  REPLACE  ...kıpırdamadan eteğini yerde sürüyerek
+      metin  : no
+      duyulan: noh
+  REPLACE  ...edilmiştir kayınpederinin evini sonra
+      metin  : ciro
+      duyulan: jiro
+  REPLACE  ...taro nun askerleri sarı
+      metin  : ciro
+      duyulan: jiro
+  REPLACE  ...kostüm tasarımcısı emi vada
+      metin  : ydı
+      duyulan: idi
+  REPLACE  ...gözlerinin ışığıyla savaşıyordu kurosawa
+      metin  : ran ı
+      duyulan: rağını
+  REPLACE  ...yapılacağını söylüyordu fransız belgeselci
+      metin  : kris
+      duyulan: chris
+  INSERT   ...karede gösterir çekimler sürerken
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...zamanlar oyuncuydu kurosawa nın
+      metin  : kırklarda
+      duyulan: larda
+  REPLACE  ...ölür kaede nin planı
+      metin  : ciro
+      duyulan: jiro
+  REPLACE  ...nın filmin en yürek
+      metin  : burkan
+      duyulan: vurkan
+  REPLACE  ...önce kör ettiği genç
+      metin  : tsurumaru
+      duyulan: tisurumaru
+  REPLACE  ...başına durur kız kardeşi
+      metin  : sue
+      duyulan: su
+  REPLACE  ...kahraman değil bu kırılgan
+      metin  : siluettir
+      duyulan: silüettir
+  INSERT   ...bu kırılgan siluettir ran
+      metin  : (yok)
+      duyulan: in
+  INSERT   ...değerini yitirmiş yaşlı adam
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...haksızlığa uğramış babanın hikayesiydi
+      metin  : ran
+      duyulan: ren
+  REPLACE  ...hala orada bizi bekliyor
+      metin  : nöron film de
+      duyulan: neuron filmde
+
+metinde olup DUYULMAYAN: 38 kelime | duyulup metinde OLMAYAN: 40
+bölme/birleşme farkı (hata değil, elendi): 11
+
+duyulan metin: film-2026-12-02.duyulan.txt

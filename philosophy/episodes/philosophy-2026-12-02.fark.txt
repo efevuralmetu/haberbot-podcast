@@ -1,0 +1,112 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-02.mp3
+
+beklenen 3474 kelime | duyulan 3467 kelime | eşleşme %98.8
+sayı ifadesi: metinde 131, duyulanda 124  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...too the turkish word
+      metin  : ergin
+      duyulan: urgin
+  REPLACE  ...comes from the verb
+      metin  : ermek
+      duyulan: urmik
+  REPLACE  ...attaining something reaching maturity
+      metin  : reşit
+      duyulan: reshit
+  REPLACE  ...acting wisely the word
+      metin  : rüşt
+      duyulan: roost
+  REPLACE  ...to functions like planning
+      metin  : reining
+      duyulan: reigning
+  DELETE   ...but continues into the
+      metin  : twenties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...at the university of
+      metin  : königsberg
+      duyulan: konigsberg
+  REPLACE  ...define enlightenment as an
+      metin  : era
+      duyulan: error
+  DELETE   ...the latin poet horace
+      metin  : sapeer aude that is daer to know
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...an issue from a
+      metin  : favourite
+      duyulan: favorite
+  REPLACE  ...qur an s surah
+      metin  : an nisa
+      duyulan: and anissa
+  REPLACE  ...caer the threshold is
+      metin  : bulugh
+      duyulan: bulug
+  REPLACE  ...age limit in the
+      metin  : mecelle
+      duyulan: masal
+  REPLACE  ...the earliest age of
+      metin  : bulugh
+      duyulan: bulug
+  REPLACE  ...counts as having reached
+      metin  : bulugh
+      duyulan: bulug
+  REPLACE  ...set at for both
+      metin  : bulugh
+      duyulan: bulug
+  REPLACE  ...begins the threshold is
+      metin  : rushd
+      duyulan: rushed
+  REPLACE  ...the real debate begins
+      metin  : rushd
+      duyulan: rushed
+  REPLACE  ...or squandering it the
+      metin  : mecelle
+      duyulan: masal
+  REPLACE  ...it the verse treats
+      metin  : bulugh
+      duyulan: bulug
+  REPLACE  ...word perceive matters heer
+      metin  : rushd
+      duyulan: rushed
+  REPLACE  ...watches how he bargains
+      metin  : rushd
+      duyulan: rushed
+  REPLACE  ...this restriction is called
+      metin  : hajr
+      duyulan: hajjar
+  REPLACE  ...of prodigality is called
+      metin  : a safih
+      duyulan: as safi
+  REPLACE  ...cannot look after themselves
+      metin  : is
+      duyulan: as
+  REPLACE  ...has not yet shown
+      metin  : rushd
+      duyulan: rushed
+  REPLACE  ...held back but this
+      metin  : waiting
+      duyulan: weighting
+  REPLACE  ...ottoman law and the
+      metin  : mecelle
+      duyulan: maseleh
+  REPLACE  ...the the philosopher in
+      metin  : königsberg
+      duyulan: konigsberg
+  REPLACE  ...the very same tension
+      metin  : rushd
+      duyulan: rushed
+  REPLACE  ...beside the concept of
+      metin  : rushd
+      duyulan: rushed
+  REPLACE  ...islamic legal concept of
+      metin  : rushd
+      duyulan: rushed
+  REPLACE  ...today s episode of
+      metin  : nöron
+      duyulan: noron
+
+metinde olup DUYULMAYAN: 41 kelime | duyulup metinde OLMAYAN: 33
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: philosophy-2026-12-02.duyulan.txt

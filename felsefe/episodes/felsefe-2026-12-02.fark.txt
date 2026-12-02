@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-02.mp3
+
+beklenen 2149 kelime | duyulan 2139 kelime | eşleşme %97.2
+sayı ifadesi: metinde 251, duyulanda 225  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...mum var ve saat
+      metin  : (yok)
+      duyulan: yi
+  REPLACE  ...hesap açabilir kimseye sormadan
+      metin  : ev kiralayabilir
+      duyulan: alayabilir
+  REPLACE  ...kanunu na göer erginlik
+      metin  : yaşın dolmasıyla
+      duyulan: yaşında olmasıyla
+  REPLACE  ...değil değişen tek şey
+      metin  : takvim
+      duyulan: bu
+  REPLACE  ...yetişkinler yaşında hala kendi
+      metin  : kararını
+      duyulan: insanı
+  INSERT   ...ve kapıyı tamamen kapatmaz
+      metin  : (yok)
+      duyulan: doğun
+  REPLACE  ...mahkeme kararıyla ergin kılınabilir
+      metin  : evlenmek de
+      duyulan: evlenmekte
+  DELETE   ...kelimelerin içinde de felsefe
+      metin  : saklı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...şey değildir yargıdır iddiadır
+      metin  : biyoloji de
+      duyulan: biolojide
+  REPLACE  ...tartma gibi işlevlerle ilişkili
+      metin  : ön beyin bölgelerinin
+      duyulan: önbeyin
+  INSERT   ...bölgelerinin olgunlaşmasının yaşta bitmediğini
+      metin  : (yok)
+      duyulan: li
+  REPLACE  ...kısa makale çıkar yazarı
+      metin  : könihsberk üniversitesi nde
+      duyulan: königsberg üniversitesinde
+  DELETE   ...tanımı içerir kant aydınlanmayı
+      metin  : dönem ya da
+      duyulan: (YOK — atlanmış)
+  DELETE   ...ergin olmamak göer kendi
+      metin  : aklını başkasının
+      duyulan: (YOK — atlanmış)
+  DELETE   ...ve korkaklık sonra okuyucuya
+      metin  : latin
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ne düşünmemiz gerektiğini sevdiğimiz
+      metin  : yorumcunun
+      duyulan: durumcunun
+  REPLACE  ...için kullanılan içine konulan
+      metin  : çocuğun
+      duyulan: yürümün
+  DELETE   ...kimsenin fikrine boyun eğmeden
+      metin  : düşünüyorsa
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...için bu mallar vasinin
+      metin  : elindedir
+      duyulan: kapısına gelir
+  REPLACE  ...büyük titizlikle işler eşik
+      metin  : büluğdur
+      duyulan: bülü dür
+  REPLACE  ...derlediği hanefi medeni kanunu
+      metin  : mecelle de büluğun
+      duyulan: mecellede bülu un
+  REPLACE  ...için belirti görülmese bile
+      metin  : büluğa
+      duyulan: bülu a
+  REPLACE  ...her için olarak belirlenmiştir
+      metin  : büluğ
+      duyulan: bülu
+  REPLACE  ...i kinci eşik ize
+      metin  : rüşttür
+      duyulan: rüştür
+  DELETE   ...iyi yöneten telef etmekten
+      metin  : ve
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...israftan sakınan kimse ayet
+      metin  : büluğu
+      duyulan: bülu
+  REPLACE  ...sayar bedenen büyümüş ama
+      metin  : rüşdü
+      duyulan: rüştü
+  REPLACE  ...beyan edilmez gösterilir peki
+      metin  : rüşdü
+      duyulan: rüştü
+  REPLACE  ...slam hukukunda bu kısıtlamaya
+      metin  : hacr
+      duyulan: hak
+  REPLACE  ...kısıtlanan kişiye de sefih
+      metin  : şafii
+      duyulan: şafi
+  REPLACE  ...saymaz buluğa ermiş ama
+      metin  : rüşdü
+      duyulan: rüştü
+  REPLACE  ...genç o yaşa ulaştığında
+      metin  : rüşdü
+      duyulan: rüştü
+  REPLACE  ...alabilirsiniz ve bu soru
+      metin  : könihsberk deki
+      duyulan: königsberg teki
+  REPLACE  ...könihsberk deki filozofun vasilerine
+      metin  : yönelttiği
+      duyulan: yönettiği
+  REPLACE  ...iyiliksever vasileer karşı uyarıyordu
+      metin  : öteki
+      duyulan: ötteki
+  REPLACE  ...hediyesi değil büyümenin kendisi
+      metin  : kant ın
+      duyulan: kanton
+  REPLACE  ...para yönetmeyi öğrenmesini bekleyemezsiniz
+      metin  : rüşdün
+      duyulan: rüştün
+  REPLACE  ...karar verdiğinde anlarsın çünkü
+      metin  : rüşdün
+      duyulan: rüştün
+  REPLACE  ...en son katmanı başkalarının
+      metin  : rüşdüne
+      duyulan: rüştüne
+  REPLACE  ...çağ olmadığını ama aydınlanma
+      metin  : çağı
+      duyulan: çağ
+  ... ve 3 fark daha
+
+metinde olup DUYULMAYAN: 55 kelime | duyulup metinde OLMAYAN: 48
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: felsefe-2026-12-02.duyulan.txt

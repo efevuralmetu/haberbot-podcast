@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-02.mp3
+
+beklenen 2563 kelime | duyulan 2592 kelime | eşleşme %93.9
+sayı ifadesi: metinde 307, duyulanda 234  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...nakliye gemisi argus adlı
+      metin  : brik
+      duyulan: bürük
+  REPLACE  ...brik yani direkli küçük
+      metin  : savaş
+      duyulan: maaş
+  INSERT   ...eko adlı korvet vardı
+      metin  : (yok)
+      duyulan: çet
+  REPLACE  ...askerleri memurları ve yerleşimcileri
+      metin  : sen lui
+      duyulan: saint louis
+  REPLACE  ...arasında yeni vali albay
+      metin  : jülyen şmalts
+      duyulan: julien schmaltz
+  REPLACE  ...hikayenin kilit adamı oturuyordu
+      metin  : vikont hüg düruva dö şomaer
+      duyulan: vicomte huc du rouva de chomaer li
+  REPLACE  ...saflarda devrime karşı savaşmıştı
+      metin  : napolyon
+      duyulan: napoleon
+  REPLACE  ...napolyon un devrildiği ve
+      metin  : burbon hanedanının
+      duyulan: bourbon hanedanı nın
+  REPLACE  ...sadakatlerinin karşılığını görevlerle alıyordu
+      metin  : şomaer
+      duyulan: chomaer
+  REPLACE  ...dair tecrübesi körelmişti donanmada
+      metin  : napolyon
+      duyulan: napoleon
+  REPLACE  ...savaşlarda pişmiş subaylar varken
+      metin  : firkateyn
+      duyulan: firkatein
+  REPLACE  ...en hızlı gemisiydi ve
+      metin  : şomaer
+      duyulan: chomaer
+  REPLACE  ...argus ufukta kayboldu yalnızca
+      metin  : eko
+      duyulan: echo
+  REPLACE  ...yetişebildi kaptanın aceleci kararları
+      metin  : mürettebatın
+      duyulan: mürettabatın
+  REPLACE  ...kaçmıyordu madeira dan ve
+      metin  : kanarya adaları ndan
+      duyulan: canarya adalarından
+  REPLACE  ...başka şey daha vardı
+      metin  : şomaer
+      duyulan: chomaer
+  REPLACE  ...gemide yolcu olarak bulunan
+      metin  : antuan rişfor
+      duyulan: antoine richfort
+  REPLACE  ...adında adama güvenmeye başlamıştı
+      metin  : rişfor
+      duyulan: richfort
+  REPLACE  ...renge bıraktı denizcilerin bildiği
+      metin  : işaretti
+      duyulan: işareti
+  INSERT   ...rotasını yeterince erken değiştirmedi
+      metin  : (yok)
+      duyulan: ki
+  INSERT   ...subayların kısmı filikalara yerleşti
+      metin  : (yok)
+      duyulan: don
+  REPLACE  ...aralarında subay gemi cerrahı
+      metin  : jan
+      duyulan: can
+  REPLACE  ...gemi cerrahı jan batist
+      metin  : anri savinyi
+      duyulan: henri savigny i
+  REPLACE  ...savinyi ve coğrafya mühendisi
+      metin  : aleksandr korear
+      duyulan: alexander correar
+  REPLACE  ...üzerinde onlarca kişi eksilmişti
+      metin  : savinyi
+      duyulan: savini
+  REPLACE  ...kişi eksilmişti savinyi ve
+      metin  : korear
+      duyulan: koreyar
+  REPLACE  ...et kesilip yenmeye başlandı
+      metin  : savinyi
+      duyulan: savini
+  INSERT   ...hayatta kalanların en güçlü
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...tek kadını da vardı
+      metin  : savinyi
+      duyulan: savigny
+  REPLACE  ...da vardı savinyi ve
+      metin  : korear
+      duyulan: correar
+  INSERT   ...adamlar ufukta nokta arıyordu
+      metin  : (yok)
+      duyulan: doğun
+  INSERT   ...hayatlarının sonuna kadar unutmadı
+      metin  : (yok)
+      duyulan: doktom
+  INSERT   ...eti parçalarının yatıyordu kurtarılanların
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...akıbeti farklı oldu kısmı
+      metin  : sen lui ye
+      duyulan: saint louis e
+  INSERT   ...sonra ulaşılabildi içlerinden yalnızca
+      metin  : (yok)
+      duyulan: ü
+  REPLACE  ...kalanlardan susmaya niyetli değildi
+      metin  : savinyi
+      duyulan: savigny
+  INSERT   ...şekilde sızdı ve eylül
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kaptanın yüzlerce insanı nasıl
+      metin  : sığlığa
+      duyulan: sığılığa
+  REPLACE  ...mirasına bağlı liberaller ve
+      metin  : bonapartçılar
+      duyulan: bonaparkçılar
+  REPLACE  ...ilk tepkisi sert oldu
+      metin  : savinyi
+      duyulan: savigny
+  ... ve 53 fark daha
+
+metinde olup DUYULMAYAN: 110 kelime | duyulup metinde OLMAYAN: 137
+bölme/birleşme farkı (hata değil, elendi): 21
+
+duyulan metin: tarih-2026-12-02.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-02.mp3
+
+beklenen 2401 kelime | duyulan 2434 kelime | eşleşme %96.3
+sayı ifadesi: metinde 320, duyulanda 199  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...boğuldu ege nin ortasında
+      metin  : kiklad
+      duyulan: kiklat
+  REPLACE  ...yüzyılın sonlarında bu ada
+      metin  : venediğin
+      duyulan: venedik in
+  INSERT   ...sarayında sürünün önünde yürüyecekti
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...tahta yaşında çocuk çıktı
+      metin  : ahmed
+      duyulan: ahmet
+  REPLACE  ...bugün i stanbul un
+      metin  : siluetini
+      duyulan: silüetini
+  REPLACE  ...söz edilir bu kadın
+      metin  : ahmed
+      duyulan: ahmet
+  INSERT   ...ahmed e çocuklar verdi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...e çocuklar verdi doğan
+      metin  : murad
+      duyulan: murat
+  INSERT   ...ardından kasım süleyman ve
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...korkusunun gölgesinde geçiyordu çünkü
+      metin  : ahmed
+      duyulan: ahmet
+  REPLACE  ...oğulları vardı en büyüğü
+      metin  : mahfiruze
+      duyulan: mahfirüze
+  INSERT   ...bunun en ağır örneği
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...en ağır örneği yaşanmıştı
+      metin  : ahmed
+      duyulan: ahmet
+  REPLACE  ...yaşanmıştı ahmed in babası
+      metin  : mehmed
+      duyulan: mehmet
+  REPLACE  ...tabutların saraydan çıkışını unutmamıştı
+      metin  : ahmed
+      duyulan: ahmet
+  INSERT   ...çıkışını unutmamıştı ahmed ize
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...öldürtmedi bunun sebebi tartışmalıdır
+      metin  : ahmed
+      duyulan: ahmet
+  REPLACE  ...öldürmek tehlikeliydi mustafa nın
+      metin  : akli
+      duyulan: aklı
+  REPLACE  ...ölüm korkusuyla büyüyordu kasım
+      metin  : ahmed
+      duyulan: de ahmet
+  REPLACE  ...her şeyin değişmesi demekti
+      metin  : ölen
+      duyulan: ölenen
+  INSERT   ...adamlarını korkuttu ve şubat
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...yeniçerilerin gücünü kırmak istiyordu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...seferine çıkmadan önce kardeşi
+      metin  : mehmed
+      duyulan: mehmet
+  INSERT   ...tahtın kendisine uzandı mayıs
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...osman ı yakaladı ve
+      metin  : (yok)
+      duyulan: kule
+  REPLACE  ...kendi askerleri tarafından öldürülüyordu
+      metin  : akli
+      duyulan: aklı
+  REPLACE  ...şuydu yerine kim geçecekti
+      metin  : ahmed
+      duyulan: ahmet
+  INSERT   ...oğlu murad dı eylül
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...annesi olarak geri döndü
+      metin  : (yok)
+      duyulan: doğan
+  INSERT   ...olarak geri döndü eylül
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...tahta oturtan dengeleri korudu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...gözü önünde sadrazam hafız
+      metin  : ahmed
+      duyulan: ahmet
+  INSERT   ...da bu yıllarda geldi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yıllarda geldi revan seferine
+      metin  : bağdat
+      duyulan: de bağdad
+  REPLACE  ...bağdat seferine kendisi çıktı
+      metin  : bağdat
+      duyulan: bağdad in
+  INSERT   ...isyana bayrak olmasından korkuyordu
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...ile süleyman ı öldürttü
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...süleyman ı öldürttü başında
+      metin  : bağdat
+      duyulan: bağdad
+  INSERT   ...devlet kadınının mücadelesiydi şubat
+      metin  : (yok)
+      duyulan: ta
+  ... ve 32 fark daha
+
+metinde olup DUYULMAYAN: 50 kelime | duyulup metinde OLMAYAN: 83
+bölme/birleşme farkı (hata değil, elendi): 15
+
+duyulan metin: biyografi-2026-12-02.duyulan.txt

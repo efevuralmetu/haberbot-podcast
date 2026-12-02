@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-02.mp3
+
+beklenen 2415 kelime | duyulan 2416 kelime | eşleşme %94.5
+sayı ifadesi: metinde 308, duyulanda 235  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...güney kıyısına yakın yerde
+      metin  : gadar irmağı nın
+      duyulan: kadar irmağının
+  REPLACE  ...der bu höyüğün adı
+      metin  : hasanlu dur hasanlu
+      duyulan: hasanlı dır hasanlı
+  REPLACE  ...dur hasanlu da insanlar
+      metin  : mö binyıldan
+      duyulan: yıldan
+  REPLACE  ...olduğu uzun zamandır biliniyordu
+      metin  : otuzlarda
+      duyulan: larda
+  REPLACE  ...geçen ünlü kaşif aurel
+      metin  : ştayn
+      duyulan: stein
+  REPLACE  ...ne bulurlarsa çıkardılar ama
+      metin  : hasanlu nun
+      duyulan: hasanlı nın
+  INSERT   ...asıl hikayesi sistemli kazıyla
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...başlattı projenin başında genç
+      metin  : arkeolog
+      duyulan: blog
+  REPLACE  ...genç arkeolog vardı robert
+      metin  : h
+      duyulan: a
+  REPLACE  ...höyükleri de inceledi ve
+      metin  : hasanlu yu
+      duyulan: hasanlı yı
+  INSERT   ...nin kayıtlarına göer çalışmalar
+      metin  : (yok)
+      duyulan: ye
+  REPLACE  ...yerde yatıyordu bu katmana
+      metin  : hasanlu iv b
+      duyulan: hasanlı i vb
+  REPLACE  ...verildi ve tarihi kabaca
+      metin  : mö
+      duyulan: melatö e
+  REPLACE  ...denk geliyordu yani bugünden
+      metin  : yaklaşık
+      duyulan: açık
+  REPLACE  ...başka pek şey kalmaz
+      metin  : hasanlu
+      duyulan: hasanlı
+  REPLACE  ...ve o günün bütün
+      metin  : ayrıntıları
+      duyulan: karıntıları
+  REPLACE  ...günün bütün ayrıntıları kerpiç
+      metin  : molozunun
+      duyulan: mollozunun
+  REPLACE  ...arkeologlar bazen böyle yerleer
+      metin  : pompei
+      duyulan: pompeii
+  REPLACE  ...yerleer pompei benzetmesi yapar
+      metin  : hasanlu
+      duyulan: hasanlı
+  REPLACE  ...olduğunu gözümüzde canlandırmamız gerekir
+      metin  : hasanlu nun
+      duyulan: hasanlı nın
+  REPLACE  ...yanık diye numaralandırdığı büyük
+      metin  : yapılara
+      duyulan: yapıları
+  REPLACE  ...yapıydı uzmanlar bu büyük
+      metin  : olasılıkla
+      duyulan: olasılıklı
+  DELETE   ...daha uzak diyarlardan gelmiş
+      metin  : süs
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yerde bulunmak tehlikeliydi çünkü
+      metin  : mö
+      duyulan: melatö ye
+  REPLACE  ...düzenler haraç toplar direnenleri
+      metin  : acımasızca
+      duyulan: hırsızca
+  REPLACE  ...krallık yükseliyordu başkenti bugünkü
+      metin  : van ın
+      duyulan: vaanın
+  DELETE   ...dair yazılı kayıt bulunmuş
+      metin  : değil
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...bu kazı katmanlarının anlattığına
+      metin  : göer
+      duyulan: bu
+  REPLACE  ...kirişleri alev aldı üst
+      metin  : katlar
+      duyulan: yerler
+  REPLACE  ...birbirine yapışmıştı bu yangın
+      metin  : hasanlu nun
+      duyulan: hasanlı nın
+  REPLACE  ...vardı bunların ilki yazında
+      metin  : ortaya
+      duyulan: kazı mevsimine
+  REPLACE  ...yetişkin erkekti ve kerpiç
+      metin  : molozunun
+      duyulan: mollozunun
+  REPLACE  ...dyson iskeletlerden çevresini fırçayla
+      metin  : temizlerken
+      duyulan: verirken
+  DELETE   ...sırtında duran figürler kurban
+      metin  : sahneleri
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...değil bazı araştırmacılar bunları
+      metin  : hurri
+      duyulan: hur
+  REPLACE  ...yıllarda bu soruya farklı
+      metin  : cevaplar
+      duyulan: kararlar
+  REPLACE  ...bu adamların kaleyi savunan
+      metin  : hasanlu
+      duyulan: hasanlı
+  REPLACE  ...olabileceği düşünüldü ama yılında
+      metin  : pennsylvania
+      duyulan: pensilvenia
+  REPLACE  ...müzesi nin arkeologlarından michael
+      metin  : danti
+      duyulan: dantie
+  REPLACE  ...inceleyerek sahneyi baştan kurdu
+      metin  : danti
+      duyulan: dantie
+  ... ve 60 fark daha
+
+metinde olup DUYULMAYAN: 116 kelime | duyulup metinde OLMAYAN: 121
+bölme/birleşme farkı (hata değil, elendi): 10
+
+duyulan metin: arkeoloji-2026-12-02.duyulan.txt
