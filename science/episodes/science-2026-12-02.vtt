@@ -1,0 +1,761 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.090
+There is a needle on the table, and you have to turn it all the way around without ever lifting it.
+
+2
+00:00:05.090 --> 00:00:07.940
+How much room does that take?
+
+3
+00:00:07.940 --> 00:00:17.990
+One mathematician proved that the answer is "almost none." That answer grew into a century-old puzzle, and the puzzle's three-dimensional version may only have been solved last year.
+
+4
+00:00:26.190 --> 00:00:29.200
+Picture a thin needle lying on a table.
+
+5
+00:00:29.200 --> 00:00:34.130
+It has no thickness, only length, and that length is exactly one unit.
+
+6
+00:00:34.130 --> 00:00:44.020
+You are given a single task: slide and rotate this needle across the plane until it points in exactly the opposite direction, so that its tip ends up where its tail used to be.
+
+7
+00:00:44.020 --> 00:00:46.230
+But there is one condition.
+
+8
+00:00:46.230 --> 00:00:50.840
+The area the needle sweeps out along the way must be as small as possible.
+
+9
+00:00:50.840 --> 00:00:54.010
+So how small can it be?
+
+10
+00:00:54.010 --> 00:00:59.900
+This question was posed in nineteen seventeen by the Japanese mathematician Sōichi Kakeya.
+
+11
+00:00:59.900 --> 00:01:04.190
+At first it sounds almost like a children's puzzle.
+
+12
+00:01:04.190 --> 00:01:08.960
+The first solution that comes to mind is to spin the needle around its midpoint.
+
+13
+00:01:08.960 --> 00:01:17.730
+The needle then traces out a circle with a diameter of one, and that circle has an area of pi over four, or roughly zero point seven eight five.
+
+14
+00:01:17.730 --> 00:01:19.300
+Not bad.
+
+15
+00:01:19.300 --> 00:01:22.150
+But can we do better?
+
+16
+00:01:22.150 --> 00:01:25.640
+With a little tinkering, it turns out we can.
+
+17
+00:01:25.640 --> 00:01:32.330
+Instead of spinning around a single point, if you slide the needle while you turn it, you use up less space.
+
+18
+00:01:32.330 --> 00:01:42.860
+For example, inside an equilateral triangle with a height of one, you can take the needle through a full turn by sliding it from one corner to the next and rotating it a little at each corner.
+
+19
+00:01:42.860 --> 00:01:49.230
+That triangle has an area of one over the square root of three, or roughly zero point five seven seven.
+
+20
+00:01:49.230 --> 00:02:01.840
+In nineteen twenty, the Hungarian mathematician Julius Pál proved the following: if the region you work in has to be convex, meaning that the straight line joining any two of its points lies entirely inside it,
+
+21
+00:02:01.840 --> 00:02:05.810
+then you cannot beat this equilateral triangle.
+
+22
+00:02:05.810 --> 00:02:09.460
+For convex regions, the game ends here.
+
+23
+00:02:09.460 --> 00:02:12.790
+But what if the region doesn't have to be convex?
+
+24
+00:02:12.790 --> 00:02:16.440
+This is where a strange shape called the deltoid comes in.
+
+25
+00:02:16.440 --> 00:02:21.050
+Imagine a star with three sharp points and sides that curve inward.
+
+26
+00:02:21.050 --> 00:02:28.540
+The curve is the path traced by a point on a small circle as it rolls around the inside of a larger circle three times its diameter.
+
+27
+00:02:28.540 --> 00:02:37.470
+Inside this shape, the needle can make a full turn by gliding along with its ends always touching the edges, almost as if it were dancing.
+
+28
+00:02:37.470 --> 00:02:42.560
+The deltoid's area is pi over eight, or roughly zero point three nine.
+
+29
+00:02:42.560 --> 00:02:46.370
+That is noticeably smaller than the equilateral triangle.
+
+30
+00:02:46.370 --> 00:02:52.420
+It appears that Kakeya, too, suspected this elegant shape might be the smallest possible solution.
+
+31
+00:02:52.420 --> 00:02:55.750
+Intuition speaks very loudly here.
+
+32
+00:02:55.750 --> 00:03:00.520
+To turn a needle completely around, you need at least some room.
+
+33
+00:03:00.520 --> 00:03:07.370
+Perhaps it is the area of the deltoid, perhaps a little less, but surely there must be some lower limit.
+
+34
+00:03:07.370 --> 00:03:09.260
+Right?
+
+35
+00:03:09.260 --> 00:03:10.990
+Wrong.
+
+36
+00:03:10.990 --> 00:03:18.000
+And the interesting part of the story is that this "wrong" had already been worked out by someone who had never even heard the question.
+
+37
+00:03:18.000 --> 00:03:28.210
+Around nineteen nineteen, in the middle of the civil war, the Russian mathematician Abram Besicovitch was in the city of Perm, working on an entirely different problem.
+
+38
+00:03:28.210 --> 00:03:39.380
+His concern was a technical question in the theory of integration, and to solve it he needed a very strange object: a set in the plane that contains a line segment one unit long pointing in every direction,
+
+39
+00:03:39.380 --> 00:03:42.070
+yet has an area of zero.
+
+40
+00:03:42.070 --> 00:03:44.440
+And he actually built one.
+
+41
+00:03:44.440 --> 00:03:52.090
+His work appeared under wartime conditions, in a journal hardly anyone outside the country read, and for a long time it went unnoticed.
+
+42
+00:03:52.090 --> 00:03:57.660
+Besicovitch later left the Soviet Union, moving first to Copenhagen and then to England.
+
+43
+00:03:57.660 --> 00:04:04.510
+Only there did he come across Kakeya's question, and he saw that the idea he already had settled the puzzle once and for all.
+
+44
+00:04:04.510 --> 00:04:14.240
+The result he published in nineteen twenty-eight astonished everyone: you can turn a needle of unit length completely around inside a region whose area is as small as you like.
+
+45
+00:04:14.240 --> 00:04:17.410
+Want the area to be zero point zero one?
+
+46
+00:04:17.410 --> 00:04:19.140
+Done.
+
+47
+00:04:19.140 --> 00:04:21.510
+One millionth?
+
+48
+00:04:21.510 --> 00:04:23.400
+That works too.
+
+49
+00:04:23.400 --> 00:04:26.410
+There is no positive lower limit at all.
+
+50
+00:04:26.410 --> 00:04:28.940
+How can this be possible?
+
+51
+00:04:28.940 --> 00:04:33.070
+At its heart, the idea is a trick of pruning and overlapping.
+
+52
+00:04:33.070 --> 00:04:35.120
+Start with a triangle.
+
+53
+00:04:35.120 --> 00:04:40.690
+Cut it from its base into thin slices; each slice is itself a long, thin triangle.
+
+54
+00:04:40.690 --> 00:04:45.460
+Now slide these thin triangles sideways so that they overlap one another.
+
+55
+00:04:45.460 --> 00:04:51.990
+Each one still contains its own directions, but thanks to the overlaps, the total area shrinks.
+
+56
+00:04:51.990 --> 00:05:00.280
+Repeat the process again and again with ever thinner slices, and you end up with a shape like a thorny thicket, its branches piled on top of each other.
+
+57
+00:05:00.280 --> 00:05:08.090
+The German mathematician Oskar Perron soon simplified this construction, and today the shape bears his name: the Perron tree.
+
+58
+00:05:08.090 --> 00:05:11.260
+But containing every direction is not enough.
+
+59
+00:05:11.260 --> 00:05:16.830
+The needle also has to be able to pass from one direction to the next in one continuous motion.
+
+60
+00:05:16.830 --> 00:05:20.160
+This is where a trick discovered by Pál comes in.
+
+61
+00:05:20.160 --> 00:05:32.290
+You can slide a needle far along one line, rotate it slightly, and then bring it back along a different, parallel line, and depending on how far out you go, the area this costs can be kept as small as you like.
+
+62
+00:05:32.290 --> 00:05:41.060
+In short, if a narrow corridor is long enough, you can carry the needle from the tip of one branch to another while using up almost no space at all.
+
+63
+00:05:41.060 --> 00:05:44.710
+These passages are known today as Pál joins.
+
+64
+00:05:44.710 --> 00:05:56.200
+Put the thorns of the Perron tree together with Pál's narrow passages, and the needle wanders through a vast labyrinth, visiting every direction one by one, while the total area shrinks as much as you wish.
+
+65
+00:05:56.200 --> 00:05:59.530
+That has a cost, of course.
+
+66
+00:05:59.530 --> 00:06:07.980
+To turn, the needle has to travel very far; as the region shrinks, it grows scattered, stretching its arms out in every direction.
+
+67
+00:06:07.980 --> 00:06:20.430
+But in nineteen seventy-one, Frederick Cunningham showed that even this scattering can be reined in: the motion can be carried out while staying inside a circle of radius one, and still with an area as small as you like.
+
+68
+00:06:20.430 --> 00:06:23.280
+One subtle detail is worth mentioning.
+
+69
+00:06:23.280 --> 00:06:30.770
+If you truly want to turn the needle in one continuous motion, the area can be made very small, but never exactly zero.
+
+70
+00:06:30.770 --> 00:06:35.220
+The motion itself, however slight, takes up some amount of room.
+
+71
+00:06:35.220 --> 00:06:42.390
+Yet the object Besicovitch actually built, a set containing a line segment pointing in every direction, could have zero area.
+
+72
+00:06:42.390 --> 00:06:48.280
+Kakeya's innocent question led mathematicians to this second, far stranger object.
+
+73
+00:06:48.280 --> 00:06:53.370
+Let us pause for a moment and consider just how contradictory this object is.
+
+74
+00:06:53.370 --> 00:06:56.220
+There is a set in the plane.
+
+75
+00:06:56.220 --> 00:07:07.550
+Inside it is a line segment pointing north, one pointing northeast, one pointing east; at every angle you can imagine, in each of infinitely many directions, there is a segment one unit long.
+
+76
+00:07:07.550 --> 00:07:10.720
+And yet the area of this set is zero.
+
+77
+00:07:10.720 --> 00:07:15.970
+If you took a bucket of paint and tried to paint over this shape, you would use no paint at all.
+
+78
+00:07:15.970 --> 00:07:25.060
+Because they contain a unit segment in every direction, mathematicians call such sets Kakeya sets, and those with zero area are called Besicovitch sets.
+
+79
+00:07:25.060 --> 00:07:32.230
+And the question that immediately comes to mind is this: if these sets really are so "thin," just how thin are they?
+
+80
+00:07:32.230 --> 00:07:36.360
+Here the notion of area fails us, because it is a crude measure.
+
+81
+00:07:36.360 --> 00:07:39.690
+It says zero, and then falls silent.
+
+82
+00:07:39.690 --> 00:07:43.500
+We need a more sensitive measure: dimension.
+
+83
+00:07:43.500 --> 00:07:46.830
+In everyday life, dimension is easy.
+
+84
+00:07:46.830 --> 00:07:51.920
+A point has zero dimensions, a line has one, a surface has two.
+
+85
+00:07:51.920 --> 00:08:00.210
+But in mathematics there are subtler definitions, including ones that allow fractional dimensions, that measure how "full" a set really is.
+
+86
+00:08:00.210 --> 00:08:03.220
+The most intuitive one works like this.
+
+87
+00:08:03.220 --> 00:08:06.390
+Try to cover your set with small squares.
+
+88
+00:08:06.390 --> 00:08:10.840
+As the side of the squares shrinks, look at how many squares you need.
+
+89
+00:08:10.840 --> 00:08:16.890
+For a line segment, if you halve the side of the square, the number of squares needed roughly doubles.
+
+90
+00:08:16.890 --> 00:08:19.740
+For a solid surface, it quadruples.
+
+91
+00:08:19.740 --> 00:08:22.910
+That rate of growth tells you the dimension of the set.
+
+92
+00:08:22.910 --> 00:08:28.160
+If it doubles, the dimension is one; if it quadruples, the dimension is two.
+
+93
+00:08:28.160 --> 00:08:34.370
+If it falls somewhere in between, the dimension is a fractional number between one and two.
+
+94
+00:08:34.370 --> 00:08:41.860
+The more rigorous form of this idea is called the Hausdorff dimension, after the German mathematician Felix Hausdorff.
+
+95
+00:08:41.860 --> 00:08:44.710
+Now the question comes into focus.
+
+96
+00:08:44.710 --> 00:08:51.560
+Is a Besicovitch set with zero area closer, in terms of dimension, to a line or to a surface?
+
+97
+00:08:51.560 --> 00:08:56.170
+Zero area nudges you toward thinking, "it must be closer to a line."
+
+98
+00:08:56.170 --> 00:09:05.580
+In nineteen seventy-one, Roy Davies gave the answer, and once again it defied intuition: every Kakeya set in the plane has a dimension of exactly two.
+
+99
+00:09:05.580 --> 00:09:12.590
+In other words, these sets are equal to nothing in terms of area, yet equal to a solid surface in terms of dimension.
+
+100
+00:09:12.590 --> 00:09:17.680
+They take up no space at all, yet they are as "thick" as the entire plane.
+
+101
+00:09:17.680 --> 00:09:24.370
+Being forced to stretch in every direction condemns the set to remain two-dimensional, no matter how much you compress it.
+
+102
+00:09:24.370 --> 00:09:28.340
+The intuition behind this is actually rather beautiful.
+
+103
+00:09:28.340 --> 00:09:32.150
+Picture two thin tubes pointing in different directions.
+
+104
+00:09:32.150 --> 00:09:36.920
+If the angle between them is large, they can only intersect in a small region.
+
+105
+00:09:36.920 --> 00:09:46.330
+To shrink the area of the set, you would want to pile these tubes on top of one another, but because they point in different directions, they can overlap only so much.
+
+106
+00:09:46.330 --> 00:09:51.740
+In the plane, this constraint turns out to be strong enough that the dimension cannot drop.
+
+107
+00:09:51.740 --> 00:09:56.830
+At exactly this point, the question inevitably moved into the third dimension.
+
+108
+00:09:56.830 --> 00:10:05.600
+In space, too, there are sets that contain a segment one unit long in every direction yet have zero volume; Besicovitch's construction extends there easily.
+
+109
+00:10:05.600 --> 00:10:10.050
+So is the dimension of these sets also exactly three?
+
+110
+00:10:10.050 --> 00:10:17.380
+That is, in three-dimensional space as well, does stretching in every direction force the set to be as thick as space itself?
+
+111
+00:10:17.380 --> 00:10:27.430
+This question is called the Kakeya conjecture, and its more general form reads: in every dimension, the dimension of a Kakeya set equals the dimension of the space it lives in.
+
+112
+00:10:27.430 --> 00:10:30.760
+On paper it looks simple.
+
+113
+00:10:30.760 --> 00:10:34.250
+If it is true in the plane, why not in space?
+
+114
+00:10:34.250 --> 00:10:37.900
+But the third dimension loosens the prohibitions of the plane.
+
+115
+00:10:37.900 --> 00:10:46.830
+In space, tubes can be arranged in far more intricate ways without touching one another; they can twist like a braid, they can be stacked in layers.
+
+116
+00:10:46.830 --> 00:10:57.200
+For decades, mathematicians could not rule out the possibility that some devious arrangement of these tubes might form a structure genuinely "thin" compared with the volume of space.
+
+117
+00:10:57.200 --> 00:10:59.250
+But why did this matter?
+
+118
+00:10:59.250 --> 00:11:03.220
+After all, it looks like an extension of a puzzle about a needle.
+
+119
+00:11:03.220 --> 00:11:08.470
+Its importance came to light through a discovery Charles Fefferman made in nineteen seventy-one.
+
+120
+00:11:08.470 --> 00:11:17.720
+Fefferman showed that in Fourier analysis, the foundation for breaking signals down into their frequencies, an assumption long believed to be true was in fact false.
+
+121
+00:11:17.720 --> 00:11:26.490
+Roughly speaking, it was thought that if you broke a function down into its frequencies and kept only those inside a certain ball, the result would be well behaved.
+
+122
+00:11:26.490 --> 00:11:32.540
+Fefferman proved that this is not true in every case, and at the heart of his proof lay Besicovitch's sets.
+
+123
+00:11:32.540 --> 00:11:40.190
+These structures, with zero area yet reaching in every direction, described places where waves could pile up in unexpected ways.
+
+124
+00:11:40.190 --> 00:11:46.720
+After that day, the Kakeya question became the keystone of some of the deepest problems in harmonic analysis.
+
+125
+00:11:46.720 --> 00:11:57.730
+Many questions about how light, sound and quantum waves spread out and come into focus ultimately rested on the same thing: how tightly can thin tubes pointing in different directions be packed together?
+
+126
+00:11:57.730 --> 00:12:06.820
+Until the Kakeya conjecture was solved, even bigger questions, such as the problem known as the Fourier restriction conjecture, could not be solved either.
+
+127
+00:12:06.820 --> 00:12:11.590
+And in three dimensions, progress was extremely slow.
+
+128
+00:12:11.590 --> 00:12:22.440
+In nineteen ninety-five, Thomas Wolff used an argument resembling a hairbrush to show that the dimension of three-dimensional Kakeya sets is at least five over two, that is, two point five.
+
+129
+00:12:22.440 --> 00:12:24.650
+The goal was three.
+
+130
+00:12:24.650 --> 00:12:36.300
+In the years that followed, people such as Nets Katz, Izabella Łaba and Terence Tao used ideas from combinatorics to push this bound just slightly above two point five for certain definitions of dimension.
+
+131
+00:12:36.300 --> 00:12:43.790
+In twenty nineteen, Katz and Joshua Zahl managed to beat two point five by a tiny margin for the Hausdorff dimension as well.
+
+132
+00:12:43.790 --> 00:12:46.800
+But the gain was a drop in the ocean.
+
+133
+00:12:46.800 --> 00:12:53.330
+For almost thirty years, the brightest minds stayed stuck in the gap between two point five and three.
+
+134
+00:12:53.330 --> 00:12:57.140
+Meanwhile, an interesting clue came from somewhere else.
+
+135
+00:12:57.140 --> 00:13:08.470
+In two thousand eight, Zeev Dvir completely solved a toy version of the Kakeya problem, defined over finite number systems, with an elegant argument built from polynomials that ran just a few pages.
+
+136
+00:13:08.470 --> 00:13:13.560
+This suggested that a hidden algebraic structure lay somewhere inside the problem.
+
+137
+00:13:13.560 --> 00:13:19.130
+But the idea could not be carried directly over to real space, to the continuous world.
+
+138
+00:13:19.130 --> 00:13:22.140
+The lock stayed shut.
+
+139
+00:13:22.140 --> 00:13:30.590
+In February twenty twenty-five, a paper of more than one hundred twenty pages appeared on the preprint archive of the mathematics world.
+
+140
+00:13:30.590 --> 00:13:37.440
+Its authors were Hong Wang of New York University and Joshua Zahl of the University of British Columbia.
+
+141
+00:13:37.440 --> 00:13:43.170
+Their claim was clear: in three-dimensional space, the Kakeya conjecture was true.
+
+142
+00:13:43.170 --> 00:13:49.060
+Every set that contains a segment of unit length in every direction has a dimension of exactly three.
+
+143
+00:13:49.060 --> 00:13:57.350
+The result immediately caused excitement among mathematicians in the field, because it did not just get past the long-unbreakable wall of two point five.
+
+144
+00:13:57.350 --> 00:13:59.880
+It went straight to the goal.
+
+145
+00:13:59.880 --> 00:14:05.450
+Like any long and technical proof, the paper still has to go through careful peer review.
+
+146
+00:14:05.450 --> 00:14:11.500
+But leading figures in the field said they were strongly convinced that the ideas behind the proof are sound.
+
+147
+00:14:11.500 --> 00:14:19.470
+Mathematicians who had spent years on this problem, Terence Tao among them, described the work as a groundbreaking step for the field.
+
+148
+00:14:19.470 --> 00:14:22.640
+So what did Wang and Zahl actually do?
+
+149
+00:14:22.640 --> 00:14:27.410
+Roughly speaking, they backed the worst-case scenario into a corner.
+
+150
+00:14:27.410 --> 00:14:33.940
+For a Kakeya set to have a dimension below three, its tubes would have to be packed in a very particular way.
+
+151
+00:14:33.940 --> 00:14:40.310
+Earlier work had narrowed down, step by step, just how strange those packings would have to be.
+
+152
+00:14:40.310 --> 00:14:45.720
+What if, for instance, the tubes were too planar, stacked flat in thin layers?
+
+153
+00:14:45.720 --> 00:14:50.010
+Or what if they were packed far too densely in some small regions?
+
+154
+00:14:50.010 --> 00:14:58.140
+Wang and Zahl took on each of these candidate counterexamples one by one, using an induction scheme in which scales are nested inside one another.
+
+155
+00:14:58.140 --> 00:15:03.710
+They showed that any irregularity at a small scale comes at a cost somewhere at a larger scale.
+
+156
+00:15:03.710 --> 00:15:09.440
+In the end, no packing strategy that could push the dimension below three was left standing.
+
+157
+00:15:09.440 --> 00:15:15.650
+Even the title of the proof sums up what it does: estimates for the volume of unions of convex sets.
+
+158
+00:15:15.650 --> 00:15:24.580
+In other words, instead of needles, they looked at thin tubes and, more generally, convex pieces, and measured how much space their union must take up.
+
+159
+00:15:24.580 --> 00:15:31.270
+Here, Kakeya's innocent needle becomes a special case of a much more general question about packing.
+
+160
+00:15:31.270 --> 00:15:36.040
+We need to be careful here, because news like this is easily exaggerated.
+
+161
+00:15:36.040 --> 00:15:40.650
+What has been solved is the Kakeya conjecture in three-dimensional space.
+
+162
+00:15:40.650 --> 00:15:44.620
+In four or more dimensions, the question is still open.
+
+163
+00:15:44.620 --> 00:15:50.510
+Mathematicians believe the same answer holds there too, but that is a belief; there is no proof yet.
+
+164
+00:15:50.510 --> 00:15:59.120
+As for how Wang and Zahl's methods might carry over to higher dimensions, that is for now a hope and a subject of research, not a settled result.
+
+165
+00:15:59.120 --> 00:16:02.610
+Still, the third dimension has a special meaning.
+
+166
+00:16:02.610 --> 00:16:05.620
+The space we live in is three-dimensional.
+
+167
+00:16:05.620 --> 00:16:09.590
+Light, sound and waves travel through this space.
+
+168
+00:16:09.590 --> 00:16:20.760
+The links that put the Kakeya question at the heart of harmonic analysis, especially the restriction-type problems about how waves can come into focus, now stand on much firmer ground in three dimensions.
+
+169
+00:16:20.760 --> 00:16:28.090
+This does not mean the Fourier restriction conjecture solves itself; it is a stronger claim than Kakeya, and it is still open.
+
+170
+00:16:28.090 --> 00:16:32.540
+But one of the most important locks on the way to that door is now open.
+
+171
+00:16:32.540 --> 00:16:42.430
+Some experts think these new techniques could also become tools in work on wave equations and partial differential equations; time will tell how fruitful that turns out to be.
+
+172
+00:16:42.430 --> 00:16:45.760
+There's also a human side to this story.
+
+173
+00:16:45.760 --> 00:16:56.930
+Hong Wang grew up in a small town in China's Guangxi region, earned her undergraduate degree at Peking University, and completed her doctorate at the Massachusetts Institute of Technology under Larry Guth.
+
+174
+00:16:56.930 --> 00:17:03.460
+Guth was one of the pioneers in carrying the polynomial method from finite fields over into real space.
+
+175
+00:17:03.460 --> 00:17:12.550
+Joshua Zahl, for his part, had earlier been one of those who, together with Katz, won that tiny but stubborn step beyond two point five.
+
+176
+00:17:12.550 --> 00:17:21.800
+So this proof was the moment when ideas built up over years by a whole community, all climbing the same wall, found their final form in the hands of two people.
+
+177
+00:17:21.800 --> 00:17:25.930
+Now let's go back to the very beginning, to that needle on the table.
+
+178
+00:17:25.930 --> 00:17:31.180
+In nineteen seventeen, Kakeya asked how much room you need to turn a needle around.
+
+179
+00:17:31.180 --> 00:17:35.470
+People thought the answer would be an elegant shape like the deltoid.
+
+180
+00:17:35.470 --> 00:17:45.840
+In the middle of the war, while working on a different problem, Besicovitch found the tool that would show the answer was actually "almost nothing." Davies proved that, in the plane,
+
+181
+00:17:45.840 --> 00:17:49.810
+this almost-nothing is a full two dimensions thick.
+
+182
+00:17:49.810 --> 00:17:55.380
+Fefferman showed how deep a mark this strangeness leaves in the mathematics of waves and signals.
+
+183
+00:17:55.380 --> 00:18:00.630
+And in twenty twenty-five, Wang and Zahl solved the same problem in three-dimensional space.
+
+184
+00:18:00.630 --> 00:18:04.600
+The area you need to turn a needle around can shrink toward zero.
+
+185
+00:18:04.600 --> 00:18:10.970
+But reaching out in every direction comes at a price, and that price is paid in dimension, not in area.
+
+186
+00:18:10.970 --> 00:18:14.780
+A needle can turn while taking up almost no space.
+
+187
+00:18:14.780 --> 00:18:19.550
+But anything that holds every direction must be at least as thick as our space itself.
+
+188
+00:18:19.550 --> 00:18:26.240
+An innocent question asked a century ago ended up teaching us how stubborn the very structure of space really is.
+
+189
+00:18:26.240 --> 00:18:30.050
+We've come to the end of today's episode of Nöron Bilim.
+
+190
+00:18:30.050 --> 00:18:32.740
+Until we meet again with a new story.

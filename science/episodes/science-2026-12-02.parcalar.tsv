@@ -1,0 +1,191 @@
+sira	karakter	saniye	kar_sn	metin
+1	99	4.640	21.34	There is a needle on the table, and you have to turn it all 
+2	29	2.400	12.08	How much room does that take?
+3	182	9.600	18.96	One mathematician proved that the answer is "almost none." T
+4	39	2.560	15.23	Picture a thin needle lying on a table.
+5	70	4.480	15.62	It has no thickness, only length, and that length is exactly
+6	176	9.440	18.64	You are given a single task: slide and rotate this needle ac
+7	27	1.760	15.34	But there is one condition.
+8	74	4.160	17.79	The area the needle sweeps out along the way must be as smal
+9	23	2.720	8.46	So how small can it be?
+10	90	5.440	16.54	This question was posed in nineteen seventeen by the Japanes
+11	51	3.840	13.28	At first it sounds almost like a children's puzzle.
+12	80	4.320	18.52	The first solution that comes to mind is to spin the needle 
+13	144	8.320	17.31	The needle then traces out a circle with a diameter of one, 
+14	8	1.120	7.14	Not bad.
+15	21	2.400	8.75	But can we do better?
+16	45	3.040	14.80	With a little tinkering, it turns out we can.
+17	108	6.240	17.31	Instead of spinning around a single point, if you slide the 
+18	192	10.080	19.05	For example, inside an equilateral triangle with a height of
+19	103	5.920	17.40	That triangle has an area of one over the square root of thr
+20	210	12.160	17.27	In nineteen twenty, the Hungarian mathematician Julius Pál p
+21	47	3.520	13.35	then you cannot beat this equilateral triangle.
+22	39	3.200	12.19	For convex regions, the game ends here.
+23	49	2.880	17.01	But what if the region doesn't have to be convex?
+24	58	3.200	18.12	This is where a strange shape called the deltoid comes in.
+25	67	4.160	16.11	Imagine a star with three sharp points and sides that curve 
+26	132	7.040	18.75	The curve is the path traced by a point on a small circle as
+27	138	8.480	16.27	Inside this shape, the needle can make a full turn by glidin
+28	70	4.640	15.09	The deltoid's area is pi over eight, or roughly zero point t
+29	57	3.360	16.96	That is noticeably smaller than the equilateral triangle.
+30	98	5.600	17.50	It appears that Kakeya, too, suspected this elegant shape mi
+31	34	2.880	11.81	Intuition speaks very loudly here.
+32	64	4.320	14.81	To turn a needle completely around, you need at least some r
+33	104	6.400	16.25	Perhaps it is the area of the deltoid, perhaps a little less
+34	6	1.440	4.17	Right?
+35	6	1.280	4.69	Wrong.
+36	136	6.560	20.73	And the interesting part of the story is that this "wrong" h
+37	168	9.760	17.21	Around nineteen nineteen, in the middle of the civil war, th
+38	206	10.720	19.22	His concern was a technical question in the theory of integr
+39	24	2.240	10.71	yet has an area of zero.
+40	26	1.920	13.54	And he actually built one.
+41	135	7.200	18.75	His work appeared under wartime conditions, in a journal har
+42	88	5.120	17.19	Besicovitch later left the Soviet Union, moving first to Cop
+43	125	6.400	19.53	Only there did he come across Kakeya's question, and he saw 
+44	176	9.280	18.97	The result he published in nineteen twenty-eight astonished 
+45	40	2.720	14.71	Want the area to be zero point zero one?
+46	5	1.280	3.91	Done.
+47	14	1.920	7.29	One millionth?
+48	15	1.440	10.42	That works too.
+49	40	2.560	15.62	There is no positive lower limit at all.
+50	25	2.080	12.02	How can this be possible?
+51	61	3.680	16.58	At its heart, the idea is a trick of pruning and overlapping
+52	22	1.600	13.75	Start with a triangle.
+53	82	5.120	16.02	Cut it from its base into thin slices; each slice is itself 
+54	73	4.320	16.90	Now slide these thin triangles sideways so that they overlap
+55	95	6.080	15.62	Each one still contains its own directions, but thanks to th
+56	152	7.840	19.39	Repeat the process again and again with ever thinner slices,
+57	125	7.360	16.98	The German mathematician Oskar Perron soon simplified this c
+58	45	2.720	16.54	But containing every direction is not enough.
+59	95	5.120	18.55	The needle also has to be able to pass from one direction to
+60	49	2.880	17.01	This is where a trick discovered by Pál comes in.
+61	210	11.680	17.98	You can slide a needle far along one line, rotate it slightl
+62	148	8.320	17.79	In short, if a narrow corridor is long enough, you can carry
+63	44	3.200	13.75	These passages are known today as Pál joins.
+64	206	11.040	18.66	Put the thorns of the Perron tree together with Pál's narrow
+65	27	2.880	9.38	That has a cost, of course.
+66	130	8.000	16.25	To turn, the needle has to travel very far; as the region sh
+67	220	12.000	18.33	But in nineteen seventy-one, Frederick Cunningham showed tha
+68	38	2.400	15.83	One subtle detail is worth mentioning.
+69	119	7.040	16.90	If you truly want to turn the needle in one continuous motio
+70	64	4.000	16.00	The motion itself, however slight, takes up some amount of r
+71	125	6.720	18.60	Yet the object Besicovitch actually built, a set containing 
+72	82	5.440	15.07	Kakeya's innocent question led mathematicians to this second
+73	77	4.640	16.59	Let us pause for a moment and consider just how contradictor
+74	28	2.400	11.67	There is a set in the plane.
+75	191	10.880	17.56	Inside it is a line segment pointing north, one pointing nor
+76	37	2.720	13.60	And yet the area of this set is zero.
+77	96	4.800	20.00	If you took a bucket of paint and tried to paint over this s
+78	152	8.640	17.59	Because they contain a unit segment in every direction, math
+79	116	6.720	17.26	And the question that immediately comes to mind is this: if 
+80	64	3.680	17.39	Here the notion of area fails us, because it is a crude meas
+81	36	2.880	12.50	It says zero, and then falls silent.
+82	44	3.360	13.10	We need a more sensitive measure: dimension.
+83	36	2.880	12.50	In everyday life, dimension is easy.
+84	63	4.640	13.58	A point has zero dimensions, a line has one, a surface has t
+85	139	7.840	17.73	But in mathematics there are subtler definitions, including 
+86	39	2.560	15.23	The most intuitive one works like this.
+87	41	2.720	15.07	Try to cover your set with small squares.
+88	70	4.000	17.50	As the side of the squares shrinks, look at how many squares
+89	102	5.600	18.21	For a line segment, if you halve the side of the square, the
+90	35	2.400	14.58	For a solid surface, it quadruples.
+91	55	2.720	20.22	That rate of growth tells you the dimension of the set.
+92	76	4.800	15.83	If it doubles, the dimension is one; if it quadruples, the d
+93	91	5.760	15.80	If it falls somewhere in between, the dimension is a fractio
+94	118	7.040	16.76	The more rigorous form of this idea is called the Hausdorff 
+95	34	2.400	14.17	Now the question comes into focus.
+96	93	6.400	14.53	Is a Besicovitch set with zero area closer, in terms of dime
+97	68	4.160	16.35	Zero area nudges you toward thinking, "it must be closer to 
+98	150	8.960	16.74	In nineteen seventy-one, Roy Davies gave the answer, and onc
+99	117	6.560	17.84	In other words, these sets are equal to nothing in terms of 
+100	74	4.640	15.95	They take up no space at all, yet they are as "thick" as the
+101	122	6.240	19.55	Being forced to stretch in every direction condemns the set 
+102	55	3.520	15.62	The intuition behind this is actually rather beautiful.
+103	56	3.360	16.67	Picture two thin tubes pointing in different directions.
+104	78	4.320	18.06	If the angle between them is large, they can only intersect 
+105	167	8.960	18.64	To shrink the area of the set, you would want to pile these 
+106	91	4.960	18.35	In the plane, this constraint turns out to be strong enough 
+107	78	4.640	16.81	At exactly this point, the question inevitably moved into th
+108	156	8.320	18.75	In space, too, there are sets that contain a segment one uni
+109	53	4.000	13.25	So is the dimension of these sets also exactly three?
+110	125	6.880	18.17	That is, in three-dimensional space as well, does stretching
+111	176	9.600	18.33	This question is called the Kakeya conjecture, and its more 
+112	25	2.880	8.68	On paper it looks simple.
+113	45	3.040	14.80	If it is true in the plane, why not in space?
+114	62	3.200	19.38	But the third dimension loosens the prohibitions of the plan
+115	148	8.480	17.45	In space, tubes can be arranged in far more intricate ways w
+116	182	9.920	18.35	For decades, mathematicians could not rule out the possibili
+117	24	1.600	15.00	But why did this matter?
+118	65	3.520	18.47	After all, it looks like an extension of a puzzle about a ne
+119	96	4.800	20.00	Its importance came to light through a discovery Charles Fef
+120	165	8.800	18.75	Fefferman showed that in Fourier analysis, the foundation fo
+121	164	8.320	19.71	Roughly speaking, it was thought that if you broke a functio
+122	107	5.600	19.11	Fefferman proved that this is not true in every case, and at
+123	128	7.200	17.78	These structures, with zero area yet reaching in every direc
+124	109	6.080	17.93	After that day, the Kakeya question became the keystone of s
+125	203	10.560	19.22	Many questions about how light, sound and quantum waves spre
+126	155	8.640	17.94	Until the Kakeya conjecture was solved, even bigger question
+127	53	4.320	12.27	And in three dimensions, progress was extremely slow.
+128	189	10.400	18.17	In nineteen ninety-five, Thomas Wolff used an argument resem
+129	19	1.760	10.80	The goal was three.
+130	205	11.200	18.30	In the years that followed, people such as Nets Katz, Izabel
+131	125	7.040	17.76	In twenty nineteen, Katz and Joshua Zahl managed to beat two
+132	37	2.560	14.45	But the gain was a drop in the ocean.
+133	102	6.080	16.78	For almost thirty years, the brightest minds stayed stuck in
+134	56	3.360	16.67	Meanwhile, an interesting clue came from somewhere else.
+135	198	10.880	18.20	In two thousand eight, Zeev Dvir completely solved a toy ver
+136	82	4.640	17.67	This suggested that a hidden algebraic structure lay somewhe
+137	87	5.120	16.99	But the idea could not be carried directly over to real spac
+138	21	2.560	8.20	The lock stayed shut.
+139	136	8.000	17.00	In February twenty twenty-five, a paper of more than one hun
+140	104	6.400	16.25	Its authors were Hong Wang of New York University and Joshua
+141	82	5.280	15.53	Their claim was clear: in three-dimensional space, the Kakey
+142	101	5.440	18.57	Every set that contains a segment of unit length in every di
+143	153	7.840	19.52	The result immediately caused excitement among mathematician
+144	29	2.080	13.94	It went straight to the goal.
+145	89	5.120	17.38	Like any long and technical proof, the paper still has to go
+146	109	5.600	19.46	But leading figures in the field said they were strongly con
+147	134	7.520	17.82	Mathematicians who had spent years on this problem, Terence 
+148	38	2.720	13.97	So what did Wang and Zahl actually do?
+149	68	4.320	15.74	Roughly speaking, they backed the worst-case scenario into a
+150	109	6.080	17.93	For a Kakeya set to have a dimension below three, its tubes 
+151	95	5.920	16.05	Earlier work had narrowed down, step by step, just how stran
+152	78	4.960	15.73	What if, for instance, the tubes were too planar, stacked fl
+153	66	3.840	17.19	Or what if they were packed far too densely in some small re
+154	146	7.680	19.01	Wang and Zahl took on each of these candidate counterexample
+155	95	5.120	18.55	They showed that any irregularity at a small scale comes at 
+156	92	5.280	17.42	In the end, no packing strategy that could push the dimensio
+157	100	5.760	17.36	Even the title of the proof sums up what it does: estimates 
+158	151	8.480	17.81	In other words, instead of needles, they looked at thin tube
+159	100	6.240	16.03	Here, Kakeya's innocent needle becomes a special case of a m
+160	73	4.320	16.90	We need to be careful here, because news like this is easily
+161	73	4.160	17.55	What has been solved is the Kakeya conjecture in three-dimen
+162	55	3.520	15.62	In four or more dimensions, the question is still open.
+163	100	5.440	18.38	Mathematicians believe the same answer holds there too, but 
+164	145	8.160	17.77	As for how Wang and Zahl's methods might carry over to highe
+165	49	3.040	16.12	Still, the third dimension has a special meaning.
+166	42	2.560	16.41	The space we live in is three-dimensional.
+167	49	3.520	13.92	Light, sound and waves travel through this space.
+168	204	10.720	19.03	The links that put the Kakeya question at the heart of harmo
+169	126	6.880	18.31	This does not mean the Fourier restriction conjecture solves
+170	72	4.000	18.00	But one of the most important locks on the way to that door 
+171	175	9.440	18.54	Some experts think these new techniques could also become to
+172	40	2.880	13.89	There's also a human side to this story.
+173	205	10.720	19.12	Hong Wang grew up in a small town in China's Guangxi region,
+174	103	6.080	16.94	Guth was one of the pioneers in carrying the polynomial meth
+175	136	8.640	15.74	Joshua Zahl, for his part, had earlier been one of those who
+176	160	8.800	18.18	So this proof was the moment when ideas built up over years 
+177	69	3.680	18.75	Now let's go back to the very beginning, to that needle on t
+178	83	4.800	17.29	In nineteen seventeen, Kakeya asked how much room you need t
+179	69	3.840	17.97	People thought the answer would be an elegant shape like the
+180	182	9.920	18.35	In the middle of the war, while working on a different probl
+181	51	3.520	14.49	this almost-nothing is a full two dimensions thick.
+182	97	5.120	18.95	Fefferman showed how deep a mark this strangeness leaves in 
+183	92	4.800	19.17	And in twenty twenty-five, Wang and Zahl solved the same pro
+184	65	3.520	18.47	The area you need to turn a needle around can shrink toward 
+185	103	5.920	17.40	But reaching out in every direction comes at a price, and th
+186	50	3.360	14.88	A needle can turn while taking up almost no space.
+187	86	4.320	19.91	But anything that holds every direction must be at least as 
+188	113	6.240	18.11	An innocent question asked a century ago ended up teaching u
+189	56	3.360	16.67	We've come to the end of today's episode of Nöron Bilim.
+190	37	2.240	16.52	Until we meet again with a new story.
