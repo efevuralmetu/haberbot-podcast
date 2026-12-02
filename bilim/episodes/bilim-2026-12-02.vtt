@@ -1,0 +1,745 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.530
+Masanın üstünde bir iğne var ve onu yerinden kaldırmadan tam bir tur döndürmeniz gerekiyor.
+
+2
+00:00:06.530 --> 00:00:09.220
+Bunun için ne kadar alan gerekir?
+
+3
+00:00:09.220 --> 00:00:13.670
+Bir matematikçi cevabın "neredeyse hiç" olduğunu kanıtladı.
+
+4
+00:00:13.670 --> 00:00:21.000
+Bu cevap yüz yıllık bir bilmeceye dönüştü ve bilmecenin üç boyutlu hâli ancak geçen yıl çözülmüş olabilir.
+
+5
+00:00:29.200 --> 00:00:32.210
+Masanın üzerinde ince bir iğne düşünün.
+
+6
+00:00:32.210 --> 00:00:36.340
+Kalınlığı yok, sadece boyu var ve boyu tam 1 birim.
+
+7
+00:00:36.340 --> 00:00:45.750
+Size tek bir görev veriliyor: bu iğneyi düzlemde kaydırıp çevirerek tam ters yöne baktırmak, yani ucunu kuyruğunun yerine getirmek.
+
+8
+00:00:45.750 --> 00:00:47.800
+Ama bir şartı var.
+
+9
+00:00:47.800 --> 00:00:52.410
+İğnenin bu hareket boyunca süpürdüğü alan olabildiğince küçük olmalı.
+
+10
+00:00:52.410 --> 00:00:54.460
+Ne kadar küçük olabilir?
+
+11
+00:00:54.460 --> 00:01:00.670
+Bu soruyu 1917 yılında Japon matematikçi Sōichi Kakeya sordu.
+
+12
+00:01:00.670 --> 00:01:04.320
+İlk duyuşta neredeyse çocukça bir bulmaca gibi geliyor.
+
+13
+00:01:04.320 --> 00:01:09.250
+Akla gelen ilk çözüm, iğneyi orta noktası etrafında döndürmek.
+
+14
+00:01:09.250 --> 00:01:18.820
+O zaman iğne çapı 1 olan bir daire çizer ve bu dairenin alanı pi bölü 4, yani yaklaşık 0,785 eder.
+
+15
+00:01:18.820 --> 00:01:21.670
+Fena değil, ama daha iyisi var mı?
+
+16
+00:01:21.670 --> 00:01:25.800
+Biraz kurcalayınca daha iyisinin olduğu çıkıyor ortaya.
+
+17
+00:01:25.800 --> 00:01:33.930
+Tek bir noktanın etrafında dönmek yerine iğneyi bir yandan kaydırıp bir yandan çevirirseniz daha az yer harcarsınız.
+
+18
+00:01:33.930 --> 00:01:43.660
+Mesela yüksekliği 1 olan bir eşkenar üçgenin içinde iğneyi bir köşeden ötekine kaydırarak, her köşede biraz döndürerek tam bir tur attırabilirsiniz.
+
+19
+00:01:43.660 --> 00:01:49.550
+Bu üçgenin alanı 1 bölü kök 3, yani yaklaşık 0,577.
+
+20
+00:01:49.550 --> 00:01:58.000
+Macar matematikçi Julius Pál 1920'de şunu ispatladı: Eğer içinde çalıştığınız bölgenin dışbükey olması şartsa, yani bölgenin herhangi iki noktasını birleştiren doğru parçası tamamen bölgenin içinde kalıyorsa,
+
+21
+00:01:58.000 --> 00:02:07.250
+bu eşkenar üçgenden daha iyisini bulamazsınız.
+
+22
+00:02:07.250 --> 00:02:10.260
+Dışbükey bölgeler için oyun burada biter.
+
+23
+00:02:10.260 --> 00:02:13.750
+Ama bölgenin dışbükey olması gerekmiyorsa ne olur?
+
+24
+00:02:13.750 --> 00:02:17.560
+Burada akla deltoid adlı tuhaf bir şekil gelir.
+
+25
+00:02:17.560 --> 00:02:22.490
+Üç sivri ucu olan, kenarları içe doğru kavisli bir yıldız düşünün.
+
+26
+00:02:22.490 --> 00:02:33.340
+Böyle bir eğri, büyük bir çemberin içinde, çapı onun üçte biri kadar olan küçük bir çember kayarak dönerken, küçük çemberin üzerindeki bir noktanın çizdiği izdir.
+
+27
+00:02:33.340 --> 00:02:40.990
+Bu şeklin içinde iğne, uçları sürekli kenarlara değecek biçimde kayarak, sanki bir dans eder gibi tam bir tur atabilir.
+
+28
+00:02:40.990 --> 00:02:46.560
+Deltoidin alanı pi bölü 8, yani yaklaşık 0,39.
+
+29
+00:02:46.560 --> 00:02:50.370
+Eşkenar üçgenden belirgin biçimde küçük.
+
+30
+00:02:50.370 --> 00:02:55.460
+Kakeya'nın da en küçük çözümün bu zarif şekil olabileceğini düşündüğü anlaşılıyor.
+
+31
+00:02:55.460 --> 00:02:58.150
+Sezgi burada çok güçlü konuşur.
+
+32
+00:02:58.150 --> 00:03:02.760
+Bir iğneyi tamamen ters çevirmek için, en azından biraz yer gerekir.
+
+33
+00:03:02.760 --> 00:03:09.610
+O yer belki deltoidin alanı kadardır, belki biraz daha azdır, ama mutlaka bir alt sınır vardır.
+
+34
+00:03:09.610 --> 00:03:11.020
+Değil mi?
+
+35
+00:03:11.020 --> 00:03:12.270
+Değil.
+
+36
+00:03:12.270 --> 00:03:20.240
+Ve hikâyenin ilginç tarafı, bu "değil" cevabının aslında soruyu hiç duymamış biri tarafından çoktan hazırlanmış olması.
+
+37
+00:03:20.240 --> 00:03:30.290
+Rus matematikçi Abram Besicovitch, 1919 civarında, iç savaşın ortasında Rusya'nın Perm şehrinde tamamen başka bir problemle uğraşıyordu.
+
+38
+00:03:30.290 --> 00:03:39.220
+Onun derdi integral teorisiyle ilgili teknik bir soruydu ve bu soruyu çözmek için çok garip bir nesneye ihtiyaç duydu: Düzlemde,
+
+39
+00:03:39.220 --> 00:03:45.270
+içinde her yönde 1 birim uzunluğunda bir doğru parçası barındıran ama alanı sıfır olan bir küme.
+
+40
+00:03:45.270 --> 00:03:48.600
+Ve böyle bir kümeyi gerçekten inşa etti.
+
+41
+00:03:48.600 --> 00:03:55.610
+Çalışması savaş koşullarında, dışarıdan pek kimsenin okumadığı bir dergide yayımlandı ve uzun süre fark edilmedi.
+
+42
+00:03:55.610 --> 00:04:02.460
+Besicovitch daha sonra Sovyetler Birliği'nden ayrılıp önce Kopenhag'a, sonra İngiltere'ye geçti.
+
+43
+00:04:02.460 --> 00:04:09.470
+Kakeya'nın sorusuyla ancak orada karşılaştı ve elindeki fikrin bu bulmacayı kökünden çözdüğünü gördü.
+
+44
+00:04:09.470 --> 00:04:21.120
+1928'de yayımladığı sonuç herkesi şaşırttı: Birim uzunluktaki bir iğneyi, alanı istediğiniz kadar küçük olan bir bölgede tamamen ters çevirebilirsiniz.
+
+45
+00:04:21.120 --> 00:04:25.090
+Alanın 0,01 olmasını mı istiyorsunuz?
+
+46
+00:04:25.090 --> 00:04:26.180
+Olur.
+
+47
+00:04:26.180 --> 00:04:27.910
+Milyonda bir mi?
+
+48
+00:04:27.910 --> 00:04:29.160
+O da olur.
+
+49
+00:04:29.160 --> 00:04:31.690
+Hiçbir pozitif alt sınır yok.
+
+50
+00:04:31.690 --> 00:04:33.740
+Bu nasıl mümkün olabilir?
+
+51
+00:04:33.740 --> 00:04:37.550
+Fikrin özü bir budama ve üst üste bindirme hilesi.
+
+52
+00:04:37.550 --> 00:04:39.280
+Önce bir üçgen alın.
+
+53
+00:04:39.280 --> 00:04:44.850
+Bu üçgeni tabanından ince dilimlere bölün; her dilim de ince, uzun bir üçgendir.
+
+54
+00:04:44.850 --> 00:04:49.620
+Şimdi bu ince üçgenleri yana doğru kaydırıp birbirinin üzerine bindirin.
+
+55
+00:04:49.620 --> 00:04:55.670
+Her biri hâlâ kendi yönlerini içerir, ama örtüşmeler sayesinde toplam alan küçülür.
+
+56
+00:04:55.670 --> 00:05:06.200
+Bu işlemi tekrar tekrar, giderek daha ince dilimlerle yaparsanız, ortaya dalları birbirinin üstüne yığılmış, dikenli bir çalılığa benzeyen bir şekil çıkar.
+
+57
+00:05:06.200 --> 00:05:14.810
+Alman matematikçi Oskar Perron bu inşayı kısa süre sonra sadeleştirdi ve şekil bugün onun adıyla Perron ağacı diye anılıyor.
+
+58
+00:05:14.810 --> 00:05:21.980
+Ama yönleri barındırmak yetmez; iğnenin bir yönden ötekine sürekli bir hareketle geçebilmesi de gerekir.
+
+59
+00:05:21.980 --> 00:05:25.150
+Burada Pál'ın bulduğu bir hile devreye girer.
+
+60
+00:05:25.150 --> 00:05:38.560
+Bir iğneyi bir doğru boyunca uzağa kaydırıp, sonra onu biraz döndürüp, yine geri gelecek şekilde başka bir paralel doğruya taşımak mümkündür ve bunun için harcanan alan, ne kadar uzağa gittiğinize bakılırsa,
+
+61
+00:05:38.560 --> 00:05:41.570
+istediğiniz kadar küçük tutulabilir.
+
+62
+00:05:41.570 --> 00:05:50.340
+Kısacası, dar bir koridor yeterince uzunsa, iğneyi orada neredeyse hiç yer harcamadan bir dalın ucundan ötekine aktarabilirsiniz.
+
+63
+00:05:50.340 --> 00:05:53.990
+Bu geçitlere bugün Pál birleşimleri deniyor.
+
+64
+00:05:53.990 --> 00:06:06.120
+Perron ağacının dikenleri ve Pál'ın bu ince geçitleri bir araya gelince, iğne devasa bir labirentte dolaşarak tüm yönleri tek tek ziyaret ediyor ve toplam alan diledikçe küçülüyor.
+
+65
+00:06:06.120 --> 00:06:08.170
+Bunun bedeli de var tabii.
+
+66
+00:06:08.170 --> 00:06:16.140
+İğne dönmek için çok uzaklara gitmek zorunda kalıyor; bölge küçüldükçe dağınıklaşıyor, kollarını her yöne uzatıyor.
+
+67
+00:06:16.140 --> 00:06:29.710
+Ama 1971'de Frederick Cunningham, bu dağınıklığın bile sınırlanabileceğini gösterdi: Hareket, yarıçapı 1 olan bir dairenin içinde kalarak da, yine istediğiniz kadar küçük bir alanla yapılabiliyor.
+
+68
+00:06:29.710 --> 00:06:32.400
+Bir ince ayrıntıyı da söylemek lazım.
+
+69
+00:06:32.400 --> 00:06:39.570
+İğneyi gerçekten sürekli bir hareketle döndürmek istiyorsanız, alan çok küçük olabilir ama tam sıfır olamaz.
+
+70
+00:06:39.570 --> 00:06:44.340
+Hareketin kendisi, ne kadar az olursa olsun, bir miktar yer yer.
+
+71
+00:06:44.340 --> 00:06:51.990
+Oysa Besicovitch'in asıl kurduğu nesne, yani her yönde bir doğru parçası içeren küme, sıfır alanlı olabiliyordu.
+
+72
+00:06:51.990 --> 00:06:58.200
+Kakeya'nın masum sorusu, matematikçileri işte bu ikinci, çok daha tuhaf nesneye götürdü.
+
+73
+00:06:58.200 --> 00:07:02.170
+Bir an durup bu nesnenin ne kadar çelişkili olduğunu düşünelim.
+
+74
+00:07:02.170 --> 00:07:04.220
+Düzlemde bir küme var.
+
+75
+00:07:04.220 --> 00:07:17.790
+İçinde kuzeyi gösteren bir doğru parçası var, kuzeydoğuyu gösteren var, doğuyu gösteren var; aklınıza gelebilecek her açıda, sonsuz sayıda yönün her birinde, 1 birim uzunluğunda bir parça var.
+
+76
+00:07:17.790 --> 00:07:20.480
+Ve yine de bu kümenin alanı sıfır.
+
+77
+00:07:20.480 --> 00:07:26.370
+Bir boya kovası alıp bu şeklin üzerini boyamaya kalksanız, hiç boya harcamazsınız.
+
+78
+00:07:26.370 --> 00:07:35.780
+Matematikçiler bu tür kümelere, her yönde bir birim parça barındırdıkları için Kakeya kümeleri, alanları sıfır olanlara da Besicovitch kümeleri diyor.
+
+79
+00:07:35.780 --> 00:07:42.630
+Ve hemen akla gelen soru şu: Bu kümeler gerçekten bu kadar "inceyse", ne kadar ince?
+
+80
+00:07:42.630 --> 00:07:47.240
+Burada alan kavramı bize yetmiyor, çünkü kaba bir ölçü.
+
+81
+00:07:47.240 --> 00:07:49.930
+Alan sıfır diyor ve susuyor.
+
+82
+00:07:49.930 --> 00:07:53.420
+Daha hassas bir ölçüye, boyuta ihtiyacımız var.
+
+83
+00:07:53.420 --> 00:08:00.110
+Günlük hayatta boyut kolay: Nokta sıfır boyutlu, çizgi bir boyutlu, yüzey iki boyutlu.
+
+84
+00:08:00.110 --> 00:08:08.400
+Ama matematikte, kesirli boyutlar da dahil olmak üzere, bir kümenin ne kadar "dolu" olduğunu ölçen daha ince tanımlar vardır.
+
+85
+00:08:08.400 --> 00:08:11.570
+En sezgisel olanı şöyle işler.
+
+86
+00:08:11.570 --> 00:08:14.420
+Kümenizi küçük karelerle örtmeye çalışın.
+
+87
+00:08:14.420 --> 00:08:19.190
+Karelerin kenarı küçüldükçe kaç kareye ihtiyaç duyduğunuza bakın.
+
+88
+00:08:19.190 --> 00:08:26.360
+Bir doğru parçası için, kare kenarını yarıya indirirseniz gereken kare sayısı kabaca iki katına çıkar.
+
+89
+00:08:26.360 --> 00:08:29.690
+Dolu bir yüzey için ise dört katına çıkar.
+
+90
+00:08:29.690 --> 00:08:33.820
+Aradaki bu büyüme hızı, kümenin boyutunu söyler.
+
+91
+00:08:33.820 --> 00:08:37.470
+İki katsa boyut 1, dört katsa boyut 2.
+
+92
+00:08:37.470 --> 00:08:42.560
+Arada bir yerdeyse, boyut 1 ile 2 arasında kesirli bir sayıdır.
+
+93
+00:08:42.560 --> 00:08:49.090
+Bu fikrin daha titiz biçimine, Alman matematikçi Felix Hausdorff'un adıyla Hausdorff boyutu denir.
+
+94
+00:08:49.090 --> 00:08:51.140
+Şimdi soru netleşiyor.
+
+95
+00:08:51.140 --> 00:08:57.190
+Alanı sıfır olan bir Besicovitch kümesi, boyut açısından bir çizgiye mi yakın, bir yüzeye mi?
+
+96
+00:08:57.190 --> 00:09:01.960
+Sıfır alan, insanı "çizgiye yakın olmalı" diye düşünmeye itiyor.
+
+97
+00:09:01.960 --> 00:09:12.010
+1971'de Roy Davies cevabı verdi ve cevap yine sezgiye ters düştü: Düzlemdeki her Kakeya kümesinin boyutu tam olarak 2'dir.
+
+98
+00:09:12.010 --> 00:09:18.540
+Yani bu kümeler alan bakımından hiçliğe, boyut bakımından ise dolu bir yüzeye eşit.
+
+99
+00:09:18.540 --> 00:09:23.150
+Hiç yer kaplamıyorlar, ama düzlemin tamamı kadar "kalınlar".
+
+100
+00:09:23.150 --> 00:09:30.640
+Her yöne uzanmak zorunda olmak, kümeyi, ne kadar sıkıştırırsanız sıkıştırın, iki boyutlu kalmaya mahkûm ediyor.
+
+101
+00:09:30.640 --> 00:09:33.810
+Bunun arkasındaki sezgi aslında güzel.
+
+102
+00:09:33.810 --> 00:09:36.820
+Farklı yönlerdeki iki ince tüpü düşünün.
+
+103
+00:09:36.820 --> 00:09:41.430
+Aralarındaki açı büyükse, ancak küçük bir bölgede kesişirler.
+
+104
+00:09:41.430 --> 00:09:52.280
+Kümenin alanını küçültmek için bu tüpleri birbirinin üzerine bindirmek istersiniz, ama farklı yönleri gösterdikleri için ancak sınırlı ölçüde üst üste gelebilirler.
+
+105
+00:09:52.280 --> 00:09:57.210
+Düzlemde bu kısıtlama, boyutu düşürmeye yetmeyecek kadar güçlü çıkıyor.
+
+106
+00:09:57.210 --> 00:10:01.820
+Tam bu noktada soru kaçınılmaz olarak üçüncü boyuta taşındı.
+
+107
+00:10:01.820 --> 00:10:11.870
+Uzayda, içinde her yönde 1 birim uzunluğunda bir parça barındıran ama hacmi sıfır olan kümeler de var; Besicovitch'in inşası oraya kolayca genişliyor.
+
+108
+00:10:11.870 --> 00:10:15.200
+Peki bu kümelerin boyutu da tam 3 mü?
+
+109
+00:10:15.200 --> 00:10:22.210
+Yani üç boyutlu uzayda da, her yöne uzanmak, kümeyi uzayın kendisi kadar kalın olmaya zorluyor mu?
+
+110
+00:10:22.210 --> 00:10:31.620
+Bu soruya Kakeya sanısı deniyor ve daha genel biçimi şöyle: Her boyutta, Kakeya kümelerinin boyutu içinde bulundukları uzayın boyutuna eşittir.
+
+111
+00:10:31.620 --> 00:10:34.150
+Kâğıt üzerinde basit görünüyor.
+
+112
+00:10:34.150 --> 00:10:37.320
+Düzlemde doğruysa, uzayda neden olmasın?
+
+113
+00:10:37.320 --> 00:10:41.130
+Ama üçüncü boyut, düzlemin yasaklarını gevşetiyor.
+
+114
+00:10:41.130 --> 00:10:49.900
+Uzayda tüpler, birbirine değmeden çok daha karmaşık biçimlerde dizilebilir, örgü gibi kıvrılabilir, katmanlar halinde yığılabilir.
+
+115
+00:10:49.900 --> 00:11:00.430
+Matematikçiler on yıllar boyunca, bu tüplerin sinsi bir yerleşimle uzayın hacmine kıyasla gerçekten "ince" bir yapı oluşturup oluşturamayacağını dışlayamadılar.
+
+116
+00:11:00.430 --> 00:11:02.800
+Peki bu neden önemliydi?
+
+117
+00:11:02.800 --> 00:11:06.450
+Sonuçta bir iğne bulmacasının uzantısı gibi duruyor.
+
+118
+00:11:06.450 --> 00:11:12.500
+Önemi, 1971'de Charles Fefferman'ın yaptığı bir keşifle ortaya çıktı.
+
+119
+00:11:12.500 --> 00:11:22.390
+Fefferman, sinyalleri frekanslarına ayırmanın temeli olan Fourier analizinde, uzun süredir doğru sanılan bir varsayımın aslında yanlış olduğunu gösterdi.
+
+120
+00:11:22.390 --> 00:11:32.120
+Kabaca anlatırsak, bir fonksiyonu frekanslarına ayırıp yalnızca belli bir topun içindeki frekansları tutarsanız, sonucun iyi davranacağı düşünülüyordu.
+
+121
+00:11:32.120 --> 00:11:38.970
+Fefferman bunun her durumda doğru olmadığını kanıtladı ve kanıtının kalbinde Besicovitch'in kümeleri vardı.
+
+122
+00:11:38.970 --> 00:11:46.460
+Sıfır alanlı ama her yöne uzanan bu yapılar, dalgaların beklenmedik biçimde yığılabileceği yerleri tarif ediyordu.
+
+123
+00:11:46.460 --> 00:11:52.670
+O günden sonra Kakeya sorusu, harmonik analizin en derin problemlerinin kilit taşı haline geldi.
+
+124
+00:11:52.670 --> 00:12:05.920
+Işığın, sesin, kuantum dalgalarının nasıl yayıldığını ve nasıl odaklandığını inceleyen pek çok soru, sonunda aynı şeye dayanıyordu: Farklı yönleri gösteren ince tüpler, ne kadar sıkı istiflenebilir?
+
+125
+00:12:05.920 --> 00:12:14.210
+Kakeya sanısı çözülmeden, bu soruların daha da büyükleri, örneğin Fourier kısıtlama sanısı diye bilinen problem, çözülemezdi.
+
+126
+00:12:14.210 --> 00:12:18.020
+Ve üçüncü boyutta ilerleme son derece yavaştı.
+
+127
+00:12:18.020 --> 00:12:29.350
+1995'te Thomas Wolff, saç fırçasına benzeyen bir argümanla, üç boyutlu Kakeya kümelerinin boyutunun en az 5 bölü 2, yani 2,5 olduğunu gösterdi.
+
+128
+00:12:29.350 --> 00:12:30.920
+Hedef 3'tü.
+
+129
+00:12:30.920 --> 00:12:42.090
+Sonraki yıllarda Nets Katz, Izabella Łaba ve Terence Tao gibi isimler, kombinatorikten gelen fikirlerle bu sınırı belli boyut tanımları için 2,5'in çok az üstüne itebildi.
+
+130
+00:12:42.090 --> 00:12:50.220
+2019'da Katz ve Joshua Zahl, Hausdorff boyutu için de 2,5'i ufacık bir payla aşmayı başardı.
+
+131
+00:12:50.220 --> 00:12:53.550
+Ama aradaki fark devedeki kulak kadardı.
+
+132
+00:12:53.550 --> 00:13:00.560
+Neredeyse 30 yıl boyunca, en parlak zihinler 2,5 ile 3 arasındaki boşluğa takılıp kaldı.
+
+133
+00:13:00.560 --> 00:13:04.210
+Bu arada ilginç bir ışık da başka bir yerden geldi.
+
+134
+00:13:04.210 --> 00:13:16.820
+2008'de Zeev Dvir, sonlu sayı sistemleri üzerinde tanımlanan bir Kakeya probleminin oyuncak versiyonunu, polinomlarla kurduğu birkaç sayfalık zarif bir argümanla tamamen çözdü.
+
+135
+00:13:16.820 --> 00:13:21.430
+Bu, problemin bir yerinde gizli bir cebirsel yapı olduğunu düşündürdü.
+
+136
+00:13:21.430 --> 00:13:26.520
+Ama gerçek uzaya, sürekli dünyaya bu fikir doğrudan taşınamıyordu.
+
+137
+00:13:26.520 --> 00:13:28.890
+Kilit yerinde duruyordu.
+
+138
+00:13:28.890 --> 00:13:36.060
+Şubat 2025'te, matematik dünyasının ön baskı arşivine 120 sayfayı aşan bir makale düştü.
+
+139
+00:13:36.060 --> 00:13:42.590
+Yazarları New York Üniversitesi'nden Hong Wang ve Britanya Kolumbiyası Üniversitesi'nden Joshua Zahl'dı.
+
+140
+00:13:42.590 --> 00:13:47.040
+İddiaları açıktı: Üç boyutlu uzayda Kakeya sanısı doğruydu.
+
+141
+00:13:47.040 --> 00:13:52.930
+Her yönde birim uzunlukta bir parça barındıran her kümenin boyutu tam olarak 3'tü.
+
+142
+00:13:52.930 --> 00:14:04.420
+Bu sonuç, alanda çalışan matematikçiler arasında hemen heyecan yarattı, çünkü uzun süredir aşılamayan 2,5 duvarını aşmakla kalmıyor, doğrudan hedefe ulaşıyordu.
+
+143
+00:14:04.420 --> 00:14:17.510
+Makale, böyle uzun ve teknik ispatlarda olduğu gibi titiz bir hakem incelemesinden geçmek zorunda; ama alanın önde gelen isimleri, ispatın fikirlerinin sağlam olduğuna dair güçlü bir kanaat dile getirdi.
+
+144
+00:14:17.510 --> 00:14:25.640
+Terence Tao gibi bu probleme yıllarını vermiş matematikçiler, çalışmayı alanda çığır açan bir adım olarak nitelendirdi.
+
+145
+00:14:25.640 --> 00:14:28.490
+Peki Wang ve Zahl'ın yaptığı neydi?
+
+146
+00:14:28.490 --> 00:14:33.260
+Kabaca söylemek gerekirse, kötü senaryoyu köşeye sıkıştırdılar.
+
+147
+00:14:33.260 --> 00:14:40.750
+Bir Kakeya kümesinin boyutunun 3'ten küçük olabilmesi için, tüplerin çok özel bir biçimde istiflenmesi gerekir.
+
+148
+00:14:40.750 --> 00:14:46.800
+Önceki çalışmalar bu istiflerin ne kadar tuhaf olması gerektiğini adım adım daraltmıştı.
+
+149
+00:14:46.800 --> 00:14:53.650
+Mesela tüpler fazlaca düzlemsel, yani ince katmanlar halinde düz yığılmış olsaydı ne olurdu?
+
+150
+00:14:53.650 --> 00:14:57.300
+Ya da bazı küçük bölgelerde aşırı yoğunlaşsalardı?
+
+151
+00:14:57.300 --> 00:15:05.750
+Wang ve Zahl, bu karşı örnek adaylarının her birini, ölçeklerin iç içe geçtiği bir tümevarım düzeneğiyle tek tek ele aldılar.
+
+152
+00:15:05.750 --> 00:15:12.280
+Küçük ölçekte görülen her düzensizliğin, büyük ölçekte bir yerlerde bedel ödettiğini gösterdiler.
+
+153
+00:15:12.280 --> 00:15:17.850
+Sonunda, boyutu 3'ün altına düşürecek hiçbir istifleme stratejisi ayakta kalmadı.
+
+154
+00:15:17.850 --> 00:15:25.500
+İspatın başlığı bile ne yaptığını özetliyor: dışbükey kümelerin birleşimlerinin hacmine dair tahminler.
+
+155
+00:15:25.500 --> 00:15:35.390
+Yani iğnelerin yerine, ince tüpleri ve daha genel olarak dışbükey parçaları ele alıp, bunların birleşiminin ne kadar yer kaplamak zorunda olduğunu ölçtüler.
+
+156
+00:15:35.390 --> 00:15:42.080
+Kakeya'nın masum iğnesi, burada çok daha genel bir istifleme sorusunun özel bir durumu haline geliyor.
+
+157
+00:15:42.080 --> 00:15:47.010
+Burada dikkatli olmak gerekiyor, çünkü bu tür haberler kolayca abartılır.
+
+158
+00:15:47.010 --> 00:15:50.820
+Çözülen şey, üç boyutlu uzaydaki Kakeya sanısı.
+
+159
+00:15:50.820 --> 00:15:54.150
+Dört ve daha fazla boyutta soru hâlâ açık.
+
+160
+00:15:54.150 --> 00:16:01.000
+Matematikçiler orada da aynı cevabın doğru olduğuna inanıyor, ama bu bir inanç; henüz ispatı yok.
+
+161
+00:16:01.000 --> 00:16:09.930
+Wang ve Zahl'ın yöntemlerinin üst boyutlara nasıl taşınacağı ise şu an için bir beklenti ve araştırma konusu, kesinleşmiş bir sonuç değil.
+
+162
+00:16:09.930 --> 00:16:13.260
+Yine de üçüncü boyutun özel bir anlamı var.
+
+163
+00:16:13.260 --> 00:16:15.950
+Yaşadığımız uzay üç boyutlu.
+
+164
+00:16:15.950 --> 00:16:19.440
+Işık, ses ve dalgalar bu uzayda yayılıyor.
+
+165
+00:16:19.440 --> 00:16:33.330
+Kakeya sorusunu harmonik analizin kalbine yerleştiren o bağlantılar, özellikle de dalgaların nasıl odaklanabileceğine dair kısıtlama tipi problemler, artık üç boyutta çok daha sağlam bir zemine oturuyor.
+
+166
+00:16:33.330 --> 00:16:42.420
+Bu, Fourier kısıtlama sanısının kendiliğinden çözüldüğü anlamına gelmiyor; o, Kakeya'dan daha güçlü bir iddia ve hâlâ açık.
+
+167
+00:16:42.420 --> 00:16:46.550
+Ama o kapıya giden en önemli kilitlerden biri artık açık.
+
+168
+00:16:46.550 --> 00:16:59.800
+Uzmanların bir kısmı, bu yeni tekniklerin dalga denklemleri ve kısmi diferansiyel denklemler üzerine çalışmalarda da araç olarak kullanılabileceğini düşünüyor; bunun ne kadar verimli olacağını zaman gösterecek.
+
+169
+00:16:59.800 --> 00:17:02.970
+Bir de hikâyenin insani tarafı var.
+
+170
+00:17:02.970 --> 00:17:15.260
+Hong Wang, Çin'in Guangxi bölgesinde küçük bir kasabada büyüdü, lisans eğitimini Pekin Üniversitesi'nde aldı, doktorasını ise Massachusetts Teknoloji Enstitüsü'nde, Larry Guth'un yanında tamamladı.
+
+171
+00:17:15.260 --> 00:17:22.270
+Guth, sonlu cisimlerdeki polinom yönteminin gerçek uzaya taşınmasında öncü isimlerden biriydi.
+
+172
+00:17:22.270 --> 00:17:30.560
+Joshua Zahl ise daha önce Katz ile birlikte o ufacık ama inatçı 2,5 aşımını kazanan isimlerden biriydi.
+
+173
+00:17:30.560 --> 00:17:38.530
+Yani bu ispat, yıllardır aynı duvara tırmanan bir topluluğun biriktirdiği fikirlerin, iki kişinin elinde son biçimini bulmasıydı.
+
+174
+00:17:38.530 --> 00:17:42.020
+Şimdi en başa, o masadaki iğneye dönelim.
+
+175
+00:17:42.020 --> 00:17:48.550
+1917'de Kakeya, bir iğneyi ters çevirmek için ne kadar yer gerektiğini sordu.
+
+176
+00:17:48.550 --> 00:17:52.360
+Cevabın deltoid gibi zarif bir şekil olacağı düşünüldü.
+
+177
+00:17:52.360 --> 00:18:00.650
+Besicovitch, savaşın ortasında başka bir derdin peşindeyken, cevabın aslında "neredeyse hiç" olduğunu gösterecek aracı buldu.
+
+178
+00:18:00.650 --> 00:18:06.860
+Davies, bu neredeyse hiçliğin düzlemde tam iki boyut kalınlığında olduğunu kanıtladı.
+
+179
+00:18:06.860 --> 00:18:14.190
+Fefferman, bu tuhaflığın dalgaların ve sinyallerin matematiğinde ne kadar derin izler bıraktığını gösterdi.
+
+180
+00:18:14.190 --> 00:18:20.720
+Ve 2025'te Wang ile Zahl, aynı sorunun üç boyutlu uzaydaki halini çözdüler.
+
+181
+00:18:20.720 --> 00:18:25.010
+Bir iğneyi çevirmek için gereken alan sıfıra yaklaşabiliyor.
+
+182
+00:18:25.010 --> 00:18:30.740
+Ama her yöne uzanmanın bir bedeli var, ve o bedel alanla değil boyutla ödeniyor.
+
+183
+00:18:30.740 --> 00:18:38.550
+İğne yer kaplamadan dönebilir; ama her yönü içeren bir şey, en azından uzayımız kadar kalın olmak zorunda.
+
+184
+00:18:38.550 --> 00:18:45.880
+Bir asır önce sorulan masum bir soru, bize uzayın kendisinin ne kadar inatçı bir yapısı olduğunu öğretmiş oldu.
+
+185
+00:18:45.880 --> 00:18:49.050
+Nöron Bilim'de bugünkü bölümün sonuna geldik.
+
+186
+00:18:49.050 --> 00:18:52.220
+Yeni bir hikâyede yeniden buluşmak üzere.
