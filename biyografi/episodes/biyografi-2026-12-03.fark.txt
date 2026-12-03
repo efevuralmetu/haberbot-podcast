@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-03.mp3
+
+beklenen 3027 kelime | duyulan 3049 kelime | eşleşme %96.6
+sayı ifadesi: metinde 439, duyulanda 322  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...eden ilk kadın oldu
+      metin  : maryland
+      duyulan: mariland
+  REPLACE  ...maryland in doğu kıyısında
+      metin  : chesapeake
+      duyulan: chesape
+  REPLACE  ...satırdı kızın adı araminta
+      metin  : ydı
+      duyulan: idi
+  REPLACE  ...minty derdi annesi harriet
+      metin  : green
+      duyulan: greene
+  REPLACE  ...green herkesin bildiği adıyla
+      metin  : rit
+      duyulan: reed
+  REPLACE  ...ayrı efendinin terazisinde duruyordu
+      metin  : rit
+      duyulan: reed
+  REPLACE  ...için minty nin ablalarından
+      metin  : linah ı soph u
+      duyulan: lena hı sophie
+  REPLACE  ...ı soph u ve
+      metin  : mariah ritty
+      duyulan: maria hrity
+  REPLACE  ...ilk dersini veren de
+      metin  : anneydi
+      duyulan: anne idi
+  REPLACE  ...veren de anneydi brodess
+      metin  : rit
+      duyulan: reed
+  REPLACE  ...en küçük oğlu moses
+      metin  : ı
+      duyulan: i
+  REPLACE  ...gelen alıcıya satmak istediğinde
+      metin  : rit
+      duyulan: reed
+  REPLACE  ...tuzaklarını kontrol etmesi istendi
+      metin  : kızamığa
+      duyulan: kız ağımağı
+  REPLACE  ...yaklaşık kilo ağırlığındaki demir
+      metin  : kaçağa
+      duyulan: kaçağı
+  REPLACE  ...bazı araştırmacılar bunun şakak
+      metin  : lobu
+      duyulan: lobo
+  REPLACE  ...güneyden söylenti taşıyan haberleşme
+      metin  : ağıydı
+      duyulan: aiydi
+  REPLACE  ...de doğacak çocukları da
+      metin  : brodess
+      duyulan: broades
+  REPLACE  ...öğretti mart ında edward
+      metin  : brodess
+      duyulan: broades
+  REPLACE  ...demekti harriet o kış
+      metin  : brodess
+      duyulan: broades
+  REPLACE  ...gazete ilanı çıktı eliza
+      metin  : brodess
+      duyulan: broades
+  INSERT   ...ne demek istediğini anladı
+      metin  : (yok)
+      duyulan: el
+  REPLACE  ...sonraki noktaya taşındı sonunda
+      metin  : pennsylvania
+      duyulan: pensilvanya
+  REPLACE  ...kocası hepsi geride maryland
+      metin  : deydi
+      duyulan: seydi
+  INSERT   ...neredeyze tamamını biriktirdi ama
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sırada geldi aralığında yeğeni
+      metin  : kessiah
+      duyulan: kessia
+  REPLACE  ...kasabasında açık artırmaya çıkarıldı
+      metin  : kessiah
+      duyulan: kessia
+  REPLACE  ...çıktığında ödemenin yapılmasını beklerken
+      metin  : kessiah
+      duyulan: kessia
+  REPLACE  ...işaret ediyordu yalnız değildi
+      metin  : delawaer
+      duyulan: delaveer
+  REPLACE  ...eyaletinin wilmington kentinde thomas
+      metin  : garrett
+      duyulan: gareth
+  REPLACE  ...kölelik karşıtı olan william
+      metin  : stil
+      duyulan: steele
+  REPLACE  ...eyaletinin rochester kentinde frederick
+      metin  : douglass
+      duyulan: douglas
+  REPLACE  ...noel inde harriet kardeşini
+      metin  : ben
+      duyulan: benny henry
+  DELETE   ...harriet kardeşini ben i
+      metin  : henry yi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...mısır ambarında saklandılar anneleri
+      metin  : rit
+      duyulan: ritt
+  REPLACE  ...açığa vurabileceğinden korktu babaları
+      metin  : ben
+      duyulan: benny
+  INSERT   ...görmediğine dürüstçe yemin edebilecekti
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...çıkardı sonunda kanada daki
+      metin  : st catharines
+      duyulan: seyd katarines
+  REPLACE  ...srailoğullarını kölelikten çıkaran peygamber
+      metin  : st catharines
+      duyulan: de seed katarines
+  REPLACE  ...kadar etkilendi ki komutan
+      metin  : tubman
+      duyulan: tupman
+  INSERT   ...ama önce ülke bölünecekti
+      metin  : (yok)
+      duyulan: de
+  ... ve 34 fark daha
+
+metinde olup DUYULMAYAN: 71 kelime | duyulup metinde OLMAYAN: 90
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: biyografi-2026-12-03.duyulan.txt

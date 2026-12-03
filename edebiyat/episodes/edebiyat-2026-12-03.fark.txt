@@ -1,0 +1,124 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-03.mp3
+
+beklenen 1617 kelime | duyulan 1613 kelime | eşleşme %94.2
+sayı ifadesi: metinde 191, duyulanda 118  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...sonra kitap kapaklarında başka
+      metin  : adla
+      duyulan: atla
+  REPLACE  ...fakir adıyla anılacaktır bu
+      metin  : ad alçakgönüllülük
+      duyulan: at alçak gönüllülük
+  INSERT   ...büyük eğitim deneyine girişmiştir
+      metin  : (yok)
+      duyulan: ta
+  REPLACE  ...türkçeye çevrildiği yıllardır bunlar
+      metin  : sofokles
+      duyulan: sophocles den
+  REPLACE  ...tolstoy a gogol den
+      metin  : servantes
+      duyulan: cervantes
+  REPLACE  ...de olduğunu gösterir baykurt
+      metin  : gönen den
+      duyulan: gönenden de
+  INSERT   ...edebiyat bölümüne gider ve
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...yayımlanır ertesi yıl da
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kemal in i nce
+      metin  : memed i
+      duyulan: mehmedi
+  REPLACE  ...söz kaba kuvvete döner
+      metin  : haçça ya
+      duyulan: hacçaya
+  REPLACE  ...hakkını kendinde görmesinin hikayesidir
+      metin  : romanın
+      duyulan: romamın
+  INSERT   ...baykurt bırakamaz yıl sonra
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yıl sonra adını taşıyan
+      metin  : irazca nın dirliği ni
+      duyulan: i razcan ın diriliğini
+  INSERT   ...nın dirliği ni yazar
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kaymakam ilçenin en büyük
+      metin  : mülki
+      duyulan: mülke
+  REPLACE  ...verdiğinin işareti gibi görünür
+      metin  : romanın cumhuriyet teki
+      duyulan: romamın cumhuriyetteki
+  INSERT   ...değil beyaz perdede yaşanacaktır
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ı fikret hakan oynar
+      metin  : haçça
+      duyulan: hacca
+  REPLACE  ...sınırların ötesine de geçer
+      metin  : tunus taki
+      duyulan: da tunustaki
+  INSERT   ...alır erksan yıl sonra
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kapısının önündeki duvar kuşaktan
+      metin  : kuşağa
+      duyulan: kuşağı
+  REPLACE  ...mücadele alanı olarak görür
+      metin  : altmışlarda
+      duyulan: larda
+  REPLACE  ...öğretmenler sendikası nın kısaca
+      metin  : tös ün
+      duyulan: telössün
+  INSERT   ...genel başkanı olur ve
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...eğitimde eşitlik gündeminin başındadır
+      metin  : (yok)
+      duyulan: do
+  REPLACE  ...gündeminin başındadır mart askeri
+      metin  : muhtırasından
+      duyulan: muhtirasından
+  INSERT   ...yılların ortasında yazmayı bırakmaz
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kendi hayatına da girer
+      metin  : yetmişlerin
+      duyulan: lerin
+  INSERT   ...artık ren kıyısına döner
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...köyünden ayrılanlar fabrikanın kapısında
+      metin  : vardiya
+      duyulan: var diye
+  REPLACE  ...dönüşür ömrünün son yıllarında
+      metin  : pankreas
+      duyulan: pankreyaz
+  INSERT   ...yıllarında pankreas kanserine yakalanır
+      metin  : (yok)
+      duyulan: doğun
+  INSERT   ...pankreas kanserine yakalanır ekim
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...düsburg un komşu kenti
+      metin  : essen
+      duyulan: esen
+  REPLACE  ...akçaköy de başlayan yol
+      metin  : rur un
+      duyulan: ruhun
+  REPLACE  ...önüne dikilen ev yalnızca
+      metin  : ellilerin
+      duyulan: lerin
+  REPLACE  ...de bu hatırlatmaya adadı
+      metin  : nöron edebiyat ta
+      duyulan: neuron edebiyatta
+
+metinde olup DUYULMAYAN: 38 kelime | duyulup metinde OLMAYAN: 48
+bölme/birleşme farkı (hata değil, elendi): 32
+
+duyulan metin: edebiyat-2026-12-03.duyulan.txt

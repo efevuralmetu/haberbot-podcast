@@ -1,0 +1,49 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-03.mp3
+
+beklenen 2722 kelime | duyulan 2718 kelime | eşleşme %99.4
+sayı ifadesi: metinde 93, duyulanda 87  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  DELETE   ...is a frequency of
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...aaron slepkov and hamza
+      metin  : khattak
+      duyulan: khatak
+  REPLACE  ...we return to those
+      metin  : centimeters
+      duyulan: cm
+  DELETE   ...of water is around
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...a microwave that is
+      metin  : centimeters
+      duyulan: cm
+  REPLACE  ...dropping to somewheer around
+      metin  : point centimeters
+      duyulan: cm
+  DELETE   ...its diameter is roughly
+      metin  : and a half
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...and a half to
+      metin  : centimeters
+      duyulan: cm
+  INSERT   ...german physicist gustav mie
+      metin  : (yok)
+      duyulan: do
+  DELETE   ...electrons at the metal
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...wheer water is evaporating
+      metin  : continued
+      duyulan: continue
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 15 kelime | duyulup metinde OLMAYAN: 9
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: science-2026-12-03.duyulan.txt

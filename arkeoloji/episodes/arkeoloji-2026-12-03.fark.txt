@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-03.mp3
+
+beklenen 2517 kelime | duyulan 2509 kelime | eşleşme %95.1
+sayı ifadesi: metinde 295, duyulanda 236  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...çalılarla kaplı o büyük
+      metin  : tümseğe
+      duyulan: tümseye
+  DELETE   ...yapı yaklaşık yıl önce
+      metin  : mö
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...bütün anıt topluluğu i
+      metin  : rlandacada bru na
+      duyulan: rlandaka da bruna
+  REPLACE  ...ve eski eser meraklısı
+      metin  : edvırd loyd tümseği
+      duyulan: edward lloyd tümseyi
+  REPLACE  ...sığ taş çanaklar duruyordu
+      metin  : loyd
+      duyulan: lloyd
+  REPLACE  ...bugün bile insanı şaşırtıyor
+      metin  : tümseğin
+      duyulan: tümseyin
+  REPLACE  ...ve ortak amaç vardı
+      metin  : loyd
+      duyulan: lloyd
+  INSERT   ...kanallar açmışlar i şçilerin
+      metin  : (yok)
+      duyulan: da
+  DELETE   ...bulduğu bu oda sonraki
+      metin  : buçuk
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kenarları dağıldı girişin önü
+      metin  : molozla
+      duyulan: mollozla
+  INSERT   ...gerekiyordu o kazı ancak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kelly ekibiyle girişin önündeki
+      metin  : molozu
+      duyulan: mollozu
+  INSERT   ...en kısa gününde girmeliydi
+      metin  : (yok)
+      duyulan: nin
+  INSERT   ...hizalanmanın tesadüf olabileceğini söyledi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kutusunun içinde beyaz kuvars
+      metin  : bloğu
+      duyulan: bulo
+  REPLACE  ...o şerit ancak newgrange
+      metin  : i
+      duyulan: ı
+  REPLACE  ...cepheyle karşılaşır duvar beyaz
+      metin  : kuvars
+      duyulan: kuvarz
+  DELETE   ...bu görüntünün ne kadarının
+      metin  : gerçekten
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...uzun soluklu tartışmalarından tartışma
+      metin  : o kelly
+      duyulan: okelli
+  REPLACE  ...girişin yanında yoğun beyaz
+      metin  : kuvars
+      duyulan: kuvarz
+  REPLACE  ...granit taşı tabakası buldu
+      metin  : kuvarslar
+      duyulan: kuvarzlar
+  REPLACE  ...bu taşlar yerel değildi
+      metin  : kuvarsın
+      duyulan: kuvarz ın
+  REPLACE  ...taşlarının ize kuzeydeki kıyılardan
+      metin  : mourne dağları ile
+      duyulan: morna dağlarıyla
+  REPLACE  ...özellikle seçip uzaklardan taşımışlardı
+      metin  : o kelly
+      duyulan: okelli
+  REPLACE  ...dik duvar oluşturuyordu zamanla
+      metin  : tümsek
+      duyulan: ışık
+  REPLACE  ...da bulundukları yeer dökülmüştü
+      metin  : o kelly kuvars
+      duyulan: okelli kuvarz
+  REPLACE  ...söyledi bu yoruma dayanarak
+      metin  : yetmişlerde
+      duyulan: lerde
+  REPLACE  ...beton yoktu ve yuvarlak
+      metin  : kuvars
+      duyulan: kuvarz
+  REPLACE  ...girişim olurdu eleştirmenleer göer
+      metin  : o kelly
+      duyulan: okelli
+  REPLACE  ...geliştirildi bu yoruma göer
+      metin  : kuvars
+      duyulan: kuvarz
+  REPLACE  ...diğer büyük tümsek olan
+      metin  : knowth ta
+      duyulan: note da
+  REPLACE  ...haklı olduğu kesin değil
+      metin  : o kelly
+      duyulan: okelli
+  REPLACE  ...o kelly yi savunanlar
+      metin  : kuvarsların
+      duyulan: kuvarzların
+  REPLACE  ...çok tasarım tercihi olduğunu
+      metin  : düşünüyor
+      duyulan: söylüyor
+  REPLACE  ...alt kısmında belki alçak
+      metin  : kuvars
+      duyulan: kuvarz
+  REPLACE  ...orijinali değil yorumu görüyor
+      metin  : newgrange
+      duyulan: negrange
+  REPLACE  ...bugün i rlanda nın
+      metin  : sembollerinden
+      duyulan: arkeolojilerinden
+  REPLACE  ...ama o görüntü kısmen
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...uzandı bazı eleştirmenler o
+      metin  : kelly nin
+      duyulan: kellinin
+  DELETE   ...olduğunu sordu ancak pencerenin
+      metin  : oymalı
+      duyulan: (YOK — atlanmış)
+  ... ve 43 fark daha
+
+metinde olup DUYULMAYAN: 98 kelime | duyulup metinde OLMAYAN: 89
+bölme/birleşme farkı (hata değil, elendi): 19
+
+duyulan metin: arkeoloji-2026-12-03.duyulan.txt

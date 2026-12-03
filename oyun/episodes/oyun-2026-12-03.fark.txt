@@ -1,0 +1,106 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-03.mp3
+
+beklenen 1518 kelime | duyulan 1533 kelime | eşleşme %97.0
+sayı ifadesi: metinde 229, duyulanda 168  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...ve makine daha açılmıyor
+      metin  : (yok)
+      duyulan: kiki
+  INSERT   ...kaybetmemesiydi kasım gecesi saat
+      metin  : (yok)
+      duyulan: yi
+  INSERT   ...gerekir microsoft oyun dünyasına
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...belliydi sony nin playstation
+      metin  : üçünden
+      duyulan: ünden
+  REPLACE  ...tarafına çekmek böylece iç
+      metin  : adı xenon
+      duyulan: adık senon
+  REPLACE  ...bu güç bedelle geliyordu
+      metin  : ısı
+      duyulan: isı
+  REPLACE  ...sert ve daha kırılgandı
+      metin  : ısınıp
+      duyulan: isınıp
+  REPLACE  ...gösteriyor teknoloji gazetecisi dean
+      metin  : takahaşi
+      duyulan: takahashi
+  INSERT   ...gazetecisi dean takahaşi nin
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...başka şey görüyordu xbox
+      metin  : (yok)
+      duyulan: ın
+  REPLACE  ...gösterirdi ama bazen halkanın
+      metin  : çeyreği
+      duyulan: çeyreyi
+  INSERT   ...garantisi yalnızca gündü microsoft
+      metin  : (yok)
+      duyulan: nın
+  INSERT   ...garanti satan squaretrade şirketi
+      metin  : (yok)
+      duyulan: qi da
+  REPLACE  ...müşteri kayıtlarına dayanarak xbox
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...dayanarak xbox altmışların yaklaşık
+      metin  : yedisinin
+      duyulan: sinin
+  DELETE   ...sınırların çok ötesindeydi sorunun
+      metin  : de
+      duyulan: (YOK — atlanmış)
+  INSERT   ...güven arkadaş çevrelerinde xbox
+      metin  : (yok)
+      duyulan: ı
+  INSERT   ...geliyordu ve bu arada
+      metin  : (yok)
+      duyulan: nın
+  INSERT   ...pahalı karardan geçiyordu temmuz
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...arızaları için bütün xbox
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...geliyordu ama en azından
+      metin  : masrafsızdı
+      duyulan: masrapsızdı
+  INSERT   ...buçuk ay sonra eylül
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...yıllar içinde kez yenilendi
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...ısınan işlemci kullanılmaya başlandı
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...asıl köklü çözüm ize
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...çipi tek parçada birleştirilmişti
+      metin  : isı
+      duyulan: i si
+  INSERT   ...tasarımdan silinmişti xbox nisan
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...mirası ize yalnızca şirketin
+      metin  : hikayesiyle
+      duyulan: hikayesi ile
+  INSERT   ...yeniden kurdu bugün xbox
+      metin  : (yok)
+      duyulan: ın
+  REPLACE  ...renkte yanacağını kimse bilmiyordu
+      metin  : nöron oyun da
+      duyulan: neuron oyunda
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 17 kelime | duyulup metinde OLMAYAN: 37
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: oyun-2026-12-03.duyulan.txt

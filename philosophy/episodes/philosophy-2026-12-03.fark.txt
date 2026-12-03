@@ -1,0 +1,52 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-03.mp3
+
+beklenen 3205 kelime | duyulan 3205 kelime | eşleşme %99.6
+sayı ifadesi: metinde 86, duyulanda 78  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...too and an old
+      metin  : şematet
+      duyulan: shematet
+  REPLACE  ...shows and social media
+      metin  : pile
+      duyulan: pylons
+  REPLACE  ...stands what aristotle calls
+      metin  : epikhairekakia
+      duyulan: epikarikakia
+  REPLACE  ...to the punishment of
+      metin  : parricides
+      duyulan: parasites
+  REPLACE  ...we aer the who
+      metin  : pass
+      duyulan: passed
+  REPLACE  ...word at the center
+      metin  : ressentiment
+      duyulan: resentiment
+  REPLACE  ...word turkish knows as
+      metin  : shematet
+      duyulan: shemitet
+  REPLACE  ...report transmitted by al
+      metin  : tirmidhi
+      duyulan: turmidi
+  DELETE   ...door tomorrow to lucretius
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...work known as the
+      metin  : ihya
+      duyulan: ayah
+  REPLACE  ...is a concept called
+      metin  : mudita
+      duyulan: amudita
+  REPLACE  ...today s episode of
+      metin  : nöron
+      duyulan: nurran
+  INSERT   ...in a new story
+      metin  : (yok)
+      duyulan: bye bye
+
+metinde olup DUYULMAYAN: 12 kelime | duyulup metinde OLMAYAN: 13
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: philosophy-2026-12-03.duyulan.txt

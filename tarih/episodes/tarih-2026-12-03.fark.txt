@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-03.mp3
+
+beklenen 3085 kelime | duyulan 3095 kelime | eşleşme %93.6
+sayı ifadesi: metinde 356, duyulanda 262  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...ordu nasıl kuşatabilir cevap
+      metin  : tlaskala
+      duyulan: tlazkala
+  REPLACE  ...kıyısında yeniden birleştirilen gemideydi
+      metin  : tenoçtitlan
+      duyulan: tenochtitlan
+  REPLACE  ...yürüyüşe katılan askerlerden bernal
+      metin  : dias
+      duyulan: díaz
+  REPLACE  ...askerlerden bernal dias del
+      metin  : kastiyo
+      duyulan: castillo
+  REPLACE  ...anılarında arkadaşlarının o an
+      metin  : şövalye
+      duyulan: şövalya
+  REPLACE  ...sorduğunu anlatır bu şehir
+      metin  : tenoçtitlan
+      duyulan: tenochtitlan
+  REPLACE  ...burayı geleneğe göer civarında
+      metin  : teskoko
+      duyulan: tescoco
+  REPLACE  ...kabak bu tarlalarda yetişiyordu
+      metin  : kara ile
+      duyulan: karayla
+  REPLACE  ...kuzeyde tepeyak a batıda
+      metin  : tlakopan
+      duyulan: tilakopan
+  REPLACE  ...savaş ve güneş tanrısı
+      metin  : vitsilopoçtli
+      duyulan: vitsilopoçli
+  REPLACE  ...vardı meşika dilinde unvanı
+      metin  : tlatoani
+      duyulan: tlatuani
+  REPLACE  ...da öfkeli tabi halklar
+      metin  : ağıydı
+      duyulan: aydı
+  REPLACE  ...her şeyin anahtarı olacaktı
+      metin  : ernan kortes küba
+      duyulan: hernán cortés cuba
+  REPLACE  ...ernan kortes küba valisi
+      metin  : diyego velaskes
+      duyulan: diego velásquez
+  REPLACE  ...körfezi kıyısına çıktı ve
+      metin  : verakrus
+      duyulan: veracruz
+  REPLACE  ...dönüş yolunu kesmek ve
+      metin  : velaskes
+      duyulan: velásquez
+  REPLACE  ...üzerinde yeniden yüzeceğini bilmiyordu
+      metin  : kortes
+      duyulan: cortés
+  REPLACE  ...kalmış i spanyol olan
+      metin  : heronimo
+      duyulan: jerónimo
+  REPLACE  ...spanyol olan heronimo de
+      metin  : agilar
+      duyulan: acilar
+  REPLACE  ...bilen genç kadın olan
+      metin  : malintsin di
+      duyulan: malintzindi
+  REPLACE  ...bu kadın kısa sürede
+      metin  : tercümandan
+      duyulan: tercumandan
+  REPLACE  ...kısa sürede tercümandan fazlası
+      metin  : kortes
+      duyulan: cortés
+  REPLACE  ...i spanyollar eylül ünde
+      metin  : tlaskala
+      duyulan: tlaxcala
+  REPLACE  ...halkıyla çetin savaşlara girdi
+      metin  : tlaskala meşika
+      duyulan: tlaxcala meksika
+  REPLACE  ...boyun eğmemiş kuşatılmış dağ
+      metin  : cumhuriyetiydi
+      duyulan: cumhuriyeti idi
+  REPLACE  ...ittifak tarihin seyrini değiştirdi
+      metin  : tenoçtitlan
+      duyulan: tenochtitlan
+  REPLACE  ...değil tlaxcalalı olacaktı kasım
+      metin  : kortes
+      duyulan: da cortés
+  REPLACE  ...karşılaştı montezuma misafirlerini babası
+      metin  : aşayakatl ın
+      duyulan: aşaya katlin
+  REPLACE  ...ama yalnızca gün sonra
+      metin  : kortes
+      duyulan: cortés
+  REPLACE  ...gözetiminde söyleniyordu bu aylarda
+      metin  : kortes
+      duyulan: cortés
+  REPLACE  ...yanındaki gemi ustası martin
+      metin  : lopes
+      duyulan: lopez
+  REPLACE  ...kaçış yolu sağlamak içindi
+      metin  : kortes
+      duyulan: cortés
+  REPLACE  ...gelen haberle sarsıldı vali
+      metin  : velaskes
+      duyulan: velázquez
+  REPLACE  ...sarsıldı vali velaskes itaatsiz
+      metin  : kortes
+      duyulan: cortés
+  REPLACE  ...yakalamak için panfilo de
+      metin  : narvaes
+      duyulan: narvaez
+  INSERT   ...panfilo de narvaes komutasında
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...fazla askerle filo göndermişti
+      metin  : kortes
+      duyulan: cortés
+  REPLACE  ...sempoala da gece baskınıyla
+      metin  : narvaes
+      duyulan: narvaez
+  REPLACE  ...ama tam o günlerde
+      metin  : tenoçtitlan
+      duyulan: tenochtitlan
+  REPLACE  ...nın en önemli bayramlarından
+      metin  : toşkatl
+      duyulan: toşkatla
+  ... ve 111 fark daha
+
+metinde olup DUYULMAYAN: 167 kelime | duyulup metinde OLMAYAN: 179
+bölme/birleşme farkı (hata değil, elendi): 16
+
+duyulan metin: tarih-2026-12-03.duyulan.txt

@@ -1,0 +1,91 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-03.mp3
+
+beklenen 1938 kelime | duyulan 1940 kelime | eşleşme %96.0
+sayı ifadesi: metinde 195, duyulanda 162  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...gibi kayalık gezegende buluyorlar
+      metin  : muradı
+      duyulan: murat ı
+  REPLACE  ...peyda kadın başrolde ize
+      metin  : füsun
+      duyulan: hüsnü
+  REPLACE  ...kahramanları malkoçoğlu nu kara
+      metin  : muradı
+      duyulan: murat ı
+  REPLACE  ...aksiyon adamı dünyayı kurtaran
+      metin  : adam daki muradın
+      duyulan: adamdaki murat ın
+  REPLACE  ...bu filmi anlamak için
+      metin  : seksenlerin
+      duyulan: lerin
+  REPLACE  ...kimi zaman da kırmızı
+      metin  : kürklü
+      duyulan: kürtlü
+  REPLACE  ...ancak insanın beyniyle aşabilecektir
+      metin  : muradın
+      duyulan: murat ın
+  REPLACE  ...kez tekrar eder kötülerin
+      metin  : üssü
+      duyulan: üstü
+  REPLACE  ...sinema kopyasını elde edip
+      metin  : fiilen
+      duyulan: filen
+  REPLACE  ...ses dünyasını oluşturur bu
+      metin  : kolaj
+      duyulan: kolaş
+  REPLACE  ...trambolin olduğu açıkça hissedilir
+      metin  : murat
+      duyulan: murad
+  REPLACE  ...sahnesidir büyücüyle hesaplaşmadan önce
+      metin  : murat
+      duyulan: murad
+  REPLACE  ...önce murat kendini hazırlar
+      metin  : ayaklarına
+      duyulan: kayaklarına
+  REPLACE  ...karışımın en yoğun halidir
+      metin  : murat
+      duyulan: murad
+  REPLACE  ...ve bölmesiyle sonuçlanır ardından
+      metin  : murat
+      duyulan: murad
+  REPLACE  ...yapımı sahneler birbirine tutturulmuş
+      metin  : kolaj
+      duyulan: kolaç
+  REPLACE  ...kolaj gibi durur bu
+      metin  : kolajın
+      duyulan: kolaçın
+  REPLACE  ...zaman izlemeye davet etmek
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...sitelerinde milyonlarca kez izlendi
+      metin  : muradın antrenman
+      duyulan: murad ın antreman
+  INSERT   ...haline geldi bu dönüşümde
+      metin  : (yok)
+      duyulan: ler
+  REPLACE  ...geldi bu dönüşümde ve
+      metin  : seksenlerde
+      duyulan: lerde
+  REPLACE  ...ve seksenlerde batı filmlerinden
+      metin  : esinlenerek
+      duyulan: esimlenerek
+  REPLACE  ...türkiye de neredeyze alt
+      metin  : tür
+      duyulan: türü
+  REPLACE  ...adam ın oğlu kartal
+      metin  : tibedin
+      duyulan: tibet in
+  REPLACE  ...kalıcı yer edinmeyi başardı
+      metin  : nöron film de
+      duyulan: neuron filmde
+
+metinde olup DUYULMAYAN: 29 kelime | duyulup metinde OLMAYAN: 35
+bölme/birleşme farkı (hata değil, elendi): 30
+
+duyulan metin: film-2026-12-03.duyulan.txt

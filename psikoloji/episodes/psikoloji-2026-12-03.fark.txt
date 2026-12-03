@@ -1,0 +1,94 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-03.mp3
+
+beklenen 1563 kelime | duyulan 1572 kelime | eşleşme %97.7
+sayı ifadesi: metinde 167, duyulanda 156  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...ve yolcuların bekleme süresi
+      metin  : dakikaya
+      duyulan: dk
+  REPLACE  ...üzerine oturup yolcunun o
+      metin  : dakikayı
+      duyulan: dk yı
+  REPLACE  ...yolcu bagaj bandına yaklaşık
+      metin  : dakikada
+      duyulan: dk da
+  REPLACE  ...yaklaşık dakikada yürüyordu kalan
+      metin  : dakika
+      duyulan: dk
+  REPLACE  ...başında elleri boş gözü
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...toplam sürede değil bu
+      metin  : dakikanın
+      duyulan: dk nın
+  REPLACE  ...gönderildi yolcular artık yaklaşık
+      metin  : dakika
+      duyulan: dk
+  REPLACE  ...artık yaklaşık dakika yürüyor
+      metin  : bantta
+      duyulan: bandda
+  REPLACE  ...yürüyor bantta ize yalnızca
+      metin  : dakika
+      duyulan: dk
+  INSERT   ...şikayetler neredeyze indi hikaye
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...nasıl işlediğine kısaca bakalım
+      metin  : psikologların
+      duyulan: pesikologların
+  REPLACE  ...tek beklediğimiz şey şeyin
+      metin  : olmasıyken
+      duyulan: olması iken
+  REPLACE  ...sektöründe danışmanlık yapan david
+      metin  : maister
+      duyulan: meister
+  REPLACE  ...yapan david maister dır
+      metin  : maister
+      duyulan: meister te
+  REPLACE  ...gelmemiş olsa da artık
+      metin  : içerideyim
+      duyulan: içerdeyim
+  REPLACE  ...yanlış kuyruğa girdiğinizden şüpheleniyorsanız
+      metin  : uçağı
+      duyulan: uçağa
+  REPLACE  ...en güçlüsü ne kadar
+      metin  : süreceği
+      duyulan: süreci
+  REPLACE  ...çok rahatsız eder massachusetts
+      metin  : teknoloji
+      duyulan: technoloji
+  REPLACE  ...ilerliyor diye kahrolmaz larson
+      metin  : ın
+      duyulan: un
+  REPLACE  ...algı gerçekliğin ta kendisidir
+      metin  : maister
+      duyulan: meister
+  REPLACE  ...gelir bu gözlemlerin arkasında
+      metin  : maister
+      duyulan: meister
+  REPLACE  ...bile zihne çerçeve verir
+      metin  : seattle da
+      duyulan: seatle de
+  INSERT   ...biterse hoş sürpriz yaşarsınız
+      metin  : (yok)
+      duyulan: ı
+  REPLACE  ...adım işlemi erken başlatmak
+      metin  : bekleyişin
+      duyulan: bekleyeşin
+  REPLACE  ...yapacak küçük iş bulursunuz
+      metin  : kaygıysa
+      duyulan: kaygı ize
+  REPLACE  ...kaygıysa adıyla tanırsınız haksızlık
+      metin  : duygusuysa
+      duyulan: duygusu ize
+  REPLACE  ...daha yaşanır hale getirebiliriz
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 26 kelime | duyulup metinde OLMAYAN: 35
+bölme/birleşme farkı (hata değil, elendi): 4
+
+duyulan metin: psikoloji-2026-12-03.duyulan.txt

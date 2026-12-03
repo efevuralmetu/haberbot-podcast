@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-02.mp3
+
+beklenen 1345 kelime | duyulan 1344 kelime | eşleşme %94.8
+sayı ifadesi: metinde 219, duyulanda 129  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...güçleniyor muhalefet lideri gadi
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...çoğunluk çıkmamış cumhurbaşkanı i
+      metin  : sak
+      duyulan: saak
+  REPLACE  ...herzog hükümeti kurma görevini
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...hep birlikte göz atalım
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...atalım ayzenkot un merkez
+      metin  : sağdaki
+      duyulan: sahadaki
+  REPLACE  ...sağdaki yaşar partisi önce
+      metin  : avigdor
+      duyulan: avikdor
+  REPLACE  ...sandalye sayısının civarında olduğu
+      metin  : knesset
+      duyulan: kneset
+  INSERT   ...te çoğunluk için gereken
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...arap partileriyle müzakeer ize
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...destekçilerini kitlesel gösteriye çağırdı
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...telefon görüşmesini de yaptı
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...limanlarına yönelik deniz ablukasının
+      metin  : kesintisiz
+      duyulan: kesintisi
+  REPLACE  ...var ukraynalı müzakereci david
+      metin  : arahamiya
+      duyulan: ayahamy a
+  REPLACE  ...henüz belli değil abu
+      metin  : dabi
+      duyulan: dhabi
+  REPLACE  ...dışında somut sonuç vermemişti
+      metin  : volodimir zelenski
+      duyulan: volodymyr zelensky
+  REPLACE  ...temas hattında ateşkes çağrısını
+      metin  : yineledi
+      duyulan: yeniledi
+  REPLACE  ...çağrısını yineledi ukrayna nın
+      metin  : donbas
+      duyulan: donbass
+  DELETE   ...nın doral kentinde düzenlenecek
+      metin  : gyirmi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...in zirveye davet edilmesi
+      metin  : konger de
+      duyulan: kongrede
+  REPLACE  ...çekilmesi istendi kremlin sözcüsü
+      metin  : dmitri
+      duyulan: dimitri
+  REPLACE  ...henüz karar verilmediğini açıkladı
+      metin  : öte
+      duyulan: ete
+  REPLACE  ...şirketin ceo su dario
+      metin  : amodey
+      duyulan: amodei
+  REPLACE  ...sam altman ve greg
+      metin  : brockman
+      duyulan: rockman
+  REPLACE  ...işlem gören anthropic hisseleri
+      metin  : amodey
+      duyulan: amodei
+  REPLACE  ...ana kadar yaklaşık dolarlık
+      metin  : taahhüt
+      duyulan: tahüt
+  REPLACE  ...hem de anthropic sinir
+      metin  : ağı
+      duyulan: ağa
+  REPLACE  ...etkisini tahmin etmeye yönelik
+      metin  : cellgemma
+      duyulan: chalgemma
+  REPLACE  ...new york borsalarında dün
+      metin  : esenpi
+      duyulan: s p
+  DELETE   ...ndaki belirsizlik gün içinde
+      metin  : dördü
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...günü güçlü yükselişle geçti
+      metin  : bist
+      duyulan: bilisite
+  INSERT   ...aralık perşembe günü saat
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...yıllık enflasyonun ekim deki
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...sonu enflasyon beklentisi de
+      metin  : dörde
+      duyulan: e
+  INSERT   ...nda yıl sonu tahminini
+      metin  : (yok)
+      duyulan: den e
+  INSERT   ...para politikası kurulu toplantısında
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...mayıs ayında verdiği mutlak
+      metin  : butlan
+      duyulan: mutlan
+  REPLACE  ...milletvekilinin de bulunduğu ekiple
+      metin  : chp
+      duyulan: çi çi p
+  REPLACE  ...yeni parti yi kurdu
+      metin  : chp
+      duyulan: çi çi hp
+  REPLACE  ...daha sonra karara yönelik
+      metin  : temyiz
+      duyulan: temiz
+  REPLACE  ...sıfatını yitirdiği ve uzun
+      metin  : temyiz
+      duyulan: temiz
+  ... ve 4 fark daha
+
+metinde olup DUYULMAYAN: 41 kelime | duyulup metinde OLMAYAN: 49
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: gundem-2026-12-02.duyulan.txt

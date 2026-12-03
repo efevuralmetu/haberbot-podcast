@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-03.mp3
+
+beklenen 1778 kelime | duyulan 1757 kelime | eşleşme %97.4
+sayı ifadesi: metinde 190, duyulanda 170  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...dönemlerinde mutfak deneyi olarak
+      metin  : anlatılmaya
+      duyulan: yaratılmaya
+  REPLACE  ...kalanı buna dayanıyor fırının
+      metin  : içinde
+      duyulan: önünde
+  REPLACE  ...elektromanyetik dalgalar üretiyor yani
+      metin  : gigahertz
+      duyulan: ghz
+  REPLACE  ...dönmeye çalışıyor bu çalkalanma
+      metin  : da ısıya
+      duyulan: kasıya
+  REPLACE  ...adeta anten mikrodalgalar bu
+      metin  : antende
+      duyulan: yönde
+  REPLACE  ...sınıf sohbetlerinde bu kabuk
+      metin  : anten efsanesi
+      duyulan: üniversitesi
+  REPLACE  ...üniversitesi nde fizikçi aaron
+      metin  : slepkov
+      duyulan: slapkow
+  REPLACE  ...olan hamza hattak montreal
+      metin  : deki konkordiya
+      duyulan: daki concordia
+  REPLACE  ...konkordiya üniversitesi nden pablo
+      metin  : byanuçi
+      duyulan: bianucci
+  DELETE   ...mutfak numarasını tekrar etmek
+      metin  : değil
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the national academy of
+      metin  : sciences
+      duyulan: science
+  DELETE   ...koydular arada kabuk köprüsü
+      metin  : yok
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kesik yok yalnızca birbirine
+      metin  : değen
+      duyulan: deyen
+  REPLACE  ...polimerden yapılıyor ve suyla
+      metin  : dolduklarında
+      duyulan: kabuklarında
+  REPLACE  ...kabuksuz su küresi iletken
+      metin  : köprü
+      duyulan: süprü
+  REPLACE  ...köprü oluşturmuyor ama aynı
+      metin  : şimşeği
+      duyulan: şimşeyi
+  DELETE   ...indisi belirler görünür ışık
+      metin  : için
+      duyulan: (YOK — atlanmış)
+  INSERT   ...suyun kırılma indisini yaklaşık
+      metin  : (yok)
+      duyulan: a
+  DELETE   ...bakın çapı aşağı yukarı
+      metin  : buçuk
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yukarı buçuk santimeter başka
+      metin  : deyişle
+      duyulan: değişle
+  REPLACE  ...yansıyarak kendi kendini güçlendirir
+      metin  : gitar telini
+      duyulan: otelini
+  REPLACE  ...çözen alman fizikçi gustav
+      metin  : mi
+      duyulan: mie
+  REPLACE  ...gustav mi nin adıyla
+      metin  : mi
+      duyulan: mie
+  DELETE   ...nin adıyla mi rezonansı
+      metin  : denir
+      duyulan: (YOK — atlanmış)
+  DELETE   ...yoğunlaşan alan kürenin yüzeyinden
+      metin  : dışarı
+      duyulan: (YOK — atlanmış)
+  DELETE   ...bunu yalnızca kağıt üzerinde
+      metin  : öne
+      duyulan: (YOK — atlanmış)
+  DELETE   ...peki bu sıcak nokta
+      metin  : neden
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ve süreç çığ gibi
+      metin  : büyüyor
+      duyulan: oluyor
+  REPLACE  ...arasındaki boşluk büyüdükçe sıcak
+      metin  : nokta
+      duyulan: oda da
+  REPLACE  ...fiziğinin en hareketli alanlarından
+      metin  : nanofotoniğin
+      duyulan: nanofotonin
+  DELETE   ...ışık mikroskoplarının ne kadar
+      metin  : küçük
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...gümüş nanoparçacıklar ya da
+      metin  : silisyum
+      duyulan: silisiyum
+  DELETE   ...nanofotonik araştırmacıları bu parçacıkları
+      metin  : dizip
+      duyulan: (YOK — atlanmış)
+  DELETE   ...yoğunlaşmış alanlar sayesinde ölçülebilir
+      metin  : hale
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...da üzümleri metal yerine
+      metin  : dielektrik
+      duyulan: dilektrik
+  DELETE   ...cismin boyutuyla dalga boyunun
+      metin  : oranı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...taklit edilebileceği anlamına geliyor
+      metin  : slepkov
+      duyulan: slapkow
+  DELETE   ...fikirlerini sınamak için erişilebilir
+      metin  : model düzeneği olabilir
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...jel boncukla normalde elektron
+      metin  : mikroskobu
+      duyulan: mikroskopu
+  REPLACE  ...makul görünüyordu ve deneyi
+      metin  : gerçekten
+      duyulan: çizmekten
+  ... ve 2 fark daha
+
+metinde olup DUYULMAYAN: 48 kelime | duyulup metinde OLMAYAN: 30
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: bilim-2026-12-03.duyulan.txt

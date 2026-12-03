@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-03.mp3
+
+beklenen 2112 kelime | duyulan 2115 kelime | eşleşme %97.0
+sayı ifadesi: metinde 194, duyulanda 180  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...duyguya ayrı kelime bulmuş
+      metin  : şadenfroyde
+      duyulan: schadenfreude
+  REPLACE  ...ile sevinç anlamına gelen
+      metin  : froyde
+      duyulan: freude
+  REPLACE  ...hem de eski adı
+      metin  : şematet
+      duyulan: schematet
+  INSERT   ...dilindeki karşılığı hala ağzımızda
+      metin  : (yok)
+      duyulan: o
+  REPLACE  ...romalı şair ve filozof
+      metin  : lukretius
+      duyulan: nucrethius
+  REPLACE  ...uzun şiirinin kitabı ünlü
+      metin  : sahneyle
+      duyulan: sahne ile
+  REPLACE  ...mücadeleyi izlemek tatlıdır der
+      metin  : lukretius
+      duyulan: nucrethius
+  REPLACE  ...kuru toprağa bastığına mı
+      metin  : lukretius
+      duyulan: nucrethius
+  REPLACE  ...her yerdedir trafikte sizi
+      metin  : sollayıp
+      duyulan: soldayıp
+  REPLACE  ...kez ciddiyetle soran düşünürlerden
+      metin  : lukretius
+      duyulan: lucretius
+  REPLACE  ...cömertlik cimrilikle savurganlık arasında
+      metin  : nikomakhos
+      duyulan: nikomakos
+  REPLACE  ...yanda ize aristoteles in
+      metin  : epikhairekakia
+      duyulan: epik haier kakia
+  REPLACE  ...şaşırtıcı biçimde yer değiştirir
+      metin  : spor
+      duyulan: sport
+  REPLACE  ...tam da buradadır haklı
+      metin  : öfke ile
+      duyulan: öfkeyle
+  REPLACE  ...yankılandı yüzyılda kant ahlak
+      metin  : metafiziği
+      duyulan: metafizi
+  REPLACE  ...alman filozof ortaya koyacaktı
+      metin  : artur şopenhauer
+      duyulan: arthur schopenhauer
+  REPLACE  ...kuran filozof değildi ama
+      metin  : şadenfroyde
+      duyulan: schadenfreude
+  REPLACE  ...insanidir başkasının iyiliğine katlanamamak
+      metin  : zaaftır
+      duyulan: zaftır
+  REPLACE  ...katlanamamak zaaftır ama anlaşılabilir
+      metin  : zaaftır
+      duyulan: zaftır
+  REPLACE  ...başkasının acısından keyif almak
+      metin  : şopenhauer in
+      duyulan: schopenhauer ın
+  REPLACE  ...işareti olduğunu da ekler
+      metin  : şopenhauer in
+      duyulan: schopenhauer ın
+  REPLACE  ...tam tersi ayna görüntüsüdür
+      metin  : fridrih niçe
+      duyulan: friedrich nietzsche
+  REPLACE  ...kendini kötü hisseder der
+      metin  : niçe
+      duyulan: nietzsche
+  INSERT   ...çok daha kimsesiz düşüşüne
+      metin  : (yok)
+      duyulan: o
+  REPLACE  ...güçlü olanlara karşı yaşanır
+      metin  : niçe
+      duyulan: nietzsche
+  REPLACE  ...sonraki eserlerinde özellikle ahlakın
+      metin  : soykütüğü
+      duyulan: soykütü
+  REPLACE  ...fransızca kelimeyi merkeze alacaktı
+      metin  : rösantiman
+      duyulan: ressentiment
+  REPLACE  ...sevinç olarak dışarı sızar
+      metin  : niçe nin
+      duyulan: nietzchenin
+  INSERT   ...bu kadar ilgi duymaz
+      metin  : (yok)
+      duyulan: o
+  REPLACE  ...ilişkilendirilen bölgesi ön singulat
+      metin  : korteks
+      duyulan: kortex
+  REPLACE  ...de en güçlüydü yani
+      metin  : niçe
+      duyulan: nietzsche
+  REPLACE  ...var kur an da
+      metin  : hz
+      duyulan: hazreti
+  REPLACE  ...dağı ndan döndüğünde kavminin
+      metin  : buzağıya
+      duyulan: buzaya
+  REPLACE  ...fiil bizim şematet dediğimiz
+      metin  : kelimeyle
+      duyulan: kelime ile
+  REPLACE  ...tirmizi nin aktardığı rivayette
+      metin  : hz peygamber e
+      duyulan: hazreti musa nın peygambeer
+  DELETE   ...değerlendirmeler yapmıştır ama içerdiği
+      metin  : fikir
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yarın sizin kapınızı çalabilir
+      metin  : lukretius
+      duyulan: lucretius
+  REPLACE  ...bize ne söylediğine bakalım
+      metin  : şopenhauer in
+      duyulan: schopenhauer ın
+  REPLACE  ...kurutmaktır ve o kaynak
+      metin  : niçe
+      duyulan: nietzsche
+  REPLACE  ...şeye ihtiyacın olursa söyle
+      metin  : diyebiliyorsanız lukretius
+      duyulan: diye biliyorsanız lucretius
+  ... ve 1 fark daha
+
+metinde olup DUYULMAYAN: 50 kelime | duyulup metinde OLMAYAN: 55
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: felsefe-2026-12-03.duyulan.txt

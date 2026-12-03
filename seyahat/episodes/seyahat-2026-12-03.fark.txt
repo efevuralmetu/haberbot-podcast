@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-03.mp3
+
+beklenen 1778 kelime | duyulan 1856 kelime | eşleşme %92.1
+sayı ifadesi: metinde 164, duyulanda 141  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...i
+      metin  : lulisat
+      duyulan: lülisat
+  REPLACE  ...uyanırsınız körfezde apartman büyüklüğünde
+      metin  : buzdağı
+      duyulan: buzdağa
+  REPLACE  ...kimi mahalleyi kaplayacak genişlikte
+      metin  : buz dağları fiyordun
+      duyulan: buzdağları fjord un
+  REPLACE  ...suya bırakmasıdır burası i
+      metin  : lulisat
+      duyulan: lülisat
+  REPLACE  ...kutup dairesi nin yaklaşık
+      metin  : kilometer
+      duyulan: km
+  REPLACE  ...danimarkalılar uzun süer burayı
+      metin  : yakobshaun
+      duyulan: yakop şaun
+  REPLACE  ...yakobshaun diye andılar bu
+      metin  : ad
+      duyulan: at de
+  REPLACE  ...karakolu kuran danimarkalı tüccar
+      metin  : yakob severin den
+      duyulan: yakop severinden
+  REPLACE  ...yakın insanın yaşadığı i
+      metin  : lulisat
+      duyulan: lülisat
+  REPLACE  ...derler güney buzulu kuzey
+      metin  : yarımküer nin
+      duyulan: yarım kürenin
+  REPLACE  ...su ihtiyacını karşılayacak kadardır
+      metin  : grönland dan
+      duyulan: grönlandan
+  INSERT   ...ürünüdür buz fiyordu bu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...buzulun önünden kopan devler
+      metin  : fiyordda
+      duyulan: fiyorda
+  REPLACE  ...sürükleyip yığdığı kaya ve
+      metin  : molozdan
+      duyulan: mollozdan
+  REPLACE  ...molozdan oluşmuş tür sualtı
+      metin  : seddi
+      duyulan: setti
+  REPLACE  ...yolculuğa çıkar kimi kuzey
+      metin  : atlantiğin
+      duyulan: atlantin
+  REPLACE  ...kadar iner yürüyüşün sonunda
+      metin  : sermermiut
+      duyulan: sermermiyut
+  INSERT   ...en sonunda da bugünkü
+      metin  : (yok)
+      duyulan: grönlandlılar en sonunda da bugünkü grönlandlılar en sonunda da bugünkü grönlandlılar en sonunda da bugünkü grönlandlılar
+  INSERT   ...burayı seçmesinin sebebi aynıydı
+      metin  : (yok)
+      duyulan: hepsinin burayı seçmesinin sebebi aynıydı
+  REPLACE  ...sebebi aynıydı buz dağlarının
+      metin  : fiyord
+      duyulan: fjord ağzında tıkanıp kaldığı yerde deniz canlıdır buz dağlarının fjord
+  INSERT   ...karıştırdığı sular balığı çeker
+      metin  : (yok)
+      duyulan: eriyen buzun karıştırdığı sular balığı çeker
+  REPLACE  ...çeker fok da insanı
+      metin  : ilulissadın
+      duyulan: i lülissadın binlerce yıllık hikayesi i lülissadın
+  INSERT   ...ufkun üstüne hiç çıkmaz
+      metin  : (yok)
+      duyulan: güneş ufkun üstüne hiç çıkmaz
+  INSERT   ...gök mavimsi alacakaranlıkta kalır
+      metin  : (yok)
+      duyulan: buz dağları kendi ışıklarını yayıyormuş gibi soluk soluk parlar
+  REPLACE  ...koro duyulur uluma i
+      metin  : lulisat
+      duyulan: lülisat ta insan sayısıyla neredeyze yarışan nüfus daha vardır i lülisat
+  INSERT   ...bağlı köpek grupları görürsünüz
+      metin  : (yok)
+      duyulan: her kendi zincirine bağlı köpek grupları görürsünüz
+  INSERT   ...görürsünüz kimi kıvrılıp uyur
+      metin  : (yok)
+      duyulan: kimi kuyruğunu sallayarak yanınıza gelmek ister
+  REPLACE  ...saati yaklaşınca ulumaya başlar
+      metin  : sonra öteki sonra bütün
+      duyulan: akşam yemek saati yaklaşınca ulumaya başlar gönlün
+  REPLACE  ...değil bu korodur bunlar
+      metin  : grönland
+      duyulan: grönländ
+  REPLACE  ...önce kuzey amerika nın
+      metin  : arktik
+      duyulan: artık
+  REPLACE  ...bu soyun saf kalması
+      metin  : grönland
+      duyulan: grönländ
+  REPLACE  ...yasaktır bölgeden dışarı çıkarılan
+      metin  : grönland
+      duyulan: grönländ
+  REPLACE  ...kışın kızağın önünde çalışır
+      metin  : yazın
+      duyulan: köpeklerin
+  REPLACE  ...bu dünyanın içinde büyüdü
+      metin  : knud
+      duyulan: knut
+  INSERT   ...içinde büyüdü knud rasmussen
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...burada o zamanki adıyla
+      metin  : yakobshaun
+      duyulan: jakob schaun
+  REPLACE  ...rahipti annesinin soyunda ize
+      metin  : grönlandlı
+      duyulan: grönlantlı
+  REPLACE  ...ataları vardı rasmussen çocukken
+      metin  : grönland
+      duyulan: grönlant
+  REPLACE  ...büyük yolculuğu ile arasındaki
+      metin  : tule seferi dir
+      duyulan: tuğle seferidir
+  REPLACE  ...en uzun bölümünde rasmussen
+      metin  : grönlandlı
+      duyulan: grönlantlı
+  ... ve 30 fark daha
+
+metinde olup DUYULMAYAN: 79 kelime | duyulup metinde OLMAYAN: 165
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: seyahat-2026-12-03.duyulan.txt
