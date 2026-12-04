@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-04.mp3
+
+beklenen 2526 kelime | duyulan 2514 kelime | eşleşme %96.7
+sayı ifadesi: metinde 281, duyulanda 237  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...kağıt üzerinde cevap açık
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...vatansız olmanın tanımı zaten
+      metin  : kayıtta
+      duyulan: kayıta
+  REPLACE  ...government yani yönetim üzerine
+      metin  : i ki i nceleme
+      duyulan: inceleme
+  REPLACE  ...nceleme yazarı john locke
+      metin  : tu
+      duyulan: du
+  REPLACE  ...dönem için tehlikeliydi locke
+      metin  : un
+      duyulan: ın
+  REPLACE  ...malına zarar vermemelidir locke
+      metin  : un
+      duyulan: ın
+  INSERT   ...ortadan kalkar bu fikir
+      metin  : (yok)
+      duyulan: yıl
+  REPLACE  ...bu fikir içinde okyanusu
+      metin  : aştı
+      duyulan: açtı da
+  INSERT   ...haklarla donatıldığını ilan etti
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...gördüğü şey çileden çıkardı
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...doğal haklar diyordu bentham
+      metin  : düpedüz
+      duyulan: düpedüs
+  REPLACE  ...düşünürü yan yana koyun
+      metin  : locke
+      duyulan: loki
+  REPLACE  ...de şeyi yakalıyor gibi
+      metin  : locke un
+      duyulan: loki in
+  REPLACE  ...de sınır kapılarında beklemiş
+      metin  : hana arent arent
+      duyulan: hannah arendt arendt te
+  INSERT   ...nazi almanyası ndan kaçtı
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...kaçtı alman vatandaşlığından çıkarıldı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...çıkarıldı fransa da güneydeki
+      metin  : gürs
+      duyulan: gürt
+  INSERT   ...oradan kaçmayı başardı ve
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...ve amerika ya geçti
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...bu deneyimin içinden konuştu
+      metin  : arent
+      duyulan: arendt
+  REPLACE  ...bizden değilsin dedi ve
+      metin  : arent
+      duyulan: arendt
+  REPLACE  ...en temel haklarla korunmalıydı
+      metin  : arent
+      duyulan: arendt
+  REPLACE  ...kutsal şey görmedi buradan
+      metin  : arent
+      duyulan: arendt
+  REPLACE  ...haklara sahip olma hakkı
+      metin  : arent
+      duyulan: arendt
+  REPLACE  ...da kaybeder dikkat edin
+      metin  : arent
+      duyulan: arendt
+  REPLACE  ...dikkat edin arent ne
+      metin  : locke a
+      duyulan: loka
+  REPLACE  ...ve i slam düşüncesinde
+      metin  : el hakk
+      duyulan: elhak
+  REPLACE  ...yanda kulların hakları yani
+      metin  : hukuk ı ibad
+      duyulan: hukuku ibadet
+  REPLACE  ...düşüncenin en sarsıcı ifadesi
+      metin  : müslim in sahih inde
+      duyulan: müslüman sahihinde
+  REPLACE  ...inde aktarılan hadiste geçer
+      metin  : hz
+      duyulan: hets
+  REPLACE  ...ilişkileer taşıdı yüzyılın yarısında
+      metin  : ahmed
+      duyulan: ahmet
+  DELETE   ...nın başkanlığındaki heyetin hazırladığı
+      metin  : mecelle
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...cümleydi zarar ve mukabele
+      metin  : bizzarar
+      duyulan: zarar
+  REPLACE  ...bizzarar yoktur yani zarar
+      metin  : vermek de
+      duyulan: vermekte
+  REPLACE  ...de zarara zararla karşılık
+      metin  : vermek de
+      duyulan: vermekte
+  REPLACE  ...sınır kapısındaki adama dönelim
+      metin  : locke un
+      duyulan: lokgun
+  INSERT   ...göz ardı edilen öbür
+      metin  : (yok)
+      duyulan: gözünü
+  REPLACE  ...biçimde dile getirenlerden fransız
+      metin  : düşünür
+      duyulan: düşünürs
+  REPLACE  ...getirenlerden fransız düşünür simon
+      metin  : vey dı vey i kinci
+      duyulan: weyde wey
+  INSERT   ...kinci dünya savaşı sırasında
+      metin  : (yok)
+      duyulan: te
+  ... ve 10 fark daha
+
+metinde olup DUYULMAYAN: 64 kelime | duyulup metinde OLMAYAN: 60
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: felsefe-2026-12-04.duyulan.txt

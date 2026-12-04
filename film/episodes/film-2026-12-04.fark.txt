@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-04.mp3
+
+beklenen 1792 kelime | duyulan 1788 kelime | eşleşme %94.7
+sayı ifadesi: metinde 214, duyulanda 151  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...yönetmen aşk hikayesini çekmeye
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yazar i mtiyaz ali
+      metin  : tac
+      duyulan: takk
+  INSERT   ...mtiyaz ali tac ın
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...anarkali efsane olarak kalıyor
+      metin  : k
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...adını da baştan koydu
+      metin  : muğal i
+      duyulan: muali
+  REPLACE  ...şiraz ali hakim adında
+      metin  : işadamıydı
+      duyulan: iş adamıydı da
+  REPLACE  ...mohan oynayacaktı selim i
+      metin  : d
+      duyulan: de
+  INSERT   ...kaldı i kinci darbe
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...hikayesinden etkilendi ve filmi
+      metin  : finanse
+      duyulan: finance
+  REPLACE  ...ve gür sesiyle tanınan
+      metin  : pritviraç
+      duyulan: prithviraj
+  REPLACE  ...in aklında tek vardı
+      metin  : madubala
+      duyulan: madhubala
+  INSERT   ...tek vardı madubala henüz
+      metin  : (yok)
+      duyulan: li
+  REPLACE  ...işlerden uzak durmasını söylüyordu
+      metin  : madubala
+      duyulan: madhubala
+  REPLACE  ...de bu sırada şekillendi
+      metin  : muğal i
+      duyulan: muali
+  REPLACE  ...ısmarlandı silahlar ve zırhlar
+      metin  : rajastan
+      duyulan: rajasthan
+  REPLACE  ...bayram sahnesi için gerçek
+      metin  : krişna
+      duyulan: krishna
+  REPLACE  ...vazgeçildi yıllar akıp gidiyordu
+      metin  : basın
+      duyulan: bağsın
+  REPLACE  ...aynalı saray adını verdi
+      metin  : lahor
+      duyulan: lahoer
+  REPLACE  ...anda binlerce parlak nokta
+      metin  : merceğe
+      duyulan: merceye
+  REPLACE  ...görüntüde aynalı saray yanmıyor
+      metin  : ışıldıyordu
+      duyulan: ışıl diyordu
+  REPLACE  ...meydan okur söylediği şarkı
+      metin  : pyar kiya to darna kya
+      duyulan: piyarkia todarnakia
+  REPLACE  ...kabul etti usta filme
+      metin  : rağa
+      duyulan: rağı
+  REPLACE  ...rağa armağan etti bu
+      metin  : rağalardan
+      duyulan: rağlardan
+  REPLACE  ...ama madubala nın babası
+      metin  : ataullah
+      duyulan: atavullah
+  INSERT   ...bu ilişkiye karşıydı kriz
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...bu ilişkinin sonu oldu
+      metin  : muğal i
+      duyulan: muhale
+  REPLACE  ...bileklerinde morluklarla eve döndü
+      metin  : pritviraç
+      duyulan: pritviraj
+  REPLACE  ...adamın sesi filmin omurgasıdır
+      metin  : pritviraç
+      duyulan: pritviraj
+  DELETE   ...ekber gizlice tünel açtırır
+      metin  : halk
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...banyodan çıkan görüntüler finansör
+      metin  : şapurci pallonci yi
+      duyulan: şapurcı palloncu yu
+  REPLACE  ...bekliyorlardı sonunda uzlaşmaya varıldı
+      metin  : muğal i
+      duyulan: muhali
+  INSERT   ...olarak gösterime girecekti ağustos
+      metin  : (yok)
+      duyulan: ta
+  REPLACE  ...daki maratha mandir sinemasında
+      metin  : prömiyer
+      duyulan: premier
+  REPLACE  ...eksik vardı dilip kumar
+      metin  : prömiyeer
+      duyulan: premier e
+  REPLACE  ...dilip kumar prömiyeer gelmedi
+      metin  : madubala yla
+      duyulan: madhubalayla
+  REPLACE  ...genişlikti sonuç rekor oldu
+      metin  : muğal i
+      duyulan: muala
+  REPLACE  ...oldu muğal i azam
+      metin  : hint
+      duyulan: hind
+  REPLACE  ...filmi oldu ve bu
+      metin  : unvanı şoley in
+      duyulan: invanı e sholay ın
+  REPLACE  ...sinema ödülünü hem de
+      metin  : filmfaer
+      duyulan: film feri
+  DELETE   ...de filmfaer ödülünü kazandı
+      metin  : r d
+      duyulan: (YOK — atlanmış)
+  ... ve 19 fark daha
+
+metinde olup DUYULMAYAN: 70 kelime | duyulup metinde OLMAYAN: 71
+bölme/birleşme farkı (hata değil, elendi): 16
+
+duyulan metin: film-2026-12-04.duyulan.txt

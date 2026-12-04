@@ -1,0 +1,130 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-04.mp3
+
+beklenen 2735 kelime | duyulan 2751 kelime | eşleşme %97.8
+sayı ifadesi: metinde 285, duyulanda 257  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...evrimi üzerine çalışan antropolog
+      metin  : marta
+      duyulan: martha
+  REPLACE  ...uzanan insan iskeleti vardı
+      metin  : nataruğun
+      duyulan: nataruk un
+  INSERT   ...aşınma bu örtüyü inceltti
+      metin  : (yok)
+      duyulan: ki de
+  REPLACE  ...bu bedenlerin sayısı arttıkça
+      metin  : nataruğun
+      duyulan: nataruk un
+  INSERT   ...kalıntılar ortaya çıkarılmıştı bunların
+      metin  : (yok)
+      duyulan: i
+  INSERT   ...ortaya çıkarılmıştı bunların yetişkindi
+      metin  : (yok)
+      duyulan: i
+  INSERT   ...çıkarılmıştı bunların yetişkindi erkek
+      metin  : (yok)
+      duyulan: i
+  INSERT   ...bunların yetişkindi erkek kadındı
+      metin  : (yok)
+      duyulan: inin
+  INSERT   ...anlama geldiğini düşünmek gerekir
+      metin  : (yok)
+      duyulan: doğum
+  REPLACE  ...kendisi kazdı bu ayrıntı
+      metin  : nataruğu
+      duyulan: nataruk
+  INSERT   ...nispeten bütün bulunan iskeletten
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...da benzeri ağır küt
+      metin  : nesneyle
+      duyulan: nesne ile
+  REPLACE  ...yeni katman ekledi uçlar
+      metin  : obsidyendendi obsidyen
+      duyulan: obsidiendendi obsidian
+  REPLACE  ...değerli alet taşlarından ama
+      metin  : obsidyen
+      duyulan: obsidian
+  REPLACE  ...bulunmaz volkanik kaynağına bağlıdır
+      metin  : nataruğun
+      duyulan: nataru un
+  REPLACE  ...kaynağına bağlıdır nataruğun çevresinde
+      metin  : obsidyen
+      duyulan: obsidian
+  REPLACE  ...yorumladı kurbanların bedenlerine saplanan
+      metin  : obsidyen
+      duyulan: obsidian
+  REPLACE  ...uçlar saldırganların başka yerden
+      metin  : obsidyene
+      duyulan: obsidiene
+  REPLACE  ...kesin kanıt değildi çünkü
+      metin  : obsidyen
+      duyulan: obsidian
+  REPLACE  ...esir alınmış olabilirdi bu
+      metin  : nataruğu
+      duyulan: nataroo
+  INSERT   ...lar ve ekibi bulgularını
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ve ekibi bulgularını yayımladıklarında
+      metin  : nataruğu
+      duyulan: nataruk
+  INSERT   ...olası nedenleri sıraladı kaynaklardı
+      metin  : (yok)
+      duyulan: don
+  REPLACE  ...bulgular yayımlandığında dünya basını
+      metin  : nataruğu savaşın
+      duyulan: nataruu savaşı n
+  REPLACE  ...yayımlanmasından ay sonra amerikalı
+      metin  : biyoarkeolog kristofır
+      duyulan: bioarkiolog christopher
+  REPLACE  ...biyoarkeolog kristofır stoyanovski ve
+      metin  : ceyn baykstra
+      duyulan: jane bijkstra
+  REPLACE  ...kendiliğinden girmez bu tartışma
+      metin  : nataruğu
+      duyulan: nataru
+  INSERT   ...şiddeti nasıl tanırız ve
+      metin  : (yok)
+      duyulan: ve
+  REPLACE  ...nasıl ayırırız bu soru
+      metin  : nataruğa
+      duyulan: nataru a
+  INSERT   ...mızrak izleri vardı ancak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...daki bu yeni yorum
+      metin  : nataruk
+      duyulan: nataru
+  REPLACE  ...çok daha zordur bugün
+      metin  : nataruk
+      duyulan: nataru
+  REPLACE  ...da önemli noktada birleşir
+      metin  : nataruk taki
+      duyulan: nataru daki
+  REPLACE  ...ve zamanlamasıdır belki de
+      metin  : nataruğun
+      duyulan: nataru un
+  REPLACE  ...yatkınlığı ancak frenleyebildiğini düşünenler
+      metin  : nataruk
+      duyulan: nataru
+  REPLACE  ...temel sorular arasına girdi
+      metin  : nataruğun
+      duyulan: nataru un
+  REPLACE  ...geri çekilmiş sazlıklar kurumuş
+      metin  : nataruğun
+      duyulan: nataru un
+  REPLACE  ...geçmişe sahip olduğunu hatırlatır
+      metin  : nataruğun
+      duyulan: nataru un
+  REPLACE  ...bunu yapmaya ne götürür
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 33 kelime | duyulup metinde OLMAYAN: 55
+bölme/birleşme farkı (hata değil, elendi): 11
+
+duyulan metin: arkeoloji-2026-12-04.duyulan.txt

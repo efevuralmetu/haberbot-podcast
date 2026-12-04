@@ -1,0 +1,94 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-04.mp3
+
+beklenen 3864 kelime | duyulan 3851 kelime | eşleşme %99.1
+sayı ifadesi: metinde 179, duyulanda 160  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...them what they called
+      metin  : kul hakkı
+      duyulan: kulhaku
+  DELETE   ...fury in the mid
+      metin  : nineties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...simple nonsense natural and
+      metin  : imprescriptible
+      duyulan: imprescriptable
+  REPLACE  ...was interned at the
+      metin  : gurs camp
+      duyulan: gurskamp
+  REPLACE  ...lips its name is
+      metin  : kul hakkı
+      duyulan: kulhaku
+  REPLACE  ...rises that single phrase
+      metin  : helal olsun
+      duyulan: hel al olsen
+  REPLACE  ...itself the arabic word
+      metin  : haqq
+      duyulan: haq
+  REPLACE  ...them its plural is
+      metin  : huquq
+      duyulan: huqaw
+  REPLACE  ...in islamic thought al
+      metin  : haqq
+      duyulan: haq
+  REPLACE  ...the rights of god
+      metin  : huquq
+      duyulan: huq
+  REPLACE  ...of god s servants
+      metin  : huquq al ibad
+      duyulan: huqilayabad
+  REPLACE  ...anatolia people ask for
+      metin  : helallik
+      duyulan: halalik
+  REPLACE  ...of the century the
+      metin  : mecelle
+      duyulan: missel
+  REPLACE  ...commission headed by ahmed
+      metin  : cevdet
+      duyulan: sevdet
+  REPLACE  ...in the language of
+      metin  : kul hakkı
+      duyulan: kulhaka
+  REPLACE  ...with the concept of
+      metin  : kul hakkı
+      duyulan: kulhaka
+  REPLACE  ...but the idea of
+      metin  : kul hakkı
+      duyulan: kulhaka
+  REPLACE  ...with the tradition of
+      metin  : kul hakkı
+      duyulan: kulhaka
+  REPLACE  ...space the language of
+      metin  : kul hakkı
+      duyulan: kulhaka
+  REPLACE  ...it the tradition of
+      metin  : kul hakkı
+      duyulan: kulhaka
+  REPLACE  ...what the idea of
+      metin  : kul hakkı
+      duyulan: kulhaka
+  INSERT   ...s world like this
+      metin  : (yok)
+      duyulan: do
+  REPLACE  ...to the tradition of
+      metin  : kul hakkı
+      duyulan: kulhaka
+  DELETE   ...so that the weak
+      metin  : too
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...who has no too
+      metin  : can
+      duyulan: like ken
+  DELETE   ...theer waiting quietly you
+      metin  : too
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today s episode of
+      metin  : nöron felsefe
+      duyulan: norrin felsife
+
+metinde olup DUYULMAYAN: 41 kelime | duyulup metinde OLMAYAN: 28
+bölme/birleşme farkı (hata değil, elendi): 0
+
+duyulan metin: philosophy-2026-12-04.duyulan.txt

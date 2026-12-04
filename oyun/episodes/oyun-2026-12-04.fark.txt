@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-04.mp3
+
+beklenen 1802 kelime | duyulan 1816 kelime | eşleşme %94.1
+sayı ifadesi: metinde 305, duyulanda 210  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...oyun ancak saat tam
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...adıyla satılan nintendo nun
+      metin  : bitlik
+      duyulan: tıbitlik
+  REPLACE  ...bağlı bu aparatın adı
+      metin  : satellaview
+      duyulan: satellaviyo
+  INSERT   ...olduğunu hatırlamak zor ama
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...giga kısaca giga radyosu
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...açıdan zorlanıyordu abone sayısı
+      metin  : beklentilerin
+      duyulan: sentilerin
+  INSERT   ...hesabı vardı yayınlar nisan
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...anten ve alıcı konsolun
+      metin  : takılan uydu modemi
+      duyulan: uydum odemi
+  INSERT   ...servislerinin vitrin dediği şey
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...şey gezilebilen köy olarak
+      metin  : tasarlanmıştı
+      duyulan: kararlanmıştı
+  REPLACE  ...kaydediliyordu bu paketin kapasitesi
+      metin  : megabitti
+      duyulan: mb
+  REPLACE  ...paketin kapasitesi megabitti yani
+      metin  : megabayttan
+      duyulan: mb den
+  DELETE   ...sonra arşivcilerin hayatını belirleyecek
+      metin  : olan
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...düzenlenmiş hali bazen yalnızca
+      metin  : uydu
+      duyulan: uyduğu
+  REPLACE  ...değildi asıl büyü oyunun
+      metin  : radyo ile
+      duyulan: ucuyla
+  REPLACE  ...kartuş gibi rafından alıp
+      metin  : yeniden
+      duyulan: rafından
+  INSERT   ...gerçek oyuncuların sesiyle konuşuyor
+      metin  : (yok)
+      duyulan: bu
+  INSERT   ...en parlak örneği ağustos
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...oldu nintendo dünyanın ilk
+      metin  : radyo ile
+      duyulan: radyoyla
+  INSERT   ...oyun serinin ilk halkasının
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...seçtiği o ters şapkalı
+      metin  : oğlan
+      duyulan: olan
+  REPLACE  ...oğlan ya da kızla
+      metin  : hyrule a
+      duyulan: hürurluya
+  REPLACE  ...oyun genellikle hafta boyunca
+      metin  : haftada
+      duyulan: ortada
+  REPLACE  ...gerçek zamanla işleyen saat
+      metin  : bulunuyordu
+      duyulan: bulunuyor
+  REPLACE  ...aynı saatte japonya nın
+      metin  : yanında
+      duyulan: zamanda
+  REPLACE  ...zindanda aynı sesi dinliyor
+      metin  : hiçbiri
+      duyulan: hiç
+  INSERT   ...farklı haritalarla yeniden yayınlandı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...daha iddialı devam geldi
+      metin  : inishie
+      duyulan: i nişiye
+  REPLACE  ...taş tabletlerin peşine düştüler
+      metin  : uydudan
+      duyulan: uyudu dan
+  INSERT   ...fantasy nin yapımcısı şirket
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yayınladı radikal hayalperestler neredeyze
+      metin  : tamamen
+      duyulan: hemen
+  REPLACE  ...konsol oyununa taşıyacaktı ama
+      metin  : radikal hayalperestler
+      duyulan: da radical hayal perestler
+  DELETE   ...ama radikal hayalperestler yalnızca
+      metin  : uydu
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yarış oyunu f nun
+      metin  : uydu
+      duyulan: uyduğu
+  REPLACE  ...vardı kirby için hazırlanan
+      metin  : kırbi
+      duyulan: kirby
+  REPLACE  ...için hazırlanan kırbi no
+      metin  : omoçabako
+      duyulan: omochabako
+  REPLACE  ...sonrakine bırakıyordu f nun
+      metin  : uydu
+      duyulan: uyduğ
+  REPLACE  ...sesi yarışı anlatıyor oyuncu
+      metin  : pistte
+      duyulan: piste
+  INSERT   ...giga radyosu nun mart
+      metin  : (yok)
+      duyulan: de
+  ... ve 26 fark daha
+
+metinde olup DUYULMAYAN: 54 kelime | duyulup metinde OLMAYAN: 74
+bölme/birleşme farkı (hata değil, elendi): 27
+
+duyulan metin: oyun-2026-12-04.duyulan.txt

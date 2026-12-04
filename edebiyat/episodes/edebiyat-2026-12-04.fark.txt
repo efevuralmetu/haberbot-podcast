@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-04.mp3
+
+beklenen 1531 kelime | duyulan 1544 kelime | eşleşme %90.9
+sayı ifadesi: metinde 257, duyulanda 151  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...sonra yazdığı kitabın tek
+      metin  : nüshası
+      duyulan: nüşası
+  REPLACE  ...mahkumlar yapmış mahkumun adı
+      metin  : aleksandr soljenitsin
+      duyulan: alexander solzhenitsyn
+  REPLACE  ...satır yeni ceza demek
+      metin  : soljenitsin
+      duyulan: solzhenitsyn
+  REPLACE  ...büyük işiydi oraya nasıl
+      metin  : düştüğü
+      duyulan: düştü
+  REPLACE  ...düştüğü ize mektuba dayanıyor
+      metin  : şubatında soljenitsin
+      duyulan: şubat ında solzhenitsyn
+  REPLACE  ...subaydı okul arkadaşı nikolay
+      metin  : vitkevice
+      duyulan: vitkeviç e
+  REPLACE  ...ve moskova ya götürüldü
+      metin  : ceza
+      duyulan: cca
+  INSERT   ...olacaktı sorgulayan tavrı yüzünden
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...giysilerine dikilmiş numarayla çağrılıyordu
+      metin  : soljenitsin
+      duyulan: solcenitsin
+  REPLACE  ...eksi derecede tuğla ördü
+      metin  : tespih
+      duyulan: tesbih
+  INSERT   ...ardından esen yumuşama rüzgarıyla
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...da aklandı rusya nın
+      metin  : ryazan
+      duyulan: riyazan
+  REPLACE  ...ve matematik öğretmeye başladı
+      metin  : kamp
+      duyulan: akamp
+  REPLACE  ...bitmişti ama alışkanlıkları sürüyordu
+      metin  : ryazan
+      duyulan: riyazan
+  INSERT   ...sonra bulunur diye yazıyordu
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...içinde kısa metin çıkardı
+      metin  : metnin
+      duyulan: metin
+  REPLACE  ...adlı mahkumun kamp numarasıydı
+      metin  : şç
+      duyulan: şçeç
+  DELETE   ...ekiminde komünist partisi nin
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...i kinci kongresi toplandı
+      metin  : kruşçev
+      duyulan: kruşchev
+  REPLACE  ...lenin in yanından çıkarıldı
+      metin  : soljenitsin
+      duyulan: solzhenitsyn
+  REPLACE  ...en saygın edebiyat dergisi
+      metin  : novıy mir in
+      duyulan: novy mirin
+  REPLACE  ...genel yayın yönetmeni şair
+      metin  : aleksandr
+      duyulan: alexander
+  REPLACE  ...daha cesur olmaya çağırmıştı
+      metin  : soljenitsin
+      duyulan: solzhenitsyn
+  REPLACE  ...adı bile yazmayan bu
+      metin  : müsvedde redaksiyondaki
+      duyulan: müsvette redaksyondaki
+  DELETE   ...kendi kuşağının en önemli
+      metin  : edebi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...gösteren başlık önerdi ivan
+      metin  : denisovicin
+      duyulan: denisoviç in
+  REPLACE  ...de yayına verdi ivan
+      metin  : denisovicin
+      duyulan: denisoviç in
+  REPLACE  ...sayısında yayımlandı dergi tükendi
+      metin  : kütüphanelerde
+      duyulan: tüphanelerde
+  REPLACE  ...dolaştırdı gecede adı duyulmamış
+      metin  : ryazan
+      duyulan: riyazan
+  REPLACE  ...mahkum olmuştur sabah karanlığında
+      metin  : kalkış
+      duyulan: iş
+  REPLACE  ...akşama doğru tugayıyla duvar
+      metin  : örerken
+      duyulan: etken
+  REPLACE  ...artık yıllar yüzünden gün
+      metin  : fazladır
+      duyulan: sonradadır
+  REPLACE  ...geldi dil de yenilikti
+      metin  : soljenitsin
+      duyulan: solcenitsin
+  DELETE   ...dönmüş tanıyordu ya da
+      metin  : hiç geri
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...daha çok şey var
+      metin  : soljenitsin
+      duyulan: solcenitsin
+  DELETE   ...ama kapı açıldığı hızla
+      metin  : kapanmaya
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...hızla kapanmaya başladı kruşçev
+      metin  : ekiminde
+      duyulan: hekiminde
+  REPLACE  ...uzaklaştırıldı aynı yıl ivan
+      metin  : denisovicin
+      duyulan: denisoviç in
+  INSERT   ...yönetim geçmişin kurcalanmasından hoşlanmıyordu
+      metin  : (yok)
+      duyulan: te
+  DELETE   ...evinde el koydu kanser
+      metin  : koğuşu
+      duyulan: (YOK — atlanmış)
+  ... ve 48 fark daha
+
+metinde olup DUYULMAYAN: 92 kelime | duyulup metinde OLMAYAN: 109
+bölme/birleşme farkı (hata değil, elendi): 24
+
+duyulan metin: edebiyat-2026-12-04.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-04.mp3
+
+beklenen 2334 kelime | duyulan 2371 kelime | eşleşme %93.8
+sayı ifadesi: metinde 298, duyulanda 184  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...sultan mehmedin donanması adayı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...aldığında oraya yerleştirilen askerlerden
+      metin  : yenice
+      duyulan: yenece
+  REPLACE  ...evlilikten oğul doğdu i
+      metin  : shak
+      duyulan: şhak
+  REPLACE  ...olarak bilinmiyor tarihçilerin çoğu
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...bu teknenin güvertesinde geçirdi
+      metin  : selaniğe
+      duyulan: selaniye
+  REPLACE  ...işler paylaşılmıştı ağabey i
+      metin  : shak
+      duyulan: şhak
+  REPLACE  ...olabilirdi rodos adasında ize
+      metin  : sen jan
+      duyulan: sencan
+  REPLACE  ...sen jan şövalyeleri yani
+      metin  : hristiyan
+      duyulan: hıristiyan
+  REPLACE  ...birlikte büyüdüğü dünyada küçük
+      metin  : tekneyle
+      duyulan: tekne ile
+  REPLACE  ...oruç ile i lyas
+      metin  : trablusşam
+      duyulan: trablusham
+  REPLACE  ...orada sancakbeyi olan şehzade
+      metin  : korkudun
+      duyulan: korkut un
+  REPLACE  ...gemi ve destek verdi
+      metin  : orucun
+      duyulan: oruç un
+  REPLACE  ...oluşun içindeydi i spanya
+      metin  : gırnata yı
+      duyulan: de gırnatay ı
+  REPLACE  ...sonra karşı kıyıya geçmiş
+      metin  : mağrip
+      duyulan: marip
+  INSERT   ...karşılığında ganimetin sultana verecekti
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...sonra ağabeyinin yanına geldi
+      metin  : cerbe
+      duyulan: cerve
+  REPLACE  ...yeni yuvası oldu avrupalılar
+      metin  : oruca
+      duyulan: oruç a
+  REPLACE  ...kıyıdaki kalelerine saldırmaya başladılar
+      metin  : bicaye yi
+      duyulan: de bicaya yı
+  REPLACE  ...kuşatmada ateşli silah mermisi
+      metin  : orucun
+      duyulan: oruç un
+  REPLACE  ...oruç kaybettiği kolun yerine
+      metin  : gümüşten protez
+      duyulan: gümüş protest
+  REPLACE  ...ama kardeşler geri çekilmedi
+      metin  : cicel i
+      duyulan: te ciceli
+  INSERT   ...kalıcı tutunma noktalarını kurdular
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ve oruç cezayir in
+      metin  : hakimi
+      duyulan: hakimı
+  REPLACE  ...hakimi oldu ardından batıya
+      metin  : tlemsen
+      duyulan: tlemcen
+  INSERT   ...tlemsen e yöneldi ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ele geçirdi tahtından edilen
+      metin  : tlemsen
+      duyulan: tlemcen
+  REPLACE  ...spanyollar güçlü ordu topladı
+      metin  : tlemsen
+      duyulan: de tlemcen
+  REPLACE  ...ordu topladı tlemsen kuşatıldı
+      metin  : kalaa
+      duyulan: kalığa
+  REPLACE  ...da direnen ağabey i
+      metin  : shak
+      duyulan: şak
+  REPLACE  ...askerlerinin hücumunda öldü oruç
+      metin  : tlemsen
+      duyulan: tlemcen
+  REPLACE  ...i lyas denizde i
+      metin  : shak kalaa
+      duyulan: şak kalığa
+  REPLACE  ...shak kalaa da oruç
+      metin  : tlemsen
+      duyulan: tlemcen
+  REPLACE  ...umutsuz görünüyordu i spanya
+      metin  : orucun
+      duyulan: oruç un
+  REPLACE  ...görüyordu şehrin içinde ize
+      metin  : orucun
+      duyulan: oruç un
+  REPLACE  ...da yavuz sultan selim
+      metin  : tahttaydı
+      duyulan: tahtaydı
+  REPLACE  ...sultan selim tahttaydı ve
+      metin  : memlük devleti ni
+      duyulan: memluk devletini
+  REPLACE  ...karşılığında osmanlı bu uzak
+      metin  : kıyıyı
+      duyulan: kıyıya
+  REPLACE  ...dinin iyiliği anlamına gelen
+      metin  : unvanın
+      duyulan: ünvanın
+  INSERT   ...mektup her sorunu çözmüyordu
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...hayreddin e karşı ayaklandı
+      metin  : (yok)
+      duyulan: de
+  ... ve 42 fark daha
+
+metinde olup DUYULMAYAN: 74 kelime | duyulup metinde OLMAYAN: 106
+bölme/birleşme farkı (hata değil, elendi): 37
+
+duyulan metin: biyografi-2026-12-04.duyulan.txt

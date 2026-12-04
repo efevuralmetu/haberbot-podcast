@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-04.mp3
+
+beklenen 1772 kelime | duyulan 1770 kelime | eşleşme %93.9
+sayı ifadesi: metinde 269, duyulanda 149  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...beyaz deniz in güneybatısındaki
+      metin  : (yok)
+      duyulan: vanega
+  REPLACE  ...gibi duran devasa taş
+      metin  : surlardır
+      duyulan: zurlardır
+  INSERT   ...devasa taş surlardır hikaye
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...taş surlardır hikaye başlar
+      metin  : savvatiy
+      duyulan: savvati
+  REPLACE  ...hikaye başlar savvatiy ve
+      metin  : german
+      duyulan: cerman
+  REPLACE  ...şeylerdendir manastırın en iddialı
+      metin  : başrahiplerinden
+      duyulan: baş rahiplerinden den
+  REPLACE  ...başrahiplerinden itibaren topluluğu yöneten
+      metin  : filipp
+      duyulan: filip
+  REPLACE  ...hayatı bırakıp adaya gelmiştir
+      metin  : filipp
+      duyulan: filip
+  REPLACE  ...döneminde ile arasında yükselir
+      metin  : filipp
+      duyulan: filip
+  INSERT   ...eleştirdiği için gözden düşer
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...eski ayinlerden vazgeçmeyi reddeder
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...manastırın de vardır yüzyıldan
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...nda alçak çalılar ve
+      metin  : likenler
+      duyulan: liykenler
+  REPLACE  ...görülür bunlar taş labirentlerdir
+      metin  : takımadada
+      duyulan: takım adada u
+  REPLACE  ...bunları binlerce yıl önceye
+      metin  : tunç çağı na
+      duyulan: tun çağına
+  INSERT   ...yüklediği yer olduğunu gösterir
+      metin  : (yok)
+      duyulan: doğun
+  INSERT   ...zamanda gemileer yol gösterir
+      metin  : (yok)
+      duyulan: te
+  DELETE   ...en çok ziyaret edilen
+      metin  : hac
+      duyulan: (YOK — atlanmış)
+  INSERT   ...mülklerine el koyar ve
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...adada kalır kısmı dağılır
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...dua ettiği odalar kiliseler
+      metin  : yatakhaneye
+      duyulan: yatakaneye
+  REPLACE  ...yıllarda mahkumlar arasında devrim
+      metin  : karşıtı
+      duyulan: karşısı
+  DELETE   ...daha çok ekmek alır
+      metin  : hedefe ulaşamayan daha az
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yayılan kamp ağına taşınır
+      metin  : aleksandr soljenitsin
+      duyulan: alexander solzhenitsyn
+  REPLACE  ...sisteminin anası olarak anar
+      metin  : kamp büyür anakarada karelya da
+      duyulan: belediye de
+  INSERT   ...kuzeyde yeni şubeler açılır
+      metin  : (yok)
+      duyulan: a
+  INSERT   ...kampın yönettiği mahkum sayısı
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...ıslah edici kurum olarak
+      metin  : öven yazı yayımlar
+      duyulan: mahkumlar
+  REPLACE  ...hikaye yayılır çocuk gorki
+      metin  : yle
+      duyulan: ile
+  REPLACE  ...kişiler de vardır genç
+      metin  : dmitri
+      duyulan: dimitri
+  INSERT   ...vardır genç dmitri lihaçov
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...rusya nın en saygın
+      metin  : ortaçağ
+      duyulan: ortaçağa
+  REPLACE  ...ve din adamı pavel
+      metin  : florenski
+      duyulan: florensky
+  INSERT   ...adamı pavel florenski ize
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...gelir burada deniz yosunundan
+      metin  : iyot
+      duyulan: iot
+  DELETE   ...düzenli olarak mektuplar yazar
+      metin  : bu mektuplar
+      duyulan: (YOK — atlanmış)
+  INSERT   ...anlatan sıra dışı belgelerdir
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...nde büyük terör dalgası
+      metin  : doruğa
+      duyulan: doğrua
+  REPLACE  ...boyunca ne oldukları bilinmez
+      metin  : florenski de bunlardan
+      duyulan: solovki nin akıbeti nedir
+  INSERT   ...yıl sonra ortaya çıkacaktır
+      metin  : (yok)
+      duyulan: da
+  ... ve 22 fark daha
+
+metinde olup DUYULMAYAN: 71 kelime | duyulup metinde OLMAYAN: 72
+bölme/birleşme farkı (hata değil, elendi): 24
+
+duyulan metin: seyahat-2026-12-04.duyulan.txt

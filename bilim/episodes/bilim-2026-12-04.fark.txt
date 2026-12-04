@@ -1,0 +1,100 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-04.mp3
+
+beklenen 2151 kelime | duyulan 2165 kelime | eşleşme %97.8
+sayı ifadesi: metinde 220, duyulanda 185  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...gerçek olgudur ve arkasında
+      metin  : suyla
+      duyulan: suylu
+  REPLACE  ...etkiye adını veren kişi
+      metin  : kaliforniya
+      duyulan: california
+  REPLACE  ...göer bu kayan notayla
+      metin  : yetmişlerin
+      duyulan: lerin
+  INSERT   ...derse dönüştüren crawford oldu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...amerikan fizik dergisi nde
+      metin  : düpedüz
+      duyulan: düpedüs
+  REPLACE  ...sıkışır sonuç orta hızdır
+      metin  : kabarcıklı
+      duyulan: yabarcıklı
+  INSERT   ...hava çok hafiftir ve
+      metin  : (yok)
+      duyulan: lik
+  REPLACE  ...ses için en kötü
+      metin  : bileşim
+      duyulan: birleşim
+  INSERT   ...ngiliz fizikçi alexander wood
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...ve sıvıda hava oranı
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...ortamda çok daha düşük
+      metin  : frekansta
+      duyulan: frekansda
+  REPLACE  ...asıl gerilimli olan sonucun
+      metin  : büyüklüğüyle
+      duyulan: büyüklüğü ile
+  INSERT   ...fark edilen bardağın hacminin
+      metin  : (yok)
+      duyulan: ine
+  REPLACE  ...bu sıvıların hepsi crawford
+      metin  : un
+      duyulan: ın
+  INSERT   ...yayılır bu çınlamanın sırrını
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...çınlamanın sırrını belçikalı fizikçi
+      metin  : marsel minnart
+      duyulan: marcel minard
+  REPLACE  ...fizikçi marsel minnart çözdü
+      metin  : minnart
+      duyulan: minard
+  REPLACE  ...çözdü minnart akan suyun
+      metin  : çağıltısının
+      duyulan: çağaltısının
+  REPLACE  ...hava kabarcığının çınlama frekansı
+      metin  : büyüklüğüyle
+      duyulan: büyüklüğü ile
+  REPLACE  ...deniz seviyesindeki suyun içinde
+      metin  : yarıçapı milimeter
+      duyulan: yarı çapı mm
+  REPLACE  ...milimeter olan kabarcık yaklaşık
+      metin  : hertzlik
+      duyulan: hz lik
+  REPLACE  ...olduğu bölgeye yakın ses
+      metin  : yarıçapı milimetreye
+      duyulan: yarı çapı mm ye
+  REPLACE  ...yarıçapı milimetreye çıkarsanız nota
+      metin  : hertz
+      duyulan: hz
+  REPLACE  ...hertz civarına iner derenin
+      metin  : çağıltısı
+      duyulan: çağaltısı
+  REPLACE  ...hoş örneği şampanyadan gelir
+      metin  : teksas
+      duyulan: de texas
+  REPLACE  ...çıkardığı çınlamaları kaydettiler ve
+      metin  : minnart in
+      duyulan: minnartın
+  REPLACE  ...southampton üniversitesi nden timothy
+      metin  : leighton
+      duyulan: layton
+  REPLACE  ...burada çalışan ilke crawford
+      metin  : un fincanındakiyle
+      duyulan: ın fincanındaki ile
+  REPLACE  ...uzanan fiziğin mutfaktaki yankısıdır
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 28 kelime | duyulup metinde OLMAYAN: 41
+bölme/birleşme farkı (hata değil, elendi): 8
+
+duyulan metin: bilim-2026-12-04.duyulan.txt

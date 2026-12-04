@@ -1,0 +1,112 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-03.mp3
+
+beklenen 1336 kelime | duyulan 1333 kelime | eşleşme %94.8
+sayı ifadesi: metinde 179, duyulanda 103  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...bildirilen tanker sayısı günde
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...gözler bu sabah saat
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...i ran bu gemilerin
+      metin  : seyrüsefeer
+      duyulan: seyri sefeer
+  REPLACE  ...ve kasım da abu
+      metin  : dabi
+      duyulan: dhabi
+  REPLACE  ...bildiriliyor ukrayna devlet başkanı
+      metin  : volodimir zelenski
+      duyulan: volodymyr zelensky
+  REPLACE  ...da masada olduğu formatı
+      metin  : savunuyordu
+      duyulan: savunuyor
+  REPLACE  ...geleneksel ulusal noel ağacı
+      metin  : ışıklandırma
+      duyulan: işıklandırma
+  REPLACE  ...kuzey koer lideri kim
+      metin  : cong
+      duyulan: kong
+  REPLACE  ...geliyor çin devlet başkanı
+      metin  : şi cinping
+      duyulan: xi jinping
+  REPLACE  ...nın ceo su jensen
+      metin  : huang
+      duyulan: hwang
+  REPLACE  ...komitesi önünde vereceği ifade
+      metin  : huang
+      duyulan: hwang
+  REPLACE  ...savunduğu görülüyor bununla birlikte
+      metin  : huang
+      duyulan: hwang
+  REPLACE  ...oturumundan sonra bazı milletvekilleri
+      metin  : huang
+      duyulan: hwang
+  REPLACE  ...kez anthropic i geçti
+      metin  : öte
+      duyulan: el de
+  REPLACE  ...dava edildi google ize
+      metin  : ceminay
+      duyulan: gemini
+  REPLACE  ...google ize ceminay uygulamasına
+      metin  : mac
+      duyulan: mic
+  REPLACE  ...üste gününü artıda tamamladı
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...doların üzerine çıktı abd
+      metin  : ham
+      duyulan: han
+  INSERT   ...ayı enflasyon rakamlarını saat
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...anadolu ajansı finans ın
+      metin  : ekonomistle
+      duyulan: ekonomiste
+  INSERT   ...olan yıllık enflasyonun ize
+      metin  : (yok)
+      duyulan: a
+  INSERT   ...zor geçtiğini belirtti çiftçileer
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...dem parti heyetini cumhurbaşkanlığı
+      metin  : külliyesi nde
+      duyulan: küllyesinde
+  REPLACE  ...tbmm başkanvekili pervin buldan
+      metin  : dem parti
+      duyulan: delavar enparti
+  REPLACE  ...mahkemesi nin chp nin
+      metin  : olağan kurultayı nı
+      duyulan: olağın kurultayını
+  REPLACE  ...karar henüz kesinleşmedi ve
+      metin  : yargıtay da temyiz
+      duyulan: yargıtayda temiz
+  REPLACE  ...parti milletvekili hakkında hazırlanan
+      metin  : fezleke
+      duyulan: fezdek e
+  REPLACE  ...mhp genel başkan yardımcısı
+      metin  : feti
+      duyulan: fethi
+  INSERT   ...edilecek konuların başında saat
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...enflasyonu ve bunun kira
+      metin  : tavanı ile
+      duyulan: tavanıyla
+  REPLACE  ...edecek gelecek hafta yapılacak
+      metin  : fed
+      duyulan: fet
+  REPLACE  ...arasında seyredecek gece saatlerinde
+      metin  : sağanak
+      duyulan: sanak
+  REPLACE  ...bulunuyor gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 36 kelime | duyulup metinde OLMAYAN: 42
+bölme/birleşme farkı (hata değil, elendi): 19
+
+duyulan metin: gundem-2026-12-03.duyulan.txt

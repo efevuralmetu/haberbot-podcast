@@ -1,0 +1,46 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-04.mp3
+
+beklenen 1298 kelime | duyulan 1302 kelime | eşleşme %99.0
+sayı ifadesi: metinde 137, duyulanda 124  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  INSERT   ...dir wegner ve arkadaşları
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...geçer wegner in ekibi
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...eğilimin teknolojide de görüldüğünü
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...de görüldüğünü betsy sparrow
+      metin  : wegner
+      duyulan: wagner
+  REPLACE  ...parçasını içinde yaşatmak demektir
+      metin  : wegner
+      duyulan: wagner
+  REPLACE  ...yemeği artık kimse bilmez
+      metin  : yas
+      duyulan: yaz
+  REPLACE  ...görebileceği hale getirir ama
+      metin  : wegner in
+      duyulan: wagner ın
+  REPLACE  ...arkadaşlarımızla hatta kalabalık aile
+      metin  : gruplarıyla
+      duyulan: grupları ile
+  REPLACE  ...fark ediyorsan bunu paylaşılan
+      metin  : hafızayla
+      duyulan: hafıza ile
+  REPLACE  ...ve birbirinize ipucu vermeyi
+      metin  : unutmadan
+      duyulan: olmadan
+  REPLACE  ...dünya kurduğu anlamına gelir
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 9 kelime | duyulup metinde OLMAYAN: 14
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: psikoloji-2026-12-04.duyulan.txt

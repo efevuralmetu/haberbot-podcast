@@ -1,0 +1,79 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-04.mp3
+
+beklenen 3259 kelime | duyulan 3255 kelime | eşleşme %99.1
+sayı ifadesi: metinde 127, duyulanda 99  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...kitchen in the mid
+      metin  : seventies
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...pitch meant sound was
+      metin  : travelling
+      duyulan: traveling
+  REPLACE  ...means sliding across a
+      metin  : sizeable
+      duyulan: sizable
+  REPLACE  ...sound travels at roughly
+      metin  : and metres
+      duyulan: meters
+  REPLACE  ...that speed is about
+      metin  : and metres
+      duyulan: meters
+  REPLACE  ...its volume that is
+      metin  : millilitres
+      duyulan: milliliters
+  REPLACE  ...perhaps to somewheer around
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...sound slows to about
+      metin  : and metres
+      duyulan: meters
+  INSERT   ...or air you mix
+      metin  : (yok)
+      duyulan: too
+  REPLACE  ...sound down to around
+      metin  : and metres
+      duyulan: meters
+  REPLACE  ...water at just over
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...is sound is a
+      metin  : travelling
+      duyulan: traveling
+  REPLACE  ...the belgian physicist marcel
+      metin  : minnaert minnaert
+      duyulan: minart minart
+  REPLACE  ...with a radius of
+      metin  : millimeter
+      duyulan: mm
+  REPLACE  ...a note of roughly
+      metin  : hertz
+      duyulan: hz
+  REPLACE  ...increase the radius to
+      metin  : millimeters
+      duyulan: mm
+  REPLACE  ...note drops to around
+      metin  : hertz
+      duyulan: hz
+  REPLACE  ...the glass and using
+      metin  : minnaert
+      duyulan: minart
+  REPLACE  ...gas is escaping timothy
+      metin  : leighton
+      duyulan: layton
+  REPLACE  ...the logic again is
+      metin  : minnaert s
+      duyulan: minnerts
+  REPLACE  ...the bloodstream each just
+      metin  : micrometres
+      duyulan: micrometers
+  REPLACE  ...today s episode of
+      metin  : nöron
+      duyulan: naran
+
+metinde olup DUYULMAYAN: 27 kelime | duyulup metinde OLMAYAN: 22
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: science-2026-12-04.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-04.mp3
+
+beklenen 2586 kelime | duyulan 2558 kelime | eşleşme %91.3
+sayı ifadesi: metinde 395, duyulanda 240  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...dinlemeyi reddettiği insanlar anlatıyordu
+      metin  : (yok)
+      duyulan: do
+  REPLACE  ...reddettiği insanlar anlatıyordu mayıs
+      metin  : sabahı thames
+      duyulan: sabah tames
+  REPLACE  ...mayıs sabahı thames kıyısındaki
+      metin  : greenhithe
+      duyulan: greenhide
+  REPLACE  ...simgeleyen tanrı ötekinin adı
+      metin  : terror dı
+      duyulan: terordu
+  INSERT   ...yapılmış bombardıman gemileriydi terror
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...terror amerikan kıyısındaki mchenry
+      metin  : kalesi ni
+      duyulan: kayless ini
+  REPLACE  ...kuzeydeydi hedef avrupalı denizcilerin
+      metin  : yüzyıldır
+      duyulan: yıldır
+  REPLACE  ...nın kuzeyindeki adalar arasından
+      metin  : pasifiğe
+      duyulan: pasifi ye
+  REPLACE  ...pasifiğe bağlayacak deniz yolu
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...amirallik için mesele prestijdi
+      metin  : napolyon
+      duyulan: napoleon
+  INSERT   ...john franklin di yaşı
+      metin  : (yok)
+      duyulan: du
+  REPLACE  ...bu sefer için itibar
+      metin  : onarımıydı terror ın
+      duyulan: mıydı terrorun
+  REPLACE  ...diye gövdenin içine çekilebiliyordu
+      metin  : pruvalar
+      duyulan: prübalar
+  REPLACE  ...pruvalar demir levhalarla kaplanmıştı
+      metin  : kamaralara
+      duyulan: kameralara
+  REPLACE  ...kısmı yeni icat olan
+      metin  : teneke
+      duyulan: tnk
+  REPLACE  ...kitap vardı erebus ta
+      metin  : neptün
+      duyulan: neptune
+  REPLACE  ...erebus ta neptün adında
+      metin  : newfoundland köpeği ile jacko
+      duyulan: nifantland köpeğiyle jaco
+  REPLACE  ...bu fotoğraflar yeni çıkmış
+      metin  : dagerreyotip
+      duyulan: dageryotip
+  REPLACE  ...toplam kişi katılmıştı grönland
+      metin  : daki
+      duyulan: taki
+  REPLACE  ...yazdı mektupların tonu iyimserdi
+      metin  : fitzjames
+      duyulan: fitjames
+  INSERT   ...düzeni kurmaktan memnundu temmuz
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...gemisinin mürettebatı erebus ile
+      metin  : terror ı
+      duyulan: terörü
+  INSERT   ...normal sayıldı endişe ancak
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...gemilerin ilk izi ağustos
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...küçük çorak ve kayalık
+      metin  : beechey adası nda
+      duyulan: biiçey adasında
+  INSERT   ...mezarlar seferin ilk kışını
+      metin  : (yok)
+      duyulan: den ya
+  REPLACE  ...kadar burada geçirdiğini gösteriyordu
+      metin  : terror ın
+      duyulan: terrorun
+  INSERT   ...yaşındaki john torrington ocak
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...taki deniz piyadesi william
+      metin  : braine
+      duyulan: brayne
+  INSERT   ...taştan yapılmış işaret yığınının
+      metin  : (yok)
+      duyulan: adına
+  REPLACE  ...yapılmış işaret yığınının gömülecekti
+      metin  : beechey
+      duyulan: beyçey
+  REPLACE  ...yerleer yönlendirecekti mezarların hikayesi
+      metin  : seksenlerde
+      duyulan: lerde
+  DELETE   ...adli antropolog owen beattie
+      metin  : ve ekibi
+      duyulan: (YOK — atlanmış)
+  INSERT   ...beattie ve ekibi ile
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...olduğu gibi korumuştu torrington
+      metin  : ın
+      duyulan: un
+  REPLACE  ...tek suçlu olarak görmüyor
+      metin  : beechey
+      duyulan: beyçey
+  REPLACE  ...ki yazında erebus ile
+      metin  : terror
+      duyulan: terör
+  DELETE   ...oldu adanın kuzeybatısına kuzeydeki
+      metin  : geniş
+      duyulan: (YOK — atlanmış)
+  INSERT   ...kutup yazında bile çözülmüyordu
+      metin  : (yok)
+      duyulan: don
+  INSERT   ...yazında bile çözülmüyordu eylül
+      metin  : (yok)
+      duyulan: da
+  ... ve 88 fark daha
+
+metinde olup DUYULMAYAN: 150 kelime | duyulup metinde OLMAYAN: 149
+bölme/birleşme farkı (hata değil, elendi): 48
+
+duyulan metin: tarih-2026-12-04.duyulan.txt
