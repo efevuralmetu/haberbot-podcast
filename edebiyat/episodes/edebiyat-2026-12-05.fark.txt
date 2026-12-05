@@ -1,0 +1,103 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-05.mp3
+
+beklenen 1721 kelime | duyulan 1716 kelime | eşleşme %96.4
+sayı ifadesi: metinde 181, duyulanda 154  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...çamlıca da gösteriş yapan
+      metin  : mirasyedi
+      duyulan: miras
+  REPLACE  ...başında ağıt yazmaktan kurtulamadı
+      metin  : seksenlerin
+      duyulan: lerin
+  REPLACE  ...yeni bu hoca recaizade
+      metin  : mahmud
+      duyulan: mahmut
+  INSERT   ...acınası züppe olacak ekrem
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...stanbul da doğdu babası
+      metin  : mehmed
+      duyulan: mehmet
+  REPLACE  ...yetişti gençliğinde namık kemal
+      metin  : le
+      duyulan: ile
+  REPLACE  ...örnekleri hep aynı klasik
+      metin  : beyitlerden
+      duyulan: beytlerden
+  REPLACE  ...bihruz bey araba sevdası
+      metin  : seksenlerin
+      duyulan: lerin
+  REPLACE  ...yazıldı ama okura ancak
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...ulaştı önce servet i
+      metin  : fünun
+      duyulan: fin in
+  INSERT   ...bölüm bölüm yayımlandı de
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...olduğunu dünyaya gösterdiği sahnedir
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...kazanç kapısı olarak görürler
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...devşirir kitapçılarda divan şiirinden
+      metin  : beyitler
+      duyulan: beytler
+  REPLACE  ...de neşeyle bütün o
+      metin  : yas
+      duyulan: yaz
+  INSERT   ...ne olduğunu çoktan öğrenmişti
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sevdası nın yazıldığı yıllarda
+      metin  : recaizade mahmud
+      duyulan: reca i zade mahmut
+  REPLACE  ...edebiyattan uzaklaştırmadı tam tersine
+      metin  : doksanlarda
+      duyulan: larda
+  REPLACE  ...göstericisi oldu servet i
+      metin  : fünun
+      duyulan: fü nün
+  REPLACE  ...ileri taşıdı muallim naci
+      metin  : yle
+      duyulan: ile
+  REPLACE  ...yazar değil okulun öğretmeniydi
+      metin  : i kinci
+      duyulan: de
+  REPLACE  ...kısa sürelerle evkaf ve
+      metin  : maarif
+      duyulan: marif
+  INSERT   ...edebiyat adamının yapabilecekleri sınırlıydı
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...edebiyat tarihçilerinin ilgisini çekiyor
+      metin  : talim i edebiyadı
+      duyulan: talimi edebiyatı
+  REPLACE  ...kimse yok muallim naci
+      metin  : yle
+      duyulan: ile
+  REPLACE  ...serpiştiren eskiyi tanımadan küçümseyip
+      metin  : yeniyi
+      duyulan: yeniği
+  REPLACE  ...gerçek iç dünya verdi
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...yanlış mezar taşı ve
+      metin  : çamlıca
+      duyulan: çanlıca
+  REPLACE  ...gerçek gözyaşı döktürebildiğini görürüz
+      metin  : recaizade
+      duyulan: rekaizade
+  REPLACE  ...insanın kalbindeki gerçeği söyleyebilmesini
+      metin  : nöron edebiyat ta
+      duyulan: neuron edebiyatta
+
+metinde olup DUYULMAYAN: 32 kelime | duyulup metinde OLMAYAN: 37
+bölme/birleşme farkı (hata değil, elendi): 16
+
+duyulan metin: edebiyat-2026-12-05.duyulan.txt

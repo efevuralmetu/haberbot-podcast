@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-05.mp3
+
+beklenen 3558 kelime | duyulan 3551 kelime | eşleşme %97.7
+sayı ifadesi: metinde 135, duyulanda 110  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...the
+      metin  : hodja
+      duyulan: haja
+  INSERT   ...into a job interview
+      metin  : (yok)
+      duyulan: at
+  REPLACE  ...guests aer arriving by
+      metin  : nasreddin hodja
+      duyulan: nasred and hoxha
+  REPLACE  ...food befoer him the
+      metin  : hodja
+      duyulan: haja
+  REPLACE  ...to greet him welcome
+      metin  : hodja
+      duyulan: hoxha
+  REPLACE  ...befoer him but the
+      metin  : hodja
+      duyulan: haja
+  REPLACE  ...hold back and asks
+      metin  : hodja
+      duyulan: hoxha
+  REPLACE  ...aer you doing the
+      metin  : hodja
+      duyulan: hoxha
+  REPLACE  ...man is wearing the
+      metin  : hodja
+      duyulan: haja
+  REPLACE  ...wil come out the
+      metin  : hodja
+      duyulan: haja
+  REPLACE  ...we act that the
+      metin  : hodja
+      duyulan: haja
+  REPLACE  ...respected what troubles the
+      metin  : hodja
+      duyulan: haja
+  DELETE   ...in a white coat
+      metin  : doctor
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...aer al both the
+      metin  : hodja
+      duyulan: haja
+  REPLACE  ...shed unexpected light the
+      metin  : hodja
+      duyulan: haja
+  REPLACE  ...he criticizes not the
+      metin  : hodja
+      duyulan: haja
+  REPLACE  ...door in his work
+      metin  : sartor resartus
+      duyulan: sarter risardis
+  REPLACE  ...resartus meaning the tailor
+      metin  : er tailored
+      duyulan: retailored
+  REPLACE  ...professor s name is
+      metin  : teufelsdröckh
+      duyulan: teufelsdrück
+  REPLACE  ...obey those symbols but
+      metin  : sartor resartus
+      duyulan: sarter risardis
+  REPLACE  ...carlyle s terms the
+      metin  : hodja s
+      duyulan: hodges
+  REPLACE  ...seen this way the
+      metin  : hodja s
+      duyulan: hodges
+  REPLACE  ...language holds us captive
+      metin  : carlyle
+      duyulan: carlisle
+  REPLACE  ...the color of a
+      metin  : kaftan
+      duyulan: koftan
+  REPLACE  ...religion in sultan mahmud
+      metin  : the
+      duyulan: ii
+  REPLACE  ...sorting through cloth itself
+      metin  : yet
+      duyulan: but
+  REPLACE  ...final layer of the
+      metin  : hodja s
+      duyulan: hajjas
+  REPLACE  ...east centuries befoer the
+      metin  : hodja
+      duyulan: hajjah
+  REPLACE  ...lived a man named
+      metin  : hamdun
+      duyulan: hamdan
+  REPLACE  ...man named hamdun al
+      metin  : qassar
+      duyulan: qasr
+  REPLACE  ...al qassar the word
+      metin  : qassar
+      duyulan: qasr
+  REPLACE  ...movement known as the
+      metin  : malamatiyya hamdun
+      duyulan: malamatiya hamdan
+  REPLACE  ...do not wear the
+      metin  : dervish s
+      duyulan: dervishes
+  REPLACE  ...honor even wearing a
+      metin  : dervish s
+      duyulan: dervishes
+  REPLACE  ...the scene at the
+      metin  : hodja
+      duyulan: hajj
+  REPLACE  ...the verses attributed to
+      metin  : yunus
+      duyulan: eunice
+  REPLACE  ...be carried s back
+      metin  : malamatiyya
+      duyulan: anatolia
+  REPLACE  ...an opposite pole the
+      metin  : qalandars
+      duyulan: kalandars
+  REPLACE  ...to be invisible the
+      metin  : qalandar
+      duyulan: kalandar
+  REPLACE  ...from their outward appearance
+      metin  : malamatiyya
+      duyulan: malamatiya
+  ... ve 31 fark daha
+
+metinde olup DUYULMAYAN: 87 kelime | duyulup metinde OLMAYAN: 80
+bölme/birleşme farkı (hata değil, elendi): 0
+
+duyulan metin: philosophy-2026-12-05.duyulan.txt

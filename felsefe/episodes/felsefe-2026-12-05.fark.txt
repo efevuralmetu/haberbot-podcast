@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-05.mp3
+
+beklenen 2257 kelime | duyulan 2248 kelime | eşleşme %94.8
+sayı ifadesi: metinde 232, duyulanda 182  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...bankaya eşofmanla girdiğimizde görevlinin
+      metin  : bakışı ile
+      duyulan: bakışıyla
+  REPLACE  ...aydınlatıyor yazında henry david
+      metin  : thoreau
+      duyulan: toro
+  INSERT   ...fazla yaşadı bu deneyimi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...çeken uzun ekonomi muhasebesidir
+      metin  : thoreau
+      duyulan: toro
+  REPLACE  ...yüzünden gözünden düşmediğini söyler
+      metin  : thoreau
+      duyulan: toro
+  REPLACE  ...insan olduğunu söyler yani
+      metin  : thoreau
+      duyulan: toro
+  REPLACE  ...göremeyeceğini düşünen toplumu eleştirir
+      metin  : thoreau
+      duyulan: toro
+  INSERT   ...daha tuhaf kapıdan girmişti
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...profesör yaratır profesörün adı
+      metin  : toyfelsdrök tür
+      duyulan: teufelstruktur
+  REPLACE  ...en saygın meclisini lordlar
+      metin  : kamarası nı
+      duyulan: kamerasını
+  REPLACE  ...kamarası nı bütün üyeleri
+      metin  : çırılçıplak
+      duyulan: çırılcıplak
+  REPLACE  ...gelindiğinde amerikalı iktisatçı thorstein
+      metin  : veblen
+      duyulan: weblen
+  INSERT   ...yerine ekonomi üzerinden sordu
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...tüketim kavramını ortaya attı
+      metin  : veblen e
+      duyulan: weblene
+  REPLACE  ...her yerde üzerimizde taşırız
+      metin  : veblen in
+      duyulan: weblenin
+  REPLACE  ...korse ve uzun etekler
+      metin  : veblen e
+      duyulan: weblene
+  REPLACE  ...yamalı hırka çalışan insanın
+      metin  : kıyafetiydi
+      duyulan: kıyafeti idi
+  INSERT   ...sosyolog georg zimmel ize
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...benimsediğimizde giyen herkesle aynı
+      metin  : safa
+      duyulan: safha
+  REPLACE  ...çıkıyor kıyafet gerçekten dildir
+      metin  : thoreau bu dilin
+      duyulan: toro budil in
+  INSERT   ...mesleğini ve dinini gösterirdi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ve dinini gösterirdi sultan
+      metin  : i kinci
+      duyulan: ii
+  REPLACE  ...kuzeydoğusunda kalan nişabur şehrinde
+      metin  : hamdun
+      duyulan: hamdün
+  REPLACE  ...nişabur şehrinde hamdun el
+      metin  : kassar
+      duyulan: kasar
+  REPLACE  ...kassar adında adam yaşıyordu
+      metin  : kassar
+      duyulan: kasar
+  REPLACE  ...bez yıkayıp temizleyen kişi
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...beyazlatmakla geçiren zanaatkardı tarih
+      metin  : melametiyye
+      duyulan: melametiye
+  REPLACE  ...gelen isimlerinden olarak hatırlar
+      metin  : hamdun
+      duyulan: hamdün
+  REPLACE  ...özel hırka belirli külah
+      metin  : tesbih
+      duyulan: tespih
+  REPLACE  ...büyük tehlike gösteriş yani
+      metin  : riyaydı
+      duyulan: riaydı
+  REPLACE  ...tavrın derin dayanağı vardı
+      metin  : müslim in
+      duyulan: müslümin
+  REPLACE  ...atfedilen dizelerdedir dervişlik olaydı
+      metin  : tac
+      duyulan: taç
+  INSERT   ...hırka biz dahi alırdık
+      metin  : (yok)
+      duyulan: a a
+  INSERT   ...taçla hırkadan ibaret olsaydı
+      metin  : (yok)
+      duyulan: dotonu
+  INSERT   ...anılan i smail maşuki
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...maşuki hamza bali ize
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sade giyindiler ama bu
+      metin  : sadelik de
+      duyulan: sadelikte
+  REPLACE  ...hoca nın fıkrasındaki yamalı
+      metin  : hırka ile melami nin
+      duyulan: hırkayla melaminin
+  REPLACE  ...dışarıdan bakana şey söylemiyor
+      metin  : içeride
+      duyulan: içerde
+  REPLACE  ...ve kot pantolonlu ize
+      metin  : kapüşonlu
+      duyulan: kapişonlu
+  ... ve 18 fark daha
+
+metinde olup DUYULMAYAN: 64 kelime | duyulup metinde OLMAYAN: 71
+bölme/birleşme farkı (hata değil, elendi): 31
+
+duyulan metin: felsefe-2026-12-05.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-05.mp3
+
+beklenen 2708 kelime | duyulan 2735 kelime | eşleşme %94.9
+sayı ifadesi: metinde 287, duyulanda 194  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...viyana surlarının altındaki tünellerde
+      metin  : taraf da
+      duyulan: tarafta
+  REPLACE  ...kazmaların sesini dinliyordu çünkü
+      metin  : lağım
+      duyulan: lağın
+  REPLACE  ...seferlerden aitti başında sultan
+      metin  : mehmed
+      duyulan: mehmet
+  REPLACE  ...ava düşkünlüğü yüzünden avcı
+      metin  : mehmed
+      duyulan: mehmet
+  REPLACE  ...yüzünden avcı mehmed derdi
+      metin  : ama
+      duyulan: bu
+  REPLACE  ...merzifonlu kara mustafa paşa
+      metin  : ydı
+      duyulan: idi
+  INSERT   ...köprülü ailesinin yanında yetişmiş
+      metin  : (yok)
+      duyulan: dan
+  REPLACE  ...başarıların gölgesinde yaşıyordu fazıl
+      metin  : ahmed
+      duyulan: ahmet
+  REPLACE  ...kalesini almış lehistan dan
+      metin  : kamaniçe
+      duyulan: kamani c
+  INSERT   ...yakıştırılmıştı kanuni sultan süleyman
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...şehri alamadan geri dönmüştü
+      metin  : aradan
+      duyulan: oradan
+  REPLACE  ...edenler oldu kırım hanı
+      metin  : murad
+      duyulan: murat
+  REPLACE  ...habsburg yönetimine karşı ayaklanan
+      metin  : macar asilzadesi tököli
+      duyulan: macara sivzadesi tökölü
+  REPLACE  ...ilan edilmişti fransa kralı
+      metin  : lui ize
+      duyulan: louis e
+  REPLACE  ...passau ya çekildi arkasından
+      metin  : binlerce
+      duyulan: lerce
+  REPLACE  ...yükünü kont ernst rüdiger
+      metin  : fon ştarhemberg
+      duyulan: von starhemberg
+  REPLACE  ...toplanmış kadar gönüllü vardı
+      metin  : ştarhemberg
+      duyulan: starhemberg
+  INSERT   ...uzanan evlerin arkasına saklanamayacaktı
+      metin  : (yok)
+      duyulan: doldon
+  INSERT   ...evlerin arkasına saklanamayacaktı temmuz
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...çaplıydı viyana nın kalın
+      metin  : tabyalarını
+      duyulan: tabialarını
+  REPLACE  ...siperlerinden başlayıp yerin ilerler
+      metin  : tabyanın
+      duyulan: tabia nın
+  REPLACE  ...güneybatısında imparatorluk sarayına bakan
+      metin  : burgbastay
+      duyulan: burgostai
+  REPLACE  ...bakan burgbastay yani saray
+      metin  : tabyası
+      duyulan: tabia sı
+  REPLACE  ...yüzyıllar sonra avusturyalı tarihçi
+      metin  : rihard kroytel
+      duyulan: richard creutel
+  REPLACE  ...ve her seferinde savunanlar
+      metin  : gediği
+      duyulan: gediyi
+  REPLACE  ...eylülün ilk günlerinde saray
+      metin  : tabyası nın
+      duyulan: tabiasının
+  REPLACE  ...düştü eylül de saray
+      metin  : tabyası nın
+      duyulan: tabiasının
+  INSERT   ...çarpışarak hücumu geri püskürttü
+      metin  : (yok)
+      duyulan: don
+  REPLACE  ...de şehir düşmedi i
+      metin  : çeride
+      duyulan: çerde
+  REPLACE  ...ayağa kalkamaz hale gelmişti
+      metin  : ştarhemberg
+      duyulan: schterhemberg
+  REPLACE  ...da vardı bunlardan en
+      metin  : ünlüsü kolşitski ydi
+      duyulan: ünlü su kolschitzky idi
+  INSERT   ...resmi izni alan kişinin
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...diodato olduğu biliniyor ama
+      metin  : kolşitski
+      duyulan: kolschitzky
+  REPLACE  ...i mparatorluk kuvvetlerine loren
+      metin  : dükü karl
+      duyulan: dükükar
+  REPLACE  ...dükü karl komuta ediyordu
+      metin  : bavyera
+      duyulan: bavyara
+  REPLACE  ...prensi maksimilyan emanuel ve
+      metin  : saksonya
+      duyulan: saxonya
+  REPLACE  ...hepsinden önemlisi lehistan kralı
+      metin  : yan sobiyeski
+      duyulan: jan sobieski
+  REPLACE  ...eylülün başında tuna yı
+      metin  : tulln
+      duyulan: tullnı
+  INSERT   ...geçitler etkili biçimde kapatılamadı
+      metin  : (yok)
+      duyulan: do
+  REPLACE  ...eylül de yardım ordusu
+      metin  : kalenberg
+      duyulan: kalenverk
+  ... ve 40 fark daha
+
+metinde olup DUYULMAYAN: 77 kelime | duyulup metinde OLMAYAN: 93
+bölme/birleşme farkı (hata değil, elendi): 35
+
+duyulan metin: tarih-2026-12-05.duyulan.txt

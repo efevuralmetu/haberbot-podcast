@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-05.mp3
+
+beklenen 1991 kelime | duyulan 2002 kelime | eşleşme %91.6
+sayı ifadesi: metinde 254, duyulanda 231  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  INSERT   ...deneye nasıl dönüştürdüğünü anlatıyoruz
+      metin  : (yok)
+      duyulan: paris de yapımcı
+  INSERT   ...başında paris te yapımcı
+      metin  : (yok)
+      duyulan: lu
+  REPLACE  ...gelir ucuz film yapımcı
+      metin  : jorj dö borgar dır
+      duyulan: georges de borgard ır
+  REPLACE  ...borgar dır yıl önce
+      metin  : jan lük godar
+      duyulan: jean luc godard
+  REPLACE  ...ister karşısındaki kadının adı
+      metin  : anyes
+      duyulan: agnès
+  REPLACE  ...asıl mesleği fotoğrafçılıktır yıllarca
+      metin  : jan
+      duyulan: jean
+  REPLACE  ...sinemaya neredeyze kazara girmiştir
+      metin  : ellilerin
+      duyulan: lerin
+  REPLACE  ...olarak düşünmeye başlar para
+      metin  : azsa
+      duyulan: assa
+  REPLACE  ...genç şarkıcı sanat adıyla
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...sanat adıyla kleo tıbbi
+      metin  : tetkikin
+      duyulan: tetkiyin
+  REPLACE  ...tetkikin sonucunu beklemektedir doktorlar
+      metin  : biyopsi
+      duyulan: biopsi
+  REPLACE  ...akşam saatlerinde belli olacaktır
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...geçen bekleyişini anlatır başlık
+      metin  : kleo
+      duyulan: cleo ye
+  REPLACE  ...burada küçük oyun vardır
+      metin  : fransızcada
+      duyulan: fransızca da ye
+  INSERT   ...çağrıştıran deyimdir oysa film
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...film bitmez hikaye saat
+      metin  : buçuk
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ekranda geçen yaklaşık dakika
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...belgesel kesinliği verir varda
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...kameranın arkasında görüntü yönetmeni
+      metin  : jan rabiye
+      duyulan: jean rabie
+  REPLACE  ...yönetmeni jan rabiye vardır
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...çok küçük rollerde görünmüş
+      metin  : korin marşan
+      duyulan: corinne marchand
+  REPLACE  ...kırılgan kadın filmin müziğini
+      metin  : mişel lögran
+      duyulan: michel legrand
+  REPLACE  ...müziğini mişel lögran yazar
+      metin  : lögran
+      duyulan: legrand
+  REPLACE  ...yalnızca müziği yazmakla kalmaz
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...kalmaz kleo nun şarkılarını
+      metin  : besteleyen
+      duyulan: besteliyen
+  REPLACE  ...kartları açan çift el
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...işaret edebileceğini söyler ama
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...buna inanmadığını hissederiz falcı
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...hayal gücünün dünyasını renkle
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...başlamıştır falcının evinden çıkan
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...filmin ilk yarısının anahtarıdır
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...aynalar galerisi olarak kurar
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...dakika bu dönüşümün öncesidir
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...hizmetçisi ve yol arkadaşı
+      metin  : anjel
+      duyulan: angel
+  REPLACE  ...yol arkadaşı anjel vardır
+      metin  : anjel
+      duyulan: angel
+  REPLACE  ...inançlarla örülü dünyada yaşar
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...rivoli caddesi ndeki şapkacıda
+      metin  : kleo
+      duyulan: cleo
+  REPLACE  ...kleo yazın ortasında siyah
+      metin  : kürklü
+      duyulan: kürtlü
+  REPLACE  ...siyah kürklü şapka seçer
+      metin  : anjel
+      duyulan: angel
+  REPLACE  ...içinde boğuştuğu sömürge bunalımından
+      metin  : kleo
+      duyulan: cleo
+  ... ve 66 fark daha
+
+metinde olup DUYULMAYAN: 125 kelime | duyulup metinde OLMAYAN: 144
+bölme/birleşme farkı (hata değil, elendi): 21
+
+duyulan metin: film-2026-12-05.duyulan.txt

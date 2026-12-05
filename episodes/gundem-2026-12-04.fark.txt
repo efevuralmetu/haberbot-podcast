@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-04.mp3
+
+beklenen 1428 kelime | duyulan 1413 kelime | eşleşme %94.8
+sayı ifadesi: metinde 189, duyulanda 105  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...
+      metin  : hürmüz
+      duyulan: gürmüz
+  REPLACE  ...göer abd dışişleri bakanı
+      metin  : marko
+      duyulan: marco
+  REPLACE  ...dışişleri bakanı marko rubio
+      metin  : brüksel
+      duyulan: bruksel
+  REPLACE  ...kushner senatörleer verdikleri kapalı
+      metin  : brifingte
+      duyulan: brefingte
+  REPLACE  ...in kalıcı barış istediğine
+      metin  : inandıklarını
+      duyulan: inandıklarına
+  REPLACE  ...nato genel sekreteri mark
+      metin  : rüte
+      duyulan: rutte
+  INSERT   ...rusya nın enerji altyapısına
+      metin  : (yok)
+      duyulan: tan
+  REPLACE  ...efsanevi yatırımcı warren buffett
+      metin  : ın
+      duyulan: in
+  REPLACE  ...berkshier hathaway şirketi buffett
+      metin  : ın
+      duyulan: in
+  REPLACE  ...yatırım grubuna dönüştürmüştü servetinin
+      metin  : dokuzundan
+      duyulan: undan
+  REPLACE  ...görevini sonunda greg abel
+      metin  : a
+      duyulan: e
+  REPLACE  ...devretmişti washington da diğer
+      metin  : gündem
+      duyulan: günden
+  REPLACE  ...başlığı savunma bakanı pete
+      metin  : hegseth
+      duyulan: hegsett
+  REPLACE  ...pete hegseth başkan trump
+      metin  : hegseth
+      duyulan: hegsett
+  REPLACE  ...konuşulan konusu yapay zekanın
+      metin  : şifrelemeye
+      duyulan: şifreleme
+  REPLACE  ...anahtar boyutlarında geçerli anthropic
+      metin  : de
+      duyulan: te
+  INSERT   ...cezalar şirketin küresel gelirinin
+      metin  : (yok)
+      duyulan: sına
+  REPLACE  ...kadar çıkabiliyor hollanda merkezli
+      metin  : icecat
+      duyulan: iscat
+  REPLACE  ...merkezli icecat şirketi de
+      metin  : chatgpt
+      duyulan: chet gpt
+  REPLACE  ...endeksi sınırlı düşüşle kapanırken
+      metin  : esenpi
+      duyulan: s p
+  INSERT   ...faizi seviyesinin üzerinde yaklaşık
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...artırabileceği beklentisini güçlendiriyor petrolde
+      metin  : brent
+      duyulan: brand
+  DELETE   ...kasım enflasyonu oldu türkiye
+      metin  : i
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...aylık arttı yıllık enflasyon
+      metin  : ekim deki
+      duyulan: ekimdeki den e
+  REPLACE  ...uygulanacak üst sınır oldu
+      metin  : memur
+      duyulan: memmur
+  INSERT   ...alınacak aylık enflasyon ize
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...borsa i stanbul da
+      metin  : bist
+      duyulan: vist
+  INSERT   ...ekonomistlerin kısmı politika faizinin
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ve ardından yapılan olağanüstü
+      metin  : kurultay
+      duyulan: kurulta
+  DELETE   ...en baştan geçersiz sayıyor
+      metin  : şu anda temyiz için yargıtay hukuk dairesi nde bulunuyor ve karar henüz kesinleşmedi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kadroya geçti parti sözcüsü
+      metin  : müslim
+      duyulan: müslüm
+  REPLACE  ...sarı mahkemenin kurultaydaki usulsüzlükleri
+      metin  : cezai
+      duyulan: cezayı
+  INSERT   ...da tespit ettiğini söyledi
+      metin  : (yok)
+      duyulan: en
+  INSERT   ...edilmesi halinde bütçe ocak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...duruşması aralık ta yapılacak
+      metin  : casusluk
+      duyulan: çasusluk
+  REPLACE  ...devamına karar vererek duruşmayı
+      metin  : aralığa
+      duyulan: aralık a
+  REPLACE  ...sürecin sonuçlanması beklendiği için
+      metin  : aralığa
+      duyulan: aralık a
+  REPLACE  ...yer aldı enerji ve
+      metin  : tabii
+      duyulan: tabi
+  REPLACE  ...gün abd ticaret bakanı
+      metin  : lutnick senato da
+      duyulan: lutnik senatoda
+  REPLACE  ...beklentilerini etkilemeye devam edecek
+      metin  : chp
+      duyulan: dhcp
+  ... ve 3 fark daha
+
+metinde olup DUYULMAYAN: 51 kelime | duyulup metinde OLMAYAN: 48
+bölme/birleşme farkı (hata değil, elendi): 16
+
+duyulan metin: gundem-2026-12-04.duyulan.txt

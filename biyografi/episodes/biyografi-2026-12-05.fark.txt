@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-05.mp3
+
+beklenen 2703 kelime | duyulan 2741 kelime | eşleşme %95.7
+sayı ifadesi: metinde 416, duyulanda 295  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...babası evelyn pierrepont kingston
+      metin  : kontuydu
+      duyulan: contu ydu
+  REPLACE  ...zengin aristokratlarından ve kızını
+      metin  : clotworthy skeffington
+      duyulan: claude verthy skaffington
+  INSERT   ...kızını clotworthy skeffington adında
+      metin  : (yok)
+      duyulan: net
+  INSERT   ...düzeni arkasında bıraktı ağustos
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...adamdı keresinde yaşındaki mary
+      metin  : yi
+      duyulan: i
+  REPLACE  ...kendi kendine latince çalıştı
+      metin  : ovidius u
+      duyulan: o videosu
+  INSERT   ...ilk yılları sakin geçti
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...kaçınılmaz kader olarak görüyordu
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...aralık ayında sıra mary
+      metin  : ye
+      duyulan: e
+  REPLACE  ...çevresinde tanınan zekası ve
+      metin  : güzelliğiyle
+      duyulan: güzelliği ile
+  REPLACE  ...süer sonra saray hayatını
+      metin  : hiciv
+      duyulan: hicip
+  REPLACE  ...olarak atandı görevi avusturya
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...macaristan ın karlı ovalarını
+      metin  : aştı belgrad a
+      duyulan: açtı belgra da
+  REPLACE  ...dünyasını görme biçimini değiştirecekti
+      metin  : sofya
+      duyulan: sofia
+  REPLACE  ...merakla süzdü ama mary
+      metin  : yi
+      duyulan: i
+  REPLACE  ...şaşırtan kadınların gösterdiği nezaketti
+      metin  : hiçbiri
+      duyulan: hiç
+  REPLACE  ...edirne ye ulaştılar sultan
+      metin  : ahmed sarayını
+      duyulan: ahmet sarayı nı
+  DELETE   ...dünyasının kapıları açıldı sultan
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...mustafa nın dul eşi
+      metin  : hafize kadın ı
+      duyulan: hafis e kadını
+  REPLACE  ...kadın ı ziyaret etti
+      metin  : hafize
+      duyulan: hafis e
+  REPLACE  ...sofrada ağırladı saray hayatının
+      metin  : içerden
+      duyulan: içeriden
+  INSERT   ...ve bunu yazmıştı nisan
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...den londra daki arkadaşı
+      metin  : sarah chiswel e
+      duyulan: sara çizve ile
+  REPLACE  ...toplanırdı yaşlı kadın büyük
+      metin  : iğneyle
+      duyulan: iğne ile
+  REPLACE  ...yakalanmazdı bugün bu yönteme
+      metin  : variolasyon
+      duyulan: varyolasyon
+  REPLACE  ...kendi çocuğunda denemeyi düşünmemişti
+      metin  : mary
+      duyulan: marie
+  REPLACE  ...niyet şeydi uygulamak başka
+      metin  : mary
+      duyulan: marie
+  INSERT   ...bekledi bu arada ocak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...geldi annesinin adını verdiler
+      metin  : mary
+      duyulan: marie
+  INSERT   ...adını verdiler mary mart
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...iş için şehirden uzaktayken
+      metin  : mary
+      duyulan: marie
+  REPLACE  ...charles maitland adında i
+      metin  : skoç tu mary
+      duyulan: skoçtu marie
+  REPLACE  ...başladılar gün ateş geldi
+      metin  : mary
+      duyulan: marie
+  REPLACE  ...ayağa kalktı oynamaya başladı
+      metin  : mary
+      duyulan: marie
+  REPLACE  ...ay sonra elçi geri
+      metin  : çağrıldı arabuluculuk
+      duyulan: çağırıldı ara buluculuk
+  INSERT   ...umduğu gibi gitmemişti haziran
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ayında londra ya ulaştı
+      metin  : mary
+      duyulan: marie
+  REPLACE  ...londra ya döndükten sonra
+      metin  : mary
+      duyulan: marie
+  REPLACE  ...listeleri her hafta uzuyordu
+      metin  : mary
+      duyulan: marie
+  ... ve 43 fark daha
+
+metinde olup DUYULMAYAN: 74 kelime | duyulup metinde OLMAYAN: 107
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: biyografi-2026-12-05.duyulan.txt

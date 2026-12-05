@@ -1,0 +1,49 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-05.mp3
+
+beklenen 1323 kelime | duyulan 1322 kelime | eşleşme %98.5
+sayı ifadesi: metinde 193, duyulanda 157  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...neredeyze hiç ilgisi yoktur
+      metin  : (yok)
+      duyulan: li
+  INSERT   ...kadar sürüyordu bu gözlemini
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...bu gözlemini yayımlanan psycho
+      metin  : cybernetics
+      duyulan: sibernetics
+  INSERT   ...yarım asır sonra geldi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...üniversite koleji nden sağlık
+      metin  : psikoloğu phillippa lally
+      duyulan: psikologu filippa lali
+  REPLACE  ...izlemek için deney tasarladı
+      metin  : gönüllüye
+      duyulan: gönüllüğe
+  REPLACE  ...öğle yemeğinde parça meyve
+      metin  : yemeyi
+      duyulan: yemeği
+  REPLACE  ...ne kadar otomatik hale
+      metin  : geldiğiydi
+      duyulan: geldiydi
+  INSERT   ...bulgu tek başına kalmadı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...davranışı sabit bağlama bağlamak
+      metin  : lally
+      duyulan: lalle
+  REPLACE  ...maddeye bağımlılık kontrol edilemeyen
+      metin  : kompulsif
+      duyulan: kompülsif
+  REPLACE  ...geri dönen ayaklarla açılır
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 10 kelime | duyulup metinde OLMAYAN: 14
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: psikoloji-2026-12-05.duyulan.txt

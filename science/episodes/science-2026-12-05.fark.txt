@@ -1,0 +1,70 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-05.mp3
+
+beklenen 3126 kelime | duyulan 3114 kelime | eşleşme %99.2
+sayı ifadesi: metinde 88, duyulanda 76  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...the skunk cabbage scientifically
+      metin  : symplocarpus foetidus
+      duyulan: simplicarpus fididus
+  REPLACE  ...an ear of corn
+      metin  : botanists
+      duyulan: buttonists
+  DELETE   ...this craft in the
+      metin  : seventies
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...doesn t come cheap
+      metin  : weight
+      duyulan: wait
+  REPLACE  ...has a close relative
+      metin  : symplocarpus
+      duyulan: simplocarpus
+  REPLACE  ...spadix sitting inside its
+      metin  : spathe
+      duyulan: spath
+  REPLACE  ...agreement that in the
+      metin  : arum
+      duyulan: aurum
+  DELETE   ...pharmacy shelf in the
+      metin  : thirties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the dutch botanist van
+      metin  : herk
+      duyulan: hurk
+  REPLACE  ...van herk was working
+      metin  : sauromatum
+      duyulan: saramatum
+  REPLACE  ...a relative of the
+      metin  : arums
+      duyulan: aurums
+  REPLACE  ...of rotting meat van
+      metin  : herk
+      duyulan: hurk
+  DELETE   ...use to bring down
+      metin  : fevers
+      duyulan: (YOK — atlanmış)
+  DELETE   ...physiological ability in the
+      metin  : nineties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...his german colleague paul
+      metin  : schultze
+      duyulan: schulze
+  DELETE   ...phase that is the
+      metin  : to
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...its surroundings like a
+      metin  : censer
+      duyulan: sensor
+  DELETE   ...makes the next generation
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 21 kelime | duyulup metinde OLMAYAN: 15
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: science-2026-12-05.duyulan.txt

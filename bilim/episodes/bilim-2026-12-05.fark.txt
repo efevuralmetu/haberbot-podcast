@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-05.mp3
+
+beklenen 2049 kelime | duyulan 2089 kelime | eşleşme %95.3
+sayı ifadesi: metinde 189, duyulanda 163  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...eriterek topraktan çıkar hava
+      metin  : eksi
+      duyulan: eksiği
+  REPLACE  ...kukuletanın içine elinizi uzatırsanız
+      metin  : şaşırırsınız
+      duyulan: şaşırırsanız
+  REPLACE  ...kokarca lahanası bilimsel adıyla
+      metin  : simplokarpus fötidus
+      duyulan: simplocarpus fertidus
+  REPLACE  ...öncülerinden fransız doğa bilimci
+      metin  : jan batist lamark
+      duyulan: jean baptiste lamarck
+  REPLACE  ...jan batist lamark tır
+      metin  : lamark
+      duyulan: lamarck de
+  REPLACE  ...gibi çevrelerinin sıcaklığını alırdı
+      metin  : lamark
+      duyulan: lamarck
+  REPLACE  ...sap var botanikçiler buna
+      metin  : spadiks der türkçede
+      duyulan: spadikster türkçe de
+  REPLACE  ...yapı ize kın yaprağı
+      metin  : isıyı
+      duyulan: i syayı
+  REPLACE  ...bu işte ustalaşmış bitki
+      metin  : yetmişlerde
+      duyulan: lerde
+  REPLACE  ...yani termostat gibi davranıyor
+      metin  : biyolojide
+      duyulan: bioloji de
+  REPLACE  ...bedeli de küçük değil
+      metin  : isı
+      duyulan: i ısı
+  REPLACE  ...ağırlığına oranla bazı küçük
+      metin  : hayvanlarınkiyle
+      duyulan: hayvanlarınki ile
+  REPLACE  ...da yakın akrabası var
+      metin  : simplokarpus
+      duyulan: simplocarpus
+  REPLACE  ...içinde kendi sıcaklığını koruyor
+      metin  : isı
+      duyulan: i ısı
+  REPLACE  ...üreten bitkilerin listesi bu
+      metin  : ikisiyle
+      duyulan: ile
+  REPLACE  ...bitkisi olarak da yetiştirilen
+      metin  : filodendron
+      duyulan: flodendron
+  REPLACE  ...türbinlerden başka de dolu
+      metin  : savağı
+      duyulan: sabaha
+  REPLACE  ...da ısıda dağılıp gider
+      metin  : isı
+      duyulan: i si
+  REPLACE  ...kestirmenin adı alternatif oksidaz
+      metin  : mitokondri zarında
+      duyulan: mitochondrizarında
+  REPLACE  ...ama atp ye paketlenmiyor
+      metin  : isı
+      duyulan: i si
+  REPLACE  ...boşa harcıyor bu yol
+      metin  : biyokimyacıların
+      duyulan: bio kimyacıların
+  REPLACE  ...yılanyastığı ailesinin ısınan dokuları
+      metin  : siyanüer
+      duyulan: siyanür e
+  REPLACE  ...bu yola uzun süer
+      metin  : siyanüer
+      duyulan: siyanür e
+  REPLACE  ...zararlı moleküller üretmesini önlüyor
+      metin  : isı
+      duyulan: i ısı
+  REPLACE  ...ama farklı araçla orada
+      metin  : ucpbir
+      duyulan: ucp
+  REPLACE  ...tartışılıyor ancak yılanyastığı ailesinde
+      metin  : başrolü
+      duyulan: başrolu
+  REPLACE  ...rafındaki tanıdık ilaca uzanıyor
+      metin  : otuzlarda
+      duyulan: larda
+  REPLACE  ...sauromatum adlı i ngilizcede
+      metin  : vudu
+      duyulan: voodoo
+  INSERT   ...asır boyunca bilinmedi sonunda
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...asitti isınmadan önceki gün
+      metin  : vudu zambağının
+      duyulan: voodoo zambağı nın
+  REPLACE  ...başlıyordu araştırmacılar bu maddeyi
+      metin  : dışarıdan
+      duyulan: dışardan
+  REPLACE  ...gelebilir adını latince adı
+      metin  : saliks
+      duyulan: salix
+  INSERT   ...çok eskiden beri biliniyordu
+      metin  : (yok)
+      duyulan: salisilik asit
+  REPLACE  ...biliniyordu ve aspirin yani
+      metin  : asetilsalisilik
+      duyulan: acetil salisilik
+  REPLACE  ...dokuları da alarma geçiyor
+      metin  : isı
+      duyulan: i si
+  REPLACE  ...fizyolojik yeteneği daha var
+      metin  : doksanlarda
+      duyulan: larda
+  REPLACE  ...ve alman meslektaşı paul
+      metin  : şultse
+      duyulan: schulze
+  INSERT   ...minik sıcaklık algılayıcıları yerleştirdi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...oturduğu o tanıdık delikli
+      metin  : kozalağa
+      duyulan: kozalığa
+  REPLACE  ...sabah açılıp akşam kapanıyor
+      metin  : isı
+      duyulan: i si
+  ... ve 10 fark daha
+
+metinde olup DUYULMAYAN: 52 kelime | duyulup metinde OLMAYAN: 76
+bölme/birleşme farkı (hata değil, elendi): 22
+
+duyulan metin: bilim-2026-12-05.duyulan.txt

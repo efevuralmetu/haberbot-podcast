@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-05.mp3
+
+beklenen 1683 kelime | duyulan 1679 kelime | eşleşme %94.9
+sayı ifadesi: metinde 228, duyulanda 164  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...hoparlöründen cızırtılı ses yükseldi
+      metin  : ahtung i ki
+      duyulan: ah dung
+  REPLACE  ...halt ardından tane daha
+      metin  : ahtung
+      duyulan: ah dung
+  REPLACE  ...bu oyunun adı castle
+      metin  : volfenştayn
+      duyulan: wolfenstein
+  REPLACE  ...adı castle volfenştayn yani
+      metin  : volfenştayn
+      duyulan: wolfenstein
+  INSERT   ...muse softwaer di muse
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...olan makine apple ii
+      metin  : ydi
+      duyulan: idi
+  REPLACE  ...bu sınırları zorlama merakıydı
+      metin  : volfenştayn
+      duyulan: wolfenstein
+  REPLACE  ...bu deneyimden kalan bilgi
+      metin  : volfenştayn
+      duyulan: wolfenstein
+  DELETE   ...oyunun fikri kaynaktan beslenmişti
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...salonlarında labirentlerde robotlardan kaçtığınız
+      metin  : berzerk
+      duyulan: berserk
+  REPLACE  ...ezberlenecek kesin yol yoktu
+      metin  : volfenştayn kalesi ni
+      duyulan: wolfenstein kalesini
+  REPLACE  ...nin ev bilgisayarlarına commodoer
+      metin  : dörde
+      duyulan: e
+  INSERT   ...tanınan yayıncıları arasına girdi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...oyunu geldi beyond castle
+      metin  : volfenştayn
+      duyulan: wolfenstein
+  REPLACE  ...tersine berlin deki gizli
+      metin  : sığınağa
+      duyulan: sığınığa
+  REPLACE  ...oraya bomba yerleştirmekti gizlilik
+      metin  : öğesi
+      duyulan: öyesi
+  REPLACE  ...kullanıyor nöbetçileer rüşvet verebiliyordu
+      metin  : kağıt
+      duyulan: rahat
+  REPLACE  ...sektörü sert düşüş yaşamıştı
+      metin  : raflarda
+      duyulan: saflarda
+  REPLACE  ...vardı silas warner muse
+      metin  : dan
+      duyulan: den
+  REPLACE  ...tanınan microprose a geçti
+      metin  : volfenştayn
+      duyulan: wolfenstein
+  REPLACE  ...çatısı altındaydı muse ize
+      metin  : seksenlerin
+      duyulan: lerin
+  INSERT   ...muse un tüzel kişiliği
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kimsenin sahiplenmediği boşluğa düşer
+      metin  : volfenştayn
+      duyulan: wolfenstein
+  REPLACE  ...başkalarının kullanmasını yasaklayan tescilli
+      metin  : ad
+      duyulan: at
+  REPLACE  ...muse ortadan kalktıktan sonra
+      metin  : volfenştayn
+      duyulan: wolfenstein
+  REPLACE  ...daha sessiz yol izledi
+      metin  : microprose
+      duyulan: micropros
+  REPLACE  ...ve yazılım projelerinde çalıştı
+      metin  : volfenştayn kalesi ile
+      duyulan: wolfenstein kalesiyle
+  INSERT   ...zaman aynı ölçüde anılmadı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kaynak kodunu ve uyarlamasını
+      metin  : kamuyla
+      duyulan: kamu ile
+  REPLACE  ...parçaları haline gelecekti ama
+      metin  : seksenlerin
+      duyulan: lerin
+  REPLACE  ...sürece tam olarak ölmez
+      metin  : volfenştayn kalesi ni
+      duyulan: wolfenstein kalesini
+  REPLACE  ...oyunlarını yazmaya başlamıştı bile
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...başlamıştı bile doksanların başında
+      metin  : teksas
+      duyulan: texas
+  REPLACE  ...doksanların başında teksas ın
+      metin  : meskit
+      duyulan: mesquite
+  REPLACE  ...john un akrabası değildi
+      metin  : soyadlarının
+      duyulan: soyatlarının
+  REPLACE  ...romero ydu romero gençliğinde
+      metin  : volfenştayn kalesi ni
+      duyulan: wolfenstein kalesini
+  REPLACE  ...o oyunu bu yeni
+      metin  : teknolojiyle
+      duyulan: teknoloji ile
+  REPLACE  ...i sim ekip başta
+      metin  : volfenştayn
+      duyulan: wolfenstein
+  REPLACE  ...beklenmedik şey ortaya çıktı
+      metin  : muse un
+      duyulan: muzeun
+  ... ve 21 fark daha
+
+metinde olup DUYULMAYAN: 73 kelime | duyulup metinde OLMAYAN: 76
+bölme/birleşme farkı (hata değil, elendi): 7
+
+duyulan metin: oyun-2026-12-05.duyulan.txt

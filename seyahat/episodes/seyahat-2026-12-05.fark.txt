@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-05.mp3
+
+beklenen 2165 kelime | duyulan 2168 kelime | eşleşme %96.0
+sayı ifadesi: metinde 234, duyulanda 183  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...bugün yalnızca aile biliyor
+      metin  : ohri de
+      duyulan: oride
+  REPLACE  ...ibarettir ohri gölüne bakan
+      metin  : amfitiyatro
+      duyulan: anfi tiyatro
+  REPLACE  ...şehrin adı antik çağda
+      metin  : lihnidos tu
+      duyulan: lihni
+  REPLACE  ...kolayca benimser roma döneminde
+      metin  : adriyatik
+      duyulan: adriatik
+  REPLACE  ...egnatia yolu buradan geçiyordu
+      metin  : tüccarlar
+      duyulan: hüccarlar
+  REPLACE  ...götüren kardeşin kiril ile
+      metin  : metodiy in
+      duyulan: metodin
+  REPLACE  ...kurduğu manastır şehrin üstündeki
+      metin  : plaoşnik
+      duyulan: plavšnik
+  REPLACE  ...üzerinde yılında tamamlanan yeniden
+      metin  : inşadır
+      duyulan: inşaadır
+  REPLACE  ...ve yüzyıllardan kalma erken
+      metin  : hristiyan
+      duyulan: hıristiyan
+  REPLACE  ...erken hristiyan bazilikalarının mozaik
+      metin  : zeminleri
+      duyulan: teminleri
+  REPLACE  ...üzerine yeni dil getirdi
+      metin  : ohri nin
+      duyulan: orin in
+  DELETE   ...doğduğunu anlar yılında bizans
+      metin  : imparatoru
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yılında bizans imparatoru i
+      metin  : kinci
+      duyulan: mparatoru
+  REPLACE  ...bitirdikten sonra ohri yi
+      metin  : başpiskoposluk
+      duyulan: başbiskoposluk
+  INSERT   ...yaptı bu kilize teşkilatı
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...tanınmışı robev ailesinin konağıdır
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...balık ticaretiyle uğraşıyor mallarını
+      metin  : selaniğe
+      duyulan: selani ye
+  REPLACE  ...içi oyulmuştur dönem bu
+      metin  : oyuğun
+      duyulan: oyunun
+  REPLACE  ...hala türkçe kökenli adıyla
+      metin  : çinar
+      duyulan: çınar
+  REPLACE  ...çan kulesi görünür ezan
+      metin  : sesi ile
+      duyulan: sesiyle
+  REPLACE  ...çıkarılmış istiridye incileri değildir
+      metin  : ohri nin
+      duyulan: orinin
+  REPLACE  ...renkli balığın yerel adıyla
+      metin  : plaşitsa
+      duyulan: plasitza
+  REPLACE  ...denen balığın pullarından yapılır
+      metin  : plaşitsa
+      duyulan: plasitza
+  INSERT   ...yüzdendir bu incilerin hikayesi
+      metin  : (yok)
+      duyulan: leer
+  REPLACE  ...talev ailesinin anlattığına göer
+      metin  : büyükbabaları
+      duyulan: büyük babaları te
+  REPLACE  ...korur i ş yavaştır
+      metin  : usta ile
+      duyulan: ustayla
+  INSERT   ...insanın kavrayışını zorlayan rakamdır
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...gölün dibinde yapılan uluslararası
+      metin  : sondaj
+      duyulan: sondaş
+  REPLACE  ...salyangozlar süngerler kabuklular balıklar
+      metin  : plaşitsa
+      duyulan: plajitsa
+  REPLACE  ...olarak çıkıp arnavutluk üzerinden
+      metin  : adriyatiğe
+      duyulan: adriati ye
+  REPLACE  ...gölden çıkan nehirde yaşandı
+      metin  : altmışlarda kara drin
+      duyulan: larda karadrin
+  REPLACE  ...yolunu kesti yılan balıkları
+      metin  : atlantiğin
+      duyulan: atlantin
+  REPLACE  ...için yine okyanusa dönerdi
+      metin  : ohri
+      duyulan: ori
+  REPLACE  ...nin yılan balıkları da
+      metin  : adriyatik
+      duyulan: adriatik
+  REPLACE  ...insan eliyle bırakılan yavrulardır
+      metin  : ohri
+      duyulan: ori
+  REPLACE  ...alışılmadık hızla belirdiğini söylüyor
+      metin  : ohri
+      duyulan: ori
+  INSERT   ...sayısı belirgin biçimde azaldı
+      metin  : (yok)
+      duyulan: kiki
+  REPLACE  ...son büyük sazlık alanı
+      metin  : studençişta
+      duyulan: studencişte
+  INSERT   ...ohri gölü ve çevresi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...unesco dünya mirası listesi
+      metin  : ne
+      duyulan: ni
+  ... ve 6 fark daha
+
+metinde olup DUYULMAYAN: 49 kelime | duyulup metinde OLMAYAN: 56
+bölme/birleşme farkı (hata değil, elendi): 21
+
+duyulan metin: seyahat-2026-12-05.duyulan.txt

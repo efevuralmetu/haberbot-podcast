@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-05.mp3
+
+beklenen 2409 kelime | duyulan 2423 kelime | eşleşme %97.1
+sayı ifadesi: metinde 283, duyulanda 209  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...
+      metin  : cava
+      duyulan: java
+  INSERT   ...taş sütun yatıyor ve
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kadar beyaz örtünün kalır
+      metin  : çiancur
+      duyulan: çiyancur
+  REPLACE  ...örtünün kalır çiancur bölgesindeki
+      metin  : karyamukti
+      duyulan: karyamupti
+  INSERT   ...kurşun kalem kutusundan dökülmüş
+      metin  : (yok)
+      duyulan: altigen
+  REPLACE  ...burası sıradan tepe değildir
+      metin  : yöreye
+      duyulan: yöreğe
+  REPLACE  ...çalışan arkeolog n j
+      metin  : krom
+      duyulan: chrom
+  REPLACE  ...taş kalıntıları kısaca kaydeder
+      metin  : krom
+      duyulan: chrom
+  REPLACE  ...kaydeder krom un notu
+      metin  : cava
+      duyulan: ceva
+  INSERT   ...olarak kalır ta ki
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yıl geriye bu tepenin
+      metin  : yanardağ
+      duyulan: yanardağı
+  REPLACE  ...zamanlara gitmek gerekir cava
+      metin  : pasifiği
+      duyulan: pasifi yi
+  REPLACE  ...gerekir cava pasifiği çevreleyen
+      metin  : yanardağ
+      duyulan: yanardağı
+  REPLACE  ...sütunsu eklem yapısı der
+      metin  : kuruyan
+      duyulan: kuruyen
+  REPLACE  ...kuruyan göl yatağında çamurun
+      metin  : çokgen
+      duyulan: çok yan
+  REPLACE  ...ulusal arkeoloji araştırma merkezi
+      metin  : seksenlerden
+      duyulan: lerden
+  REPLACE  ...yer bilimcilerindendir amerika daki
+      metin  : kaliforniya teknoloji
+      duyulan: california technology
+  INSERT   ...önemli çalışmalara imza atmıştır
+      metin  : (yok)
+      duyulan: key
+  INSERT   ...uzmanlık alanı yerin okumaktır
+      metin  : (yok)
+      duyulan: tiki de
+  REPLACE  ...kazı açmalarının ötesine geçerek
+      metin  : jeofizik
+      duyulan: geofizik
+  REPLACE  ...bunlara ek olarak tepeye
+      metin  : sondaj
+      duyulan: sondaş
+  INSERT   ...ve kaya örnekleri alındı
+      metin  : (yok)
+      duyulan: ki ki
+  REPLACE  ...kütlesinin insanlar tarafından biçimlendirilip
+      metin  : yontulmasıyla
+      duyulan: yontulması ile
+  INSERT   ...haline geldi ardından ekim
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ekim beklenen an geldi
+      metin  : natavicaca
+      duyulan: natavica
+  REPLACE  ...yayın yapan saygın dergide
+      metin  : archaeological
+      duyulan: arkeological
+  REPLACE  ...yol üzerindeki köyler ziyaretçi
+      metin  : akınıyla
+      duyulan: akını ile
+  REPLACE  ...köyler ziyaretçi akınıyla tanıştı
+      metin  : tepe
+      duyulan: epepe
+  REPLACE  ...natavicaca ekibi tarihleri radyokarbon
+      metin  : yöntemiyle
+      duyulan: yöntemi ile
+  REPLACE  ...olan maddedeki karbon izotoplarının
+      metin  : bozunmasını
+      duyulan: bozulmasını
+  REPLACE  ...hesaplar ekibin tarihlediği malzeme
+      metin  : sondaj
+      duyulan: sondaş
+  REPLACE  ...boyunca doğal yollarla oluşur
+      metin  : arkeoloğun
+      duyulan: arkeologun
+  REPLACE  ...yani yontulmuş olduğu söylenen
+      metin  : lav
+      duyulan: love
+  REPLACE  ...söylenen lav kütlesinin yorumuydu
+      metin  : jeofizik
+      duyulan: geofizik
+  REPLACE  ...iyi örneğiydi i nsan
+      metin  : eli ile
+      duyulan: eliyle
+  REPLACE  ...araştırma dergisini yayımlayan wiley
+      metin  : yayınevi
+      duyulan: yayinevi
+  INSERT   ...ay sürdü sonunda mart
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...dile getirdiği noktayla örtüşüyordu
+      metin  : radyokarbon
+      duyulan: radiokarbon
+  INSERT   ...parçalarıyla ilerliyor endonezya devleti
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...yayımlatan araştırma ekibi vardı
+      metin  : (yok)
+      duyulan: öte
+  ... ve 3 fark daha
+
+metinde olup DUYULMAYAN: 34 kelime | duyulup metinde OLMAYAN: 51
+bölme/birleşme farkı (hata değil, elendi): 18
+
+duyulan metin: arkeoloji-2026-12-05.duyulan.txt

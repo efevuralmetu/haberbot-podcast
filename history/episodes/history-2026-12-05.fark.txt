@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: history-2026-12-05.mp3
+
+beklenen 4124 kelime | duyulan 4117 kelime | eşleşme %98.2
+sayı ifadesi: metinde 219, duyulanda 158  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...army that set out
+      metin  : from edirne
+      duyulan: for mederne
+  REPLACE  ...head was sultan mehmed
+      metin  : the
+      duyulan: iv
+  REPLACE  ...was the grand vizier
+      metin  : merzifonlu kara
+      duyulan: mirzafan lukara
+  REPLACE  ...the household of the
+      metin  : köprülü
+      duyulan: koprula
+  REPLACE  ...grand viziers befoer him
+      metin  : fazıl
+      duyulan: fazil
+  REPLACE  ...fortress crete and wrested
+      metin  : kamianets
+      duyulan: camionettes
+  DELETE   ...without taking the city
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...grand vizier the sultan
+      metin  : travelled
+      duyulan: traveled
+  REPLACE  ...habsburg frontier such as
+      metin  : győr
+      duyulan: gior
+  REPLACE  ...war council gathered in
+      metin  : székesfehérvár
+      duyulan: secafervar
+  REPLACE  ...the crimean khan murad
+      metin  : giray
+      duyulan: gier
+  REPLACE  ...the hungarian nobleman imer
+      metin  : thököly
+      duyulan: thukuli
+  REPLACE  ...upper hungary king louis
+      metin  : the
+      duyulan: xiv
+  REPLACE  ...paper conditions looked moer
+      metin  : favourable
+      duyulan: favorable
+  DELETE   ...estimates generally range between
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...s defenders emperor leopold
+      metin  : the
+      duyulan: i
+  REPLACE  ...the burden of the
+      metin  : defence
+      duyulan: defense
+  REPLACE  ...of the city the
+      metin  : burgbastei
+      duyulan: bergbaste
+  REPLACE  ...the austrian historian richard
+      metin  : kreutel
+      duyulan: kreutl
+  REPLACE  ...from the tower of
+      metin  : saint
+      duyulan: st
+  INSERT   ...state of the city
+      metin  : (yok)
+      duyulan: that
+  REPLACE  ...have received an official
+      metin  : licence
+      duyulan: license
+  REPLACE  ...bavaria and john george
+      metin  : the
+      duyulan: iii
+  REPLACE  ...of al king jan
+      metin  : the
+      duyulan: iii
+  REPLACE  ...relief army reached the
+      metin  : kahlenberg
+      duyulan: kallenberg
+  REPLACE  ...the smal church the
+      metin  : kahlenberg
+      duyulan: kallenberg
+  REPLACE  ...winged cavalry these heavily
+      metin  : armored
+      duyulan: armoured
+  REPLACE  ...heavily armored lancers called
+      metin  : husarz
+      duyulan: hussars
+  REPLACE  ...eastward in disarray toward
+      metin  : győr
+      duyulan: gior
+  REPLACE  ...letter to his wife
+      metin  : marysieńka
+      duyulan: marasenka
+  REPLACE  ...sent to pope innocent
+      metin  : the
+      duyulan: xi
+  REPLACE  ...of the army to
+      metin  : győr
+      duyulan: gior
+  REPLACE  ...the crimean khan murad
+      metin  : giray
+      duyulan: jirai
+  REPLACE  ...clashes took place at
+      metin  : párkány
+      duyulan: parkini
+  REPLACE  ...october the fortress of
+      metin  : esztergom
+      duyulan: estergom
+  REPLACE  ...for years surrendered the
+      metin  : rout
+      duyulan: route
+  REPLACE  ...his own ambition the
+      metin  : valide
+      duyulan: velide
+  REPLACE  ...for the defeat mehmed
+      metin  : the
+      duyulan: iv
+  REPLACE  ...account the chronicle of
+      metin  : fındıklılı
+      duyulan: fundaklala
+  REPLACE  ...chronicle of fındıklılı mehmed
+      metin  : agha
+      duyulan: aga
+  ... ve 18 fark daha
+
+metinde olup DUYULMAYAN: 61 kelime | duyulup metinde OLMAYAN: 59
+bölme/birleşme farkı (hata değil, elendi): 9
+
+duyulan metin: history-2026-12-05.duyulan.txt
