@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-06.mp3
+
+beklenen 2024 kelime | duyulan 2045 kelime | eşleşme %94.8
+sayı ifadesi: metinde 239, duyulanda 181  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...dünya savaşı nın ortasındayız
+      metin  : cephenin
+      duyulan: cefenin
+  REPLACE  ...hışırtılar karışıyor alman fizikçi
+      metin  : haynrih barkhauzen
+      duyulan: heinrich barkhausen
+  INSERT   ...uğraşıyordu savaş bittikten sonra
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...atışı yokken de duyuluyordu
+      metin  : cephenin
+      duyulan: cefenin
+  REPLACE  ...kurulan düzeneklerde de çıkıyordu
+      metin  : barkhauzen
+      duyulan: barkhausen
+  REPLACE  ...bu ıslıkları ilk duyan
+      metin  : barkhauzen
+      duyulan: barkhausen
+  REPLACE  ...ilk duyan barkhauzen değildi
+      metin  : seksenlerde
+      duyulan: lerde
+  REPLACE  ...sonraki yıllarda dağınık ipuçları
+      metin  : otuzların
+      duyulan: ların
+  REPLACE  ...ngiliz radyo mühendisi thomas
+      metin  : eckersley otuzlarda
+      duyulan: ackersley larda
+  REPLACE  ...ortamdan geçerken frekanslarına ayrılıyordu
+      metin  : prizmanın
+      duyulan: prismanın
+  REPLACE  ...birbirinden uzaklaşır ve dinleyiciye
+      metin  : yukarıdan
+      duyulan: yukardan
+  REPLACE  ...kayan ton olarak ulaşır
+      metin  : eckersley
+      duyulan: ackersley
+  REPLACE  ...varış zamanı o frekansın
+      metin  : kareköküyle
+      duyulan: kaer köküyle
+  REPLACE  ...nerede kat ediyordu cevap
+      metin  : ellilerin
+      duyulan: lerin
+  REPLACE  ...araştırmacıdan geldi adı owen
+      metin  : storey ydi storey
+      duyulan: story idi story
+  DELETE   ...başlarında hiçbir çıtırtı olmadan
+      metin  : birdenbier
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...bunlar şeyin yankısına benziyordu
+      metin  : storey
+      duyulan: story
+  REPLACE  ...en üst katmanı olan
+      metin  : iyonosferi
+      duyulan: ionosferi
+  REPLACE  ...tutar ve dağılmasını önler
+      metin  : storey
+      duyulan: story
+  REPLACE  ...kadar belirgin olur bu
+      metin  : storey
+      duyulan: story
+  REPLACE  ...çok seyrek dağıldığı düşünülüyordu
+      metin  : storey
+      duyulan: story
+  REPLACE  ...nin hesabı ize orada
+      metin  : santimetreküp
+      duyulan: santimeter küp
+  REPLACE  ...dolu olduğu anlamına geliyordu
+      metin  : storey
+      duyulan: story
+  INSERT   ...anlamına geliyordu storey sonuçlarını
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...tek yapay uydu yoktu
+      metin  : sputniğin
+      duyulan: sputnik in
+  REPLACE  ...stanford üniversitesi nde robert
+      metin  : helliwel in
+      duyulan: halliwel ın
+  REPLACE  ...yorumlamayı ustalık işine çevirdi
+      metin  : ellilerin
+      duyulan: lerin
+  REPLACE  ...yalnızca aşağı inmiyordu belli
+      metin  : frekansta
+      duyulan: frekans da
+  REPLACE  ...kıvrımı gibi görünüyordu o
+      metin  : burnun
+      duyulan: burunun
+  REPLACE  ...dünyanın yanında antarktika daki
+      metin  : üsler de
+      duyulan: üstlerde
+  INSERT   ...gibi carpenter bu bulguyu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...duvarı yeri sabit değil
+      metin  : güneş
+      duyulan: güneşten
+  REPLACE  ...özellikle sabaha karşı başka
+      metin  : ses de
+      duyulan: seste
+  REPLACE  ...sese uzun zaman önce
+      metin  : ad
+      duyulan: at
+  REPLACE  ...boyunca bazen saatlerce sürüyor
+      metin  : storey
+      duyulan: story teki
+  REPLACE  ...bugün bilinen tablo şöyle
+      metin  : güneş
+      duyulan: güneşten
+  REPLACE  ...duyulduğu buradan anlaşılıyor elektron
+      metin  : seli
+      duyulan: hali
+  INSERT   ...daha yakından bakıldı bunlar
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...ilk amerikan uydusu explorer
+      metin  : (yok)
+      duyulan: in
+  DELETE   ...elektronlar vardı mühendisler bunlara
+      metin  : uydu
+      duyulan: (YOK — atlanmış)
+  ... ve 12 fark daha
+
+metinde olup DUYULMAYAN: 50 kelime | duyulup metinde OLMAYAN: 61
+bölme/birleşme farkı (hata değil, elendi): 32
+
+duyulan metin: bilim-2026-12-06.duyulan.txt

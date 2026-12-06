@@ -1,0 +1,97 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-06.mp3
+
+beklenen 3017 kelime | duyulan 3015 kelime | eşleşme %98.8
+sayı ifadesi: metinde 107, duyulanda 87  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...bolt striking thousands of
+      metin  : kilometres
+      duyulan: kilometers
+  REPLACE  ...an echo that had
+      metin  : travelled
+      duyulan: traveled
+  REPLACE  ...telephone and those telephone
+      metin  : lines
+      duyulan: line
+  REPLACE  ...amplifiers can hear the
+      metin  : enemy s
+      duyulan: enemies
+  DELETE   ...these whistles in the
+      metin  : eighties
+      duyulan: (YOK — atlanmış)
+  DELETE   ...up in the early
+      metin  : thirties
+      duyulan: (YOK — atlanmış)
+  DELETE   ...notes later in the
+      metin  : thirties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...white light into its
+      metin  : colours
+      duyulan: colors
+  REPLACE  ...way not thousands of
+      metin  : kilometres
+      duyulan: kilometers
+  DELETE   ...came in the early
+      metin  : fifties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...as though they had
+      metin  : travelled
+      duyulan: traveled
+  REPLACE  ...somewheer and come back
+      metin  : others
+      duyulan: whistlers
+  REPLACE  ...tens of thousands of
+      metin  : kilometres
+      duyulan: kilometers
+  REPLACE  ...strike that signal had
+      metin  : travelled
+      duyulan: traveled
+  REPLACE  ...the real significance of
+      metin  : storey
+      duyulan: story
+  REPLACE  ...pronounced the separation so
+      metin  : storey
+      duyulan: story
+  REPLACE  ...particles very thinly scattered
+      metin  : storey
+      duyulan: story
+  REPLACE  ...than anyone had imagined
+      metin  : storey
+      duyulan: story
+  REPLACE  ...today as the plasmaspheer
+      metin  : electrons
+      duyulan: tons
+  DELETE   ...craft in the mid
+      metin  : fifties
+      duyulan: (YOK — atlanmış)
+  DELETE   ...international geophysical year of
+      metin  : to
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...hours in his study
+      metin  : storey
+      duyulan: story
+  DELETE   ...turn passed that energy
+      metin  : to
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...in the japanese satellite
+      metin  : arase
+      duyulan: arrays
+  REPLACE  ...measurable contribution to it
+      metin  : relatives
+      duyulan: thousands
+  REPLACE  ...among the forces that
+      metin  : shape
+      duyulan: shaped
+  INSERT   ...hear a quiet night
+      metin  : (yok)
+      duyulan: that
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuronbilim
+
+metinde olup DUYULMAYAN: 29 kelime | duyulup metinde OLMAYAN: 21
+bölme/birleşme farkı (hata değil, elendi): 8
+
+duyulan metin: science-2026-12-06.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-06.mp3
+
+beklenen 2941 kelime | duyulan 2934 kelime | eşleşme %95.0
+sayı ifadesi: metinde 386, duyulanda 284  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...sosyal hizmet otoparkında üzerine
+      metin  : r
+      duyulan: ray
+  INSERT   ...gereken yılı anlatıyoruz nisan
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...o yetişkin olana kadar
+      metin  : ülkeyi
+      duyulan: iyi
+  REPLACE  ...bağlar ama bu sadakat
+      metin  : hafta içinde
+      duyulan: yaşında
+  DELETE   ...sonra küçük kardeş de
+      metin  : annesinin sığındığı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...da doğrudan amcalarına geçerdi
+      metin  : öyle
+      duyulan: öşle
+  INSERT   ...belgeyle onayladı richard temmuz
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...yaz kule bahçesinde oynarken
+      metin  : (yok)
+      duyulan: kaç
+  REPLACE  ...sinde söylentiler kesinlikten daha
+      metin  : hızlı yayılıyordu
+      duyulan: kayılıyordu
+  INSERT   ...işaret ediyordu yüzyıllar sonra
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...aylarından sallanmaya başladı ekim
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...isyanın arkasında daha büyük
+      metin  : ad
+      duyulan: at
+  REPLACE  ...iddiası zayıftı annesi margaret
+      metin  : bofort
+      duyulan: beaufort
+  INSERT   ...ize galli aileden geliyordu
+      metin  : (yok)
+      duyulan: doğun
+  REPLACE  ...somut biçim aldı henry
+      metin  : ren katedrali nde
+      duyulan: wren kathedral inde
+  INSERT   ...kişisel felaketlerle doldu nisan
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...küçük yaşta öldü mart
+      metin  : (yok)
+      duyulan: te
+  DELETE   ...geleceğini bekliyordu sonunda beklediği
+      metin  : gün
+      duyulan: (YOK — atlanmış)
+  INSERT   ...beklediği gün geldi ağustos
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...en güçlü toprak sahiplerinden
+      metin  : ris ap tomas
+      duyulan: rhys abthamas
+  REPLACE  ...bekliyordu i stilanın haberini
+      metin  : alınca
+      duyulan: yakınca
+  REPLACE  ...topladı ve güneybatıya henry
+      metin  : yi
+      duyulan: i
+  REPLACE  ...asıl soru işareti o
+      metin  : bölgenin
+      duyulan: ülkenin
+  REPLACE  ...bölgenin en güçlü ailesiydi
+      metin  : stanley ler tomas
+      duyulan: stanleys thomas
+  REPLACE  ...tudor un annesi margaret
+      metin  : bofort
+      duyulan: beaufort
+  REPLACE  ...strange ara kaçmaya çalıştı
+      metin  : ve
+      duyulan: henry yi
+  REPLACE  ...william stanley nin henry
+      metin  : ye
+      duyulan: e
+  REPLACE  ...geleceğini bildirdi ama ordusunu
+      metin  : kralınkiyle
+      duyulan: kralınki ile
+  DELETE   ...anlatılır her tarafa da
+      metin  : umut veriyor
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...vermiyordu ordular ağustos akşamı
+      metin  : leicestershier daki
+      duyulan: leicester şairdaki
+  REPLACE  ...kuzeyin güçlü soylusu northumberland
+      metin  : kontu
+      duyulan: conte
+  REPLACE  ...bilinmiyordu kralın gerçekten güvenebildiği
+      metin  : kişi
+      duyulan: henry
+  REPLACE  ...norfolk dükü john howard
+      metin  : dı
+      duyulan: tı
+  REPLACE  ...aynı sabah lord stanley
+      metin  : ye
+      duyulan: e
+  REPLACE  ...aksi halde oğlunun başının
+      metin  : vurulacağını
+      duyulan: olacağını
+  REPLACE  ...hiç savaşmamıştı komuta lancaster
+      metin  : davasının
+      duyulan: yıllarının
+  REPLACE  ...davasının deneyimli savaşçısı oxford
+      metin  : kontu
+      duyulan: contu
+  REPLACE  ...öncü kuvvetini sarstı çatışmanın
+      metin  : ortasında
+      duyulan: sırada
+  REPLACE  ...muhafız birliğiyle duruyordu muhtemelen
+      metin  : stanley lerle
+      duyulan: stenleallerle
+  REPLACE  ...nin üzerine saldırdı bu
+      metin  : ortaçağ
+      duyulan: ortaçağı
+  ... ve 65 fark daha
+
+metinde olup DUYULMAYAN: 108 kelime | duyulup metinde OLMAYAN: 113
+bölme/birleşme farkı (hata değil, elendi): 23
+
+duyulan metin: tarih-2026-12-06.duyulan.txt

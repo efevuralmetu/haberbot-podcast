@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-06.mp3
+
+beklenen 1846 kelime | duyulan 1835 kelime | eşleşme %95.3
+sayı ifadesi: metinde 246, duyulanda 182  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...delikanlının önünde tandy firmasının
+      metin  : trs
+      duyulan: tr
+  REPLACE  ...yıllarda britanya da tuhaf
+      metin  : çağ
+      duyulan: çağı
+  REPLACE  ...daha önce trs ve
+      metin  : vic
+      duyulan: wic
+  REPLACE  ...oyun yazmıştı liverpool daki
+      metin  : bug byte
+      duyulan: bugbite
+  REPLACE  ...daki bug byte yani
+      metin  : böcek bayt
+      duyulan: böcekbite
+  INSERT   ...dan oyun geldi aklına
+      metin  : (yok)
+      duyulan: b
+  REPLACE  ...oyun geldi aklına bil
+      metin  : hog
+      duyulan: hoge
+  INSERT   ...için yaptığı miner yani
+      metin  : (yok)
+      duyulan: un
+  REPLACE  ...madenci nin kahramanı madenci
+      metin  : willy
+      duyulan: willey
+  REPLACE  ...kahramanı madenci willy dir
+      metin  : willy
+      duyulan: willey
+  REPLACE  ...efsane yapan şey ize
+      metin  : tuhaflığıydı
+      duyulan: tuhaflığı idi
+  REPLACE  ...adı eugene in i
+      metin  : ni
+      duyulan: nyi
+  REPLACE  ...kesintisiz müzik çalmayı başardı
+      metin  : grig
+      duyulan: grigg
+  REPLACE  ...bu küçük mucizeydi oyun
+      metin  : içi
+      duyulan: için
+  INSERT   ...bu ölçüde duyuluyordu oyun
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...duyuluyordu oyun önce böcek
+      metin  : bayt
+      duyulan: byte
+  REPLACE  ...yanında götürebildi smith böcek
+      metin  : bayt tan
+      duyulan: byte dan
+  INSERT   ...bu bekleyişin karşılığı da
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...çalıyor oyun boyunca da
+      metin  : betoven
+      duyulan: beethoven
+  REPLACE  ...kuşların uçuştuğu bahçenin içinden
+      metin  : geçiliyordu
+      duyulan: çıkıyordu
+  INSERT   ...son derece etkileyiciydi oyun
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kart yazılım projeleri korsan
+      metin  : kopyalarla
+      duyulan: oyuncularla
+  REPLACE  ...renk körü oyuncular kartı
+      metin  : kullanmakta
+      duyulan: olmamakta
+  REPLACE  ...çok daha derindeydi oyuncular
+      metin  : malikanede
+      duyulan: malikhanede
+  REPLACE  ...de sonsuz ölüm döngüsüne
+      metin  : yakalanıyordu
+      duyulan: dönüyordu
+  REPLACE  ...göer bu bilerek konmuş
+      metin  : zorluk unsuruydu
+      duyulan: doğurulurdu
+  REPLACE  ...unsuruydu etkilenen odalar zehirli
+      metin  : gazla
+      duyulan: gazda
+  REPLACE  ...zehirli gazla dolmuştu dolayısıyla
+      metin  : willy nin
+      duyulan: wilin in
+  REPLACE  ...oyuncular oyunun bu haliyle
+      metin  : bitirilemeyeceğini
+      duyulan: bilemeyeceğini
+  REPLACE  ...edince kodun içine daldılar
+      metin  : spectrum
+      duyulan: spektrum
+  REPLACE  ...spectrum da bunun için
+      metin  : poke
+      duyulan: pok
+  REPLACE  ...geri çekti ve oyuncular
+      metin  : dergilerde
+      duyulan: özellerde
+  REPLACE  ...yoktu kaset kez çoğaltılıp
+      metin  : dükkanlara
+      duyulan: insanlara
+  REPLACE  ...düzelten oyuncu topluluğu doğuyordu
+      metin  : spectrum
+      duyulan: spektrum
+  REPLACE  ...başka sır da hile
+      metin  : koduyla
+      duyulan: kodu ile
+  DELETE   ...madenci nin yazılım projeleri
+      metin  : sürümünde
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...sürücü belgesinin numarasıydı böcek
+      metin  : bayt
+      duyulan: byte
+  REPLACE  ...gelen typewriter idi sosyete
+      metin  : willy
+      duyulan: willi
+  REPLACE  ...değiştirdi ve gizli kelime
+      metin  : writetyper
+      duyulan: ritety per
+  ... ve 25 fark daha
+
+metinde olup DUYULMAYAN: 64 kelime | duyulup metinde OLMAYAN: 67
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: oyun-2026-12-06.duyulan.txt

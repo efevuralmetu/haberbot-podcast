@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-06.mp3
+
+beklenen 2458 kelime | duyulan 2495 kelime | eşleşme %95.3
+sayı ifadesi: metinde 463, duyulanda 335  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kalmış küçük kasaba var
+      metin  : koprjivnitse
+      duyulan: koprijivnice
+  INSERT   ...yol aşağı yukarı belliydi
+      metin  : (yok)
+      duyulan: do
+  INSERT   ...aşağı yukarı belliydi eylül
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ailenin oğlu için okumak
+      metin  : lükstü
+      duyulan: lüksdü
+  INSERT   ...gerekiyordu bu yaşına geldiğinde
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...geldiğinde evinden ayrılıp yakındaki
+      metin  : zlin
+      duyulan: zelin
+  REPLACE  ...yakındaki zlin şehrine gitti
+      metin  : zlin
+      duyulan: zelin
+  INSERT   ...uyuyordu sonra savaş geldi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...çek topraklarını işgal etti
+      metin  : bohemya
+      duyulan: bohemia
+  REPLACE  ...işgal etti bohemya ve
+      metin  : moravya
+      duyulan: moravia
+  INSERT   ...şte bu kasvetli günlerde
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...olmayan bu çocuk sırf
+      metin  : inadıyla
+      duyulan: inadı ile
+  REPLACE  ...sormayı ve okumayı seviyordu
+      metin  : fin
+      duyulan: piff in
+  INSERT   ...deneyimli koşucuları geçmeye başladı
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...asıl dönüşüm henüz başlamamıştı
+      metin  : zlin in
+      duyulan: zilinin
+  INSERT   ...koşma biçimini icat edecekti
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ayakkabısının içinde uçacaktı ama
+      metin  : zátopeği
+      duyulan: zatopek i
+  INSERT   ...içinde metrelik tekrarların sayısı
+      metin  : (yok)
+      duyulan: den a tan a
+  INSERT   ...bazı günler bu sayının
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...kendini sakatlayacağından korkuyordu ama
+      metin  : zátopeğin
+      duyulan: zatopek in
+  REPLACE  ...nefesini tuttuğu her gün
+      metin  : direk
+      duyulan: direkt
+  REPLACE  ...ıslak çamaşırların dolu olduğu
+      metin  : leğende
+      duyulan: leyende
+  INSERT   ...i lk uluslararası sınavı
+      metin  : (yok)
+      duyulan: da
+  DELETE   ...ama dünya henüz tanımıyordu
+      metin  : i ki
+      duyulan: (YOK — atlanmış)
+  INSERT   ...sonra durum tamamen değişti
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yarışın ortasında tempoyu öyle
+      metin  : yükseltti
+      duyulan: yükselti
+  REPLACE  ...finalinde yağmurdan çamura dönmüş
+      metin  : pistte
+      duyulan: piste
+  REPLACE  ...dönmüş pistte belçikalı gaston
+      metin  : rayf e
+      duyulan: reife
+  INSERT   ...sonraki yıllar rekor yağmuruydu
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...metrede dünya rekorunu kırdı
+      metin  : brüksel
+      duyulan: de bruksel
+  INSERT   ...hem metrede şampiyon oldu
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...koşan ilk insan oldu
+      metin  : (yok)
+      duyulan: den e
+  REPLACE  ...daki meter finalinde hiçbir
+      metin  : zaafiyet
+      duyulan: zafiyet
+  REPLACE  ...neredeyze omuz omuzaydı fransız
+      metin  : alen mimun
+      duyulan: allen miemun
+  REPLACE  ...alen mimun alman herbert
+      metin  : şade
+      duyulan: schade
+  REPLACE  ...şade i ngiliz chris
+      metin  : chataway
+      duyulan: chathaway
+  REPLACE  ...ve zatopek son virajda
+      metin  : chataway
+      duyulan: chathaway
+  INSERT   ...yaptı ve herkesi geçti
+      metin  : (yok)
+      duyulan: don
+  REPLACE  ...geçti dakika saniyeyi aşan
+      metin  : dereceyle
+      duyulan: derece ile
+  REPLACE  ...o günün asıl hikayesi
+      metin  : pistte
+      duyulan: piste
+  ... ve 37 fark daha
+
+metinde olup DUYULMAYAN: 69 kelime | duyulup metinde OLMAYAN: 103
+bölme/birleşme farkı (hata değil, elendi): 20
+
+duyulan metin: biyografi-2026-12-06.duyulan.txt

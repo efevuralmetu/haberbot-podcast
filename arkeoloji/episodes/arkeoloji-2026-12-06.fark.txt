@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-06.mp3
+
+beklenen 2685 kelime | duyulan 2687 kelime | eşleşme %95.7
+sayı ifadesi: metinde 389, duyulanda 288  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...yapılarını burada yükseltti burası
+      metin  : çako
+      duyulan: chaco
+  INSERT   ...biçiminde dev yapı uzanıyor
+      metin  : (yok)
+      duyulan: da
+  DELETE   ...bonito yani güzel kasaba
+      metin  : ad kaldı
+      duyulan: (YOK — atlanmış)
+  DELETE   ...boyunca aşama aşama sürdü
+      metin  : en hareketli dönem
+      duyulan: (YOK — atlanmış)
+  INSERT   ...hiç girmediği hücreler bunlara
+      metin  : (yok)
+      duyulan: u
+  REPLACE  ...başlı başına ustalık işi
+      metin  : chacolu
+      duyulan: çalkolu
+  REPLACE  ...işi chacolu ustalar ortaya
+      metin  : molozdan
+      duyulan: mollozdan
+  DELETE   ...ve kalın sıralar kumaş
+      metin  : deseni
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ve çevresindeki öteki büyük
+      metin  : yapıların
+      duyulan: dağların
+  REPLACE  ...binlerce düzgün çam ve
+      metin  : köknar
+      duyulan: kökner
+  REPLACE  ...ötedeki dağlardan özellikle batıdaki
+      metin  : çuska dağları ndan
+      duyulan: cuska dağlarından
+  REPLACE  ...dağları ndan ve güneydeki
+      metin  : taylor dağı ndan
+      duyulan: tyler dağından
+  REPLACE  ...yüzlerce kilometrelik bölgede de
+      metin  : çako
+      duyulan: chaco
+  INSERT   ...de çako tarzında yapılmış
+      metin  : (yok)
+      duyulan: yi
+  REPLACE  ...arkeolog değil çiftçiydi richard
+      metin  : wetheril
+      duyulan: wetteril
+  INSERT   ...yetiştiren quaker ailesinin oğluydu
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...not etmeye özen gösteriyordu
+      metin  : wetheril çako
+      duyulan: da wetteril chaco
+  REPLACE  ...talbot ve fred hyde
+      metin  : kardeşlerin
+      duyulan: gençlerin
+  REPLACE  ...yanına deniz kabuğundan yapılmış
+      metin  : boru konmuştu
+      duyulan: boruk olmuştu
+  REPLACE  ...yanı da var sonra
+      metin  : binlerde
+      duyulan: lerde
+  REPLACE  ...penn state üniversitesi nden
+      metin  : stephen plog
+      duyulan: steven pilock
+  REPLACE  ...nden stephen plog ve
+      metin  : carrie
+      duyulan: carey
+  INSERT   ...müzedeki kemikleri yeniden incelediler
+      metin  : (yok)
+      duyulan: dot
+  REPLACE  ...zengin hazinesi armağan edilmişti
+      metin  : wetheril in
+      duyulan: wetteril ın
+  REPLACE  ...buluntuların dışarı taşınması ve
+      metin  : wetheril
+      duyulan: wetteril
+  INSERT   ...tepki çekti federal hükümet
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...soruşturma başlattı ve kazılar
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...etkili oldu yıl sonra
+      metin  : çako
+      duyulan: chaco
+  REPLACE  ...ulusal anıt ilan edildi
+      metin  : wetheril
+      duyulan: wetteril
+  INSERT   ...ize kanyondan hiç ayrılmadı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...çiftliğinin yakınında anlaşmazlık sonrasında
+      metin  : navaho
+      duyulan: navajo
+  REPLACE  ...nın yakınındaki küçük mezarlıktadır
+      metin  : hyde
+      duyulan: hayde
+  REPLACE  ...ekibi kanyondan yüzlerce sandık
+      metin  : eşya
+      duyulan: eşyağı
+  REPLACE  ...durdu sonunda konuştuklarında anlattıkları
+      metin  : çako
+      duyulan: chaco
+  REPLACE  ...oda ötesinde numaralı odada
+      metin  : wetheril
+      duyulan: wetteril
+  INSERT   ...neydi o şey cevap
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ünlü çikolata üreticisi hershey
+      metin  : nin
+      duyulan: in
+  REPLACE  ...laboratuvarında çalışan kimyager jeffrey
+      metin  : hurst
+      duyulan: hearst
+  REPLACE  ...jeffrey hurst e gönderdi
+      metin  : hurst
+      duyulan: hurt
+  REPLACE  ...yani maya ve sonra
+      metin  : aztek
+      duyulan: aztec
+  ... ve 35 fark daha
+
+metinde olup DUYULMAYAN: 65 kelime | duyulup metinde OLMAYAN: 86
+bölme/birleşme farkı (hata değil, elendi): 27
+
+duyulan metin: arkeoloji-2026-12-06.duyulan.txt

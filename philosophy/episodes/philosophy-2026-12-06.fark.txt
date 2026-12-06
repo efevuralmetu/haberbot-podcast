@@ -1,0 +1,106 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-06.mp3
+
+beklenen 3688 kelime | duyulan 3687 kelime | eşleşme %99.2
+sayı ifadesi: metinde 131, duyulanda 113  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...face stil appears the
+      metin  : dollar
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...debt not a murder
+      metin  : it is
+      duyulan: read his
+  REPLACE  ...end the solution the
+      metin  : gentlemen
+      duyulan: gentleman
+  INSERT   ...faces difficult days ahead
+      metin  : (yok)
+      duyulan: that
+  REPLACE  ...back much further than
+      metin  : weehawken
+      duyulan: we hawken
+  REPLACE  ...greek word for it
+      metin  : timē
+      duyulan: teme
+  INSERT   ...among the dead achilles
+      metin  : (yok)
+      duyulan: s
+  DELETE   ...a crack within it
+      metin  : nearly
+      duyulan: (YOK — atlanmış)
+  DELETE   ...rocky ledge in hobbes
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...immanuel kant living in
+      metin  : königsberg
+      duyulan: konigsberg
+  DELETE   ...honor belongs to hobbes
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  DELETE   ...in the quran the
+      metin  : seventieth
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the seventieth verse of
+      metin  : surah
+      duyulan: sura
+  REPLACE  ...the arabic word is
+      metin  : karramna
+      duyulan: karamna
+  REPLACE  ...particular class those who
+      metin  : proved
+      duyulan: prove
+  REPLACE  ...verse the verse of
+      metin  : surah
+      duyulan: sura
+  REPLACE  ...verse of surah al
+      metin  : hujurat
+      duyulan: hujrat
+  REPLACE  ...wheer tribal honor pride
+      metin  : in
+      duyulan: and
+  DELETE   ...fame and the standing
+      metin  : won
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...he taught at the
+      metin  : nizamiyya
+      duyulan: nizamiyah
+  REPLACE  ...of standing and to
+      metin  : riya
+      duyulan: ria
+  REPLACE  ...as wel the word
+      metin  : haysiyet
+      duyulan: hasiyat
+  REPLACE  ...from the french word
+      metin  : honneur
+      duyulan: honor
+  REPLACE  ...world of the duel
+      metin  : şeref
+      duyulan: sherif
+  REPLACE  ...s analysis sharpens again
+      metin  : jah
+      duyulan: ja
+  REPLACE  ...the possession of hearts
+      metin  : someone
+      duyulan: anyone
+  REPLACE  ...of social media celebrity
+      metin  : qandeel baloch
+      duyulan: kondel belak
+  INSERT   ...bringing shame a family
+      metin  : (yok)
+      duyulan: that
+  REPLACE  ...to dignity kant and
+      metin  : surah
+      duyulan: sura
+  REPLACE  ...or someone else s
+      metin  : can
+      duyulan: to
+  REPLACE  ...today s episode of
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 30 kelime | duyulup metinde OLMAYAN: 28
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: philosophy-2026-12-06.duyulan.txt

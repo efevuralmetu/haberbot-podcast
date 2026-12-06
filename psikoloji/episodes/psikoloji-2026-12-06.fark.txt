@@ -1,0 +1,40 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-06.mp3
+
+beklenen 1359 kelime | duyulan 1360 kelime | eşleşme %98.9
+sayı ifadesi: metinde 182, duyulanda 173  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...ah yiyemem diyetteyim diyor
+      metin  : öteki
+      duyulan: öyletteki
+  INSERT   ...bilimsel olarak da sınandı
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...vanessa patrick ve henrik
+      metin  : hagtvet
+      duyulan: hacktvet
+  REPLACE  ...atıştırmalık seçebileceklerini öğrendiler seçenekler
+      metin  : çikolata ile
+      duyulan: çikolatayla
+  REPLACE  ...demeleri herhangi kalıp verilmeden
+      metin  : gün
+      duyulan: doğungün
+  INSERT   ...vermemeye karar veren saat
+      metin  : (yok)
+      duyulan: den
+  INSERT   ...sonra bakamıyorum yerine saat
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...açıklamasız bırakmak patrick ve
+      metin  : hagtvet
+      duyulan: haktüvet
+  REPLACE  ...bırakmak kadar kısa olabiliyor
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 7 kelime | duyulup metinde OLMAYAN: 9
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: psikoloji-2026-12-06.duyulan.txt

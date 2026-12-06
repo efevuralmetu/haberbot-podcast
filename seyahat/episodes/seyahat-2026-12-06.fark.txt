@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-06.mp3
+
+beklenen 2027 kelime | duyulan 1986 kelime | eşleşme %95.2
+sayı ifadesi: metinde 168, duyulanda 142  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...salonlarında yapar sonra bambu
+      metin  : sedyelerin
+      duyulan: sediyelerin
+  INSERT   ...olduğunda bali susacaktır sabah
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...başlayan bu sessizliğin adı
+      metin  : nyepi
+      duyulan: niyapi
+  REPLACE  ...boşalır adanın uluslararası havalimanı
+      metin  : ngurah rai
+      duyulan: murah ray
+  REPLACE  ...vardır köy bekçileri balililerin
+      metin  : peçalang
+      duyulan: peçalan
+  REPLACE  ...onlardan kurtulmuş olur ama
+      metin  : nyepi nin
+      duyulan: niyepinin
+  REPLACE  ...sokaklarda dolaştırılması asıl olarak
+      metin  : seksenlerde
+      duyulan: lerde
+  REPLACE  ...kendini yeniden yaratan şeydir
+      metin  : nyepi den
+      duyulan: niepiden
+  REPLACE  ...gölün yakınındaki batur köyündeydi
+      metin  : yanardağ
+      duyulan: da yanardağı
+  REPLACE  ...yarısında yaşanan olay gösterdi
+      metin  : yetmişlerde
+      duyulan: lerde
+  REPLACE  ...su tapınaklarının ritüel takvimi
+      metin  : kalkınmanın
+      duyulan: yakınmanın
+  REPLACE  ...bu sırada amerikalı antropolog
+      metin  : stephen
+      duyulan: steven
+  DELETE   ...hiçbir merkezi plancı olmadan
+      metin  : yüzyıllar içinde
+      duyulan: (YOK — atlanmış)
+  INSERT   ...tören lansing bu çalışmasını
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...rafine ekolojik yönetim biçimiydi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...olmak üzeer dünya mirası
+      metin  : listesi ne
+      duyulan: listesini
+  REPLACE  ...batukaru dağının yamaçlarında uzanan
+      metin  : catiluvih
+      duyulan: çatiluvih
+  REPLACE  ...okyanusa bakan kayalıkların tepesinde
+      metin  : amfitiyatro dolar
+      duyulan: anfitiyat rodolar
+  REPLACE  ...bu gösterinin adı keçak
+      metin  : ve çoğu ziyaretçi bali nin kadim ruhunu izlediğini düşünür gerçek daha karmaşıktır kecağın
+      duyulan: keçak ın
+  REPLACE  ...korosu balililerin trans törenlerinden
+      metin  : sangyang
+      duyulan: sanyang
+  REPLACE  ...bugünkü sahne gösterisi biçimini
+      metin  : otuzlarda
+      duyulan: larda
+  REPLACE  ...otuzlarda aldı balili dansçı
+      metin  : vayan limbak
+      duyulan: wayan limbach
+  REPLACE  ...alman ressam ve müzisyen
+      metin  : valter şpis
+      duyulan: walter shipis
+  REPLACE  ...şpis trans korosunu ramayana
+      metin  : hikayesiyle
+      duyulan: hikayesi ile
+  REPLACE  ...filmler için düzenlenmişti bu
+      metin  : kecağı
+      duyulan: kekağı
+  REPLACE  ...sanatı haline getirdi ama
+      metin  : kecağın
+      duyulan: kekağın
+  REPLACE  ...arasındaki ilişkinin özeti gibidir
+      metin  : ada kendisine bakan gözleer
+      duyulan: balilileer
+  DELETE   ...yıkanıyor golf sahalarında yürüyor
+      metin  : otel odasının
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ngiliz araştırmacı stroma cole
+      metin  : un
+      duyulan: ın
+  INSERT   ...yarıdan fazlası bazı tahminlerde
+      metin  : (yok)
+      duyulan: i
+  DELETE   ...tam burada önceki bölümde
+      metin  : anlattığımız sistem çatırdamaya başlıyor
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...çatırdamaya başlıyor subak suyun
+      metin  : yukarıdan
+      duyulan: yukardan
+  REPLACE  ...aile için tarlayı yatırımcıya
+      metin  : kiralamak
+      duyulan: kira almak
+  REPLACE  ...otellerin mutfağına resepsiyonuna plajdaki
+      metin  : sörf
+      duyulan: surf
+  DELETE   ...en acı yanı şu
+      metin  : bali yi ziyaret edenlerin
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...tarlaları görmek için geliyor
+      metin  : catiluvih in
+      duyulan: katiluvihin
+  DELETE   ...geri döndüren kuyular açıyor
+      metin  : bunların
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ışığı gecenin karanlığında saklı
+      metin  : nyepi
+      duyulan: niyapi
+  DELETE   ...değil elbette sadece saat
+      metin  : ama bali nin kendisini
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...cinlerini değil plastik çöpü
+      metin  : beton yığınlarını kurumuş
+      duyulan: genç
+  ... ve 1 fark daha
+
+metinde olup DUYULMAYAN: 75 kelime | duyulup metinde OLMAYAN: 44
+bölme/birleşme farkı (hata değil, elendi): 23
+
+duyulan metin: seyahat-2026-12-06.duyulan.txt

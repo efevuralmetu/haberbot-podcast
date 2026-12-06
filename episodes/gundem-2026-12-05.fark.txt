@@ -1,0 +1,88 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-05.mp3
+
+beklenen 1303 kelime | duyulan 1308 kelime | eşleşme %95.7
+sayı ifadesi: metinde 261, duyulanda 145  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...saldırılar düzenlenebileceği uyarısını da
+      metin  : yineledi
+      duyulan: yeniledi
+  DELETE   ...in bu ay düzenlenecek
+      metin  : gyirmi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...abd de grip vakaları
+      metin  : hızla
+      duyulan: hızlı
+  REPLACE  ...olanlar için aşı çağrısını
+      metin  : yineledi
+      duyulan: yeneledi
+  REPLACE  ...micron ve coreweave gibi
+      metin  : çip
+      duyulan: chip
+  INSERT   ...ve halka arz planını
+      metin  : (yok)
+      duyulan: ye
+  REPLACE  ...dikkat çeken gelişme var
+      metin  : reuters ın
+      duyulan: brutus un
+  REPLACE  ...görülüyor amazon un bulut
+      metin  : aws
+      duyulan: obavize
+  REPLACE  ...şirketlerin kendi veri merkezlerinde
+      metin  : claude
+      duyulan: cloud
+  REPLACE  ...kurulumu ve yönetiminin ize
+      metin  : aws
+      duyulan: ws
+  REPLACE  ...abd deki cezaevlerinden yaklaşık
+      metin  : gigabayt
+      duyulan: gb
+  INSERT   ...yıllık abd tahvil faizi
+      metin  : (yok)
+      duyulan: den e
+  REPLACE  ...jones endeksi kayıpla puana
+      metin  : esenpi
+      duyulan: s p
+  INSERT   ...satış baskısı belirgin bitcoin
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...varili düşüşle dolar abd
+      metin  : ham
+      duyulan: han
+  REPLACE  ...haftayı sınırlı yükselişle tamamladı
+      metin  : bist
+      duyulan: bis
+  REPLACE  ...yanı sıra gazeteciler şirin
+      metin  : payzın
+      duyulan: payzen
+  REPLACE  ...kalıcı barış ve istikrarın
+      metin  : önemi ele
+      duyulan: önemiyle
+  REPLACE  ...en önemli verisi enflasyondu
+      metin  : tüi k
+      duyulan: tuik
+  REPLACE  ...kaldı yıllık enflasyon ize
+      metin  : ekimdeki
+      duyulan: ekim deki den e
+  INSERT   ...ize ekimdeki yükselerek yeniden
+      metin  : (yok)
+      duyulan: un
+  INSERT   ...bilinen b endeksi yıllık
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...ndaki gelişmeler ve f
+      metin  : (yok)
+      duyulan: nın
+  REPLACE  ...fiyatları açısından yakından izlenecek
+      metin  : chp
+      duyulan: ccp
+  REPLACE  ...olacak gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 22 kelime | duyulup metinde OLMAYAN: 30
+bölme/birleşme farkı (hata değil, elendi): 20
+
+duyulan metin: gundem-2026-12-05.duyulan.txt

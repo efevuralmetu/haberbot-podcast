@@ -1,0 +1,130 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: history-2026-12-06.mp3
+
+beklenen 4436 kelime | duyulan 4427 kelime | eşleşme %98.9
+sayı ifadesi: metinde 236, duyulanda 170  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...for
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...in april king edward
+      metin  : the
+      duyulan: iv
+  REPLACE  ...the throne as edward
+      metin  : the
+      duyulan: v
+  REPLACE  ...clergyman declared that edward
+      metin  : the
+      duyulan: iv
+  REPLACE  ...at westminster as richard
+      metin  : the
+      duyulan: iii
+  REPLACE  ...england of that time
+      metin  : rumor
+      duyulan: rumors
+  REPLACE  ...and most of the
+      metin  : rumours
+      duyulan: rumors
+  REPLACE  ...form at christmas in
+      metin  : rennes
+      duyulan: wren
+  REPLACE  ...the daughter of edward
+      metin  : the
+      duyulan: iv
+  REPLACE  ...over to the king
+      metin  : rhys ap
+      duyulan: resape
+  REPLACE  ...to another a few
+      metin  : kilometres
+      duyulan: kilometers
+  REPLACE  ...to the tudor historian
+      metin  : polydoer vergil
+      duyulan: polydor vergal
+  REPLACE  ...the ground sir john
+      metin  : cheyne
+      duyulan: chain
+  REPLACE  ...in his play richard
+      metin  : the
+      duyulan: iii
+  REPLACE  ...line the tudor historian
+      metin  : polydoer vergil
+      duyulan: polydor virgil
+  REPLACE  ...him acknowledge his courage
+      metin  : vergil
+      duyulan: virgil
+  REPLACE  ...of the time john
+      metin  : rous
+      duyulan: rouse
+  REPLACE  ...with his death richard
+      metin  : the
+      duyulan: iii
+  DELETE   ...had ruled england for
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...of a hawthorn bush
+      metin  : that
+      duyulan: its
+  REPLACE  ...crown hil as henry
+      metin  : the
+      duyulan: vii
+  REPLACE  ...was dead and no
+      metin  : impostor
+      duyulan: imposter
+  REPLACE  ...years passed in henry
+      metin  : the
+      duyulan: vii
+  DELETE   ...not last in the
+      metin  : thirties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...in the thirties henry
+      metin  : the
+      duyulan: viii
+  REPLACE  ...brushstroke his play richard
+      metin  : the
+      duyulan: iii
+  DELETE   ...written in the early
+      metin  : nineties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today as the richard
+      metin  : the
+      duyulan: iii
+  REPLACE  ...not a history professor
+      metin  : philippa
+      duyulan: felipe
+  REPLACE  ...member of the richard
+      metin  : the
+      duyulan: iii
+  REPLACE  ...supervision of the osteologist
+      metin  : jo
+      duyulan: joe
+  DELETE   ...slender man in his
+      metin  : thirties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...analysis led by geneticist
+      metin  : turi king
+      duyulan: tureking
+  REPLACE  ...doubt that of richard
+      metin  : the
+      duyulan: iii
+  DELETE   ...the probability stood at
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the of march richard
+      metin  : the
+      duyulan: iii
+  REPLACE  ...survey led by glenn
+      metin  : foard
+      duyulan: ford
+  REPLACE  ...old marsh a few
+      metin  : kilometres
+      duyulan: kilometers
+  REPLACE  ...today s episode of
+      metin  : nöron tarih
+      duyulan: neurontary
+
+metinde olup DUYULMAYAN: 44 kelime | duyulup metinde OLMAYAN: 35
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: history-2026-12-06.duyulan.txt
