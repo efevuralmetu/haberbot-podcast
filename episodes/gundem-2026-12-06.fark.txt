@@ -1,0 +1,118 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-06.mp3
+
+beklenen 1301 kelime | duyulan 1310 kelime | eşleşme %95.1
+sayı ifadesi: metinde 226, duyulanda 126  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...yapılan ilk genel seçim
+      metin  : (yok)
+      duyulan: lik
+  REPLACE  ...söylediği ve i ran
+      metin  : devrim muhafızları na
+      duyulan: devri muhafızlarına
+  REPLACE  ...washington ize olayı araştırıyor
+      metin  : devrim
+      duyulan: devri
+  REPLACE  ...washington da başka önemli
+      metin  : gelişme de
+      duyulan: gelişmede daki
+  REPLACE  ...de fort hood saldırısının
+      metin  : faili
+      duyulan: fahili
+  REPLACE  ...belucistan eyaletinde silahlı grup
+      metin  : reko diq bakır
+      duyulan: reco dickbacher
+  REPLACE  ...madeni projesine saldırdı aralarında
+      metin  : avustralyalı
+      duyulan: avusturalyalı
+  REPLACE  ...bombası attığı çevik kuvvet
+      metin  : biriminde
+      duyulan: inde
+  REPLACE  ...avrupa ve nato yetkililerinin
+      metin  : kiyiv
+      duyulan: kiev
+  REPLACE  ...toplantı öncesine denk geldi
+      metin  : abd
+      duyulan: ebd
+  REPLACE  ...tayvan operasyonlarındaki iç denetim
+      metin  : zaafiyetlerini
+      duyulan: zafiyetlerini
+  REPLACE  ...standartlarını etkilemiyor i ki
+      metin  : şirket de
+      duyulan: şirkette
+  INSERT   ...taşıma işini hızlandırdı ve
+      metin  : (yok)
+      duyulan: nin
+  INSERT   ...buna rağmen işsizlik oranı
+      metin  : (yok)
+      duyulan: a
+  REPLACE  ...oranı geriledi yıllık abd
+      metin  : tahvil
+      duyulan: tahfil
+  INSERT   ...yıllık abd tahvil faizi
+      metin  : (yok)
+      duyulan: den e
+  REPLACE  ...merkez bankası nın çarşamba
+      metin  : günkü
+      duyulan: günü
+  REPLACE  ...çarşamba günkü toplantısında faizi
+      metin  : baz
+      duyulan: bas
+  REPLACE  ...faiz artışı beklentileri azaldı
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...yana hala yaklaşık artıda
+      metin  : emtia
+      duyulan: emitya
+  INSERT   ...işlem görüyor ve haftayı
+      metin  : (yok)
+      duyulan: nin
+  INSERT   ...aralık perşembe günü saat
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...finans servisinin anketine katılan
+      metin  : ekonomistten
+      duyulan: ekonomisten u
+  INSERT   ...anketine katılan ekonomistten faizin
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kalmasını bekliyor yalnızca ekonomist
+      metin  : baz
+      duyulan: bas
+  REPLACE  ...kendi piyasa katılımcıları anketi
+      metin  : aralıkta
+      duyulan: aralık ta e
+  INSERT   ...bulunuyor bu teklif ocak
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...genel sağlık sigortası primleriyle
+      metin  : bunlara
+      duyulan: karara
+  REPLACE  ...silinmesini de içeriyor muhalefet
+      metin  : cephesinde
+      duyulan: çepesinde
+  REPLACE  ...dönmesine hükmetmişti şu anda
+      metin  : yargıtay da temyiz
+      duyulan: yargıtayda temiz
+  REPLACE  ...üyelerin büyük bölümünün yeni
+      metin  : parti ye geçmesiyle
+      duyulan: partiye geçmesi ile ya
+  REPLACE  ...enerji gündeminde enerji ve
+      metin  : tabii
+      duyulan: tabi
+  REPLACE  ...ve jensen huang ın
+      metin  : konger deki
+      duyulan: kongredeki
+  REPLACE  ...düşecek gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+  INSERT   ...kalın yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 37 kelime | duyulup metinde OLMAYAN: 49
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: gundem-2026-12-06.duyulan.txt
