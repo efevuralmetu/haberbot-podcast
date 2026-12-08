@@ -1,0 +1,118 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-08.mp3
+
+beklenen 1649 kelime | duyulan 1639 kelime | eşleşme %96.7
+sayı ifadesi: metinde 177, duyulanda 145  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...üstünde duruyor öteki bacağını
+      metin  : küreğe
+      duyulan: küreye
+  INSERT   ...de elleri de görünmüyor
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...elleri boştur elinde konik
+      metin  : ağ
+      duyulan: ağa
+  REPLACE  ...yaklaşık meter yukarıdaki i
+      metin  : nle
+      duyulan: nne
+  REPLACE  ...gölü nün imzasıdır i
+      metin  : nle
+      duyulan: nne
+  REPLACE  ...kıyıları belirsizdir sazlıklar su
+      metin  : sümbülleri
+      duyulan: sümbürleri
+  REPLACE  ...üstünde yaşayan halk vardır
+      metin  : i ntha lar
+      duyulan: intihalar
+  REPLACE  ...uzaklardan myanmar ın güneyindeki
+      metin  : davey
+      duyulan: davie
+  REPLACE  ...burnu ot kümesine saplanır
+      metin  : ağ
+      duyulan: ağa
+  REPLACE  ...ağlarla iş görür i
+      metin  : ntha ların
+      duyulan: ntihaların
+  REPLACE  ...pazara sırtlarında ürünleriyle iner
+      metin  : i ntha lar
+      duyulan: intihalar
+  REPLACE  ...sebzeler el değiştirir i
+      metin  : ntha
+      duyulan: ntihar
+  REPLACE  ...dua eder yapıştırmak istediklerinde
+      metin  : varağı
+      duyulan: varığa
+  REPLACE  ...belgeye dayandığını tartışır ama
+      metin  : i ntha lar
+      duyulan: intihalar
+  REPLACE  ...süren bayram düzenlenir heykeller
+      metin  : pruvası
+      duyulan: provası
+  REPLACE  ...burma mitolojisinde kutsal sayılan
+      metin  : kuğuya
+      duyulan: kuuya
+  REPLACE  ...kendi başına ilerlemez yüzlerce
+      metin  : i ntha kürekçinin
+      duyulan: intihakürekçinin
+  REPLACE  ...ayakla çektiği uzun tekneler
+      metin  : yedeğe
+      duyulan: yedeye
+  REPLACE  ...iterken uzun teknelerin hareketi
+      metin  : kırkayağın
+      duyulan: ayağın
+  REPLACE  ...dolu uzun teknelerde birbirleriyle
+      metin  : kıyasıya
+      duyulan: kıyasaya
+  REPLACE  ...daldı dipteki çamurda el
+      metin  : yordamıyla
+      duyulan: yordamı ile
+  REPLACE  ...gelecekti kıyıdaki küçük kasaba
+      metin  : nyaungşve
+      duyulan: niaungşve
+  INSERT   ...ülkenin ilk cumhurbaşkanı olmuştu
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...ortasında durdu yakın geçmişte
+      metin  : (yok)
+      duyulan: lu
+  REPLACE  ...geçmişte yılların ortasından itibaren
+      metin  : i nle
+      duyulan: inne
+  INSERT   ...çok fotoğraflanan imgelerinden oldu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ve çevresi unesco nun
+      metin  : biyosfer
+      duyulan: biosfer
+  REPLACE  ...bu myanmar ın ilk
+      metin  : biyosfer
+      duyulan: biosfer
+  INSERT   ...ın ilk biyosfer rezerviydi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...çalışanları dokuma atölyelerinde turistleer
+      metin  : lotus
+      duyulan: lotuz
+  REPLACE  ...yerinden edilmiş ailelerin geçici
+      metin  : sığınağıydı
+      duyulan: sığınaydı
+  REPLACE  ...dibe oturur sığlığı artırır
+      metin  : kıyıyı
+      duyulan: kıyı
+  REPLACE  ...yalnızca bu sularda yaşayan
+      metin  : i nle
+      duyulan: inne
+  REPLACE  ...kayıkçı ağını çeker bacağını
+      metin  : küreğe
+      duyulan: küreye
+  REPLACE  ...yalnızca etrafında yaşayanların elinde
+      metin  : nöron seyahat te
+      duyulan: neuron seyahatte
+
+metinde olup DUYULMAYAN: 43 kelime | duyulup metinde OLMAYAN: 37
+bölme/birleşme farkı (hata değil, elendi): 9
+
+duyulan metin: seyahat-2026-12-08.duyulan.txt

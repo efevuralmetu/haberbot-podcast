@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-08.mp3
+
+beklenen 2601 kelime | duyulan 2633 kelime | eşleşme %93.6
+sayı ifadesi: metinde 242, duyulanda 204  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...arasında bölünmüştü papayı destekleyenleer
+      metin  : guelf
+      duyulan: guelph
+  REPLACE  ...anlamları çoktan değişmişti gelindiğinde
+      metin  : guelf
+      duyulan: guelph
+  REPLACE  ...kentte gibelinler iktidara gelince
+      metin  : guelf
+      duyulan: guelph
+  REPLACE  ...edilir evleri yıkılır malları
+      metin  : müsadeer
+      duyulan: müsaade
+  REPLACE  ...yan yana duran kentti
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...kaleler sürekli el değiştiriyordu
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...kıtadan öğrenci çekiyordu kent
+      metin  : guelf
+      duyulan: guelph
+  REPLACE  ...yı da yöneten rinaldo
+      metin  : bonakolsi ydi
+      duyulan: bonacolsi idi
+  REPLACE  ...küçük serçe anlamına gelen
+      metin  : passerino
+      duyulan: pasarino
+  REPLACE  ...kadar sevimli olsa da
+      metin  : passerino
+      duyulan: pasarino
+  REPLACE  ...modena yı da bu
+      metin  : hakimiyete
+      duyulan: hakimiyeti
+  REPLACE  ...da bu hakimiyete eklemişti
+      metin  : yirmilerin
+      duyulan: lerin
+  REPLACE  ...büyük kavganın gölgesine girdi
+      metin  : avinyon
+      duyulan: avignon
+  REPLACE  ...avinyon da oturan papa
+      metin  : i kinci yoannes
+      duyulan: yohannes
+  REPLACE  ...imparatorluk tacına talip olan
+      metin  : bavyeralı ludvig
+      duyulan: bavyaralı ludwig
+  REPLACE  ...arasındaki çatışma sertleşmişti papa
+      metin  : ludvig
+      duyulan: ludwig
+  INSERT   ...imparatorluk iddiasını tanımıyordu ve
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...talya daki gibelinler kendilerini
+      metin  : ludvig
+      duyulan: ludwig
+  REPLACE  ...gibelinler kendilerini ludvig in
+      metin  : guelfler
+      duyulan: guelph ler
+  REPLACE  ...ağırlaştı kıvılcım sonbaharında çaktı
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...adında kale vardı kale
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...yılın eylül ayının sonlarında
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...kale modenalıların eline geçti
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...edilemez hakaretti hem stratejik
+      metin  : mevzi
+      duyulan: mevziyi
+  REPLACE  ...gibelin komşu büyük ve
+      metin  : guelf
+      duyulan: guelph
+  REPLACE  ...kentin burnunun dibine yerleşmişti
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...ya da dersi verilecekti
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...komşularıyla birlikte saflara katılırdı
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...kaynağa değişir bazı anlatımlarda
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...için devasa orduydu karşısında
+      metin  : passerino
+      duyulan: paserino
+  REPLACE  ...kadar süvari kağıt üzerinde
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...hiçbir sebep yok gibiydi
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...verici simgelerinden de olabilirdi
+      metin  : karroçço
+      duyulan: carroccio
+  REPLACE  ...gelebilecek en büyük utançtı
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...için meydana çıkmaya zorlamak
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...çıkaracak orada da ezilecekti
+      metin  : passerino
+      duyulan: pasterino
+  REPLACE  ...da değildi gibelin dünyası
+      metin  : bolonya
+      duyulan: bologna
+  REPLACE  ...olarak görüyordu nun efendisi
+      metin  : viskonti
+      duyulan: visconti
+  REPLACE  ...viskonti ailesinden genç adzone
+      metin  : viskonti
+      duyulan: visconti
+  REPLACE  ...genç adzone viskonti süvarileriyle
+      metin  : passerino
+      duyulan: pasterino
+  ... ve 53 fark daha
+
+metinde olup DUYULMAYAN: 99 kelime | duyulup metinde OLMAYAN: 103
+bölme/birleşme farkı (hata değil, elendi): 42
+
+duyulan metin: tarih-2026-12-08.duyulan.txt

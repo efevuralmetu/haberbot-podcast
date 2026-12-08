@@ -1,0 +1,106 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-08.mp3
+
+beklenen 1237 kelime | duyulan 1230 kelime | eşleşme %97.2
+sayı ifadesi: metinde 141, duyulanda 129  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...değil bu tesadüf değil
+      metin  : psikologlar
+      duyulan: pesikologlar
+  REPLACE  ...kökü epey eskiye gidiyor
+      metin  : otuzlarda
+      duyulan: larda
+  REPLACE  ...otuzlarda amerikalı psikolog hulsey
+      metin  : cason
+      duyulan: jackson
+  REPLACE  ...olayları ve o olayların
+      metin  : uyandırdığı
+      duyulan: yasadırdığı
+  REPLACE  ...asıl dikkat çekici çalışmalar
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...sonunda psikologlar richard walker
+      metin  : con skovronski
+      duyulan: konz kowronski
+  REPLACE  ...ve o an olayın
+      metin  : ne kadar
+      duyulan: insanlar
+  REPLACE  ...var kişi olayı unutmuş
+      metin  : değildi
+      duyulan: idi
+  DELETE   ...kültüer özgüdür araştırmacılar da
+      metin  : bunu
+      duyulan: (YOK — atlanmış)
+  INSERT   ...da bunu merak etti
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...çıkıp hayat hikayemizin anlaşılır
+      metin  : parçasına
+      duyulan: açısına
+  REPLACE  ...sever kötü anı bu
+      metin  : hikayeye
+      duyulan: hikayeyi
+  REPLACE  ...hikayeye uymadıkça zihin keskin
+      metin  : kenarlarını
+      duyulan: anılarını
+  REPLACE  ...hikayenin yarısına açılan kapı
+      metin  : walker
+      duyulan: volker
+  REPLACE  ...açılan kapı walker ve
+      metin  : skovronski
+      duyulan: skowronski
+  REPLACE  ...etkiliyor mu bulguları dikkat
+      metin  : çekiciydi
+      duyulan: çekici idi
+  DELETE   ...eşlik ediyordu özellikle olayı
+      metin  : farklı
+      duyulan: (YOK — atlanmış)
+  DELETE   ...ortası sonu olur dinleyen
+      metin  : kişi
+      duyulan: (YOK — atlanmış)
+  DELETE   ...var anlatmak ile aynı
+      metin  : yerde
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...durmak aynı şey değil
+      metin  : psikologlar
+      duyulan: pesikologlar
+  REPLACE  ...hikayeyi hareket ettirir yeni
+      metin  : bağlam
+      duyulan: anlam
+  REPLACE  ...psikolog james pennebaker ın
+      metin  : seksenlerde
+      duyulan: lerde
+  REPLACE  ...seksenlerde başlattığı yazma çalışmaları
+      metin  : pennebaker
+      duyulan: penneboker
+  REPLACE  ...yazmanın ilk anda insanları
+      metin  : hüzünlendirdiği
+      duyulan: gizlendirdiği
+  REPLACE  ...görünüyor yazan kişi aslında
+      metin  : kendine anlatıyor
+      duyulan: kendini
+  REPLACE  ...her seferinde yangını körükleyen
+      metin  : konuşma ile
+      duyulan: konuşmayla
+  DELETE   ...dinleyici çoğu zaman çözüm
+      metin  : sunan
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...çözüm sunan değil hikayeyi
+      metin  : tamamlamanıza
+      duyulan: tamamlamanızı
+  REPLACE  ...alan açan kişidir sabır
+      metin  : acının
+      duyulan: ağacının
+  REPLACE  ...olmayabilir böyle zamanlarda ruh
+      metin  : sağlığı
+      duyulan: hali
+  REPLACE  ...edebilelim diye yazılmış hikaye
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 34 kelime | duyulup metinde OLMAYAN: 28
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: psikoloji-2026-12-08.duyulan.txt

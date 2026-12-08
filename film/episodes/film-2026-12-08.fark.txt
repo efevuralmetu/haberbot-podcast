@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-08.mp3
+
+beklenen 1614 kelime | duyulan 1622 kelime | eşleşme %96.2
+sayı ifadesi: metinde 240, duyulanda 170  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...yazılmamış halinden doğdu nosaka
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...aileye evlatlık verildi haziran
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...elleriyle yaktı yıl sonra
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...doğumlu takahata haziran gecesi
+      metin  : okayama
+      duyulan: okama
+  REPLACE  ...düştüğü saatleri nosaka nın
+      metin  : kobe si ile
+      duyulan: kobisiyle
+  REPLACE  ...si ile takahata nın
+      metin  : okayama
+      duyulan: okama
+  REPLACE  ...filmin kurtarılması için yapıldı
+      metin  : seksenlerin
+      duyulan: lerin
+  REPLACE  ...için yapıldı seksenlerin ortasında
+      metin  : studio
+      duyulan: stüdyo
+  REPLACE  ...aklında süredir proje vardı
+      metin  : ellilerin
+      duyulan: lerin
+  REPLACE  ...olduğu yayın grubu tokuma
+      metin  : şoten
+      duyulan: shoten
+  REPLACE  ...salonlarını doldurabilir miydi yapımcı
+      metin  : toşio
+      duyulan: toshio
+  REPLACE  ...nosaka nın öyküsünü yayımlayan
+      metin  : şinçoşa
+      duyulan: shin josh a
+  REPLACE  ...gidecekti en sert pazarlık
+      metin  : yoşifumi
+      duyulan: yoshifumi
+  REPLACE  ...kaleminden çıktı renk tasarımcısı
+      metin  : miçiyo
+      duyulan: michio
+  REPLACE  ...trenlerin içini tek tek
+      metin  : araştırttı
+      duyulan: araştırdı
+  REPLACE  ...setsuko yu seslendiren ayano
+      metin  : şiraişi
+      duyulan: shirayoshi
+  REPLACE  ...dünyasının ünlü metin yazarı
+      metin  : şigesato i toi
+      duyulan: shigesato itoi
+  INSERT   ...mezarı bitmemişti film nisan
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...japon salonlarında komşum totoro
+      metin  : ile
+      duyulan: yla
+  INSERT   ...televizyon yayınları ve özellikle
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ve özellikle satışa çıkan
+      metin  : pelüş
+      duyulan: peluş
+  REPLACE  ...geldi totoro ghibli nin
+      metin  : amblemi
+      duyulan: emblemi
+  REPLACE  ...sarsan şey açılış cümlesiydi
+      metin  : seita
+      duyulan: seyta
+  REPLACE  ...izleyeceği çocuğun öleceğini öğrenir
+      metin  : seita
+      duyulan: seyta
+  REPLACE  ...sannomiya istasyonunun köşesinde kirli
+      metin  : sıska
+      duyulan: sızka
+  REPLACE  ...değerli hazinesi şekerler bittiğinde
+      metin  : seita
+      duyulan: seyta
+  REPLACE  ...durağı olur takahata büyük
+      metin  : trajediyi
+      duyulan: trajediği
+  REPLACE  ...yanı ize şu oldu
+      metin  : seita
+      duyulan: seyta
+  REPLACE  ...ağır yanıklarla öldükten sonra
+      metin  : seita
+      duyulan: seyta
+  REPLACE  ...şey katmamasından şikayet eder
+      metin  : seita
+      duyulan: seyta
+  REPLACE  ...kapanan gencin hikayesiydi takahata
+      metin  : seksenlerin
+      duyulan: lerin
+  REPLACE  ...sığınak kurduğunu düşünüyordu ve
+      metin  : seita
+      duyulan: seyta
+  REPLACE  ...ve seita yı bu
+      metin  : kuşağa
+      duyulan: kuşağı
+  REPLACE  ...aksine derinleştirir çünkü seyirci
+      metin  : seita
+      duyulan: seyta
+  REPLACE  ...bu özrü sorgulayan aynaydı
+      metin  : seita
+      duyulan: seyta
+  REPLACE  ...da tam hayalet görüntüsüdür
+      metin  : seita
+      duyulan: seyta
+  REPLACE  ...yıl sonraki kobe uzanır
+      metin  : gökdelenler
+      duyulan: göktelenler
+  REPLACE  ...bakmaz bu görüntü filmin
+      metin  : bugüne yönelttiği
+      duyulan: bu güne yönettiği
+  INSERT   ...değil akiyuki nosaka aralık
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...aralık isao takahata nisan
+      metin  : (yok)
+      duyulan: de
+  ... ve 1 fark daha
+
+metinde olup DUYULMAYAN: 41 kelime | duyulup metinde OLMAYAN: 47
+bölme/birleşme farkı (hata değil, elendi): 12
+
+duyulan metin: film-2026-12-08.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-08.mp3
+
+beklenen 2327 kelime | duyulan 2296 kelime | eşleşme %94.7
+sayı ifadesi: metinde 226, duyulanda 188  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...belirgin biçimde sönüktü yaklaşık
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...için çekirdek kendi ağırlığı
+      metin  : büzülür
+      duyulan: güzülür
+  INSERT   ...sonuçta yıldız her yılda
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...güneş modelinin vardığı sonuçtur
+      metin  : güneş
+      duyulan: güneşten
+  REPLACE  ...enerji arasındaki dengeye bağlıdır
+      metin  : güneş
+      duyulan: güneşten
+  REPLACE  ...carl sagan ve george
+      metin  : mullen dı
+      duyulan: moland ı
+  INSERT   ...mullen dı i kili
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...bulundu bunların bazıları yaklaşık
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...geliyor grönland ın güneybatısındaki
+      metin  : isua
+      duyulan: i soa
+  DELETE   ...güneybatısındaki isua kuşağında yaklaşık
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  DELETE   ...pilbara bölgesinde ize yaklaşık
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...sıvı su vardı büyük
+      metin  : olasılıkla
+      duyulan: olasılıklı
+  REPLACE  ...kaplıydı bilinen en eski
+      metin  : buzullaşma
+      duyulan: buzullahşma
+  DELETE   ...güney afrika da yaklaşık
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...zayıftı dünya donmalıydı diyor
+      metin  : jeoloji
+      duyulan: geoloji
+  REPLACE  ...genç dünya nın battaniyesi
+      metin  : bugünkünden
+      duyulan: bugünküden
+  REPLACE  ...gazlardan oluştuğu sagan ve
+      metin  : mullen ın
+      duyulan: mule nin
+  REPLACE  ...azdı korumasız atmosfeer giren
+      metin  : güneş in morötesi
+      duyulan: güneşin morotesi
+  INSERT   ...süer sonra karbondioksite kaydı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kaydı james walker paul
+      metin  : hays
+      duyulan: hayes
+  REPLACE  ...paul hays ve james
+      metin  : kasting dünya nın
+      duyulan: casting dünyanın
+  REPLACE  ...olduğunu öne süren çalışma
+      metin  : yayımladı
+      duyulan: yayınladı
+  INSERT   ...yetinmez kanıt da ister
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...da ister rob rye
+      metin  : phillip
+      duyulan: philip
+  DELETE   ...kuo ve heinrich holland
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  DELETE   ...muhtemelen tek oyuncu değil
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kalabilirdi kaynağı da hazırdı
+      metin  : metanojen
+      duyulan: metanogen
+  DELETE   ...çekici ipucu var yaklaşık
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kayıtlarda uzun ve şiddetli
+      metin  : buzullaşmalar
+      duyulan: buzullahşmalar
+  REPLACE  ...kayalarda izleri bulunan huron
+      metin  : buzullaşmaları
+      duyulan: buzullahşmaları
+  REPLACE  ...robin wordsworth ve raymond
+      metin  : pierrehumbert
+      duyulan: pierer humbert te
+  DELETE   ...güney afrika da yaklaşık
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...havanın yoğunluğuna bağlıdır sanjoy
+      metin  : som
+      duyulan: son
+  INSERT   ...sanjoy som ve arkadaşları
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...o dönemdeki hava basıncının
+      metin  : bugünkünün
+      duyulan: bugünküünün
+  REPLACE  ...dayanan çalışması ize basıncın
+      metin  : bugünkünün
+      duyulan: bugünküünün
+  DELETE   ...e dünya dan yaklaşık
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  INSERT   ...aldığı güneş enerjisinin yalnızca
+      metin  : (yok)
+      duyulan: ünü
+  DELETE   ...güneş i ekleyin yaklaşık
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  INSERT   ...dünya ya ulaşanın kabaca
+      metin  : (yok)
+      duyulan: te i
+  ... ve 17 fark daha
+
+metinde olup DUYULMAYAN: 54 kelime | duyulup metinde OLMAYAN: 55
+bölme/birleşme farkı (hata değil, elendi): 43
+
+duyulan metin: bilim-2026-12-08.duyulan.txt

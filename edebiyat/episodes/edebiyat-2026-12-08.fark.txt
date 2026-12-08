@@ -1,0 +1,103 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-08.mp3
+
+beklenen 1704 kelime | duyulan 1720 kelime | eşleşme %97.3
+sayı ifadesi: metinde 254, duyulanda 176  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...insanların küçük dertlerini sade
+      metin  : türkçeyle
+      duyulan: türkçe ile
+  REPLACE  ...seslerinden olarak okuyoruz ama
+      metin  : bu ün
+      duyulan: bugün
+  INSERT   ...kaynakların çoğuna göer mart
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...eder gibiydi yaşlarının başında
+      metin  : abdülhamit
+      duyulan: abdülhamid
+  INSERT   ...gizli örgüte katıldı kaynaklar
+      metin  : (yok)
+      duyulan: yı
+  INSERT   ...merkez arasında bağ kurdu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kaçtı kimi tutuklandı memduh
+      metin  : şevkedin
+      duyulan: şevket in
+  INSERT   ...çok ilginç karar verildi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kendi temsilcisi olarak memduh
+      metin  : şevkedi
+      duyulan: şevket i
+  INSERT   ...ran ile sürdü temmuz
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...tahran büyükelçisi oldu ve
+      metin  : (yok)
+      duyulan: a
+  REPLACE  ...süer elazığ milletvekili olarak
+      metin  : meclis e
+      duyulan: meclize
+  REPLACE  ...kiralık dairenin içinde kuracaktı
+      metin  : otuzların
+      duyulan: ların
+  REPLACE  ...vermişti yani okuru memduh
+      metin  : şevkedi
+      duyulan: şevket i
+  REPLACE  ...adıyla yeni kimliğe giriyordu
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...hatta küçük türkiye dir
+      metin  : romanı bize
+      duyulan: romamı bizi
+  REPLACE  ...farkı burada ortaya çıkıyor
+      metin  : otuzların
+      duyulan: ların
+  INSERT   ...yıllarda da ilgi gördü
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...yarışmasında oldu çok sonra
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...bu arada siyaset bırakmıyordu
+      metin  : (yok)
+      duyulan: den e
+  INSERT   ...bürokrasi temasını ayrıca incelemiştir
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...hiç yayımlamadı hikayelerin dünyası
+      metin  : romanınkiyle
+      duyulan: romanınki ile
+  INSERT   ...da evdeki dosyalarda bekledi
+      metin  : (yok)
+      duyulan: do
+  INSERT   ...derlemeler gelmeye devam etti
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...devam etti temiz sevgiler
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kendi aradıkları şeyi buldular
+      metin  : ellilerden
+      duyulan: lerden
+  REPLACE  ...bu yönelimin habercisi gibiydi
+      metin  : sait
+      duyulan: said
+  REPLACE  ...geçişin öncülerinden sayıldı ama
+      metin  : sait
+      duyulan: said
+  REPLACE  ...belki en güzel örneklerinden
+      metin  : nöron
+      duyulan: neuron
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 19 kelime | duyulup metinde OLMAYAN: 39
+bölme/birleşme farkı (hata değil, elendi): 11
+
+duyulan metin: edebiyat-2026-12-08.duyulan.txt

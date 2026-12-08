@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-08.mp3
+
+beklenen 3016 kelime | duyulan 3028 kelime | eşleşme %95.2
+sayı ifadesi: metinde 353, duyulanda 259  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...rol hayatı boyunca bırakmayacaktı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...taşındı paris in batısında
+      metin  : sen nehri ne
+      duyulan: seinehrine
+  INSERT   ...konuşur ağaçların hikayeler uydururdu
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...hayallerini yazmaya başladı gençliğinde
+      metin  : sorbon
+      duyulan: sorbonn
+  REPLACE  ...paris te müzik okulunda
+      metin  : arp
+      duyulan: harp
+  INSERT   ...çocuk ekine hikayeler verdi
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...son gemilerden başardılar haziran
+      metin  : (yok)
+      duyulan: ta
+  INSERT   ...mülteci olarak dönmüştü kasım
+      metin  : (yok)
+      duyulan: ta
+  REPLACE  ...katıldı telsizci olarak eğitildi
+      metin  : mors
+      duyulan: morse
+  INSERT   ...anda taşımakta sakınca görmüyordu
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...örgüt special operations executive
+      metin  : di
+      duyulan: ti
+  REPLACE  ...harekat i daresi churchil
+      metin  : in
+      duyulan: ın
+  REPLACE  ...kadın ajanlarını seçen yazar
+      metin  : selwyn
+      duyulan: selvin
+  REPLACE  ...dilini yitirdiği titrediği yazıldı
+      metin  : hampshier
+      duyulan: hamşar
+  REPLACE  ...seksiyonu nun başındaki albay
+      metin  : maurice
+      duyulan: morris
+  INSERT   ...düşerse hiçbir şey anlatmayacaktı
+      metin  : (yok)
+      duyulan: don
+  REPLACE  ...şey anlatmayacaktı haziran gecesi
+      metin  : lysander
+      duyulan: lissander
+  REPLACE  ...adı nur değildi belgelerinde
+      metin  : jan mari renye
+      duyulan: jean marie renia
+  REPLACE  ...nun uçak operasyonlarını düzenleyen
+      metin  : anri derikur tu
+      duyulan: henri dericourt u
+  REPLACE  ...derikur tu savaştan sonra
+      metin  : derikur
+      duyulan: dericourt
+  REPLACE  ...önemli ağıydı lideri francis
+      metin  : suttil
+      duyulan: soutil
+  REPLACE  ...ağın alt kolunu yöneten
+      metin  : emil gari
+      duyulan: emile garry
+  REPLACE  ...in batısındaki tarım okulunda
+      metin  : grinyon
+      duyulan: grignon
+  REPLACE  ...bu tür hatalar konusunda
+      metin  : sertçe
+      duyulan: serçe
+  REPLACE  ...hafta içinde yok olmuştu
+      metin  : grinyon
+      duyulan: grignon
+  REPLACE  ...etti bu mantıklı karardı
+      metin  : ağ
+      duyulan: ağa
+  REPLACE  ...basitti paris bölgesinde londra
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...bağlantıyı sürdürebilecek başka telsizci
+      metin  : kalmamıştı
+      duyulan: kalmadı
+  INSERT   ...son mesajlarını gönderiyordu ekim
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...ortasında nur paris in
+      metin  : şık
+      duyulan: chic
+  REPLACE  ...paris in şık bölgesindeki
+      metin  : fezandri sokağı nda
+      duyulan: fezandry sokağında
+  REPLACE  ...isim nur un amiri
+      metin  : emil gari
+      duyulan: emile garry
+  REPLACE  ...gari nin kız kardeşi
+      metin  : röne gari ydi
+      duyulan: rene garry di
+  REPLACE  ...ydi bu iddiaya göer
+      metin  : röne
+      duyulan: rene
+  REPLACE  ...nur un adresini almanlara
+      metin  : franka satmıştı
+      duyulan: francas atmıştı
+  REPLACE  ...için başka adamların da
+      metin  : çağrılması
+      duyulan: çağırılması
+  REPLACE  ...bile beklemediği hazineydi nur
+      metin  : avenü foş
+      duyulan: avenu foch
+  REPLACE  ...nur avenü foş yani
+      metin  : foş bulvarı ndaki
+      duyulan: foch boulevard ındaki
+  REPLACE  ...en zarif caddelerinden olan
+      metin  : foş bulvarı nın
+      duyulan: foch boulevard ının
+  REPLACE  ...avcılarının karargahıydı başında hans
+      metin  : kifer
+      duyulan: kiefer
+  ... ve 42 fark daha
+
+metinde olup DUYULMAYAN: 94 kelime | duyulup metinde OLMAYAN: 110
+bölme/birleşme farkı (hata değil, elendi): 29
+
+duyulan metin: biyografi-2026-12-08.duyulan.txt

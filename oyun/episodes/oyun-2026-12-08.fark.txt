@@ -1,0 +1,127 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-08.mp3
+
+beklenen 1699 kelime | duyulan 1708 kelime | eşleşme %95.5
+sayı ifadesi: metinde 180, duyulanda 155  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kalçaları dar pantolonuna zor
+      metin  : sığan
+      duyulan: sığın
+  REPLACE  ...coşkuyla gökteki bütün yıldızları
+      metin  : takımyıldızları
+      duyulan: takımı yıldızları
+  REPLACE  ...playstation için çıkan katamari
+      metin  : damaşi nin
+      duyulan: damaşı nın
+  REPLACE  ...yığın öbek topak demek
+      metin  : damaşii
+      duyulan: damaşı
+  REPLACE  ...yaratan adama bakmak gerekiyor
+      metin  : keyta takahaşi
+      duyulan: keita takahashi
+  REPLACE  ...yola çıkmamıştı tokyo daki
+      metin  : musaşino
+      duyulan: musashino
+  REPLACE  ...olarak geçinmek zordu ayrıca
+      metin  : takahaşi
+      duyulan: takahashi
+  REPLACE  ...eğlenceli şeyler yapmak istiyordu
+      metin  : pac man
+      duyulan: da paceman
+  REPLACE  ...ve görsel işlerde çalıştı
+      metin  : takahaşi
+      duyulan: takahashi
+  REPLACE  ...adlı tasarım ve bilgisayar
+      metin  : okuluyla
+      duyulan: okulu ile
+  REPLACE  ...deneysel oyun fikirleri geliştirmekti
+      metin  : takahaşi
+      duyulan: takahashi
+  REPLACE  ...büyük yatırım değil deneme
+      metin  : işiydi
+      duyulan: işi idi
+  REPLACE  ...değil deneme işiydi ama
+      metin  : takahaşi
+      duyulan: taka haşı
+  REPLACE  ...gökkuşaklarını yutacak boyuta ulaşır
+      metin  : raptiyeyle
+      duyulan: raptie ile
+  REPLACE  ...gibi modellenmişti bu yandan
+      metin  : takahaşi
+      duyulan: takahashi
+  INSERT   ...yandan da zorunluluktu playstation
+      metin  : (yok)
+      duyulan: nin
+  INSERT   ...analog çubuğunu birlikte kullanıyordunuz
+      metin  : (yok)
+      duyulan: i kisini
+  REPLACE  ...dan küçük aile izliyordunuz
+      metin  : hoşino
+      duyulan: hoshino
+  REPLACE  ...ortadan kaybolmuştu ailenin kızı
+      metin  : miçiru
+      duyulan: michiru
+  REPLACE  ...cazza sambadan elektronik müziğe
+      metin  : lounge
+      duyulan: loud
+  REPLACE  ...marş havalarına uzanan geniş
+      metin  : yelpaze
+      duyulan: sefaze
+  REPLACE  ...benzeri olmayan tatmin duygusuydu
+      metin  : takahaşi
+      duyulan: takahashi
+  INSERT   ...katamari japonya da mart
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...amerika da yayımlamak çeviri
+      metin  : yerelleştirme
+      duyulan: yerleştirme
+  REPLACE  ...oldu aynı yıl san
+      metin  : fransisko
+      duyulan: francisco
+  INSERT   ...temkin sürüyordu oyun eylül
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...i şin ironik yanı
+      metin  : takahaşi
+      duyulan: takahashi
+  INSERT   ...olmadığına inanıyordu yine de
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yi seviyoruz çıktı ve
+      metin  : takahaşi
+      duyulan: takahashi
+  REPLACE  ...dönüştürmüştü sonraki yıllarda seri
+      metin  : takahaşi
+      duyulan: takahashi
+  REPLACE  ...yeni sürümle devam etti
+      metin  : takahaşi
+      duyulan: takahashi
+  INSERT   ...rakamlarında değil bıraktığı izdeydi
+      metin  : (yok)
+      duyulan: kip in de
+  REPLACE  ...insanların hayatına girmek isteyen
+      metin  : takahaşi
+      duyulan: takahashi
+  INSERT   ...olarak yeniden karşımıza çıktı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...çıkan amerika ya dolarlık
+      metin  : denemeyle
+      duyulan: deneme ile
+  REPLACE  ...çıkan minicik prens gibi
+      metin  : keyta takahaşi
+      duyulan: keita takahashi
+  REPLACE  ...oyun tarihinin en tuhaf
+      metin  : en
+      duyulan: enen
+  REPLACE  ...olarak parlamaya devam ediyor
+      metin  : nöron oyun de
+      duyulan: neuron oyunda
+
+metinde olup DUYULMAYAN: 37 kelime | duyulup metinde OLMAYAN: 52
+bölme/birleşme farkı (hata değil, elendi): 22
+
+duyulan metin: oyun-2026-12-08.duyulan.txt

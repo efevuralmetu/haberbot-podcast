@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-08.mp3
+
+beklenen 4009 kelime | duyulan 4028 kelime | eşleşme %98.5
+sayı ifadesi: metinde 167, duyulanda 152  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...ask this question was
+      metin  : augustine
+      duyulan: augustin
+  REPLACE  ...what he has heard
+      metin  : augustine
+      duyulan: augustin
+  REPLACE  ...david hume in an
+      metin  : enquiry
+      duyulan: inquiry
+  REPLACE  ...check in the australian
+      metin  : philosopher c a
+      duyulan: philosophers see e
+  REPLACE  ...philosopher c a j
+      metin  : coady
+      duyulan: coedy
+  REPLACE  ...book testimony according to
+      metin  : coady
+      duyulan: coedy
+  INSERT   ...something nobody actually has
+      metin  : (yok)
+      duyulan: you have never done this yor own
+  REPLACE  ...is a starting point
+      metin  : accepted as
+      duyulan: except it is
+  REPLACE  ...propagandists reid calls this
+      metin  : trained
+      duyulan: train
+  REPLACE  ...indian sect called the
+      metin  : sumaniyya
+      duyulan: sumanaya
+  REPLACE  ...strikingly close to what
+      metin  : reid
+      duyulan: reed
+  REPLACE  ...is crucial what makes
+      metin  : tawatur
+      duyulan: tawadar
+  REPLACE  ...list the conditions of
+      metin  : tawatur
+      duyulan: tawadar
+  REPLACE  ...reach the level of
+      metin  : tawatur
+      duyulan: tawadar
+  REPLACE  ...question is called the
+      metin  : isnad
+      duyulan: ishnad
+  REPLACE  ...called the isnad the
+      metin  : isnad
+      duyulan: ishnad
+  REPLACE  ...the isnad is the
+      metin  : chain
+      duyulan: change
+  REPLACE  ...no asked about the
+      metin  : isnad
+      duyulan: ishnad
+  REPLACE  ...ibn al mubarak the
+      metin  : isnad
+      duyulan: ishnad
+  REPLACE  ...it not for the
+      metin  : isnad
+      duyulan: ishnad
+  REPLACE  ...this task called al
+      metin  : jarh wa
+      duyulan: jarwa
+  REPLACE  ...weer required the was
+      metin  : adala
+      duyulan: adallah
+  REPLACE  ...their word the was
+      metin  : dabt
+      duyulan: daft
+  REPLACE  ...debate between hume and
+      metin  : reid
+      duyulan: reed
+  REPLACE  ...of both sides at
+      metin  : tawatur
+      duyulan: to water
+  REPLACE  ...sides at tawatur resembles
+      metin  : reid
+      duyulan: reed
+  REPLACE  ...wheer the answer to
+      metin  : coady
+      duyulan: cody
+  REPLACE  ...language knowledge close to
+      metin  : tawatur
+      duyulan: to water
+  REPLACE  ...s look at this
+      metin  : message s isnad
+      duyulan: messages as an ad
+  INSERT   ...who is the doctor
+      metin  : (yok)
+      duyulan: no name
+  REPLACE  ...yor closest friend so
+      metin  : reid
+      duyulan: reed
+  REPLACE  ...but theer is no
+      metin  : dabt
+      duyulan: doubt
+  REPLACE  ...no dabt and no
+      metin  : isnad
+      duyulan: isn t it
+  REPLACE  ...the problem of false
+      metin  : tawatur
+      duyulan: to water
+  REPLACE  ...but the condition of
+      metin  : tawatur
+      duyulan: to water
+  REPLACE  ...label is a modern
+      metin  : isnad
+      duyulan: isn t it
+  REPLACE  ...testimonial injustice and false
+      metin  : tawatur
+      duyulan: to water
+  REPLACE  ...the path of the
+      metin  : sumaniyya
+      duyulan: summa nia
+  REPLACE  ...through their own experience
+      metin  : reid
+      duyulan: reed
+  REPLACE  ...how to discipline what
+      metin  : reid
+      duyulan: reed
+  ... ve 2 fark daha
+
+metinde olup DUYULMAYAN: 47 kelime | duyulup metinde OLMAYAN: 67
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: philosophy-2026-12-08.duyulan.txt

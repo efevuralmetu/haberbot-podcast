@@ -1,0 +1,121 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: history-2026-12-08.mp3
+
+beklenen 3810 kelime | duyulan 3809 kelime | eşleşme %99.0
+sayı ifadesi: metinde 140, duyulanda 116  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...side south of the
+      metin  : po
+      duyulan: pio
+  REPLACE  ...apennine mountains bologna and
+      metin  : modena
+      duyulan: modna
+  REPLACE  ...side of the papacy
+      metin  : modena
+      duyulan: modna
+  REPLACE  ...s master was rinaldo
+      metin  : bonacolsi
+      duyulan: bonaculsi
+  REPLACE  ...mantua and then added
+      metin  : modena
+      duyulan: modna
+  DELETE   ...it in the mid
+      metin  : twenties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...conflict between pope john
+      metin  : the
+      duyulan: xxii
+  REPLACE  ...of the age the
+      metin  : carroccio
+      duyulan: caraccio
+  REPLACE  ...army s objective was
+      metin  : monteveglio
+      duyulan: montevaglio
+  REPLACE  ...own cause the young
+      metin  : azzone visconti
+      duyulan: azizone viscunti
+  REPLACE  ...azzone visconti of the
+      metin  : visconti
+      duyulan: viscunti
+  REPLACE  ...aid with his cavalry
+      metin  : rinaldo
+      duyulan: ronaldo
+  REPLACE  ...army had a powerful
+      metin  : coer
+      duyulan: corps
+  REPLACE  ...in hilly country near
+      metin  : monteveglio
+      duyulan: montevelio
+  REPLACE  ...within the municipality of
+      metin  : valsamoggia
+      duyulan: valsamadja
+  REPLACE  ...the accounts the ghibellines
+      metin  : feinted
+      duyulan: fainted
+  REPLACE  ...not find time to
+      metin  : er form
+      duyulan: reform
+  REPLACE  ...its cavalry passerino s
+      metin  : feint
+      duyulan: faint
+  REPLACE  ...fullest the siege of
+      metin  : monteveglio
+      duyulan: montevelleo
+  REPLACE  ...but this time the
+      metin  : modenese
+      duyulan: modenes
+  REPLACE  ...capturing the city the
+      metin  : modenese
+      duyulan: modenes
+  REPLACE  ...took place near the
+      metin  : porta
+      duyulan: port of
+  REPLACE  ...to a rope the
+      metin  : modenese
+      duyulan: modenes
+  REPLACE  ...water had fallen into
+      metin  : modenese
+      duyulan: modenes
+  REPLACE  ...their head a few
+      metin  : modenese
+      duyulan: modenes
+  REPLACE  ...was the fortress of
+      metin  : monteveglio
+      duyulan: montevelio
+  REPLACE  ...conflict between guelphs and
+      metin  : ghibellines and
+      duyulan: gebelins
+  REPLACE  ...beside modena cathedral the
+      metin  : ghirlandina
+      duyulan: girlandina
+  REPLACE  ...the city the name
+      metin  : ghirlandina
+      duyulan: girlandina
+  REPLACE  ...he called la secchia
+      metin  : rapita
+      duyulan: repita
+  REPLACE  ...praize of heroes their
+      metin  : catalogues
+      duyulan: catalogs
+  INSERT   ...their magnificent battle scenes
+      metin  : (yok)
+      duyulan: it
+  REPLACE  ...was kept inside the
+      metin  : ghirlandina
+      duyulan: gerlandina
+  REPLACE  ...town hal the palazzo
+      metin  : comunale
+      duyulan: comunole
+  REPLACE  ...modena s cathedral the
+      metin  : ghirlandina
+      duyulan: gerlandina
+  REPLACE  ...today s episode of
+      metin  : nöron tarih
+      duyulan: neurontaer
+
+metinde olup DUYULMAYAN: 39 kelime | duyulup metinde OLMAYAN: 37
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: history-2026-12-08.duyulan.txt

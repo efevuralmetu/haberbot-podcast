@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-08.mp3
+
+beklenen 2607 kelime | duyulan 2605 kelime | eşleşme %96.0
+sayı ifadesi: metinde 256, duyulanda 209  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...yıl sonra kış fırtınası
+      metin  : kıyıyı
+      duyulan: kıyıya
+  REPLACE  ...başladı kuzey amerika nın
+      metin  : pompei si
+      duyulan: pompeysi
+  REPLACE  ...yarımadası nın kıyısında günlerdir
+      metin  : dinmeyen
+      duyulan: dinleyen
+  DELETE   ...içinden çamurlu patikalardan geçmek
+      metin  : gerekiyor
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ve bunlardan en güneydeki
+      metin  : alava burnu ndaki ozette ydi ozette
+      duyulan: alavaburnundaki ozzetteydi ozzette
+  REPLACE  ...yaşadığı yerdi son sakinleri
+      metin  : yirmilerde
+      duyulan: lerde
+  REPLACE  ...okulun bulunduğu neah bay
+      metin  : e
+      duyulan: a
+  REPLACE  ...uzak antik çağın değil
+      metin  : büyükannelerin
+      duyulan: büyükennelerin
+  REPLACE  ...eşyaların haberi neah bay
+      metin  : e
+      duyulan: a
+  REPLACE  ...kabile konseyinin başkanı ed
+      metin  : klaplanhu
+      duyulan: claplenhu
+  REPLACE  ...da meraklı ellerde kaybolacaktı
+      metin  : kıyıya
+      duyulan: kıya
+  REPLACE  ...de dadanmaya başladığı söyleniyordu
+      metin  : klaplanhu
+      duyulan: claplenhu
+  REPLACE  ...üniversitesi nden arkeolog richard
+      metin  : daugherty
+      duyulan: dougherty
+  REPLACE  ...richard daugherty yi aradı
+      metin  : daugherty
+      duyulan: daverty
+  REPLACE  ...bu kıyıya yabancı değildi
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...altmışların ortasında makahlarla birlikte
+      metin  : ozette
+      duyulan: ozzette
+  REPLACE  ...tam ortasından çıkıp gelmişti
+      metin  : daugherty
+      duyulan: daferty
+  REPLACE  ...zamanın durduğu yer vardı
+      metin  : o
+      duyulan: bu
+  DELETE   ...zamanda bu yamacın bölümü
+      metin  : birdenbier
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...bölümü birdenbier akmaya başladı
+      metin  : heyelan
+      duyulan: heyelen
+  REPLACE  ...tarihleri ve buluntular kabaca
+      metin  : yüzlerin
+      duyulan: lerin
+  INSERT   ...kaskadya dalma bölgesinde ocak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...olması mümkün ama tek
+      metin  : sağanağın
+      duyulan: sahanağın
+  REPLACE  ...kez indiği anlaşıldı yani
+      metin  : ozette
+      duyulan: ozedde
+  REPLACE  ...arkeoloji açısından neredeyze mucizeydi
+      metin  : ozette
+      duyulan: ozd
+  INSERT   ...asır bekledi ta ki
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...koparıp mührü kırana kadar
+      metin  : daugherty
+      duyulan: dahfiyeti
+  REPLACE  ...fırtınada parça daha kaybetmek
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...çıkarmanın da en büyük
+      metin  : zorluğuydu ozette
+      duyulan: zorluydu ozd
+  REPLACE  ...için oksijene ihtiyaç duyar
+      metin  : ozette
+      duyulan: ozd
+  REPLACE  ...biçimde korunması çok nadirdir
+      metin  : ozette
+      duyulan: ozd
+  REPLACE  ...yerde dondurmuş bu benzetme
+      metin  : ozette
+      duyulan: ozd
+  REPLACE  ...ezmek sepet örgüsünü dağıtmak
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...dönüyorlardı bu ekip için
+      metin  : ozette
+      duyulan: ozzette
+  REPLACE  ...içinde bozulmaya başlayabilirdi bu
+      metin  : kazı ile
+      duyulan: kazıyla
+  REPLACE  ...nesneler ıslak tutuldu sonra
+      metin  : polietilen
+      duyulan: poliyetilen
+  INSERT   ...tek sezonla sınırlı kalmadı
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...aileye ait olduğu okunabiliyordu
+      metin  : ozette
+      duyulan: ozd de
+  INSERT   ...ize insanı şaşkına çeviriyordu
+      metin  : (yok)
+      duyulan: doğum
+  REPLACE  ...halatlar dokuma tezgahları ve
+      metin  : iğ
+      duyulan: iyi
+  ... ve 17 fark daha
+
+metinde olup DUYULMAYAN: 62 kelime | duyulup metinde OLMAYAN: 65
+bölme/birleşme farkı (hata değil, elendi): 27
+
+duyulan metin: arkeoloji-2026-12-08.duyulan.txt

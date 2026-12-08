@@ -1,0 +1,85 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-08.mp3
+
+beklenen 3280 kelime | duyulan 3270 kelime | eşleşme %99.3
+sayı ifadesi: metinde 157, duyulanda 137  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...it is today about
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  INSERT   ...s present day atmospheer
+      metin  : (yok)
+      duyulan: that
+  DELETE   ...of them aer about
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...theer aer rocks about
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...theer aer stromatolites about
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...rocks dating to about
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...in james walker paul
+      metin  : hays
+      duyulan: hayes
+  REPLACE  ...evidence in rob rye
+      metin  : phillip
+      duyulan: philip
+  DELETE   ...soil layers older than
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...high a mineral called
+      metin  : siderite
+      duyulan: ciderite
+  REPLACE  ...in these soils no
+      metin  : siderite
+      duyulan: ciderite
+  REPLACE  ...warming creates its own
+      metin  : brake
+      duyulan: break
+  DELETE   ...support from clue about
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...robin wordsworth and raymond
+      metin  : pierrehumbert
+      duyulan: pierer humbert
+  DELETE   ...in south africa about
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the air in sanjoy
+      metin  : som
+      duyulan: sam
+  REPLACE  ...team based gas bubbles
+      metin  : in
+      duyulan: and
+  INSERT   ...could have been temperate
+      metin  : (yok)
+      duyulan: wert oortesau
+  DELETE   ...faint young sun about
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...exactly the opposite mars
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  DELETE   ...features date to about
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...to about point to
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...the question of mars
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron beelim
+
+metinde olup DUYULMAYAN: 23 kelime | duyulup metinde OLMAYAN: 14
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: science-2026-12-08.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-08.mp3
+
+beklenen 2568 kelime | duyulan 2570 kelime | eşleşme %96.3
+sayı ifadesi: metinde 224, duyulanda 196  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...soranlardan yüzyılın sonunda yaşamış
+      metin  : augustinus
+      duyulan: agustinus
+  REPLACE  ...da duyduğuna inanarak biliyordur
+      metin  : augustinus
+      duyulan: agustinus
+  INSERT   ...kıtanın varlığını malazgirt in
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...avustralya ya da gitmedin
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kuran insan hayal edilmiş
+      metin  : dekart
+      duyulan: descartes
+  INSERT   ...i lki david hume
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...özetler olay ne kadar
+      metin  : olağanüstüyze
+      duyulan: olağanüstü ize
+  REPLACE  ...kadar ağır olmalıdır hume
+      metin  : un
+      duyulan: nin
+  INSERT   ...etme yeteneğinden önce geldi
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...önce geldi avustralyalı filozof
+      metin  : (yok)
+      duyulan: ç a
+  REPLACE  ...geldi avustralyalı filozof c
+      metin  : a j coady
+      duyulan: koadi
+  REPLACE  ...tam buradan itiraz etti
+      metin  : coady
+      duyulan: koadi
+  REPLACE  ...başka sözüne başvurdun haritaya
+      metin  : sözlüğe
+      duyulan: sözlüye
+  REPLACE  ...haritaya sözlüğe uzmana hume
+      metin  : un
+      duyulan: nın
+  REPLACE  ...de tanıklığa dayanıyor hume
+      metin  : un
+      duyulan: nun
+  REPLACE  ...un genç çağdaşı thomas
+      metin  : reid
+      duyulan: reed
+  REPLACE  ...başka yerden çözülmesini önerdi
+      metin  : reid
+      duyulan: reed
+  REPLACE  ...hume un kuşkuculuğuna karşı
+      metin  : sağduyu
+      duyulan: sadu yu
+  REPLACE  ...karşı sağduyu felsefesini kurmuş
+      metin  : aberdeen
+      duyulan: aberdin
+  INSERT   ...din adamı ve filozoftu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...anahtar gibi birbirine uyar
+      metin  : reid
+      duyulan: reed
+  REPLACE  ...dikkatli olmamız gerektiğini öğreniriz
+      metin  : reid
+      duyulan: reed
+  REPLACE  ...kimse istediği kontrolü yapamaz
+      metin  : reid
+      duyulan: reed
+  REPLACE  ...propagandacıların işi kolaylaşmaz mı
+      metin  : reid
+      duyulan: reed
+  REPLACE  ...gitmemiz gerekiyor hume ile
+      metin  : reid
+      duyulan: reed
+  REPLACE  ...sözler kuşaktan kuşağa ağızdan
+      metin  : ağıza
+      duyulan: ağza
+  REPLACE  ...ağıza aktarılıyordu sözün gerçekten
+      metin  : peygamber e
+      duyulan: peygambeer
+  REPLACE  ...hiçbir şeyi kabul etmeyen
+      metin  : sümeniyye
+      duyulan: sümeniye
+  REPLACE  ...alimlerin bu görüşe cevabı
+      metin  : reid
+      duyulan: reyd
+  REPLACE  ...edilebilir burada asıl soru
+      metin  : hume un
+      duyulan: hüminun
+  REPLACE  ...soruya verilen cevabın adı
+      metin  : isnaddır
+      duyulan: isnattır
+  REPLACE  ...cevabın adı isnaddır i
+      metin  : snad
+      duyulan: snat
+  REPLACE  ...o da falandan diye
+      metin  : peygamber e
+      duyulan: peygambeer
+  REPLACE  ...peygamber e kadar gider
+      metin  : müslim in
+      duyulan: müslüman
+  REPLACE  ...sirin ilk zamanlarda kimsenin
+      metin  : isnad
+      duyulan: isnat
+  REPLACE  ...de yer alır i
+      metin  : snad
+      duyulan: snat
+  REPLACE  ...alır i snad dindendir
+      metin  : isnad
+      duyulan: isnat
+  REPLACE  ...olarak bilinen i kincisi
+      metin  : zabt
+      duyulan: zapt
+  REPLACE  ...zayıf saydı hume ile
+      metin  : reid
+      duyulan: rayd
+  REPLACE  ...aynı anda kullanır tevatür
+      metin  : reid
+      duyulan: rayd
+  ... ve 26 fark daha
+
+metinde olup DUYULMAYAN: 71 kelime | duyulup metinde OLMAYAN: 75
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: felsefe-2026-12-08.duyulan.txt
