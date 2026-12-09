@@ -1,0 +1,701 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.770
+In nineteen sixty-one, a meteorologist went to get a cup of coffee.
+
+2
+00:00:04.770 --> 00:00:12.900
+His computer was running the same calculation again, and the only difference was that the last three digits of one number fed into the machine had been dropped.
+
+3
+00:00:12.900 --> 00:00:17.830
+When he came back, the weather on the screen belonged to a completely different world.
+
+4
+00:00:17.830 --> 00:00:26.120
+That is why today, even with flawless equations and giant supercomputers, no one can tell you what the weather will be a month from now.
+
+5
+00:00:34.320 --> 00:00:37.970
+The winter of nineteen sixty-one.
+
+6
+00:00:37.970 --> 00:00:44.980
+At the Massachusetts Institute of Technology, a meteorologist sits in front of a machine that takes up nearly half the room.
+
+7
+00:00:44.980 --> 00:00:47.350
+His name is Edward Lorenz.
+
+8
+00:00:47.350 --> 00:00:56.120
+The machine is a Royal McBee L G P thirty, a computer that runs on vacuum tubes and is, by today's standards, slower than even a pocket calculator.
+
+9
+00:00:56.120 --> 00:01:02.490
+But in those years, having a machine like that on a meteorologist's desk was a small miracle.
+
+10
+00:01:02.490 --> 00:01:05.820
+Inside this machine, Lorenz had built a world.
+
+11
+00:01:05.820 --> 00:01:08.350
+Not a real one, of course.
+
+12
+00:01:08.350 --> 00:01:14.720
+It was a simplified toy atmosphere made up of twelve variables standing for temperature, pressure and wind.
+
+13
+00:01:14.720 --> 00:01:23.170
+Step by step, the machine solved the equations linking these variables, worked out new values at every step and printed the results on paper.
+
+14
+00:01:23.170 --> 00:01:30.020
+There were no clouds on the screen and no satellite images, only numbers flowing line after line.
+
+15
+00:01:30.020 --> 00:01:32.710
+But Lorenz had learned how to read them.
+
+16
+00:01:32.710 --> 00:01:40.040
+From the rhythm of the numbers, he could tell when the wind turned from west to east, or when a low-pressure system moved in and then drifted away.
+
+17
+00:01:40.040 --> 00:01:47.210
+Now and then his colleagues would drop by the room and joke around, placing bets on what this artificial weather would do that day.
+
+18
+00:01:47.210 --> 00:01:50.700
+There is one important point to keep in mind here.
+
+19
+00:01:50.700 --> 00:01:54.190
+Lorenz's model was completely deterministic.
+
+20
+00:01:54.190 --> 00:01:58.160
+There was no chance in it at all, no roll of the dice.
+
+21
+00:01:58.160 --> 00:02:06.130
+Give it the same starting values, and the machine was supposed to produce exactly the same future every single time, down to the last decimal.
+
+22
+00:02:06.130 --> 00:02:14.100
+This had been the fundamental promise of physics ever since Newton: know the present state of a system precisely, and you can calculate its tomorrow.
+
+23
+00:02:14.100 --> 00:02:19.510
+One day, Lorenz wanted to take a closer look at a result he had already obtained.
+
+24
+00:02:19.510 --> 00:02:23.960
+Starting the calculation over from the beginning would have taken hours.
+
+25
+00:02:23.960 --> 00:02:26.330
+So he took a shortcut instead.
+
+26
+00:02:26.330 --> 00:02:34.300
+He picked a line from the middle of the earlier printout, typed its numbers into the machine by hand, and restarted the calculation from that point.
+
+27
+00:02:34.300 --> 00:02:38.430
+Then he walked down to the end of the hallway for a cup of coffee.
+
+28
+00:02:38.430 --> 00:02:44.960
+When he came back about an hour later, the machine had calculated roughly two months of weather inside the model.
+
+29
+00:02:44.960 --> 00:02:48.770
+Lorenz laid the new printout next to the old one.
+
+30
+00:02:48.770 --> 00:02:51.940
+The first few days were almost identical.
+
+31
+00:02:51.940 --> 00:02:55.910
+But after a few days, the numbers began to drift apart.
+
+32
+00:02:55.910 --> 00:03:00.360
+First small differences in the final digits, then bigger ones.
+
+33
+00:03:00.360 --> 00:03:05.930
+By the end of the simulation, the two printouts had nothing in common.
+
+34
+00:03:05.930 --> 00:03:12.140
+Two weather patterns that had supposedly started from the same point looked as if they came from two different planets.
+
+35
+00:03:12.140 --> 00:03:15.630
+Lorenz's first suspicion was the machine.
+
+36
+00:03:15.630 --> 00:03:22.480
+Vacuum tubes failed often, and a single faulty tube was enough to make the calculations suddenly go haywire.
+
+37
+00:03:22.480 --> 00:03:25.810
+But the machine was working fine.
+
+38
+00:03:25.810 --> 00:03:29.940
+The problem was somewhere else, and Lorenz soon found it.
+
+39
+00:03:29.940 --> 00:03:34.070
+The computer kept numbers in its memory to six decimal places.
+
+40
+00:03:34.070 --> 00:03:37.240
+But to save space, it printed only three of them.
+
+41
+00:03:37.240 --> 00:03:42.010
+The values Lorenz had typed in by hand were exactly these shortened numbers.
+
+42
+00:03:42.010 --> 00:03:53.020
+To use the example most often given in accounts of this story, a value stored in memory as zero point five zero six one two seven appeared on paper as zero point five zero six.
+
+43
+00:03:53.020 --> 00:03:56.030
+The difference was less than one part in a thousand.
+
+44
+00:03:56.030 --> 00:04:00.480
+Lorenz himself had assumed such a tiny difference would not matter.
+
+45
+00:04:00.480 --> 00:04:06.690
+After all, no measuring instrument in the real atmosphere could ever reach that level of precision.
+
+46
+00:04:06.690 --> 00:04:11.620
+But the world inside the machine had not treated that tiny difference as unimportant.
+
+47
+00:04:11.620 --> 00:04:14.790
+The error had not vanished or faded away.
+
+48
+00:04:14.790 --> 00:04:20.840
+On the contrary, it grew with every step until it finally took over the entire calculation.
+
+49
+00:04:20.840 --> 00:04:28.330
+That day, among those truncated digits on paper, Lorenz watched one of the most basic assumptions of his field begin to crack.
+
+50
+00:04:28.330 --> 00:04:33.900
+To understand why this discovery was so unsettling, we need to remember the mood of the time.
+
+51
+00:04:33.900 --> 00:04:39.630
+In the nineteen-fifties and the early nineteen-sixties, meteorology was full of optimism.
+
+52
+00:04:39.630 --> 00:04:44.880
+Computers were getting faster and faster, and observation networks were expanding.
+
+53
+00:04:44.880 --> 00:04:51.090
+Many scientists thought like this: we know the equations that govern the atmosphere.
+
+54
+00:04:51.090 --> 00:04:54.900
+All we are missing is more data and faster machines.
+
+55
+00:04:54.900 --> 00:05:00.950
+Once we have those, we will be able to forecast the weather weeks, even months ahead with confidence.
+
+56
+00:05:00.950 --> 00:05:05.080
+Lorenz's coffee break put a question mark under that optimism.
+
+57
+00:05:05.080 --> 00:05:12.730
+If a difference smaller than one part in a thousand could completely change a two-month forecast, then the problem was not speed or data.
+
+58
+00:05:12.730 --> 00:05:16.060
+The problem lay in the very nature of the system.
+
+59
+00:05:16.060 --> 00:05:21.470
+Better measurements could make the error smaller, but they could never bring it down to zero.
+
+60
+00:05:21.470 --> 00:05:25.760
+And every error that was not zero would, sooner or later, grow.
+
+61
+00:05:25.760 --> 00:05:29.730
+Lorenz wanted to put this idea on solid ground.
+
+62
+00:05:29.730 --> 00:05:38.660
+He looked for a system even simpler than his twelve-variable model, and he started from work by his colleague Barry Saltzman on circulation in a layer of heated fluid:
+
+63
+00:05:38.660 --> 00:05:42.790
+a fluid that moves like water in a pan warmed from below.
+
+64
+00:05:42.790 --> 00:05:47.720
+Lorenz cut this model down to just three equations and three variables.
+
+65
+00:05:47.720 --> 00:05:51.850
+Much of the computation was done by the programmer Ellen Fetter.
+
+66
+00:05:51.850 --> 00:06:00.460
+The result was a paper published in nineteen sixty-three in the Journal of the Atmospheric Sciences, titled "Deterministic Nonperiodic Flow."
+
+67
+00:06:00.460 --> 00:06:04.910
+Today this paper is counted among the founding texts of chaos theory.
+
+68
+00:06:04.910 --> 00:06:08.560
+In it, Lorenz showed something remarkable.
+
+69
+00:06:08.560 --> 00:06:18.450
+A system with only three variables, completely deterministic and with no randomness at all, can still behave in a way that never repeats itself and cannot be predicted.
+
+70
+00:06:18.450 --> 00:06:28.340
+If you plot the state of the system as a point in three-dimensional space, that point traces a path that never passes along the same route twice, yet never leaves a certain region either.
+
+71
+00:06:28.340 --> 00:06:36.950
+It swings back and forth between two loops that open out like a pair of wings, and there is no way to tell in advance how many turns it will make around either loop.
+
+72
+00:06:36.950 --> 00:06:40.600
+This shape later came to be called the Lorenz attractor.
+
+73
+00:06:40.600 --> 00:06:45.370
+And, as chance would have it, the shape looked like the wings of a butterfly.
+
+74
+00:06:45.370 --> 00:06:49.660
+But note this: the image of the butterfly did not exist yet.
+
+75
+00:06:49.660 --> 00:06:54.750
+In those early years, Lorenz used a different creature to explain his idea.
+
+76
+00:06:54.750 --> 00:07:04.320
+In a piece he wrote in nineteen sixty-three, he said that if the theory were correct, even a single flap of a seagull's wings would be enough to change the course of the weather forever.
+
+77
+00:07:04.320 --> 00:07:08.930
+For nine whole years, the seagull remained the symbol of this idea.
+
+78
+00:07:08.930 --> 00:07:12.740
+The butterfly arrived on stage almost by accident.
+
+79
+00:07:12.740 --> 00:07:22.150
+On December twenty-ninth, nineteen seventy-two, Lorenz was due to give a talk in Washington at a meeting of the American Association for the Advancement of Science.
+
+80
+00:07:22.150 --> 00:07:30.120
+When Lorenz did not submit a title in time, the meteorologist who organized the session, Philip Merilees, suggested one.
+
+81
+00:07:30.120 --> 00:07:36.170
+We still don't know for certain whether he was inspired by the shape in Lorenz's model or simply liked the sound of it.
+
+82
+00:07:36.170 --> 00:07:43.660
+But the title was this: "Predictability: Does the Flap of a Butterfly's Wings in Brazil Set Off a Tornado in Texas?"
+
+83
+00:07:43.660 --> 00:07:47.470
+The question was so striking that it outlived the talk itself.
+
+84
+00:07:47.470 --> 00:07:54.000
+But the truly interesting part was the answer Lorenz gave to it, or more precisely, the answer he did not give.
+
+85
+00:07:54.000 --> 00:07:58.930
+In his talk, Lorenz did not say that the butterfly creates the tornado.
+
+86
+00:07:58.930 --> 00:08:02.580
+What he said was far subtler, and far more unsettling.
+
+87
+00:08:02.580 --> 00:08:08.950
+If a single flap of a wing could lead to a tornado forming, it could just as easily prevent one from forming.
+
+88
+00:08:08.950 --> 00:08:15.000
+What's more, the world holds millions of butterflies and countless other small influences.
+
+89
+00:08:15.000 --> 00:08:19.770
+Singling out one butterfly as the cause of a tornado made no sense.
+
+90
+00:08:19.770 --> 00:08:24.860
+The real question was whether the atmosphere is sensitive to these small influences.
+
+91
+00:08:24.860 --> 00:08:31.710
+If it is, then the distant future of the weather could not be calculated with perfect accuracy, even in principle.
+
+92
+00:08:31.710 --> 00:08:36.320
+Today, the butterfly effect is often misunderstood in popular culture.
+
+93
+00:08:36.320 --> 00:08:43.010
+It gets told as a traceable chain, as if a small action directly and single-handedly produces a large outcome.
+
+94
+00:08:43.010 --> 00:08:45.700
+But that is not what Lorenz meant.
+
+95
+00:08:45.700 --> 00:08:49.830
+The butterfly effect is not a story of cause and effect.
+
+96
+00:08:49.830 --> 00:08:52.520
+It is a principle of unknowability.
+
+97
+00:08:52.520 --> 00:09:02.410
+No one can prove that a particular flap of a wing created a particular storm, because to prove it, you would also have to observe a second world in which that flap never happened.
+
+98
+00:09:02.410 --> 00:09:08.940
+Lorenz's claim was that these two worlds, given enough time, could become completely different from one another.
+
+99
+00:09:08.940 --> 00:09:11.950
+This idea also had a forerunner.
+
+100
+00:09:11.950 --> 00:09:20.080
+In the eighteen-nineties, the French mathematician Henri Poincaré was studying systems in which three bodies pull on one another through gravity,
+
+101
+00:09:20.080 --> 00:09:26.130
+and he noticed that tiny differences at the start could lead to enormous consequences over time.
+
+102
+00:09:26.130 --> 00:09:29.780
+But Poincaré had no machine to make this visible.
+
+103
+00:09:29.780 --> 00:09:37.110
+Lorenz did, and his machine had shown this possibility in concrete form, in numbers printed line by line on paper.
+
+104
+00:09:37.110 --> 00:09:40.280
+So the idea of chaos was not new.
+
+105
+00:09:40.280 --> 00:09:47.930
+But Lorenz turned it from an abstract mathematical curiosity into something that touches all of us every day: will it rain tomorrow?
+
+106
+00:09:47.930 --> 00:09:51.420
+So what did meteorology do after this discovery?
+
+107
+00:09:51.420 --> 00:09:54.750
+Did it give up and stop making forecasts?
+
+108
+00:09:54.750 --> 00:09:56.160
+No.
+
+109
+00:09:56.160 --> 00:09:57.890
+Quite the opposite.
+
+110
+00:09:57.890 --> 00:10:02.180
+It accepted the limit Lorenz had revealed and learned to work with it.
+
+111
+00:10:02.180 --> 00:10:07.270
+And that may be the least known, yet most lasting, legacy of the butterfly effect.
+
+112
+00:10:07.270 --> 00:10:12.040
+The first question was this: if errors grow, how fast do they grow?
+
+113
+00:10:12.040 --> 00:10:17.770
+Is there a limit beyond which a forecast becomes completely meaningless?
+
+114
+00:10:17.770 --> 00:10:22.220
+In nineteen sixty-nine, Lorenz took a deeper look at this question.
+
+115
+00:10:22.220 --> 00:10:31.630
+He took into account that motion in the atmosphere does not happen at a single scale, but across many scales, from tiny eddies to weather systems that span continents.
+
+116
+00:10:31.630 --> 00:10:34.960
+The conclusion he reached was unsettling.
+
+117
+00:10:34.960 --> 00:10:41.650
+Uncertainty at the smallest scales was rapidly passed up to the next scale, and from there to the one after that.
+
+118
+00:10:41.650 --> 00:10:49.140
+Because of this chain of transfers, no matter how much you shrank the initial error, you could not extend the forecast window indefinitely.
+
+119
+00:10:49.140 --> 00:10:54.230
+Cutting the error in half bought you only a few extra hours, or a few extra days.
+
+120
+00:10:54.230 --> 00:11:01.560
+This work by Lorenz gave rise to the idea of an upper limit of roughly two weeks for the predictability of everyday weather.
+
+121
+00:11:01.560 --> 00:11:06.490
+Some researchers today stress that this is the true meaning of the butterfly effect.
+
+122
+00:11:06.490 --> 00:11:10.140
+It is not only that a small difference grows.
+
+123
+00:11:10.140 --> 00:11:15.390
+It is a wall that cannot be crossed, even if you make the error infinitely small.
+
+124
+00:11:15.390 --> 00:11:20.320
+Over the years, this wall has been tested again and again with different methods.
+
+125
+00:11:20.320 --> 00:11:31.170
+A comprehensive study published in twenty nineteen ran experiments with the most advanced models and found that, for everyday weather in the mid-latitudes, the limit was still around two weeks.
+
+126
+00:11:31.170 --> 00:11:34.820
+This does not look like a shortcoming of technology.
+
+127
+00:11:34.820 --> 00:11:39.110
+It looks like a limit that comes from the very nature of the atmosphere.
+
+128
+00:11:39.110 --> 00:11:45.320
+Still, to be honest, the exact location of this limit is still debated among scientists.
+
+129
+00:11:45.320 --> 00:11:50.890
+It may be somewhat longer for some regions and some kinds of weather, and shorter for others.
+
+130
+00:11:50.890 --> 00:11:57.900
+The second question was even more practical: if we cannot make a single, certain forecast, what can we do?
+
+131
+00:11:57.900 --> 00:12:03.950
+The answer was to turn the accident that happened to Lorenz during his coffee break into a deliberate method.
+
+132
+00:12:03.950 --> 00:12:05.680
+Think about it.
+
+133
+00:12:05.680 --> 00:12:11.250
+Lorenz's machine had produced two different futures from two slightly different starting points.
+
+134
+00:12:11.250 --> 00:12:15.700
+What looked like a mistake actually carried valuable information.
+
+135
+00:12:15.700 --> 00:12:22.550
+So what happens if you deliberately run the same forecast not from two, but from fifty different starting points?
+
+136
+00:12:22.550 --> 00:12:32.600
+What if you create fifty initial states, each only slightly different from the others, all within the margin of uncertainty of today's measurements, and carry each one forward separately?
+
+137
+00:12:32.600 --> 00:12:35.770
+This method is called ensemble forecasting.
+
+138
+00:12:35.770 --> 00:12:44.060
+In December of nineteen ninety-two, it went into operational use both at the national weather forecasting center of the United States and in Europe.
+
+139
+00:12:44.060 --> 00:12:49.310
+The European center is known as the European Centre for Medium-Range Weather Forecasts.
+
+140
+00:12:49.310 --> 00:12:59.520
+Its ensemble system still works on this logic today: one main forecast, surrounded by fifty separate forecasts whose starting conditions have been deliberately nudged.
+
+141
+00:12:59.520 --> 00:13:02.050
+Fifty separate tomorrows.
+
+142
+00:13:02.050 --> 00:13:07.780
+Looking at what these fifty tomorrows say tells us far more than a single forecast ever could.
+
+143
+00:13:07.780 --> 00:13:17.990
+If all fifty forecasts are still close to one another several days out, the atmosphere is going through a calm, predictable period, and forecasters can speak with high confidence.
+
+144
+00:13:17.990 --> 00:13:26.120
+But if the forecasts start to spread apart from the second or third day onward, the atmosphere is in a phase that is sensitive to the butterfly.
+
+145
+00:13:26.120 --> 00:13:29.770
+Some forecasts show a storm, and some do not.
+
+146
+00:13:29.770 --> 00:13:36.460
+That is when the most honest thing a forecaster can offer is a probability: a seventy percent chance of rain tomorrow.
+
+147
+00:13:36.460 --> 00:13:46.350
+The percentages we hear in weather reports are often a reflection of exactly this kind of count from within the ensemble, that is, in how many of the fifty tomorrows it rained.
+
+148
+00:13:46.350 --> 00:13:49.840
+Here a small but important distinction needs to be made.
+
+149
+00:13:49.840 --> 00:13:55.730
+If a forecast says seventy percent chance of rain and it does not rain, the forecast was not wrong.
+
+150
+00:13:55.730 --> 00:14:00.660
+That was simply a day when the thirty percent slice of the possibilities came true.
+
+151
+00:14:00.660 --> 00:14:06.230
+Lorenz's legacy taught us to speak with honest uncertainty instead of false certainty.
+
+152
+00:14:06.230 --> 00:14:08.120
+Did this approach work?
+
+153
+00:14:08.120 --> 00:14:10.650
+The numbers say yes.
+
+154
+00:14:10.650 --> 00:14:22.620
+According to a review published in twenty fifteen, which described the progress in weather forecasting as a "quiet revolution," forecast skill has improved by roughly one day per decade over the past several decades.
+
+155
+00:14:22.620 --> 00:14:29.470
+In other words, today's five-day forecast is as reliable as a three-day forecast was a few decades ago.
+
+156
+00:14:29.470 --> 00:14:36.000
+A large part of this progress rests on better observations, satellites, and more powerful computers.
+
+157
+00:14:36.000 --> 00:14:40.770
+But it also rests on our having learned to measure uncertainty instead of ignoring it.
+
+158
+00:14:40.770 --> 00:14:44.900
+And finally, artificial intelligence.
+
+159
+00:14:44.900 --> 00:14:55.910
+In the last few years, artificial intelligence models trained on past weather data have begun producing forecasts that can compete with classical physics-based models on some measures,
+
+160
+00:14:55.910 --> 00:14:58.920
+and in some cases even outperform them.
+
+161
+00:14:58.920 --> 00:15:04.010
+These models can make a forecast in seconds, or at most minutes.
+
+162
+00:15:04.010 --> 00:15:10.860
+That makes it possible to produce much larger ensembles, hundreds or even thousands of separate tomorrows.
+
+163
+00:15:10.860 --> 00:15:14.670
+But here too, Lorenz's wall stands firm.
+
+164
+00:15:14.670 --> 00:15:23.440
+No matter how fast or how clever artificial intelligence becomes, it cannot remove the error-amplifying mechanism built into the atmosphere itself.
+
+165
+00:15:23.440 --> 00:15:29.650
+The evidence we have so far suggests that these new tools let us get closer to the wall, but not past it.
+
+166
+00:15:29.650 --> 00:15:35.060
+And exactly where that wall lies, as we said earlier, is still being researched.
+
+167
+00:15:35.060 --> 00:15:40.630
+Edward Lorenz died on April sixteenth, two thousand eight, at the age of ninety.
+
+168
+00:15:40.630 --> 00:15:46.360
+In nineteen ninety-one, he had been awarded the Kyoto Prize for his work in science.
+
+169
+00:15:46.360 --> 00:15:58.810
+The prize recognized that his discovery had changed ways of thinking not only in meteorology, but across a wide range of fields, from heart rhythms to planetary orbits, and from population dynamics to fluids.
+
+170
+00:15:58.810 --> 00:16:05.180
+But perhaps Lorenz's most lasting lesson begins not in a laboratory, but beside that cup of coffee.
+
+171
+00:16:05.180 --> 00:16:12.990
+One day, he saw that three digits, trimmed away simply to save space, could shake a great assumption about how the world works.
+
+172
+00:16:12.990 --> 00:16:17.920
+And instead of brushing that tremor aside as a mistake, he looked at it closely.
+
+173
+00:16:17.920 --> 00:16:29.890
+The chance of rain we see on our phones every morning, that silent vote of fifty separate tomorrows, is a distant echo of three small digits that vanished after the decimal point in the winter of nineteen sixty-one.
+
+174
+00:16:29.890 --> 00:16:33.380
+We've come to the end of today's episode of Nöron Bilim.
+
+175
+00:16:33.380 --> 00:16:36.710
+Until we meet again in a new story.

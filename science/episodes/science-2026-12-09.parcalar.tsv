@@ -1,0 +1,176 @@
+sira	karakter	saniye	kar_sn	metin
+1	67	4.320	15.51	In nineteen sixty-one, a meteorologist went to get a cup of 
+2	160	7.680	20.83	His computer was running the same calculation again, and the
+3	86	4.480	19.20	When he came back, the weather on the screen belonged to a c
+4	136	7.840	17.35	That is why today, even with flawless equations and giant su
+5	33	3.200	10.31	The winter of nineteen sixty-one.
+6	124	6.560	18.90	At the Massachusetts Institute of Technology, a meteorologis
+7	26	1.920	13.54	His name is Edward Lorenz.
+8	147	8.320	17.67	The machine is a Royal McBee L G P thirty, a computer that r
+9	93	5.920	15.71	But in those years, having a machine like that on a meteorol
+10	46	2.880	15.97	Inside this machine, Lorenz had built a world.
+11	26	2.080	12.50	Not a real one, of course.
+12	107	5.920	18.07	It was a simplified toy atmosphere made up of twelve variabl
+13	141	8.000	17.62	Step by step, the machine solved the equations linking these
+14	97	6.400	15.16	There were no clouds on the screen and no satellite images, 
+15	40	2.240	17.86	But Lorenz had learned how to read them.
+16	147	6.880	21.37	From the rhythm of the numbers, he could tell when the wind 
+17	131	6.720	19.49	Now and then his colleagues would drop by the room and joke 
+18	50	3.040	16.45	There is one important point to keep in mind here.
+19	44	3.040	14.47	Lorenz's model was completely deterministic.
+20	54	3.520	15.34	There was no chance in it at all, no roll of the dice.
+21	142	7.520	18.88	Give it the same starting values, and the machine was suppos
+22	149	7.520	19.81	This had been the fundamental promise of physics ever since 
+23	81	4.960	16.33	One day, Lorenz wanted to take a closer look at a result he 
+24	72	4.000	18.00	Starting the calculation over from the beginning would have 
+25	30	1.920	15.62	So he took a shortcut instead.
+26	148	7.520	19.68	He picked a line from the middle of the earlier printout, ty
+27	66	3.680	17.93	Then he walked down to the end of the hallway for a cup of c
+28	113	6.080	18.59	When he came back about an hour later, the machine had calcu
+29	49	3.360	14.58	Lorenz laid the new printout next to the old one.
+30	41	2.720	15.07	The first few days were almost identical.
+31	55	3.520	15.62	But after a few days, the numbers began to drift apart.
+32	62	4.000	15.50	First small differences in the final digits, then bigger one
+33	70	5.120	13.67	By the end of the simulation, the two printouts had nothing 
+34	119	5.760	20.66	Two weather patterns that had supposedly started from the sa
+35	41	3.040	13.49	Lorenz's first suspicion was the machine.
+36	108	6.400	16.88	Vacuum tubes failed often, and a single faulty tube was enou
+37	33	2.880	11.46	But the machine was working fine.
+38	57	3.680	15.49	The problem was somewhere else, and Lorenz soon found it.
+39	62	3.680	16.85	The computer kept numbers in its memory to six decimal place
+40	49	2.720	18.01	But to save space, it printed only three of them.
+41	76	4.320	17.59	The values Lorenz had typed in by hand were exactly these sh
+42	176	10.560	16.67	To use the example most often given in accounts of this stor
+43	52	2.560	20.31	The difference was less than one part in a thousand.
+44	67	4.000	16.75	Lorenz himself had assumed such a tiny difference would not 
+45	99	5.760	17.19	After all, no measuring instrument in the real atmosphere co
+46	85	4.480	18.97	But the world inside the machine had not treated that tiny d
+47	41	2.720	15.07	The error had not vanished or faded away.
+48	91	5.600	16.25	On the contrary, it grew with every step until it finally to
+49	126	7.040	17.90	That day, among those truncated digits on paper, Lorenz watc
+50	93	5.120	18.16	To understand why this discovery was so unsettling, we need 
+51	89	5.280	16.86	In the nineteen-fifties and the early nineteen-sixties, mete
+52	82	4.800	17.08	Computers were getting faster and faster, and observation ne
+53	84	5.760	14.58	Many scientists thought like this: we know the equations tha
+54	52	3.360	15.48	All we are missing is more data and faster machines.
+55	101	5.600	18.04	Once we have those, we will be able to forecast the weather 
+56	62	3.680	16.85	Lorenz's coffee break put a question mark under that optimis
+57	137	7.200	19.03	If a difference smaller than one part in a thousand could co
+58	49	2.880	17.01	The problem lay in the very nature of the system.
+59	93	4.960	18.75	Better measurements could make the error smaller, but they c
+60	63	3.840	16.41	And every error that was not zero would, sooner or later, gr
+61	47	3.520	13.35	Lorenz wanted to put this idea on solid ground.
+62	167	8.480	19.69	He looked for a system even simpler than his twelve-variable
+63	57	3.680	15.49	a fluid that moves like water in a pan warmed from below.
+64	71	4.480	15.85	Lorenz cut this model down to just three equations and three
+65	64	3.680	17.39	Much of the computation was done by the programmer Ellen Fet
+66	141	8.160	17.28	The result was a paper published in nineteen sixty-three in 
+67	69	4.000	17.25	Today this paper is counted among the founding texts of chao
+68	42	3.200	13.12	In it, Lorenz showed something remarkable.
+69	168	9.440	17.80	A system with only three variables, completely deterministic
+70	187	9.440	19.81	If you plot the state of the system as a point in three-dime
+71	165	8.160	20.22	It swings back and forth between two loops that open out lik
+72	56	3.200	17.50	This shape later came to be called the Lorenz attractor.
+73	77	4.320	17.82	And, as chance would have it, the shape looked like the wing
+74	60	3.840	15.62	But note this: the image of the butterfly did not exist yet.
+75	75	4.640	16.16	In those early years, Lorenz used a different creature to ex
+76	186	9.120	20.39	In a piece he wrote in nineteen sixty-three, he said that if
+77	67	4.160	16.11	For nine whole years, the seagull remained the symbol of thi
+78	50	3.360	14.88	The butterfly arrived on stage almost by accident.
+79	164	8.960	18.30	On December twenty-ninth, nineteen seventy-two, Lorenz was d
+80	120	7.520	15.96	When Lorenz did not submit a title in time, the meteorologis
+81	119	5.600	21.25	We still don't know for certain whether he was inspired by t
+82	116	7.040	16.48	But the title was this: "Predictability: Does the Flap of a 
+83	62	3.360	18.45	The question was so striking that it outlived the talk itsel
+84	111	6.080	18.26	But the truly interesting part was the answer Lorenz gave to
+85	71	4.480	15.85	In his talk, Lorenz did not say that the butterfly creates t
+86	54	3.200	16.88	What he said was far subtler, and far more unsettling.
+87	109	5.920	18.41	If a single flap of a wing could lead to a tornado forming, 
+88	90	5.600	16.07	What's more, the world holds millions of butterflies and cou
+89	67	4.320	15.51	Singling out one butterfly as the cause of a tornado made no
+90	84	4.640	18.10	The real question was whether the atmosphere is sensitive to
+91	114	6.400	17.81	If it is, then the distant future of the weather could not b
+92	70	4.160	16.83	Today, the butterfly effect is often misunderstood in popula
+93	110	6.240	17.63	It gets told as a traceable chain, as if a small action dire
+94	34	2.240	15.18	But that is not what Lorenz meant.
+95	56	3.680	15.22	The butterfly effect is not a story of cause and effect.
+96	35	2.240	15.62	It is a principle of unknowability.
+97	179	9.440	18.96	No one can prove that a particular flap of a wing created a 
+98	112	6.080	18.42	Lorenz's claim was that these two worlds, given enough time,
+99	32	2.560	12.50	This idea also had a forerunner.
+100	145	7.680	18.88	In the eighteen-nineties, the French mathematician Henri Poi
+101	96	5.600	17.14	and he noticed that tiny differences at the start could lead
+102	49	3.200	15.31	But Poincaré had no machine to make this visible.
+103	114	6.880	16.57	Lorenz did, and his machine had shown this possibility in co
+104	33	2.720	12.13	So the idea of chaos was not new.
+105	132	7.200	18.33	But Lorenz turned it from an abstract mathematical curiosity
+106	48	3.040	15.79	So what did meteorology do after this discovery?
+107	41	2.880	14.24	Did it give up and stop making forecasts?
+108	3	0.960	3.12	No.
+109	19	1.280	14.84	Quite the opposite.
+110	70	3.840	18.23	It accepted the limit Lorenz had revealed and learned to wor
+111	82	4.640	17.67	And that may be the least known, yet most lasting, legacy of
+112	67	4.320	15.51	The first question was this: if errors grow, how fast do the
+113	72	5.280	13.64	Is there a limit beyond which a forecast becomes completely 
+114	67	4.000	16.75	In nineteen sixty-nine, Lorenz took a deeper look at this qu
+115	167	8.960	18.64	He took into account that motion in the atmosphere does not 
+116	41	2.880	14.24	The conclusion he reached was unsettling.
+117	113	6.240	18.11	Uncertainty at the smallest scales was rapidly passed up to 
+118	139	7.040	19.74	Because of this chain of transfers, no matter how much you s
+119	81	4.640	17.46	Cutting the error in half bought you only a few extra hours,
+120	124	6.880	18.02	This work by Lorenz gave rise to the idea of an upper limit 
+121	84	4.480	18.75	Some researchers today stress that this is the true meaning 
+122	45	3.200	14.06	It is not only that a small difference grows.
+123	81	4.800	16.88	It is a wall that cannot be crossed, even if you make the er
+124	81	4.480	18.08	Over the years, this wall has been tested again and again wi
+125	193	10.400	18.56	A comprehensive study published in twenty nineteen ran exper
+126	52	3.200	16.25	This does not look like a shortcoming of technology.
+127	72	3.840	18.75	It looks like a limit that comes from the very nature of the
+128	88	5.760	15.28	Still, to be honest, the exact location of this limit is sti
+129	93	5.120	18.16	It may be somewhat longer for some regions and some kinds of
+130	106	6.560	16.16	The second question was even more practical: if we cannot ma
+131	109	5.600	19.46	The answer was to turn the accident that happened to Lorenz 
+132	15	1.280	11.72	Think about it.
+133	96	5.120	18.75	Lorenz's machine had produced two different futures from two
+134	65	4.000	16.25	What looked like a mistake actually carried valuable informa
+135	113	6.400	17.66	So what happens if you deliberately run the same forecast no
+136	187	9.600	19.48	What if you create fifty initial states, each only slightly 
+137	43	2.720	15.81	This method is called ensemble forecasting.
+138	148	7.840	18.88	In December of nineteen ninety-two, it went into operational
+139	87	4.800	18.12	The European center is known as the European Centre for Medi
+140	167	9.760	17.11	Its ensemble system still works on this logic today: one mai
+141	25	2.080	12.02	Fifty separate tomorrows.
+142	94	5.280	17.80	Looking at what these fifty tomorrows say tells us far more 
+143	179	9.760	18.34	If all fifty forecasts are still close to one another severa
+144	144	7.680	18.75	But if the forecasts start to spread apart from the second o
+145	45	3.200	14.06	Some forecasts show a storm, and some do not.
+146	118	6.240	18.91	That is when the most honest thing a forecaster can offer is
+147	176	9.440	18.64	The percentages we hear in weather reports are often a refle
+148	56	3.040	18.42	Here a small but important distinction needs to be made.
+149	99	5.440	18.20	If a forecast says seventy percent chance of rain and it doe
+150	83	4.480	18.53	That was simply a day when the thirty percent slice of the p
+151	86	5.120	16.80	Lorenz's legacy taught us to speak with honest uncertainty i
+152	23	1.440	15.97	Did this approach work?
+153	20	2.080	9.62	The numbers say yes.
+154	216	11.520	18.75	According to a review published in twenty fifteen, which des
+155	103	6.400	16.09	In other words, today's five-day forecast is as reliable as 
+156	100	6.080	16.45	A large part of this progress rests on better observations, 
+157	86	4.320	19.91	But it also rests on our having learned to measure uncertain
+158	37	3.680	10.05	And finally, artificial intelligence.
+159	184	10.560	17.42	In the last few years, artificial intelligence models traine
+160	39	2.560	15.23	and in some cases even outperform them.
+161	64	4.640	13.79	These models can make a forecast in seconds, or at most minu
+162	106	6.400	16.56	That makes it possible to produce much larger ensembles, hun
+163	40	3.360	11.90	But here too, Lorenz's wall stands firm.
+164	147	8.320	17.67	No matter how fast or how clever artificial intelligence bec
+165	105	5.760	18.23	The evidence we have so far suggests that these new tools le
+166	80	4.960	16.13	And exactly where that wall lies, as we said earlier, is sti
+167	80	5.120	15.62	Edward Lorenz died on April sixteenth, two thousand eight, a
+168	84	5.280	15.91	In nineteen ninety-one, he had been awarded the Kyoto Prize 
+169	208	12.000	17.33	The prize recognized that his discovery had changed ways of 
+170	99	5.920	16.72	But perhaps Lorenz's most lasting lesson begins not in a lab
+171	127	7.360	17.26	One day, he saw that three digits, trimmed away simply to sa
+172	80	4.480	17.86	And instead of brushing that tremor aside as a mistake, he l
+173	215	11.520	18.66	The chance of rain we see on our phones every morning, that 
+174	56	3.040	18.42	We've come to the end of today's episode of Nöron Bilim.
+175	35	2.880	12.15	Until we meet again in a new story.
