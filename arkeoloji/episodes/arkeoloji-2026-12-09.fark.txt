@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-09.mp3
+
+beklenen 3116 kelime | duyulan 3114 kelime | eşleşme %94.5
+sayı ifadesi: metinde 363, duyulanda 281  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...dipteki çamurdan önce kopal
+      metin  : reçinesi
+      duyulan: recinesi
+  INSERT   ...kurbanların çoğu çocuktu ve
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...gelmeyen ikizleri ortaya çıkardı
+      metin  : yukatan yarımadası nın
+      duyulan: yükatan yarımadasının
+  DELETE   ...önce denizin dibinde birikmiş
+      metin  : kireçtaşından oluşan
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ormanın ortasında aniden açılan
+      metin  : yuvarlak
+      duyulan: yüzyıldak
+  REPLACE  ...maya dilinde bu çukurlara
+      metin  : tsonot
+      duyulan: tonot
+  REPLACE  ...hiçbiri sıradan su kaynağı
+      metin  : değildi
+      duyulan: oldu
+  REPLACE  ...ağzıydı bugün meksika nın
+      metin  : yukatan
+      duyulan: yucatan
+  REPLACE  ...bu inancı içinde taşıyor
+      metin  : çiçen
+      duyulan: çiçeğn
+  REPLACE  ...içinde taşıyor çiçen i
+      metin  : tza
+      duyulan: tsa
+  REPLACE  ...kelimenin anlamı kabaca i
+      metin  : tza
+      duyulan: tsa
+  REPLACE  ...değil sudan almış bu
+      metin  : yukatan
+      duyulan: yucatan
+  REPLACE  ...uygun çünkü burada su
+      metin  : olmadan
+      duyulan: kaynağından
+  REPLACE  ...hayat olmadan da şehir
+      metin  : çiçen
+      duyulan: çiçeğn
+  REPLACE  ...da şehir çiçen i
+      metin  : tza
+      duyulan: tsa
+  DELETE   ...mayaların sakbe dediği kireçle
+      metin  : sıvanıp
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yapının kalıntıları duruyor buradan
+      metin  : aşağı
+      duyulan: aşağıya
+  REPLACE  ...önünde hissederdi çiçen i
+      metin  : tza
+      duyulan: dza
+  REPLACE  ...suyu için başka cenotu
+      metin  : vardı adı ştolok
+      duyulan: adıştolog
+  REPLACE  ...vardı adı ştolok kutsal
+      metin  : senot
+      duyulan: cenot
+  REPLACE  ...içindi mayaların yağmur tanrısı
+      metin  : çaak
+      duyulan: çağak
+  REPLACE  ...elindeydi kuraklık gelirse yani
+      metin  : çaak
+      duyulan: çağak
+  REPLACE  ...yolu evinin kapısı sayılan
+      metin  : bu karanlık
+      duyulan: kranlık
+  REPLACE  ...spanyol keşişin kaleminden çıkıyor
+      metin  : diyego
+      duyulan: diego
+  INSERT   ...çıkıyor diyego de landa
+      metin  : (yok)
+      duyulan: lı
+  REPLACE  ...diyego de landa yıllarda
+      metin  : yukatan
+      duyulan: yucatan
+  REPLACE  ...landa yıllarda yukatan da
+      metin  : fransisken
+      duyulan: fransızken
+  REPLACE  ...başında bulunan daha sonra
+      metin  : piskopos
+      duyulan: psikopos
+  DELETE   ...olarak aynı halkın adetlerini
+      metin  : en
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...anlatan metnin de yazarıdır
+      metin  : relasyon
+      duyulan: relacion
+  REPLACE  ...yazarıdır relasyon de las
+      metin  : kosas
+      duyulan: cosas
+  REPLACE  ...de las kosas de
+      metin  : yukatan
+      duyulan: yucatan
+  REPLACE  ...kosas de yukatan yani
+      metin  : yukatan
+      duyulan: yucatan
+  REPLACE  ...eserinde landa çiçen i
+      metin  : tza
+      duyulan: dza
+  REPLACE  ...ama hac yolculukları sürüyordu
+      metin  : yukatan
+      duyulan: yucatan
+  REPLACE  ...ın yanından insanlar bu
+      metin  : kuyuyu ziyarete
+      duyulan: kuyu arete
+  REPLACE  ...bu kuyuyu ziyarete geliyordu
+      metin  : yukatan
+      duyulan: yucatan
+  REPLACE  ...koydu edward herbert thompson
+      metin  : massachusetts li
+      duyulan: massachusettslı
+  INSERT   ...taşımıştı bu destekçilerin yardımıyla
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...amerika birleşik devletleri nin
+      metin  : yukatan
+      duyulan: yükatan
+  ... ve 79 fark daha
+
+metinde olup DUYULMAYAN: 130 kelime | duyulup metinde OLMAYAN: 133
+bölme/birleşme farkı (hata değil, elendi): 26
+
+duyulan metin: arkeoloji-2026-12-09.duyulan.txt

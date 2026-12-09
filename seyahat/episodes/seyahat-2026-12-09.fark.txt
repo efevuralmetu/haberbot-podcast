@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-09.mp3
+
+beklenen 2047 kelime | duyulan 2061 kelime | eşleşme %94.4
+sayı ifadesi: metinde 213, duyulanda 167  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...açılır ve su yüzyıllık
+      metin  : saz
+      duyulan: sas
+  REPLACE  ...girdiğinizde önce sessizliği duyarsınız
+      metin  : şo nehri
+      duyulan: şönehri
+  REPLACE  ...yapılara tam da bu
+      metin  : gaşşo
+      duyulan: gassho
+  REPLACE  ...biçimindeki evler biz kısaca
+      metin  : gaşşo
+      duyulan: gassho
+  REPLACE  ...japonya nın ana adası
+      metin  : honşu
+      duyulan: honshu
+  REPLACE  ...ortasında gifu ilinin kuzeyinde
+      metin  : şirakava go
+      duyulan: shirakawago
+  REPLACE  ...dağlık bölge vadinin kalbinde
+      metin  : ogimaçi
+      duyulan: ogimachi
+  REPLACE  ...ve bugün hala yakın
+      metin  : gaşşo
+      duyulan: gassho
+  INSERT   ...ve suganuma köyleriyle birlikte
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...bu yükün çöker bu
+      metin  : gaşşo
+      duyulan: gassho
+  REPLACE  ...kalın demetler halinde bağlanır
+      metin  : gaşşo
+      duyulan: gassho
+  REPLACE  ...sonra güneşi öbür kurutur
+      metin  : saz
+      duyulan: sas
+  INSERT   ...ve eşit yavaşlıkla yıpranır
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...gelen alman mimar bruno
+      metin  : taut
+      duyulan: thout
+  REPLACE  ...geçirip ankara ya tasarlayacaktı
+      metin  : gaşşo
+      duyulan: gassho
+  REPLACE  ...da gördüğü en mantıklı
+      metin  : en akılcı
+      duyulan: dna kılcı
+  REPLACE  ...mimarisi örnekleri arasında saymıştı
+      metin  : taut
+      duyulan: thout
+  REPLACE  ...değil ayakta tutan insanlarda
+      metin  : saz
+      duyulan: sas
+  REPLACE  ...yeniden örtülmesi gerekir koca
+      metin  : gaşşo
+      duyulan: gassho
+  REPLACE  ...evinin çatısı binlerce demet
+      metin  : saz
+      duyulan: sas
+  REPLACE  ...hesabı yazılı senetle değil
+      metin  : hafızayla
+      duyulan: hafıza ile
+  REPLACE  ...beklenmedik zenginlik de üretiyordu
+      metin  : gaşşo
+      duyulan: gaşo
+  REPLACE  ...ve sonunda o devasa
+      metin  : saz
+      duyulan: sas
+  REPLACE  ...da tasarımın parçasıdır i
+      metin  : s
+      duyulan: z
+  REPLACE  ...ve böcekleer karşı korur
+      metin  : gaşşo
+      duyulan: gaşo
+  REPLACE  ...büyük evde kim yaşardı
+      metin  : şirakava go
+      duyulan: shirakawago
+  INSERT   ...aile dağılmazdı bazı evlerde
+      metin  : (yok)
+      duyulan: u ı
+  REPLACE  ...yüzyılın ortasına uzanan uzun
+      metin  : tokugava
+      duyulan: tokugawa
+  REPLACE  ...uzun tokugava barışı boyunca
+      metin  : şirakava go
+      duyulan: shirakawago
+  REPLACE  ...go ve komşusu gokayama
+      metin  : güherçile
+      duyulan: gühercile
+  REPLACE  ...komşusu gokayama güherçile üretirdi
+      metin  : güherçile
+      duyulan: gühercile
+  REPLACE  ...yıkanır kaynatılır ve kristalleşen
+      metin  : güherçile
+      duyulan: gühercile
+  REPLACE  ...bakın i pekböceklerinin artığı
+      metin  : güherçileye
+      duyulan: gühercileye
+  REPLACE  ...pekböceklerinin artığı güherçileye gidiyor
+      metin  : güherçileyi
+      duyulan: gühercileyi
+  DELETE   ...dumanı çatıyı koruyor çatının
+      metin  : da
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...nin toprağıydı ve buradaki
+      metin  : güherçile maeda
+      duyulan: gühercile mayeda
+  REPLACE  ...maeda ailesinin cephaneliğine gidiyordu
+      metin  : şirakava
+      duyulan: shirakawa
+  REPLACE  ...yüzyılın sonundan itibaren doğrudan
+      metin  : tokugava
+      duyulan: tokugawa
+  REPLACE  ...tokugava yönetimine bağlanmıştı ve
+      metin  : güherçilesi
+      duyulan: gühercilesi
+  REPLACE  ...vadinin dışındaki alıcılara satılıyordu
+      metin  : ogimaçi
+      duyulan: ogimachi
+  ... ve 35 fark daha
+
+metinde olup DUYULMAYAN: 85 kelime | duyulup metinde OLMAYAN: 94
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: seyahat-2026-12-09.duyulan.txt

@@ -1,0 +1,37 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-09.mp3
+
+beklenen 1551 kelime | duyulan 1551 kelime | eşleşme %98.1
+sayı ifadesi: metinde 134, duyulanda 129  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...uçuş eğitmeni yılların
+      metin  : deneyimiyle
+      duyulan: deneyimi ile
+  REPLACE  ...aynı yanlış dersi veriyor
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...der tersi de aynı
+      metin  : mantıkla
+      duyulan: mantıklı
+  REPLACE  ...bu tuzağı fark etmezsek
+      metin  : deneyim
+      duyulan: deneyin
+  REPLACE  ...çok kolay oysa parlak
+      metin  : not da
+      duyulan: notta
+  REPLACE  ...ama bunun ne kadarının
+      metin  : ne
+      duyulan: meye
+  REPLACE  ...olabilir ama haftalardır süren
+      metin  : çökkünlük
+      duyulan: çökünlük
+  REPLACE  ...şüphe etmeyi öğrenmemiz gerekiyor
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 9 kelime | duyulup metinde OLMAYAN: 9
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: psikoloji-2026-12-09.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-09.mp3
+
+beklenen 2850 kelime | duyulan 2859 kelime | eşleşme %93.5
+sayı ifadesi: metinde 345, duyulanda 271  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...işçi önlüğü giymiş adam
+      metin  : luvr
+      duyulan: louver
+  REPLACE  ...sessiz sen kıyısında uzanan
+      metin  : luvr
+      duyulan: louver
+  REPLACE  ...biçimde uyuyor adamın adı
+      metin  : vinçenzo perucca
+      duyulan: vincenzo perruccio
+  REPLACE  ...işçiden ayıran ayrıntı var
+      metin  : luvr
+      duyulan: louver
+  REPLACE  ...üstlenen firmanın ustalarından de
+      metin  : perucca ydı
+      duyulan: perruccio idi
+  REPLACE  ...tablolardan de leonardo da
+      metin  : vinçi nin
+      duyulan: vincen in
+  REPLACE  ...vinçi nin mona lisa
+      metin  : sıydı
+      duyulan: sı idi
+  REPLACE  ...girdiği bugün bile tartışmalı
+      metin  : perucca nın
+      duyulan: perruccio nun
+  REPLACE  ...kanıtlanamamıştır kesin olan şu
+      metin  : perucca luvr
+      duyulan: perruccio louver
+  REPLACE  ...en saygın salonlarından salon
+      metin  : kaer
+      duyulan: carer
+  REPLACE  ...salon kaer ye yani
+      metin  : kaer
+      duyulan: carer
+  REPLACE  ...yan yana asılıydı duvarda
+      metin  : koreco ile
+      duyulan: coreco yla
+  REPLACE  ...ne de başında bekleyen
+      metin  : perucca
+      duyulan: perruccio
+  REPLACE  ...geriye eşsiz eser kaldı
+      metin  : santimeter
+      duyulan: cm
+  REPLACE  ...eser kaldı santimeter boyunda
+      metin  : santimeter
+      duyulan: cm
+  REPLACE  ...panel leonardo bu tabloyu
+      metin  : tuvale
+      duyulan: tuvalet
+  REPLACE  ...ince ahşap levhaya yapmıştı
+      metin  : perucca
+      duyulan: perruccio
+  REPLACE  ...bakmamıştı bile kapı açılınca
+      metin  : perucca müzenin
+      duyulan: perruccio müze nin
+  REPLACE  ...ucuz yatağın yanına gelmişti
+      metin  : luvr
+      duyulan: louver
+  REPLACE  ...hayat olağan akışında sürüyordu
+      metin  : kaer salon un
+      duyulan: carré salonun
+  REPLACE  ...kaer salon un duvarında
+      metin  : koreco
+      duyulan: coreco
+  REPLACE  ...halka açıldı sabah saatlerinde
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...lui beru adında ressam
+      metin  : kaer salon a
+      duyulan: carré salona
+  REPLACE  ...i şte o an
+      metin  : luvr un
+      duyulan: luvurun
+  REPLACE  ...çalındığı artık kesinleşmişti polis
+      metin  : çağrıldı
+      duyulan: çağırıldı
+  REPLACE  ...boşaltıldı kapılar kapatıldı ve
+      metin  : luvr
+      duyulan: luver
+  REPLACE  ...soruşturmayı paris polis müdürü
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...alanında öncü olarak tanınan
+      metin  : alfons bertiyon
+      duyulan: alphonse berthion
+  REPLACE  ...da olay yerine geldi
+      metin  : bertiyon
+      duyulan: berthion
+  REPLACE  ...hırsızlık sırasında tatilde bulunan
+      metin  : luvr
+      duyulan: luer
+  REPLACE  ...tatilde bulunan luvr müdürü
+      metin  : teofil omol
+      duyulan: theo philomol
+  REPLACE  ...max brod ile birlikte
+      metin  : luvr
+      duyulan: louver
+  REPLACE  ...haftalar boyunca karanlıkta el
+      metin  : yordamıyla
+      duyulan: yordamı ile
+  REPLACE  ...bürosundan geldi ağustos ta
+      metin  : pari
+      duyulan: paris
+  REPLACE  ...elinde küçük heykelcik vardı
+      metin  : luvr
+      duyulan: louver
+  REPLACE  ...müzeden hiç zorlanmadan çaldığını
+      metin  : luvr
+      duyulan: louver
+  REPLACE  ...gazeteye gelen adamın adı
+      metin  : jozef jeri piyeer ydi
+      duyulan: honoer joseph jerry pierer idi
+  REPLACE  ...olan ize eski işvereniydi
+      metin  : piyeer
+      duyulan: pierer
+  REPLACE  ...piyeer dönem paris in
+      metin  : avangart
+      duyulan: avantgarde
+  REPLACE  ...önde gelen isimlerinden şair
+      metin  : giyom apoliner
+      duyulan: guillaume apollinaier
+  ... ve 82 fark daha
+
+metinde olup DUYULMAYAN: 143 kelime | duyulup metinde OLMAYAN: 155
+bölme/birleşme farkı (hata değil, elendi): 22
+
+duyulan metin: tarih-2026-12-09.duyulan.txt

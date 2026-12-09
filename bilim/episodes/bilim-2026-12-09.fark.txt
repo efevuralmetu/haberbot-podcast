@@ -1,0 +1,112 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-09.mp3
+
+beklenen 1793 kelime | duyulan 1811 kelime | eşleşme %97.8
+sayı ifadesi: metinde 276, duyulanda 209  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...söyleyemiyor yılının kışı massachusetts
+      metin  : teknoloji
+      duyulan: technology
+  REPLACE  ...lorenz makine ize royal
+      metin  : mcbee
+      duyulan: macbee
+  REPLACE  ...bilgisayar ama o yıllarda
+      metin  : meteoroloğun
+      duyulan: meteorologun
+  REPLACE  ...yerine kısayol seçti önceki
+      metin  : çıktının
+      duyulan: çıktığının
+  REPLACE  ...seçti önceki çıktının ortasından
+      metin  : satırı
+      duyulan: satıra
+  REPLACE  ...durumunu hesaplamıştı lorenz yeni
+      metin  : çıktıyı
+      duyulan: çıktığı
+  REPLACE  ...bilgisayar sayıları belleğinde sonra
+      metin  : haneyle
+      duyulan: hane ile
+  REPLACE  ...dönemin havasını hatırlamak gerekiyor
+      metin  : ellilerde
+      duyulan: lerde
+  REPLACE  ...hatırlamak gerekiyor ellilerde ve
+      metin  : altmışların
+      duyulan: ların
+  INSERT   ...sağlam zemine oturtmak istedi
+      metin  : (yok)
+      duyulan: do
+  REPLACE  ...aradı ve meslektaşı barry
+      metin  : saltzman
+      duyulan: saltman
+  REPLACE  ...dergisi nde yayımlanan belirlenimci
+      metin  : periyodik
+      duyulan: periodik
+  INSERT   ...anlatırken başka kuş kullanıyordu
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...çıkışı neredeyze rastlantıdır aralık
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...oturumu düzenleyen meteorolog philip
+      metin  : merilees
+      duyulan: merillis
+  REPLACE  ...da kelebeğin kanat çırpışı
+      metin  : teksas
+      duyulan: texas
+  REPLACE  ...fikrin öncüsü de vardı
+      metin  : doksanlarda
+      duyulan: larda
+  REPLACE  ...vardı doksanlarda fransız matematikçi
+      metin  : anri puankaer
+      duyulan: henri poincaré
+  REPLACE  ...açabileceğini fark etmişti ama
+      metin  : puankaer
+      duyulan: poincaré
+  INSERT   ...sınır var mı lorenz
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...tek ölçekte değil küçük
+      metin  : girdaplardan
+      duyulan: gırdaplardan
+  REPLACE  ...ölçeklerdeki belirsizlik hızla üst
+      metin  : ölçeğe
+      duyulan: ölçeye
+  REPLACE  ...for medium range weather
+      metin  : forecasts
+      duyulan: forecast
+  INSERT   ...sayılmaz o gün olasılıkların
+      metin  : (yok)
+      duyulan: luk
+  INSERT   ...mı sayılar evet diyor
+      metin  : (yok)
+      duyulan: ki te
+  REPLACE  ...yüzlerce hatta binlerce ayrı
+      metin  : yarın
+      duyulan: yağarın
+  INSERT   ...araştırılıyor edward lorenz nisan
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...nisan yaşında hayatını kaybetti
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yağmur olasılığı o ayrı
+      metin  : yarının
+      duyulan: yağrının
+  INSERT   ...ayrı yarının sessiz oylaması
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...küçük rakamın uzak yankısıdır
+      metin  : nöron
+      duyulan: neuron
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: yeni hikayede yeniden buluşmak üzeer
+
+metinde olup DUYULMAYAN: 23 kelime | duyulup metinde OLMAYAN: 40
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: bilim-2026-12-09.duyulan.txt

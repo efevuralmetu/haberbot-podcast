@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-09.mp3
+
+beklenen 1851 kelime | duyulan 1870 kelime | eşleşme %94.8
+sayı ifadesi: metinde 195, duyulanda 154  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...equipment corporation ın ürettiği
+      metin  : decsystem
+      duyulan: dead system
+  REPLACE  ...büyük beyne bağlanırdı roy
+      metin  : trubshaw
+      duyulan: troupshaw
+  REPLACE  ...yıl önce amerika da
+      metin  : colossal
+      duyulan: kolossal
+  REPLACE  ...cümlelerle anlatırdı ardından massachusetts
+      metin  : teknoloji
+      duyulan: technology
+  REPLACE  ...teki makinede de oynanıyordu
+      metin  : trubshaw
+      duyulan: troupshaw
+  REPLACE  ...teknik karşılığı vardı ve
+      metin  : trubshaw
+      duyulan: troupshaw
+  REPLACE  ...izin veren özelliğe sahipti
+      metin  : trubshaw
+      duyulan: troupshaw
+  REPLACE  ...yaradı programa ad gerekiyordu
+      metin  : trubshaw zork un
+      duyulan: troupshaw zorkun
+  REPLACE  ...tam tersine akılda kalıcıydı
+      metin  : trubshaw
+      duyulan: troupshaw
+  REPLACE  ...üst düzey dil olan
+      metin  : bcpl
+      duyulan: bspl
+  REPLACE  ...gerek yoktu bu sırada
+      metin  : laboratuvara
+      duyulan: laboratuara
+  REPLACE  ...yeni katılmıştı richard bartle
+      metin  : essex
+      duyulan: de sx
+  REPLACE  ...tasarımlarını kağıt üstünde kurmayı
+      metin  : trubshaw un
+      duyulan: troupshaw ın
+  REPLACE  ...doğal iş bölümü oluştu
+      metin  : trubshaw
+      duyulan: troupshaw
+  REPLACE  ...harcandığı da sorulmaya başlanacaktı
+      metin  : decsystem
+      duyulan: dc sistem
+  REPLACE  ...ciddi yük bindiriyordu bu
+      metin  : mud un
+      duyulan: mehudidun
+  INSERT   ...adım atıyordu bu arada
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...arada dönüm noktası yaşandı
+      metin  : trubshaw
+      duyulan: troup shah
+  REPLACE  ...dünyayı doldurmaya koyuldu bugün
+      metin  : mud un
+      duyulan: mehudidun
+  REPLACE  ...gelmiş biçimi yani sonradan
+      metin  : mudbir
+      duyulan: mehudiye
+  REPLACE  ...ölçüde ellerinden çıktı bartle
+      metin  : ın
+      duyulan: nin
+  REPLACE  ...bataklığa atarak puan kazanıyordu
+      metin  : puan
+      duyulan: poan
+  REPLACE  ...puan biriktikçe seviye atlanıyor
+      metin  : unvanlar
+      duyulan: ünvanlar
+  REPLACE  ...wizard kadınlar için witch
+      metin  : unvanı
+      duyulan: ünvanı
+  REPLACE  ...wiz lakabı oradan gelir
+      metin  : mud un
+      duyulan: mevdu nun
+  REPLACE  ...da hırsız olarak kalıba
+      metin  : sokulurdu diyar da
+      duyulan: sokunurdu diyarda
+  REPLACE  ...herkes aynı noktadan başlıyordu
+      metin  : bartle
+      duyulan: bartla
+  REPLACE  ...taşıdığını anlattı kendisi de
+      metin  : trubshaw
+      duyulan: troup shaw
+  REPLACE  ...okullarına göer yargılandığını hissediyorlardı
+      metin  : mud u
+      duyulan: mevdu
+  REPLACE  ...sürede essex in duvarlarını
+      metin  : aştı
+      duyulan: açtı
+  REPLACE  ...i ngiliz üniversitelerinden ardından
+      metin  : atlantiğin
+      duyulan: atlantin
+  REPLACE  ...gün henüz gelmemişti önce
+      metin  : essex
+      duyulan: seks
+  REPLACE  ...edemeyeceği kadar uzaklara yayılacaktı
+      metin  : trubshaw
+      duyulan: troup shaw
+  REPLACE  ...zamanla ticari ürüne dönüştü
+      metin  : seksenlerin
+      duyulan: lerin
+  REPLACE  ...seksenlerin ortasında bartle ile
+      metin  : trubshaw muse
+      duyulan: troup shaw musse
+  REPLACE  ...gelişmiş devam oyunu olan
+      metin  : mudiki
+      duyulan: müdiki
+  REPLACE  ...yine üniversitelerden geldi mud
+      metin  : da
+      duyulan: de
+  REPLACE  ...kurmaya giriştiler galler deki
+      metin  : aberistuit
+      duyulan: aberystwyth
+  REPLACE  ...motorlar geliştirdi böylece tek
+      metin  : essex
+      duyulan: sx
+  REPLACE  ...aileye dönüştü oyuncular arasında
+      metin  : mud
+      duyulan: meudi
+  ... ve 25 fark daha
+
+metinde olup DUYULMAYAN: 73 kelime | duyulup metinde OLMAYAN: 89
+bölme/birleşme farkı (hata değil, elendi): 10
+
+duyulan metin: oyun-2026-12-09.duyulan.txt

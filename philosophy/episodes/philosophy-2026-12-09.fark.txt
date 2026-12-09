@@ -1,0 +1,64 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-09.mp3
+
+beklenen 3205 kelime | duyulan 3204 kelime | eşleşme %99.4
+sayı ifadesi: metinde 88, duyulanda 75  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...in his letter to
+      metin  : menoeceus
+      duyulan: minosius
+  INSERT   ...not name the king
+      metin  : (yok)
+      duyulan: most
+  DELETE   ...centuries later in the
+      metin  : eighties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...without ever being felt
+      metin  : seen
+      duyulan: in
+  REPLACE  ...that respect is not
+      metin  : cancelled
+      duyulan: canceled
+  REPLACE  ...in life after death
+      metin  : yunus
+      duyulan: eunice
+  REPLACE  ...aer not the dying
+      metin  : kind
+      duyulan: dead
+  REPLACE  ...abu dawud and al
+      metin  : tirmidhi
+      duyulan: termidi
+  REPLACE  ...in the verse of
+      metin  : surah
+      duyulan: sura
+  REPLACE  ...verse of surah al
+      metin  : hujurat
+      duyulan: hujarrat
+  REPLACE  ...quran in verse of
+      metin  : surah
+      duyulan: sura
+  REPLACE  ...sa d ibn abi
+      metin  : waqqas
+      duyulan: waqas
+  REPLACE  ...the trial the castle
+      metin  : and amerika
+      duyulan: in america
+  REPLACE  ...alive for centuries the
+      metin  : waqf
+      duyulan: wakuf
+  REPLACE  ...person had died the
+      metin  : waqf
+      duyulan: wakuf
+  REPLACE  ...uncomfortable but important conclusion
+      metin  : epicurus
+      duyulan: this
+  REPLACE  ...today s episode of
+      metin  : nöron felsefe
+      duyulan: noron felsife
+
+metinde olup DUYULMAYAN: 18 kelime | duyulup metinde OLMAYAN: 18
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: philosophy-2026-12-09.duyulan.txt

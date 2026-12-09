@@ -1,0 +1,115 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-09.mp3
+
+beklenen 2039 kelime | duyulan 2038 kelime | eşleşme %97.5
+sayı ifadesi: metinde 215, duyulanda 199  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...aslında korkak olduğunu söylüyorlar
+      metin  : hiçbiri
+      duyulan: hiç
+  REPLACE  ...keskin halini yıl önce
+      metin  : epikuros
+      duyulan: epicurus
+  REPLACE  ...ize duyumun sona ermesidir
+      metin  : epikuros
+      duyulan: epicurus
+  REPLACE  ...hiçbir şey hissetmiyorsa iftira
+      metin  : atmak da
+      duyulan: atmakta
+  REPLACE  ...iftira atmak da mezarını
+      metin  : yıkmak da
+      duyulan: yıkmakta
+  REPLACE  ...cevap topluma değil oluyor
+      metin  : epikuros
+      duyulan: epicurus
+  REPLACE  ...hiç beklenmedik yerden kralla
+      metin  : bilge
+      duyulan: bilgi
+  REPLACE  ...bilge arasındaki konuşmadan filizlenmişti
+      metin  : herododun
+      duyulan: herodot un
+  REPLACE  ...zengin hükümdarlarından lidya kralı
+      metin  : krezüs ün
+      duyulan: krezus un
+  REPLACE  ...ün sarayına konuk olur
+      metin  : krezüs
+      duyulan: krezus
+  REPLACE  ...şerefle ölmüş sıradan yurttaşı
+      metin  : krezüs
+      duyulan: krezus
+  REPLACE  ...olarak bağlar yıllar sonra
+      metin  : krezüs
+      duyulan: krezus
+  REPLACE  ...krallığını kaybeder pers kralı
+      metin  : kiros
+      duyulan: kyros
+  REPLACE  ...yığınının üstüne çıkarır ve
+      metin  : krezüs
+      duyulan: krezus
+  REPLACE  ...daha sonra mı aristoteles
+      metin  : nikomakhos
+      duyulan: nikomakos
+  REPLACE  ...sonra yeniden ele alındı
+      metin  : seksenlerde
+      duyulan: lerde
+  REPLACE  ...seksenlerde amerikalı filozoflar joel
+      metin  : faynberg
+      duyulan: feinberg
+  REPLACE  ...görebilir bu nasıl olur
+      metin  : faynberg
+      duyulan: feinberg
+  REPLACE  ...görüşünü yansıtır böyle inançta
+      metin  : epikuros
+      duyulan: epikros
+  REPLACE  ...karşı ödevlerimiz olduğunu gösterebilmektir
+      metin  : faynberg
+      duyulan: feinberg
+  REPLACE  ...gelir bu anlayışın kaynağı
+      metin  : peygamber e
+      duyulan: peygambeer
+  REPLACE  ...sandığımızdan sık karşımıza çıkar
+      metin  : ölen
+      duyulan: ötlenen
+  REPLACE  ...internette yaymak hissettirmese de
+      metin  : faynberg
+      duyulan: feinberg
+  INSERT   ...vasiyet etmek ister peygamber
+      metin  : (yok)
+      duyulan: ile
+  INSERT   ...vasiyetin genel olarak mirasın
+      metin  : (yok)
+      duyulan: ile
+  REPLACE  ...çıkar yazında viyana yakınlarındaki
+      metin  : sanatoryumda
+      duyulan: sanatoriumda
+  REPLACE  ...arkasında en yakın max
+      metin  : brod
+      duyulan: broad
+  REPLACE  ...mektuplarını okunmadan yakmasını ister
+      metin  : brod
+      duyulan: broad
+  REPLACE  ...verdiği sözü çiğnemesine borçluyuz
+      metin  : brod
+      duyulan: broad
+  REPLACE  ...tek şey şudur dünya
+      metin  : brod
+      duyulan: broad
+  REPLACE  ...ama önemli sonuca götürür
+      metin  : epikuros
+      duyulan: epikros
+  REPLACE  ...helallik isteyen imamın sesi
+      metin  : yüzyıllık
+      duyulan: yıllık
+  REPLACE  ...her seferinde bize geliyor
+      metin  : nöron felsefe de
+      duyulan: neuron felsefede
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 37 kelime | duyulup metinde OLMAYAN: 39
+bölme/birleşme farkı (hata değil, elendi): 8
+
+duyulan metin: felsefe-2026-12-09.duyulan.txt

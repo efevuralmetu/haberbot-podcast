@@ -1,0 +1,73 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-09.mp3
+
+beklenen 1365 kelime | duyulan 1390 kelime | eşleşme %94.9
+sayı ifadesi: metinde 173, duyulanda 113  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...göer mehmet rıfat mayıs
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yaşadığı arasındaki farktan doğacak
+      metin  : rıfadın
+      duyulan: rıfat ın
+  INSERT   ...yılların öğretmen okulunda okudu
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...gerede de akçakoca da
+      metin  : gümüşova
+      duyulan: gümüşhova
+  INSERT   ...edebiyat bölümüne girdi ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yılların korkulu hastalığıydı verem
+      metin  : otuzların
+      duyulan: ların
+  REPLACE  ...i stanbul daki yakacık
+      metin  : sanatoryumu na
+      duyulan: sanatoriumuna
+  REPLACE  ...yakacık sanatoryumu na yatırıldı
+      metin  : sanatoryumda
+      duyulan: sanatoriumda
+  INSERT   ...çocukların bu yokluğu görüyordu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...halkın konuşma diline yakın
+      metin  : dolaysız
+      duyulan: dolayısız
+  INSERT   ...öğrencinin dünyasından besleniyordu ama
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...toplatma kararı geldi dükkanlardaki
+      metin  : nüshalar
+      duyulan: nüsalar
+  REPLACE  ...yıllarının soğuk nemli kalabalık
+      metin  : koğuşları
+      duyulan: kovuşları
+  INSERT   ...sık soruşturmaya konu oldu
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...olarak toplamayı önerdi mayıs
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...sahnede ve perdede yaşandı
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...sahne uyarlamaları da geldi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...uyarlamaları da geldi ertem
+      metin  : eğilmez
+      duyulan: eylmez
+  REPLACE  ...şair olduğunu bilen azdır
+      metin  : filmlerdeki
+      duyulan: filmerdeki
+  INSERT   ...öğretmek rıfat ilgaz temmuz
+      metin  : (yok)
+      duyulan: te
+
+metinde olup DUYULMAYAN: 11 kelime | duyulup metinde OLMAYAN: 21
+bölme/birleşme farkı (hata değil, elendi): 35
+
+duyulan metin: edebiyat-2026-12-09.duyulan.txt

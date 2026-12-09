@@ -1,0 +1,61 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-09.mp3
+
+beklenen 2624 kelime | duyulan 2616 kelime | eşleşme %99.4
+sayı ifadesi: metinde 162, duyulanda 127  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...machine is a royal
+      metin  : mcbee l g p
+      duyulan: mcbeal
+  DELETE   ...stored in memory as
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...point appeared paper as
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...the time in the
+      metin  : fifties
+      duyulan: (YOK — atlanmış)
+  DELETE   ...fifties and the early
+      metin  : sixties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...was ful of optimism
+      metin  : computers
+      duyulan: numbers
+  INSERT   ...layer of heated fluid
+      metin  : (yok)
+      duyulan: but
+  REPLACE  ...organized the session philip
+      metin  : merilees
+      duyulan: merillies
+  DELETE   ...a forerunner in the
+      metin  : nineties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the forecast window indefinitely
+      metin  : cutting
+      duyulan: putting
+  REPLACE  ...slightly different starting points
+      metin  : what
+      duyulan: it
+  REPLACE  ...instead of false certainty
+      metin  : did
+      duyulan: could
+  REPLACE  ...based models some measures
+      metin  : and
+      duyulan: that
+  REPLACE  ...or at most minutes
+      metin  : that
+      duyulan: it
+  DELETE   ...population dynamics to fluids
+      metin  : but
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billum
+
+metinde olup DUYULMAYAN: 19 kelime | duyulup metinde OLMAYAN: 11
+bölme/birleşme farkı (hata değil, elendi): 0
+
+duyulan metin: science-2026-12-09.duyulan.txt
