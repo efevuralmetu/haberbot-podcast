@@ -1,0 +1,573 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.130
+Gündüzleri üniversitenin hesap makinesi olarak çalışan bir bilgisayar, gece ikiden sonra kimsenin görmediği bir dünyaya dönüşüyordu.
+
+2
+00:00:08.130 --> 00:00:10.500
+Ekranda tek bir resim yoktu.
+
+3
+00:00:10.500 --> 00:00:19.430
+Yine de İngiltere'nin dört bir yanından insanlar o saatte uyanıp aynı zindanda buluşuyor, birbirine yardım ediyor, birbirini öldürüyordu.
+
+4
+00:00:19.430 --> 00:00:27.400
+Bugün milyonların oynadığı her çevrimiçi dünyanın atası, iki öğrencinin sınıf düzenine karşı yazdığı bu metinden çıktı.
+
+5
+00:00:35.600 --> 00:01:20.860
+1978 sonbaharında İngiltere'nin doğusunda, Colchester kasabasının hemen dışında, beton binaları ve rüzgârlı avlusuyla Essex Üniversitesi'nin bilgisayar laboratuvarında ışıklar geç saatlere kadar sönmüyordu. Bu laboratuvarın kalbinde, o dönem birçok üniversitenin göz bebeği olan bir makine çalışıyordu: Digital Equipment Corporation'ın ürettiği DECsystem-10. Bu makine bugünkü anlamda kişisel bir bilgisayar değildi. Odayı dolduran dolaplardan oluşan, aynı anda düzinelerce kullanıcıya hizmet veren bir paylaşımlı bilgisayardı. Öğrenciler binanın dört bir yanındaki terminallerin başına oturur, ekrana yazdıkları komutlarla bu tek büyük beyne bağlanırdı.
+
+6
+00:01:20.860 --> 00:01:25.950
+Roy Trubshaw o yıllarda bu makineyi en iyi tanıyan öğrencilerden biriydi.
+
+7
+00:01:25.950 --> 00:01:28.160
+Aklında belli bir oyun vardı.
+
+8
+00:01:28.160 --> 00:01:33.730
+Birkaç yıl önce Amerika'da Colossal Cave Adventure adlı bir metin oyunu yazılmıştı.
+
+9
+00:01:33.730 --> 00:01:41.860
+Oyuncu bir mağaraya iner, "kuzeye git", "lambayı al" gibi kısa komutlar yazar, bilgisayar da gördüklerini cümlelerle anlatırdı.
+
+10
+00:01:41.860 --> 00:01:47.910
+Ardından Massachusetts Teknoloji Enstitüsü'nde bu fikri çok daha ileri taşıyan Zork doğdu.
+
+11
+00:01:47.910 --> 00:01:55.560
+Zork'un daha zengin bir dil çözümleyicisi, esprili bir anlatımı ve hazinelerle dolu bir yeraltı dünyası vardı.
+
+12
+00:01:55.560 --> 00:02:04.970
+Oyunun Fortran'a aktarılmış bir sürümü Dungeon, yani Zindan adıyla üniversiteler arasında elden ele dolaşıyordu ve Essex'teki makinede de oynanıyordu.
+
+13
+00:02:04.970 --> 00:02:10.220
+Trubshaw'u rahatsız eden şey basitti: Bu dünyalarda insan yalnızdı.
+
+14
+00:02:10.220 --> 00:02:15.790
+Mağara ne kadar büyük olursa olsun, içinde dolaşan tek canlı oyuncunun kendisiydi.
+
+15
+00:02:15.790 --> 00:02:21.040
+Peki aynı mağarada birden çok insan aynı anda dolaşabilse ne olurdu?
+
+16
+00:02:21.040 --> 00:02:28.850
+Bir oyuncu bir odaya girdiğinde orada başka bir gerçek insanı görse, onunla konuşsa, ondan bir eşya kapmaya çalışsa?
+
+17
+00:02:28.850 --> 00:02:36.660
+Bunun teknik bir karşılığı vardı ve Trubshaw'un işe ilk girişi bir oyun tasarımından çok bir mühendislik deneyiydi.
+
+18
+00:02:36.660 --> 00:02:44.310
+DECsystem-10, birden fazla programın aynı bellek bölümünü ortaklaşa kullanmasına izin veren bir özelliğe sahipti.
+
+19
+00:02:44.310 --> 00:02:51.000
+Trubshaw ilk denemesini makinenin kendi düşük seviyeli diliyle, yani assembly diliyle yazdı.
+
+20
+00:02:51.000 --> 00:02:57.850
+Amaç, iki ayrı terminaldeki iki kişinin aynı veriye bakıp birbirinin yaptığını görebilmesiydi.
+
+21
+00:02:57.850 --> 00:03:06.300
+Bu ilk sürüm bir oyundan ziyade bir kavram kanıtıydı: birkaç oda, birbirine mesaj gönderebilen kullanıcılar, o kadar.
+
+22
+00:03:06.300 --> 00:03:08.030
+Ama işe yaradı.
+
+23
+00:03:08.030 --> 00:03:10.560
+Programa bir ad gerekiyordu.
+
+24
+00:03:10.560 --> 00:03:19.330
+Trubshaw, Zork'un o yerel sürümüne selam verircesine adı koydu: Multi-User Dungeon, yani Çok Kullanıcılı Zindan.
+
+25
+00:03:19.330 --> 00:03:21.700
+Baş harfleriyle MUD.
+
+26
+00:03:21.700 --> 00:03:29.030
+Kelimenin İngilizcede "çamur" anlamına gelmesi de pek kimseyi rahatsız etmedi; tam tersine akılda kalıcıydı.
+
+27
+00:03:29.030 --> 00:03:36.520
+Trubshaw ikinci bir sürüm daha yazdı, ancak assembly dilinde büyüyen kod giderek içinden çıkılmaz hâle geliyordu.
+
+28
+00:03:36.520 --> 00:03:42.730
+Bunun üzerine programı baştan, daha üst düzey bir dil olan BCPL ile yeniden kurdu.
+
+29
+00:03:42.730 --> 00:03:55.660
+Bu üçüncü sürüm, oyun motorunu oyun dünyasından ayıran bir yapıya sahipti: Odalar, nesneler ve kurallar ayrı bir tanım dosyasında yazılıyor, motor da bu tanımı okuyup hayata geçiriyordu.
+
+30
+00:03:55.660 --> 00:04:03.630
+Bu ayrım ileride bütün türün omurgası olacaktı, çünkü artık bir dünyayı genişletmek için motoru yeniden yazmaya gerek yoktu.
+
+31
+00:04:03.630 --> 00:04:07.120
+Bu sırada laboratuvara yeni bir yüz katılmıştı.
+
+32
+00:04:07.120 --> 00:04:13.490
+Richard Bartle, 1978'de Essex'e gelmiş bir birinci sınıf öğrencisiydi.
+
+33
+00:04:13.490 --> 00:04:19.220
+Zaten oyunlara meraklıydı, kendi tasarımlarını kâğıt üstünde kurmayı seven biriydi.
+
+34
+00:04:19.220 --> 00:04:22.710
+Trubshaw'un ne yaptığını görünce hemen içine çekildi.
+
+35
+00:04:22.710 --> 00:04:33.240
+İki öğrenci arasında doğal bir iş bölümü oluştu: Trubshaw makinenin derinlerinde motoru inşa ediyor, Bartle ise o motorun üstüne oturacak dünyayı düşünüyordu.
+
+36
+00:04:33.240 --> 00:04:42.330
+Kimin nerede doğacağı, hangi ormanın hangi bataklığa açılacağı, hangi hazinenin nereye saklanacağı giderek Bartle'ın masasında şekilleniyordu.
+
+37
+00:04:42.330 --> 00:04:44.700
+Ancak bir sorun vardı.
+
+38
+00:04:44.700 --> 00:04:52.990
+Bu dünyada oynamak isteyenler çoğalmaya başladıkça, üniversitenin bu değerli makinesinin neye harcandığı da sorulmaya başlanacaktı.
+
+39
+00:04:52.990 --> 00:04:57.920
+DECsystem-10 gündüzleri üniversitenin asıl işlerini yapıyordu.
+
+40
+00:04:57.920 --> 00:05:04.770
+Araştırmacıların hesapları, derslerin ödevleri, yönetimin kayıtları hep bu makinenin üzerindeydi.
+
+41
+00:05:04.770 --> 00:05:09.380
+Çok kullanıcılı bir oyun ise makineye ciddi bir yük bindiriyordu.
+
+42
+00:05:09.380 --> 00:05:13.030
+Bu yüzden MUD'un gerçek yaşamı gece başladı.
+
+43
+00:05:13.030 --> 00:05:23.080
+Ders saatleri bitip laboratuvar boşaldığında, makinenin gücü serbest kaldığında, terminallerin başına geçen öğrenciler o ortak dünyaya adım atıyordu.
+
+44
+00:05:23.080 --> 00:05:27.690
+Bu arada, 1980'de bir dönüm noktası yaşandı.
+
+45
+00:05:27.690 --> 00:05:32.140
+Trubshaw son sınıftaydı ve bitirme sınavları yaklaşıyordu.
+
+46
+00:05:32.140 --> 00:05:38.030
+Kendi ifadesiyle oyunun yalnızca bir kısmını yazabilmişti ve projeyi Bartle'a devretti.
+
+47
+00:05:38.030 --> 00:05:45.680
+Bartle, programın büyük bölümünü yeniden düzenledi, motoru geliştirdi ve dünyayı doldurmaya koyuldu.
+
+48
+00:05:45.680 --> 00:05:55.890
+Bugün MUD'un tam anlamıyla oyun hâline gelmiş biçimi, yani sonradan MUD1 diye anılacak olan sürüm, büyük ölçüde onun ellerinden çıktı.
+
+49
+00:05:55.890 --> 00:06:01.140
+Bartle'ın kurduğu dünyanın bir adı vardı: The Land, yani Diyar.
+
+50
+00:06:01.140 --> 00:06:09.430
+Oyuncu küçük bir kır evinin yakınında, yolların, ormanların, bir mezarlığın, bir bataklığın arasında hayata başlıyordu.
+
+51
+00:06:09.430 --> 00:06:12.280
+Ekranda yalnızca kelimeler vardı.
+
+52
+00:06:12.280 --> 00:06:19.450
+Bir odaya girdiğinizde oranın tarifi akıyor, ardından o anda orada bulunan diğer oyuncuların adları beliriyordu.
+
+53
+00:06:19.450 --> 00:06:32.060
+İşte bu son satır, metin oyunları tarihinde daha önce hiç yaşanmamış bir heyecan yaratıyordu: Odadaki o isim bir bilgisayar karakteri değil, başka bir terminalin başında oturan gerçek bir insandı.
+
+54
+00:06:32.060 --> 00:06:39.230
+Size selam verebilir, yardım edebilir ya da sırtınızdaki hazineyi almak için kılıcını çekebilirdi.
+
+55
+00:06:39.230 --> 00:06:42.080
+Oyunun hedefi puan toplamaktı.
+
+56
+00:06:42.080 --> 00:06:51.810
+Oyuncular dünyanın dört bir yanına dağılmış değerli eşyaları bulup belirli bir noktaya, Bartle'ın tasarladığı bataklığa atarak puan kazanıyordu.
+
+57
+00:06:51.810 --> 00:06:56.100
+Puan biriktikçe seviye atlanıyor, unvanlar değişiyordu.
+
+58
+00:06:56.100 --> 00:06:58.310
+Ama bu yol tehlikeliydi.
+
+59
+00:06:58.310 --> 00:07:03.880
+Diyarda canavarlar dolaşıyordu ve daha da önemlisi, diğer oyuncular dolaşıyordu.
+
+60
+00:07:03.880 --> 00:07:09.770
+Ölüm hafife alınacak bir şey değildi; uzun saatlerin emeği bir anda yok olabilirdi.
+
+61
+00:07:09.770 --> 00:07:13.740
+Bu yüzden her karşılaşma gerçek bir gerilim taşıyordu.
+
+62
+00:07:13.740 --> 00:07:20.430
+Karanlık bir koridorda başka bir ismin belirdiğini görmek, oyuncunun kalbini hızlandırmaya yetiyordu.
+
+63
+00:07:20.430 --> 00:07:25.360
+Merdivenin en üst basamağında ise oyunun en ünlü fikri bekliyordu.
+
+64
+00:07:25.360 --> 00:07:32.690
+Yeterince puan biriktiren oyuncu büyücü oluyordu; erkekler için wizard, kadınlar için witch unvanı vardı.
+
+65
+00:07:32.690 --> 00:07:34.740
+Büyücüler ölümsüzdü.
+
+66
+00:07:34.740 --> 00:07:43.190
+Dünyanın kurallarını büküp diğer oyuncuları izleyebilir, kaybolan eşyaları yerine koyabilir, kuralları çiğneyenleri cezalandırabilirdi.
+
+67
+00:07:43.190 --> 00:07:48.440
+Yani oyunu kazanan kişi, ödül olarak oyunun yönetimine ortak oluyordu.
+
+68
+00:07:48.440 --> 00:07:59.290
+Bu, yıllar sonra çevrim içi oyunlardaki yönetici ve moderatör kavramının ilk tohumuydu ve bugün hâlâ bu tür yetkili oyunculara verilen "wiz" lakabı oradan gelir.
+
+69
+00:07:59.290 --> 00:08:05.020
+MUD'un tasarımında dikkat çeken bir başka seçim, karakter sınıflarının olmamasıydı.
+
+70
+00:08:05.020 --> 00:08:12.350
+Masaüstü rol yapma oyunlarında oyuncu en baştan savaşçı, büyücü ya da hırsız olarak kalıba sokulurdu.
+
+71
+00:08:12.350 --> 00:08:16.000
+Diyar'da ise herkes aynı noktadan başlıyordu.
+
+72
+00:08:16.000 --> 00:08:22.210
+Bartle yıllar sonra bu tercihin bilinçli olduğunu, hatta politik bir anlam taşıdığını anlattı.
+
+73
+00:08:22.210 --> 00:08:34.020
+Kendisi de Trubshaw da işçi sınıfı kökenli ailelerden geliyordu ve o dönemin İngiltere'sinde insanların hâlâ doğdukları sınıfa, aksanlarına, okullarına göre yargılandığını hissediyorlardı.
+
+74
+00:08:34.020 --> 00:08:41.830
+MUD'u, kimsenin nereden geldiğine bakılmayan, herkesin yalnızca yaptıklarıyla ölçüldüğü bir yer olarak düşündüler.
+
+75
+00:08:41.830 --> 00:08:47.240
+Ekranda kimse kimsenin yüzünü, kıyafetini, aksanını göremiyordu.
+
+76
+00:08:47.240 --> 00:08:51.530
+Görünen tek şey, yazılan kelimeler ve atılan adımlardı.
+
+77
+00:08:51.530 --> 00:08:56.300
+Bu özgürlüğün sınırı ise kısa sürede Essex'in duvarlarını aştı.
+
+78
+00:08:56.300 --> 00:09:02.350
+Üniversite, o yıllarda İngiltere'de dış ağlara bağlanabilen az sayıdaki kurumdan biriydi.
+
+79
+00:09:02.350 --> 00:09:15.120
+Postanenin deneme amaçlı paket anahtarlamalı ağı ve Amerikan askeri araştırma ağı ARPANET ile kurulan bağlantılar sayesinde, kampüs dışındaki insanlar da Essex'teki makineye erişebiliyordu.
+
+80
+00:09:15.120 --> 00:09:22.610
+Önce başka İngiliz üniversitelerinden, ardından Atlantiğin öbür yakasından oyuncular Diyar'a girmeye başladı.
+
+81
+00:09:22.610 --> 00:09:32.340
+Üniversite yönetimi buna bir koşulla göz yumuyordu: dışarıdan gelenler yalnızca gece saatlerinde, makinenin boş kaldığı zamanlarda oynayabilecekti.
+
+82
+00:09:32.340 --> 00:09:38.710
+Böylece MUD, adının da çağrıştırdığı gibi, gerçekten bir gece dünyasına dönüştü.
+
+83
+00:09:38.710 --> 00:09:49.560
+Gecenin geç saatlerinde Londra'dan bir öğrenci, Amerika'dan bir araştırmacı ve Colchester'dan bir lisans öğrencisi aynı bataklığın kenarında karşılaşabiliyordu.
+
+84
+00:09:49.560 --> 00:09:55.450
+Bu insanlar birbirlerini hiç görmemişti, büyük olasılıkla hiç görmeyeceklerdi de.
+
+85
+00:09:55.450 --> 00:10:00.700
+Ama aralarında dostluklar, rekabetler, ittifaklar ve kin kuruluyordu.
+
+86
+00:10:00.700 --> 00:10:09.790
+Bazıları gece boyu hazine peşinde koşuyor, bazıları yalnızca sohbet etmek için bağlanıyor, bazıları da başka oyuncuları avlamaktan zevk alıyordu.
+
+87
+00:10:09.790 --> 00:10:12.800
+Bartle bu çeşitliliği dikkatle izledi.
+
+88
+00:10:12.800 --> 00:10:25.730
+İnsanların aynı dünyaya bu kadar farklı nedenlerle geldiğini görmek onu düşündürdü ve bu gözlemler, yıllar sonra oyun tasarımının en çok alıntılanan metinlerinden birine dönüşecekti.
+
+89
+00:10:25.730 --> 00:10:28.260
+Ama o gün henüz gelmemişti.
+
+90
+00:10:28.260 --> 00:10:34.790
+Önce Essex'in gece dünyası, kendi kurucularının hayal edemeyeceği kadar uzaklara yayılacaktı.
+
+91
+00:10:34.790 --> 00:10:41.320
+Trubshaw ile Bartle'ın belki de en önemli kararı, yaptıkları şeyi kıskançlıkla saklamamak oldu.
+
+92
+00:10:41.320 --> 00:10:49.770
+Çok oyunculu bir sanal dünya fikri için bir patent başvurusu yapılmadı, kavram üzerine bir mülkiyet iddiası kurulmadı.
+
+93
+00:10:49.770 --> 00:10:56.940
+Bartle oyunu anlatmaktan, nasıl çalıştığını açıklamaktan, merak edenlere yol göstermekten kaçınmadı.
+
+94
+00:10:56.940 --> 00:11:10.350
+Oyunun kendisi zamanla ticari bir ürüne dönüştü; 1980'lerin ortasında Bartle ile Trubshaw, MUSE adında bir şirket kurdu ve oyun İngiltere'deki çevrim içi hizmetler üzerinden ücretli olarak sunuldu.
+
+95
+00:11:10.350 --> 00:11:15.440
+Bartle ardından daha gelişmiş bir devam oyunu olan MUD2 üzerinde çalıştı.
+
+96
+00:11:15.440 --> 00:11:20.050
+Fakat asıl miras kod ya da şirket değil, fikrin kendisiydi.
+
+97
+00:11:20.050 --> 00:11:25.140
+Ve o fikir, tam da kimsenin malı olmadığı için, dört bir yana yayıldı.
+
+98
+00:11:25.140 --> 00:11:28.950
+Bu yayılmanın ilk dalgası yine üniversitelerden geldi.
+
+99
+00:11:28.950 --> 00:11:35.000
+MUD'da oynayan öğrenciler kendi kampüslerine döndüklerinde benzerini kurmaya giriştiler.
+
+100
+00:11:35.000 --> 00:11:43.450
+Galler'deki Aberystwyth Üniversitesi'nde Alan Cox ve arkadaşları 1987 civarında AberMUD'u yazdı.
+
+101
+00:11:43.450 --> 00:11:52.380
+Bu oyun Unix sistemlerinde çalışabiliyordu ve kaynak kodu serbestçe dağıldığı için kısa sürede onlarca üniversitede kopyaları açıldı.
+
+102
+00:11:52.380 --> 00:11:55.550
+Ardından türün içinde ayrışmalar başladı.
+
+103
+00:11:55.550 --> 00:12:02.720
+Bazı geliştiriciler savaşı ve puanı bir kenara bırakıp oyuncuların birlikte inşa ettiği sohbet dünyaları kurdu.
+
+104
+00:12:02.720 --> 00:12:09.250
+Bazıları ise oyuncuların dünyanın içinde kendi kodlarını yazabildiği esnek motorlar geliştirdi.
+
+105
+00:12:09.250 --> 00:12:15.300
+Böylece tek bir Essex deneyi, kendi lehçeleri ve gelenekleri olan koca bir aileye dönüştü.
+
+106
+00:12:15.300 --> 00:12:22.310
+Oyuncular arasında MUD kelimesi artık tek bir oyunun adı değil, bütün bir türün genel adıydı.
+
+107
+00:12:22.310 --> 00:12:27.880
+Bu ailenin en etkili üyelerinden biri 1990'da Danimarka'da doğdu.
+
+108
+00:12:27.880 --> 00:12:41.770
+Kopenhag Üniversitesi'nin bilgisayar bilimleri bölümünde, Danca kısaltmasıyla DIKU'da, Sebastian Hammer, Tom Madsen, Katja Nyboe, Michael Seifert ve Hans Henrik Stærfeldt'ten oluşan bir grup, DikuMUD'u yazdı.
+
+109
+00:12:41.770 --> 00:12:47.980
+Yaratıcıları onu kendilerinin de keyifle oynayacağı, savaşa odaklı bir oyun olarak tasarlamıştı.
+
+110
+00:12:47.980 --> 00:12:58.510
+DikuMUD, Bartle'ın sınıfsız dünyasından farklı bir yol izledi: Masaüstü rol yapma oyunlarındaki gibi savaşçı, büyücü, şifacı ve hırsız sınıfları vardı.
+
+111
+00:12:58.510 --> 00:13:05.520
+Oyuncular canavar öldürerek tecrübe puanı topluyor, seviye atlıyor, daha zor bölgelere geçiyordu.
+
+112
+00:13:05.520 --> 00:13:13.650
+Grup halinde, her biri farklı bir rol üstlenen oyuncuların birlikte güçlü düşmanlara saldırması oyunun merkezindeydi.
+
+113
+00:13:13.650 --> 00:13:23.220
+DikuMUD'un kaynak kodu da serbestçe dağıtıldı, ancak lisansı açıktı: Oyundan para kazanmak yasaktı ve yaratıcıların adı korunmalıydı.
+
+114
+00:13:23.220 --> 00:13:29.590
+Bu koşullarla bile, ya da belki tam da bu sayede, sayısız gönüllü kendi sunucusunu açtı.
+
+115
+00:13:29.590 --> 00:13:35.800
+1990'ların ortasında internette yüzlerce DikuMUD türevi çalışıyordu.
+
+116
+00:13:35.800 --> 00:13:46.170
+Bir nesil oyuncu, ekranda yalnızca kelimelerin aktığı bu dünyalarda gecelerini geçirdi; ekip kurmayı, tank, şifacı ve hasar verici arasındaki iş bölümünü,
+
+117
+00:13:46.170 --> 00:13:52.380
+bir zindanın sonundaki büyük canavarı devirmek için saatlerce planlama yapmayı burada öğrendi.
+
+118
+00:13:52.380 --> 00:13:58.910
+Grafiklerin gücü arttıkça, bu deneyimi görsel bir dünyaya taşıma fikri kaçınılmaz hale geldi.
+
+119
+00:13:58.910 --> 00:14:07.840
+1990'ların sonunda çıkan grafik tabanlı çevrim içi rol yapma oyunlarının arkasında, metin dünyalarında büyümüş tasarımcılar vardı.
+
+120
+00:14:07.840 --> 00:14:12.930
+Bunların en dikkat çekeni 1999'da çıkan EverQuest'ti.
+
+121
+00:14:12.930 --> 00:14:22.980
+Yapımcılarının önemli bir kısmı DikuMUD türevlerinin müdavimiydi ve oyunun sınıfları, grup savaşları, seviye sistemi bu mirası açıkça taşıyordu.
+
+122
+00:14:22.980 --> 00:14:34.470
+Benzerlik o kadar belirgindi ki DikuMUD kodunun kullanıldığı iddiaları bile gündeme geldi; yapımcı şirket bunu reddetti ve DikuMUD ekibi de yapılan açıklamaları kabul ederek meseleyi kapattı.
+
+123
+00:14:34.470 --> 00:14:40.520
+Kod ödünç alınmamıştı belki, ama oyun anlayışı açıkça aynı soy ağacından geliyordu.
+
+124
+00:14:40.520 --> 00:14:43.850
+Ve 2004'te World of Warcraft geldi.
+
+125
+00:14:43.850 --> 00:14:49.100
+Blizzard'ın oyunu, bu soy ağacının o güne kadarki en parlak dalı oldu.
+
+126
+00:14:49.100 --> 00:14:59.310
+Milyonlarca oyuncu, savaşçı, büyücü ya da rahip olarak Azeroth'a adım attı, görevler tamamladı, zindanlara gruplar halinde girdi, seviye atladı.
+
+127
+00:14:59.310 --> 00:15:06.480
+Bugün pek çok oyun tarihçisi, bu yapının köklerinin DikuMUD üzerinden doğrudan Essex'e uzandığını vurgular.
+
+128
+00:15:06.480 --> 00:15:19.250
+Oyunda yetkili kişilerin, sohbet kanallarının, oyuncu loncalarının ve paylaşılan bir dünyanın varlığı, 1978'de bir bodrum katında denenen fikrin bambaşka bir ölçekteki yansımasıydı.
+
+129
+00:15:19.250 --> 00:15:26.740
+Richard Bartle ise türün kurucularından biri olmanın ötesinde, onun en önemli düşünürlerinden biri haline geldi.
+
+130
+00:15:26.740 --> 00:15:41.430
+1996'da yayımladığı makalede, MUD'larda yıllarca gözlemlediği insanları dört temel eğilime ayırdı: puan ve seviye peşinde koşan başarı avcıları, dünyanın her köşesini keşfetmek isteyen kâşifler,
+
+131
+00:15:41.430 --> 00:15:48.440
+diğer insanlarla bağ kurmak için gelen sosyalleşenler ve başka oyuncular üzerinde güç kurmaktan hoşlanan oyuncular.
+
+132
+00:15:48.440 --> 00:15:54.170
+Makalesinin başlığı bu dört türü iskambil kâğıtlarının dört rengiyle eşleştiriyordu.
+
+133
+00:15:54.170 --> 00:16:03.260
+Bu sınıflandırma, bugün hâlâ oyun tasarımı derslerinde okutuluyor ve çevrim içi oyun yapan stüdyoların tasarım toplantılarında anılıyor.
+
+134
+00:16:03.260 --> 00:16:12.990
+2003'te ise sanal dünyaların tasarımı üzerine kapsamlı bir kitap yayımladı ve bu alanın akademik olarak ciddiye alınmasına önemli katkı yaptı.
+
+135
+00:16:12.990 --> 00:16:17.120
+Roy Trubshaw ise sahnenin ön tarafında daha az göründü.
+
+136
+00:16:17.120 --> 00:16:23.810
+Kendi tercihiyle sessiz kalan bu öğrenci, aslında bütün hikâyenin ilk adımını atan kişiydi.
+
+137
+00:16:23.810 --> 00:16:34.180
+Paylaşılan bir bellek bölümünde iki terminalin birbirini görebileceğini kanıtladığı o deney olmasaydı, ne Diyar ne de onun ardından gelen sayısız dünya olurdu.
+
+138
+00:16:34.180 --> 00:16:45.030
+Bugün bir oyuncu akşam yemeğinden sonra bilgisayarını açıp dünyanın öbür ucundaki arkadaşlarıyla aynı zindana girdiğinde, aslında Essex'teki o gece saatlerinin bir uzantısını yaşıyor.
+
+139
+00:16:45.030 --> 00:16:50.920
+Grafikler, sesler, sunucular ve oyuncu sayıları akıl almaz ölçüde büyüdü.
+
+140
+00:16:50.920 --> 00:17:00.650
+Ama özündeki soru hiç değişmedi: Birbirini hiç görmemiş insanlar, kimsenin nereden geldiğine bakmayan ortak bir dünyada bir araya geldiğinde ne olur?
+
+141
+00:17:00.650 --> 00:17:09.900
+Bu sorunun cevabını ilk arayanlar, makinenin boş kaldığı gece saatlerinde ekrandaki başka bir ismin belirmesini bekleyen bir avuç öğrenciydi.
+
+142
+00:17:09.900 --> 00:17:13.390
+Nöron Oyun'da bugünkü bölümün sonuna geldik.
+
+143
+00:17:13.390 --> 00:17:16.880
+Yeni bir hikâyede yeniden buluşmak üzere.
