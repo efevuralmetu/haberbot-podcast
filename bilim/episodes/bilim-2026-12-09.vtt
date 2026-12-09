@@ -1,0 +1,645 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.610
+1961'de bir meteorolog kahve almaya gitti.
+
+2
+00:00:04.610 --> 00:00:12.420
+Bilgisayarı aynı hesabı yeniden yapıyordu, tek fark makineye girilen bir sayının son üç basamağının silinmiş olmasıydı.
+
+3
+00:00:12.420 --> 00:00:16.230
+Döndüğünde ekrandaki hava bambaşka bir dünyaya aitti.
+
+4
+00:00:16.230 --> 00:00:23.560
+Bu yüzden bugün kusursuz denklemler ve dev süper bilgisayarlar varken bile kimse bir ay sonraki havayı söyleyemiyor.
+
+5
+00:00:31.760 --> 00:00:34.610
+1961 yılının kışı.
+
+6
+00:00:34.610 --> 00:00:42.260
+Massachusetts Teknoloji Enstitüsü'nde bir meteorolog, odanın neredeyse yarısını kaplayan bir makinenin önünde oturuyor.
+
+7
+00:00:42.260 --> 00:00:44.790
+Adı Edward Lorenz.
+
+8
+00:00:44.790 --> 00:00:53.880
+Makine ise Royal McBee LGP-30 adında, vakum tüplerle çalışan, bugünün ölçüsüyle bir cep hesap makinesinden bile yavaş bir bilgisayar.
+
+9
+00:00:53.880 --> 00:01:00.250
+Ama o yıllarda bir meteoroloğun masasında böyle bir makinenin bulunması küçük bir mucizeydi.
+
+10
+00:01:00.250 --> 00:01:03.580
+Lorenz bu makinenin içinde bir dünya kurmuştu.
+
+11
+00:01:03.580 --> 00:01:12.990
+Gerçek bir dünya değil elbette; sıcaklığı, basıncı ve rüzgârı temsil eden 12 değişkenden oluşan, sadeleştirilmiş bir oyuncak atmosfer.
+
+12
+00:01:12.990 --> 00:01:21.920
+Makine bu değişkenleri birbirine bağlayan denklemleri adım adım çözüyor, her adımda yeni değerleri hesaplıyor ve sonuçları kâğıda döküyordu.
+
+13
+00:01:21.920 --> 00:01:27.810
+Ekranda bulut yoktu, uydu görüntüsü yoktu; yalnızca satır satır akan sayılar vardı.
+
+14
+00:01:27.810 --> 00:01:31.460
+Ama Lorenz bu sayılara bakmayı öğrenmişti.
+
+15
+00:01:31.460 --> 00:01:38.950
+Rüzgârın batıdan doğuya döndüğü, bir alçak basıncın yaklaşıp uzaklaştığı anları sayıların ritminden okuyabiliyordu.
+
+16
+00:01:38.950 --> 00:01:45.960
+Meslektaşları zaman zaman odaya uğrayıp bu yapay havanın bugün ne yapacağı üzerine şakalaşarak tahminde bulunuyordu.
+
+17
+00:01:45.960 --> 00:01:49.610
+Burada önemli bir noktayı akılda tutmak gerekiyor.
+
+18
+00:01:49.610 --> 00:01:52.780
+Lorenz'in modeli tamamen belirlenimciydi.
+
+19
+00:01:52.780 --> 00:01:56.910
+Yani içinde hiçbir rastlantı, hiçbir zar atımı yoktu.
+
+20
+00:01:56.910 --> 00:02:03.280
+Aynı başlangıç değerlerini verirseniz, makine her seferinde kuruşu kuruşuna aynı geleceği üretmeliydi.
+
+21
+00:02:03.280 --> 00:02:11.730
+Bu, Newton'dan beri fiziğin temel güvencesiydi: Bir sistemin bugününü tam olarak bilirseniz, yarınını da hesaplayabilirsiniz.
+
+22
+00:02:11.730 --> 00:02:17.300
+Bir gün Lorenz, daha önce elde ettiği bir sonucu daha ayrıntılı incelemek istedi.
+
+23
+00:02:17.300 --> 00:02:21.590
+Hesabı en baştan başlatmak saatler alacaktı.
+
+24
+00:02:21.590 --> 00:02:32.280
+Bunun yerine bir kısayol seçti: Önceki çıktının ortasından bir satırı aldı, oradaki sayıları elle makineye girdi ve hesabı o noktadan yeniden başlattı.
+
+25
+00:02:32.280 --> 00:02:36.410
+Sonra koridorun ucuna, bir fincan kahve içmeye gitti.
+
+26
+00:02:36.410 --> 00:02:43.740
+Yaklaşık bir saat sonra döndüğünde, makine bu sürede modelin içinde aşağı yukarı 2 aylık bir hava durumunu hesaplamıştı.
+
+27
+00:02:43.740 --> 00:02:47.070
+Lorenz yeni çıktıyı eskisinin yanına koydu.
+
+28
+00:02:47.070 --> 00:02:49.600
+İlk günler neredeyse aynıydı.
+
+29
+00:02:49.600 --> 00:02:54.050
+Ama birkaç gün sonra sayılar birbirinden ayrılmaya başlamıştı.
+
+30
+00:02:54.050 --> 00:02:58.340
+Önce son hanelerde küçük farklar, sonra daha büyükleri.
+
+31
+00:02:58.340 --> 00:03:03.910
+Simülasyonun sonuna gelindiğinde iki çıktı arasında hiçbir benzerlik kalmamıştı.
+
+32
+00:03:03.910 --> 00:03:09.960
+Aynı başlangıçtan yola çıktığı varsayılan iki hava, sanki iki farklı gezegene aitti.
+
+33
+00:03:09.960 --> 00:03:12.490
+Lorenz'in ilk şüphesi makineydi.
+
+34
+00:03:12.490 --> 00:03:19.500
+Vakum tüpler sık sık bozulurdu ve bir tüpün arıza yapması, hesapların bir anda saçmalaması için yeterliydi.
+
+35
+00:03:19.500 --> 00:03:21.710
+Ama makine sağlamdı.
+
+36
+00:03:21.710 --> 00:03:26.320
+Sorun başka bir yerdeydi ve Lorenz onu kısa sürede buldu.
+
+37
+00:03:26.320 --> 00:03:31.570
+Bilgisayar, sayıları belleğinde virgülden sonra 6 haneyle tutuyordu.
+
+38
+00:03:31.570 --> 00:03:36.020
+Ama yazıcıya yer kazanmak için yalnızca 3 hanesini döküyordu.
+
+39
+00:03:36.020 --> 00:03:41.110
+Lorenz'in makineye elle girdiği değerler, işte bu kısaltılmış sayılardı.
+
+40
+00:03:41.110 --> 00:03:53.240
+Bu olayı anlatan kaynaklarda sıkça verilen örnekle söylersek, bellekte 0,506127 olarak duran bir değer, kâğıtta 0,506 olarak görünüyordu.
+
+41
+00:03:53.240 --> 00:03:56.090
+Aradaki fark binde birden bile küçüktü.
+
+42
+00:03:56.090 --> 00:04:01.660
+Lorenz'in kendisi de, böylesine küçük bir farkın önemsiz kalacağını düşünmüştü.
+
+43
+00:04:01.660 --> 00:04:06.910
+Gerçek atmosferde hiçbir ölçüm aleti zaten bu inceliğe ulaşamazdı.
+
+44
+00:04:06.910 --> 00:04:11.360
+Ama makinenin içindeki dünya bu küçük farkı önemsiz saymamıştı.
+
+45
+00:04:11.360 --> 00:04:19.010
+Hata yok olmamış, sönümlenmemiş; tam tersine, her adımda büyüyerek sonunda tüm hesabı ele geçirmişti.
+
+46
+00:04:19.010 --> 00:04:27.460
+Lorenz o gün, kâğıt üzerindeki o kesik hanelerin arasında, kendi alanının en temel varsayımlarından birinin çatladığını gördü.
+
+47
+00:04:27.460 --> 00:04:33.670
+Bu keşfin neden bu kadar sarsıcı olduğunu anlamak için, o dönemin havasını hatırlamak gerekiyor.
+
+48
+00:04:33.670 --> 00:04:41.000
+1950'lerde ve 1960'ların başında meteorolojide büyük bir iyimserlik vardı.
+
+49
+00:04:41.000 --> 00:04:45.610
+Bilgisayarlar giderek hızlanıyor, gözlem ağları genişliyordu.
+
+50
+00:04:45.610 --> 00:04:51.180
+Pek çok bilim insanı şöyle düşünüyordu: Atmosferi yöneten denklemleri biliyoruz.
+
+51
+00:04:51.180 --> 00:04:55.470
+Eksik olan yalnızca daha çok veri ve daha hızlı makineler.
+
+52
+00:04:55.470 --> 00:05:01.680
+Bunlar geldiğinde, haftalar hatta aylar sonrasının havasını güvenle tahmin edebileceğiz.
+
+53
+00:05:01.680 --> 00:05:06.770
+Lorenz'in kahve molası bu iyimserliğin altına bir soru işareti koydu.
+
+54
+00:05:06.770 --> 00:05:14.580
+Eğer binde birden küçük bir fark, 2 aylık bir tahmini tamamen değiştirebiliyorsa, sorun hızda ya da veride değildi.
+
+55
+00:05:14.580 --> 00:05:17.110
+Sorun sistemin doğasındaydı.
+
+56
+00:05:17.110 --> 00:05:22.360
+Daha iyi ölçüm, hatayı küçültebilirdi ama asla sıfırlayamazdı.
+
+57
+00:05:22.360 --> 00:05:26.810
+Ve sıfır olmayan her hata, eninde sonunda büyüyecekti.
+
+58
+00:05:26.810 --> 00:05:30.620
+Lorenz bu fikri sağlam bir zemine oturtmak istedi.
+
+59
+00:05:30.620 --> 00:05:39.070
+12 değişkenli modelinden daha da yalın bir sistem aradı ve meslektaşı Barry Saltzman'ın ısınan bir sıvı katmanındaki dolaşım,
+
+60
+00:05:39.070 --> 00:05:45.920
+yani alttan ısıtılan bir tavadaki su gibi hareket eden akışkan üzerine yaptığı çalışmadan yola çıktı.
+
+61
+00:05:45.920 --> 00:05:50.050
+Bu modeli yalnızca 3 denkleme ve 3 değişkene indirdi.
+
+62
+00:05:50.050 --> 00:05:54.820
+Hesapların önemli bir kısmında programcı Ellen Fetter'ın emeği vardı.
+
+63
+00:05:54.820 --> 00:06:06.950
+Sonuç, 1963 yılında Journal of the Atmospheric Sciences, yani Atmosfer Bilimleri Dergisi'nde yayımlanan, "Belirlenimci Periyodik Olmayan Akış" başlıklı makale oldu.
+
+64
+00:06:06.950 --> 00:06:11.720
+Bu makale bugün kaos kuramının kurucu metinlerinden biri sayılıyor.
+
+65
+00:06:11.720 --> 00:06:24.330
+Lorenz orada şunu gösterdi: Yalnızca 3 değişkenli, tamamen belirlenimci, hiçbir rastlantı içermeyen bir sistem bile kendini hiç tekrar etmeyen, öngörülemez bir davranış sergileyebilir.
+
+66
+00:06:24.330 --> 00:06:36.140
+Sistemin durumunu üç boyutlu bir uzayda bir nokta olarak çizdiğinizde, o nokta hiçbir zaman aynı yoldan iki kez geçmeyen, ama belirli bir bölgenin dışına da hiç çıkmayan bir yörünge izliyordu.
+
+67
+00:06:36.140 --> 00:06:44.110
+İki kanat gibi açılan iki halka arasında gidip geliyor, bir halkada kaç tur atacağı ise önceden kestirilemiyordu.
+
+68
+00:06:44.110 --> 00:06:47.440
+Bu şekle sonradan Lorenz çekeri adı verildi.
+
+69
+00:06:47.440 --> 00:06:52.370
+Ve şekil, tesadüfe bakın ki, bir kelebeğin kanatlarını andırıyordu.
+
+70
+00:06:52.370 --> 00:06:56.500
+Ama dikkat edin: Kelebek imgesi henüz ortada yoktu.
+
+71
+00:06:56.500 --> 00:07:01.430
+Lorenz bu ilk dönemde fikrini anlatırken başka bir kuş kullanıyordu.
+
+72
+00:07:01.430 --> 00:07:12.440
+1963'te yazdığı bir metinde, eğer bu kuram doğruysa, tek bir martının kanat çırpışının bile havanın gidişatını sonsuza dek değiştirmeye yeteceğini söylemişti.
+
+73
+00:07:12.440 --> 00:07:17.050
+Martı, tam 9 yıl boyunca bu fikrin simgesi olarak kaldı.
+
+74
+00:07:17.050 --> 00:07:21.820
+Kelebeğin sahneye çıkışı, neredeyse bir rastlantıdır.
+
+75
+00:07:21.820 --> 00:07:31.230
+29 Aralık 1972'de Washington'da, Amerikan Bilimi İlerletme Derneği'nin toplantısında Lorenz'in bir konuşma yapması bekleniyordu.
+
+76
+00:07:31.230 --> 00:07:39.040
+Lorenz konuşmasına zamanında bir başlık bildirmeyince, oturumu düzenleyen meteorolog Philip Merilees bir başlık önerdi.
+
+77
+00:07:39.040 --> 00:07:46.690
+Lorenz'in modelindeki şekilden mi, yoksa sadece kulağa hoş gelmesinden mi ilham aldığını bugün kesin olarak bilmiyoruz.
+
+78
+00:07:46.690 --> 00:07:54.820
+Ama başlık şuydu: "Öngörülebilirlik: Brezilya'da bir kelebeğin kanat çırpışı, Teksas'ta bir kasırgayı başlatabilir mi?"
+
+79
+00:07:54.820 --> 00:08:00.230
+Bu soru o kadar çarpıcıydı ki, konuşmanın kendisinden daha uzun yaşadı.
+
+80
+00:08:00.230 --> 00:08:07.080
+Ama asıl ilginç olan, Lorenz'in bu soruya verdiği cevaptı, ya da daha doğrusu, vermediği cevap.
+
+81
+00:08:07.080 --> 00:08:11.370
+Lorenz konuşmasında kelebeğin kasırgayı yarattığını söylemedi.
+
+82
+00:08:11.370 --> 00:08:15.980
+Söylediği şey çok daha ince ve çok daha rahatsız ediciydi.
+
+83
+00:08:15.980 --> 00:08:24.750
+Eğer tek bir kanat çırpışı bir kasırganın oluşmasına yol açabiliyorsa, aynı şekilde bir kasırganın oluşmasını da engelleyebilirdi.
+
+84
+00:08:24.750 --> 00:08:30.000
+Dahası, dünyada milyonlarca kelebek, sayısız başka küçük etki vardı.
+
+85
+00:08:30.000 --> 00:08:34.610
+Tek bir kelebeği kasırganın sebebi olarak işaretlemek anlamsızdı.
+
+86
+00:08:34.610 --> 00:08:40.340
+Asıl mesele, atmosferin bu küçük etkilere karşı duyarlı olup olmadığıydı.
+
+87
+00:08:40.340 --> 00:08:47.190
+Eğer duyarlıysa, havanın uzak geleceği, ilkesel olarak bile, tam doğrulukla hesaplanamazdı.
+
+88
+00:08:47.190 --> 00:08:52.120
+Kelebek etkisi bugün popüler kültürde çoğu zaman yanlış anlaşılıyor.
+
+89
+00:08:52.120 --> 00:08:59.610
+Sanki küçük bir eylemin büyük bir sonucu doğrudan ve tek başına yarattığı, izlenebilir bir zincir gibi anlatılıyor.
+
+90
+00:08:59.610 --> 00:09:02.780
+Oysa Lorenz'in kastettiği bu değildi.
+
+91
+00:09:02.780 --> 00:09:08.350
+Kelebek etkisi bir neden sonuç hikâyesi değil, bir bilinemezlik ilkesidir.
+
+92
+00:09:08.350 --> 00:09:18.880
+Belirli bir kanat çırpışının belirli bir fırtınayı yarattığını kimse kanıtlayamaz, çünkü kanıtlamak için o kanat çırpışının olmadığı ikinci bir dünyayı da gözlemlemeniz gerekir.
+
+93
+00:09:18.880 --> 00:09:27.010
+Lorenz'in iddiası, bu iki dünyanın, yeterince zaman geçtikten sonra, birbirinden tamamen farklı hâle gelebileceğiydi.
+
+94
+00:09:27.010 --> 00:09:29.540
+Bu fikrin bir öncüsü de vardı.
+
+95
+00:09:29.540 --> 00:09:43.910
+1890'larda Fransız matematikçi Henri Poincaré, üç cismin kütle çekimiyle birbirini etkilediği sistemleri incelerken, başlangıçtaki küçük farkların zamanla devasa sonuçlara yol açabileceğini fark etmişti.
+
+96
+00:09:43.910 --> 00:09:48.200
+Ama Poincaré'nin elinde bunu görselleştirecek bir makine yoktu.
+
+97
+00:09:48.200 --> 00:09:56.650
+Lorenz'in elinde ise vardı ve onun makinesi, bu ihtimali kâğıt üzerindeki satır satır sayılarla somut olarak göstermişti.
+
+98
+00:09:56.650 --> 00:10:07.660
+Bu yüzden kaos fikri yeni değildi, ama Lorenz onu soyut bir matematik merakından, her gün hepimizi ilgilendiren bir gerçekliğe dönüştürdü: Yarın yağmur yağacak mı?
+
+99
+00:10:07.660 --> 00:10:11.470
+Peki, bu keşiften sonra meteoroloji ne yaptı?
+
+100
+00:10:11.470 --> 00:10:14.320
+Teslim olup tahmin yapmayı bıraktı mı?
+
+101
+00:10:14.320 --> 00:10:15.410
+Hayır.
+
+102
+00:10:15.410 --> 00:10:21.620
+Tam tersine, Lorenz'in gösterdiği sınırı kabul ederek, onunla birlikte çalışmayı öğrendi.
+
+103
+00:10:21.620 --> 00:10:27.350
+Ve bu, belki de kelebek etkisinin en az bilinen ama en kalıcı mirasıdır.
+
+104
+00:10:27.350 --> 00:10:32.600
+İlk soru şuydu: Eğer hatalar büyüyorsa, ne kadar hızlı büyüyor?
+
+105
+00:10:32.600 --> 00:10:36.410
+Tahminin tamamen anlamsızlaştığı bir sınır var mı?
+
+106
+00:10:36.410 --> 00:10:41.340
+Lorenz 1969'da bu soruya daha derinlemesine eğildi.
+
+107
+00:10:41.340 --> 00:10:50.590
+Atmosferde hareketin tek bir ölçekte değil, küçük girdaplardan kıtaları aşan hava sistemlerine kadar birçok ölçekte gerçekleştiğini hesaba kattı.
+
+108
+00:10:50.590 --> 00:10:59.520
+Vardığı sonuç ürkütücüydü: En küçük ölçeklerdeki belirsizlik, hızla bir üst ölçeğe, oradan bir sonrakine taşınıyordu.
+
+109
+00:10:59.520 --> 00:11:08.610
+Bu zincirleme aktarım yüzünden, başlangıçtaki hatayı ne kadar küçültürseniz küçültün, tahmin süresini sınırsızca uzatamıyordunuz.
+
+110
+00:11:08.610 --> 00:11:15.140
+Hatayı yarıya indirmek, size yalnızca birkaç saatlik ya da birkaç günlük ek süre kazandırıyordu.
+
+111
+00:11:15.140 --> 00:11:22.790
+Lorenz'in bu çalışması, gündelik havanın öngörülebilirliği için yaklaşık 2 haftalık bir üst sınır fikrini doğurdu.
+
+112
+00:11:22.790 --> 00:11:29.160
+Bazı araştırmacılar bugün, kelebek etkisinin asıl anlamının tam da bu olduğunu vurguluyor.
+
+113
+00:11:29.160 --> 00:11:35.370
+Yalnızca küçük bir farkın büyümesi değil, hatayı sonsuz küçültseniz bile aşılamayan bir duvar.
+
+114
+00:11:35.370 --> 00:11:39.980
+Bu duvar, yıllar içinde farklı yöntemlerle tekrar tekrar sınandı.
+
+115
+00:11:39.980 --> 00:11:52.590
+2019 yılında yayımlanan kapsamlı bir çalışma, en gelişmiş modellerle yapılan deneylerde, orta enlemlerdeki gündelik hava için sınırın yine yaklaşık 2 hafta civarında olduğunu buldu.
+
+116
+00:11:52.590 --> 00:11:59.280
+Bu, bir teknoloji eksikliği değil, atmosferin kendi doğasından kaynaklanan bir sınır gibi görünüyor.
+
+117
+00:11:59.280 --> 00:12:11.410
+Yine de dürüst olmak gerekirse, bu sınırın tam yeri bilim insanları arasında hâlâ tartışılıyor; kimi bölgeler ve kimi hava durumları için biraz daha uzun, kimileri için daha kısa olabilir.
+
+118
+00:12:11.410 --> 00:12:17.300
+İkinci soru daha da pratikti: Madem tek bir kesin tahmin yapamıyoruz, ne yapabiliriz?
+
+119
+00:12:17.300 --> 00:12:24.470
+Cevap, Lorenz'in kahve molasında başına gelen kazayı kasıtlı bir yönteme dönüştürmekti.
+
+120
+00:12:24.470 --> 00:12:30.680
+Düşünün: Lorenz'in makinesi iki biraz farklı başlangıçtan iki farklı gelecek üretmişti.
+
+121
+00:12:30.680 --> 00:12:35.610
+Bir hata gibi görünen bu durum, aslında değerli bir bilgi taşıyordu.
+
+122
+00:12:35.610 --> 00:12:41.820
+Peki, bilerek, 2 değil 50 farklı başlangıçla aynı tahmini yaparsanız ne olur?
+
+123
+00:12:41.820 --> 00:12:51.710
+Bugünkü ölçümlerimizin belirsizlik payı içinde kalan, birbirinden çok az farklı 50 başlangıç durumu oluşturup her birini ayrı ayrı ileriye taşırsanız?
+
+124
+00:12:51.710 --> 00:12:54.880
+Bu yönteme topluluk tahmini deniyor.
+
+125
+00:12:54.880 --> 00:13:05.890
+1992 yılının Aralık ayında hem Amerika Birleşik Devletleri'nin ulusal hava tahmin merkezinde hem de Avrupa'da operasyonel olarak kullanılmaya başlandı.
+
+126
+00:13:05.890 --> 00:13:14.980
+Avrupa'daki merkezin özgün adı European Centre for Medium-Range Weather Forecasts, yani Avrupa Orta Vadeli Hava Tahminleri Merkezi.
+
+127
+00:13:14.980 --> 00:13:26.150
+Avrupa Merkezi'nin topluluk sistemi bugün de bu mantıkla çalışıyor: Bir ana tahmin ve onun etrafında başlangıçları bilerek hafifçe sarsılmış 50 ayrı tahmin.
+
+128
+00:13:26.150 --> 00:13:28.520
+Tam 50 ayrı yarın.
+
+129
+00:13:28.520 --> 00:13:34.250
+Bu 50 yarının ne söylediğine bakmak, tek bir tahminden çok daha fazlasını anlatıyor.
+
+130
+00:13:34.250 --> 00:13:46.060
+Eğer 50 tahminin hepsi birkaç gün sonra hâlâ birbirine yakınsa, atmosfer o an sakin ve öngörülebilir bir dönemden geçiyor demektir; tahminciler yüksek güvenle konuşabilir.
+
+131
+00:13:46.060 --> 00:13:53.390
+Ama tahminler ikinci, üçüncü günden itibaren dağılmaya başlıyorsa, atmosfer kelebeğe duyarlı bir dönemde demektir.
+
+132
+00:13:53.390 --> 00:13:57.360
+Bazı tahminlerde fırtına var, bazılarında yok.
+
+133
+00:13:57.360 --> 00:14:04.210
+İşte o zaman tahmincinin söyleyebileceği en dürüst şey bir olasılıktır: Yarın yağmur ihtimali yüzde 70.
+
+134
+00:14:04.210 --> 00:14:14.900
+Hava durumu raporlarında duyduğumuz o yüzdeler, çoğu zaman tam da bu topluluğun içinden çıkan bir sayımın, yani 50 yarından kaçında yağmur yağdığının bir yansımasıdır.
+
+135
+00:14:14.900 --> 00:14:18.710
+Burada küçük ama önemli bir ayrımı yapmak gerekiyor.
+
+136
+00:14:18.710 --> 00:14:25.240
+Bir tahmin yüzde 70 yağmur dediğinde yağmur yağmazsa, tahmin yanlış olmuş sayılmaz.
+
+137
+00:14:25.240 --> 00:14:30.010
+O gün, olasılıkların yüzde 30'luk diliminin gerçekleştiği bir gündür.
+
+138
+00:14:30.010 --> 00:14:35.580
+Lorenz'in mirası, bize kesinlik yerine dürüst bir belirsizlikle konuşmayı öğretti.
+
+139
+00:14:35.580 --> 00:14:37.630
+Bu yaklaşım işe yaradı mı?
+
+140
+00:14:37.630 --> 00:14:39.840
+Sayılar evet diyor.
+
+141
+00:14:39.840 --> 00:14:51.330
+2015'te yayımlanan ve hava tahminindeki ilerlemeyi bir "sessiz devrim" olarak nitelendiren bir değerlendirmeye göre, tahmin başarısı son birkaç on yılda her 10 yılda yaklaşık 1 gün uzadı.
+
+142
+00:14:51.330 --> 00:14:57.700
+Yani bugünkü 5 günlük tahmin, birkaç on yıl önceki 3 günlük tahmin kadar güvenilir.
+
+143
+00:14:57.700 --> 00:15:04.870
+Bu ilerlemenin önemli bir kısmı daha iyi gözlemlere, uydulara ve daha güçlü bilgisayarlara dayanıyor.
+
+144
+00:15:04.870 --> 00:15:10.280
+Ama aynı zamanda, belirsizliği yok saymak yerine onu ölçmeyi öğrenmemize de.
+
+145
+00:15:10.280 --> 00:15:13.290
+Ve son olarak, yapay zekâ.
+
+146
+00:15:13.290 --> 00:15:26.700
+Son birkaç yılda, geçmiş hava verileriyle eğitilmiş yapay zekâ modelleri, bazı ölçütlerde klasik fizik tabanlı modellerle yarışabilen, hatta kimi durumlarda onları geçen tahminler üretmeye başladı.
+
+147
+00:15:26.700 --> 00:15:31.950
+Bu modeller bir tahmini saniyeler, en fazla dakikalar içinde yapabiliyor.
+
+148
+00:15:31.950 --> 00:15:38.640
+Bu da çok daha büyük topluluklar, yüzlerce hatta binlerce ayrı yarın üretmeyi mümkün kılıyor.
+
+149
+00:15:38.640 --> 00:15:41.810
+Ama burada da Lorenz'in duvarı yerinde duruyor.
+
+150
+00:15:41.810 --> 00:15:50.100
+Yapay zekâ ne kadar hızlı ya da akıllı olursa olsun, atmosferin kendi içindeki o hata büyütme mekanizmasını ortadan kaldıramaz.
+
+151
+00:15:50.100 --> 00:15:59.510
+Şu an elimizdeki kanıtlar, bu yeni araçların bize duvara daha yakından yaklaşma imkânı verdiğini, ama duvarın ötesine geçemeyeceğini gösteriyor.
+
+152
+00:15:59.510 --> 00:16:05.720
+Duvarın tam olarak nerede olduğu ise, daha önce söylediğimiz gibi, hâlâ araştırılıyor.
+
+153
+00:16:05.720 --> 00:16:11.770
+Edward Lorenz 16 Nisan 2008'de, 90 yaşında hayatını kaybetti.
+
+154
+00:16:11.770 --> 00:16:18.140
+1991'de bilimdeki çalışmaları nedeniyle Kyoto Ödülü'ne layık görülmüştü.
+
+155
+00:16:18.140 --> 00:16:29.790
+Ödül, onun keşfinin yalnızca meteorolojiyi değil, kalp ritimlerinden gezegen yörüngelerine, nüfus dinamiklerinden akışkanlara kadar pek çok alandaki düşünce biçimini değiştirdiğini kabul ediyordu.
+
+156
+00:16:29.790 --> 00:16:36.800
+Ama belki de Lorenz'in en kalıcı dersi, bir laboratuvarda değil, o kahve fincanının başında başlar.
+
+157
+00:16:36.800 --> 00:16:45.410
+Bir gün, yer kazanmak için kesilmiş 3 hanenin, dünyanın nasıl işlediğine dair koca bir varsayımı sarsabileceğini gördü.
+
+158
+00:16:45.410 --> 00:16:50.660
+Ve bu sarsıntıyı bir hata olarak geçiştirmek yerine, ona dikkatle baktı.
+
+159
+00:16:50.660 --> 00:17:03.270
+Bugün her sabah telefonumuzda gördüğümüz o yağmur olasılığı, o 50 ayrı yarının sessiz oylaması, 1961'in kışında virgülden sonra kaybolan üç küçük rakamın uzak bir yankısıdır.
+
+160
+00:17:03.270 --> 00:17:06.440
+Nöron Bilim'de bugünkü bölümün sonuna geldik.
+
+161
+00:17:06.440 --> 00:17:09.450
+Yeni bir hikâyede yeniden buluşmak üzere.
