@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-10.mp3
+
+beklenen 2716 kelime | duyulan 2738 kelime | eşleşme %92.1
+sayı ifadesi: metinde 394, duyulanda 264  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kokusuz kabuktu güherçile yani
+      metin  : sodyum
+      duyulan: sodium
+  REPLACE  ...bozulmadan katman katman yığılmıştı
+      metin  : kırklardan
+      duyulan: lardan
+  INSERT   ...dayanarak ağır borçlar almıştı
+      metin  : (yok)
+      duyulan: leer
+  REPLACE  ...umudunu güneydeki tarapaka eyaletinin
+      metin  : güherçile
+      duyulan: gühercile
+  INSERT   ...güherçile yataklarına bağladı ve
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yatakları devletleştirdi sorun şuydu
+      metin  : güherçile
+      duyulan: gühercile
+  REPLACE  ...şili sermayesiyle kurulmuş antofagasta
+      metin  : güherçile
+      duyulan: gühercile
+  INSERT   ...uzun süer belirsiz kalmıştı
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...şey vardı yıl önce
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...varlığı şili den saklandı
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...ve hazine boştu şubat
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kabaca kiloluk her yüke
+      metin  : sentlik
+      duyulan: centlik
+  INSERT   ...bu güvence verilmedi nisan
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...vardı o taşın adı
+      metin  : vaskar dı
+      duyulan: vascardı te
+  REPLACE  ...ngilteer de birkenhead deki
+      metin  : laird
+      duyulan: lair
+  REPLACE  ...gövdesi demir zırhla kaplıydı
+      metin  : pruvasının
+      duyulan: pira uvasının
+  INSERT   ...sonunda peru ya ulaşmıştı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...de şöhretli gemiydi kumandanı
+      metin  : migel grau ydu
+      duyulan: miguel groydu te
+  REPLACE  ...yeni zırhlı cochrane ve
+      metin  : blanko enkalada
+      duyulan: blanco encala da
+  REPLACE  ...tek ciddi zırhlısı vardı
+      metin  : i ndependensya
+      duyulan: independencia
+  REPLACE  ...i ndependensya yani bağımsızlık
+      metin  : firkateyni
+      duyulan: firkateini
+  INSERT   ...ve ahşap gemilerdi mayıs
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...gücü kuzeye peru nun
+      metin  : kayao
+      duyulan: cayao
+  REPLACE  ...çıktı arkada peru nun
+      metin  : güherçile
+      duyulan: gühercile
+  DELETE   ...peru nun güherçile limanı
+      metin  : i kike
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...zümrüt adlı ahşap korvetti
+      metin  : ellilerde
+      duyulan: lerde
+  REPLACE  ...kadar yorgundu ki ancak
+      metin  : deniz
+      duyulan: denizmili
+  REPLACE  ...daha küçük gambot olan
+      metin  : kovadonga ydı zümrüdün
+      duyulan: covadongay dı zümrüt ün
+  REPLACE  ...zümrüdün kumandanı yaşındaki arturo
+      metin  : prat tı prat
+      duyulan: pratt ı pratt
+  REPLACE  ...giderken vaskar ve bağımsızlık
+      metin  : firkateyni
+      duyulan: firkateini
+  REPLACE  ...yana geçti mayıs sabahı
+      metin  : i kike
+      duyulan: ke
+  REPLACE  ...ufukta duman sütunu gördü
+      metin  : prat
+      duyulan: pratt
+  REPLACE  ...yakın sığ sulara çekildi
+      metin  : prat
+      duyulan: pratt
+  REPLACE  ...ve isabetsiz atış yapıyordu
+      metin  : zümrüdün
+      duyulan: zümrüt ün
+  REPLACE  ...kullanmaya karar verdi vaskar
+      metin  : zümrüdün
+      duyulan: zümrüt ün
+  REPLACE  ...an yan yana geldi
+      metin  : prat
+      duyulan: pratt
+  REPLACE  ...kişi oldu aralarında çavuş
+      metin  : huan
+      duyulan: juan
+  REPLACE  ...vardı gemiler ayrıldı ve
+      metin  : prat
+      duyulan: pratt
+  REPLACE  ...kez bindirdi bu kez
+      metin  : teğmen i gnasyo
+      duyulan: teymen ignacio
+  REPLACE  ...son topu ateşlenirken battı
+      metin  : bayrağı
+      duyulan: bayrağa
+  ... ve 96 fark daha
+
+metinde olup DUYULMAYAN: 153 kelime | duyulup metinde OLMAYAN: 175
+bölme/birleşme farkı (hata değil, elendi): 31
+
+duyulan metin: tarih-2026-12-10.duyulan.txt

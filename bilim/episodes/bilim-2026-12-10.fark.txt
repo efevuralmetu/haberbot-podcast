@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-10.mp3
+
+beklenen 1923 kelime | duyulan 1943 kelime | eşleşme %94.4
+sayı ifadesi: metinde 250, duyulanda 184  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...koşmasının bıraktığı izdir ama
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...çeride genç araştırmacı pavel
+      metin  : çerenkov
+      duyulan: cherenkov
+  REPLACE  ...yakalayabilecek en hassas alet
+      metin  : çerenkov
+      duyulan: cherenkov
+  REPLACE  ...çerenkov un kendi gözü
+      metin  : çerenkov
+      duyulan: cherenkov
+  REPLACE  ...gözü çerenkov un hocası
+      metin  : sergey
+      duyulan: sergei
+  REPLACE  ...öğrencisine uranyum tuzu çözeltilerinin
+      metin  : radyumdan
+      duyulan: radiyumdan
+  REPLACE  ...tuzu çözeltilerinin radyumdan çıkan
+      metin  : gama
+      duyulan: gamma
+  REPLACE  ...artık hiçbir şey göremediği
+      metin  : eşik
+      duyulan: ışık
+  REPLACE  ...bulunur işığın gücü o
+      metin  : eşikten
+      duyulan: ışıktan
+  REPLACE  ...tamamen alışmış olması gerekir
+      metin  : çerenkov
+      duyulan: cherenkov
+  REPLACE  ...sülfürik asit konsa bile
+      metin  : gama
+      duyulan: gamma
+  REPLACE  ...fark eden o değildi
+      metin  : mari küri nin radyum
+      duyulan: mavi kürinin radiyum
+  REPLACE  ...ışığa dikkat ettiği biliniyor
+      metin  : yirmilerin
+      duyulan: lerin
+  REPLACE  ...yirmilerin sonunda fransız araştırmacı
+      metin  : lüsyen male
+      duyulan: lucien malet
+  REPLACE  ...ışığın neden çıktığını sormamıştı
+      metin  : çerenkov
+      duyulan: cherenkov
+  REPLACE  ...lk şüphe sıvıdaki kirliliğin
+      metin  : ışıdığıydı çerenkov
+      duyulan: ışıdıydı cherenkov
+  REPLACE  ...ışığı rastgele yönleer saçar
+      metin  : çerenkov
+      duyulan: cherenkov
+  REPLACE  ...elektronlar üretiyor olabilirdi gama
+      metin  : ışını
+      duyulan: ışığını
+  REPLACE  ...edemediği ışık izi bırakıyordu
+      metin  : çerenkov
+      duyulan: cherenkov
+  REPLACE  ...birbirinden uzaklaşır uçak sesi
+      metin  : geçtiğindeyze
+      duyulan: geçtiğinde ize
+  INSERT   ...aynı geometrinin boyutlu halidir
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...i lya frank ve
+      metin  : i gor tamm
+      duyulan: igor tam
+  REPLACE  ...hızlı gidemez değil mi
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...hızıdır yani saniyede yaklaşık
+      metin  : kilometer
+      duyulan: km
+  INSERT   ...suyun içinde boşluktakinin yaklaşık
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...hızla saniyede aşağı yukarı
+      metin  : kilometreyle
+      duyulan: km ile
+  REPLACE  ...elektron suyun içinde saniyede
+      metin  : kilometreden
+      duyulan: km den
+  REPLACE  ...yönüne doğru açılan ışıktan
+      metin  : koni
+      duyulan: konu
+  REPLACE  ...en önemli katkısı bu
+      metin  : koninin
+      duyulan: konunun
+  REPLACE  ...yaklaşık dereceye ulaşır bu
+      metin  : çerenkov
+      duyulan: cherenkov
+  DELETE   ...fikri tamamen yeni değildi
+      metin  : ondokuzuncu
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...da alman fizikçi arnold
+      metin  : zommerfeld
+      duyulan: sommerfeld
+  REPLACE  ...benzer hesaplar yapmıştı ama
+      metin  : zommerfeld
+      duyulan: sommerfeld
+  INSERT   ...doğru ortamda yeniden kurmaktı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kurmaktı nobel fizik ödülü
+      metin  : çerenkov
+      duyulan: cherenkov
+  INSERT   ...vavilov bu ödülü göremedi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...de çoğu zaman vavilov
+      metin  : çerenkov
+      duyulan: cerenkov
+  REPLACE  ...bile görülen elektrik mavisi
+      metin  : parıltıyla
+      duyulan: parıltı ile
+  REPLACE  ...japonya nın gifu bölgesinde
+      metin  : kamioka
+      duyulan: kamyoka
+  REPLACE  ...çelik silindir var süper
+      metin  : kamiokande
+      duyulan: kamyokande
+  ... ve 27 fark daha
+
+metinde olup DUYULMAYAN: 67 kelime | duyulup metinde OLMAYAN: 88
+bölme/birleşme farkı (hata değil, elendi): 19
+
+duyulan metin: bilim-2026-12-10.duyulan.txt

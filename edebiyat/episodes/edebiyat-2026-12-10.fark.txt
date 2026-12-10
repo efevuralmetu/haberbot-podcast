@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-10.mp3
+
+beklenen 1662 kelime | duyulan 1678 kelime | eşleşme %93.1
+sayı ifadesi: metinde 235, duyulanda 152  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...sabah ezanı okunur okuyanlardan
+      metin  : caminin
+      duyulan: camii nin
+  REPLACE  ...okunur okuyanlardan caminin müezzinlerinden
+      metin  : mehmed efendi dir
+      duyulan: mehmet efendidir
+  REPLACE  ...efendi dir varlıklı değildir
+      metin  : caminin
+      duyulan: camii nin
+  REPLACE  ...imzalayacağı şiirlerle yüzyıllar boyunca
+      metin  : sultanü ş
+      duyulan: sultan ı
+  REPLACE  ...bazı araştırmacılar özellikle orhan
+      metin  : şaik gökyay
+      duyulan: şahik gökay
+  REPLACE  ...belki at koşumu yapan
+      metin  : saraç
+      duyulan: sarac
+  REPLACE  ...koşumu yapan saraç değil
+      metin  : serrac
+      duyulan: serracı
+  REPLACE  ...baki de bu dükkanın
+      metin  : müdavimlerinden
+      duyulan: müdavinlerinden
+  INSERT   ...takdirdir zati öldüğünde baki
+      metin  : (yok)
+      duyulan: li
+  REPLACE  ...efendi den ders alır
+      metin  : ellilerin
+      duyulan: lerin
+  REPLACE  ...açılınca orada kadızade şemseddin
+      metin  : ahmed
+      duyulan: ahmet
+  REPLACE  ...isteyen yoldur öğrenci önce
+      metin  : danişmend olur
+      duyulan: danişmen dolu
+  INSERT   ...önce yeer taşır ağustos
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...değildir muhibbi mahlasıyla binlerce
+      metin  : beyit
+      duyulan: beyt
+  REPLACE  ...söyleyiş farsça ve arapçayı
+      metin  : süs
+      duyulan: süslü
+  REPLACE  ...gazellerine nazireler yazar nazier
+      metin  : şiier
+      duyulan: şiiri
+  REPLACE  ...şiier aynı vezin ve
+      metin  : kafiyeyle
+      duyulan: kafiye ile
+  INSERT   ...kurallarını ortadan kaldırmaz nisan
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...hoş karşılanmaz sonunda baki
+      metin  : akçeyle
+      duyulan: akçe ile
+  REPLACE  ...baki akçeyle silivri deki
+      metin  : piri mehmed
+      duyulan: pir i mehmet
+  REPLACE  ...ayında i stanbul daki
+      metin  : murad
+      duyulan: murat
+  REPLACE  ...gelir baki nin babası
+      metin  : mehmed
+      duyulan: mehmet
+  INSERT   ...ay sonra darbe gelir
+      metin  : (yok)
+      duyulan: ini
+  REPLACE  ...edebiyatının en çok bilinen
+      metin  : ağıtlarından
+      duyulan: ağatlarından
+  REPLACE  ...ama kendi kafiyesiyle kurulan
+      metin  : bentlerden
+      duyulan: bendlerden
+  REPLACE  ...kafiyesiyle kurulan bentlerden oluşan
+      metin  : bentleri
+      duyulan: bendleri
+  REPLACE  ...bentleri birbirine farklı bağlayıcı
+      metin  : beyitle
+      duyulan: beytle
+  REPLACE  ...nazım biçimidir bu biçim
+      metin  : ağıdın
+      duyulan: ağadın
+  DELETE   ...son bölümü yeni padişah
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...döner geleneğe uygun olarak
+      metin  : yas
+      duyulan: yaz
+  DELETE   ...ize beklediği gibi başlamaz
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...sonbaharında tahta çıktığında baki
+      metin  : cülusiye
+      duyulan: cülüsüye
+  REPLACE  ...çıktığında baki cülusiye sunar
+      metin  : cülusiye
+      duyulan: cülüsüye
+  REPLACE  ...verilen ödül gelmez üstelik
+      metin  : murad
+      duyulan: murat
+  REPLACE  ...nin siyer kitabına dayanan
+      metin  : mealimü l yakin
+      duyulan: mealim ül yakim
+  REPLACE  ...baki olarak geçmektedir ve
+      metin  : beyitte
+      duyulan: beytte
+  REPLACE  ...baki nin hayatı tek
+      metin  : beyitle
+      duyulan: beytle
+  REPLACE  ...medrese basamaklarını hızla çıkar
+      metin  : sahn
+      duyulan: sah
+  INSERT   ...süleymaniye payesi ardından kasım
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...deki selimiye medresesi mart
+      metin  : (yok)
+      duyulan: da
+  ... ve 23 fark daha
+
+metinde olup DUYULMAYAN: 59 kelime | duyulup metinde OLMAYAN: 82
+bölme/birleşme farkı (hata değil, elendi): 27
+
+duyulan metin: edebiyat-2026-12-10.duyulan.txt

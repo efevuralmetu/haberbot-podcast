@@ -1,0 +1,124 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-10.mp3
+
+beklenen 1622 kelime | duyulan 1619 kelime | eşleşme %96.5
+sayı ifadesi: metinde 158, duyulanda 134  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...vermeye hazırlanıyordu yıldır nintendo
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...nintendo cd projesini sony
+      metin  : ile
+      duyulan: yle
+  DELETE   ...in kendi platformu cd
+      metin  : i
+      duyulan: (YOK — atlanmış)
+  INSERT   ...disk etkileşimli anlamına geliyordu
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...da satışa çıkan cd
+      metin  : i
+      duyulan: yi
+  REPLACE  ...ekibe verdi bunlardan massachusetts
+      metin  : in
+      duyulan: ın
+  REPLACE  ...kurucusu rus asıllı girişimci
+      metin  : i gor razbof
+      duyulan: igor razbov
+  REPLACE  ...önemli kısmı rusya da
+      metin  : sankt peterburg daki
+      duyulan: st petersburg taki
+  REPLACE  ...başında yapımcı ve tasarımcı
+      metin  : dale desharone
+      duyulan: dyle de charonne
+  REPLACE  ...takvim ve dar kesedir
+      metin  : desharone
+      duyulan: de charonne
+  DELETE   ...serisinin oyunu olan zelda
+      metin  : ii
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yuvarlanarak oğlum anlamına gelen
+      metin  : mah boi
+      duyulan: mahboy
+  REPLACE  ...sihirli halısıyla taşıyan bilge
+      metin  : gwonam
+      duyulan: guvonam
+  DELETE   ...çeşitli engellerle boğuştu cd
+      metin  : i
+      duyulan: (YOK — atlanmış)
+  INSERT   ...i ki oyun ekim
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...yani zelda nın macerası
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...vardı bu oyunda zelda
+      metin  : tolemac
+      duyulan: tolemaç
+  REPLACE  ...link i kurtarmaya çalışıyordu
+      metin  : tolemac
+      duyulan: tolemaç
+  REPLACE  ...adı kral arthur efsanelerindeki
+      metin  : camelodun
+      duyulan: kamelod un
+  REPLACE  ...platformun kaderine bağlıydı cd
+      metin  : i philips
+      duyulan: yi phillips
+  REPLACE  ...anlattığını türlü netleştiremedi dahası
+      metin  : doksanların
+      duyulan: ların
+  DELETE   ...grafiklerle sahneye çıkarken cd
+      metin  : i
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...dünyası çağın gerisinde kaldı
+      metin  : philips
+      duyulan: phillips
+  REPLACE  ...kayıplar yaşadığı biliniyor şirket
+      metin  : doksanların
+      duyulan: ların
+  DELETE   ...doksanların sonuna doğru cd
+      metin  : i
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...beklenmedik yerden dirilme geldi
+      metin  : binlerin
+      duyulan: keybinlerin
+  DELETE   ...bu kurgucular için cd
+      metin  : i
+      duyulan: (YOK — atlanmış)
+  DELETE   ...harkinian gwonam ve cd
+      metin  : i
+      duyulan: (YOK — atlanmış)
+  DELETE   ...hiç oynamamış hatta cd
+      metin  : i
+      duyulan: (YOK — atlanmış)
+  INSERT   ...yandan bu gerçek şöhretti
+      metin  : (yok)
+      duyulan: öte
+  REPLACE  ...olarak anılır oldu bu
+      metin  : sözcük de
+      duyulan: sözcükte
+  REPLACE  ...çıktığını araştırmaya başladı dale
+      metin  : desharone
+      duyulan: de charone
+  REPLACE  ...de görünür hale geldi
+      metin  : sankt peterburg
+      duyulan: st petersburg
+  DELETE   ...sahiplendi bağımsız geliştiriciler cd
+      metin  : i
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...düzeltip ruhlarını korumaya çalışıyordu
+      metin  : emülatörler
+      duyulan: emületörler
+  DELETE   ...çalışıyordu emülatörler sayesinde cd
+      metin  : i
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...internetin kalabalık sokaklarından geçmiş
+      metin  : nöron oyun da
+      duyulan: neuron oyunda
+
+metinde olup DUYULMAYAN: 44 kelime | duyulup metinde OLMAYAN: 38
+bölme/birleşme farkı (hata değil, elendi): 11
+
+duyulan metin: oyun-2026-12-10.duyulan.txt

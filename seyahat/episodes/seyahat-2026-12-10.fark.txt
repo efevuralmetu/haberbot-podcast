@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-10.mp3
+
+beklenen 1910 kelime | duyulan 1931 kelime | eşleşme %94.9
+sayı ifadesi: metinde 254, duyulanda 173  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...kez bile yeer değdirmediler
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...de ayağı kesildi new
+      metin  : mexico
+      duyulan: meksiko
+  REPLACE  ...new mexico nun batısında
+      metin  : albukerki
+      duyulan: albuquerque
+  REPLACE  ...yaşayan halk ize kendine
+      metin  : haak u
+      duyulan: haku
+  INSERT   ...yaşadığı en eski yerleşimlerden
+      metin  : (yok)
+      duyulan: birileri
+  REPLACE  ...en eski yerleşimlerden yapar
+      metin  : haak u
+      duyulan: haku
+  REPLACE  ...tutamaklarına parmaklarını geçirip tırmanmak
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...nın kuzeydoğusunda daha da
+      metin  : sarp
+      duyulan: sert
+  REPLACE  ...kaya yükselir i ngilizce
+      metin  : enchanted
+      duyulan: ençantet
+  REPLACE  ...büyülü tepe diye anılır
+      metin  : haak u
+      duyulan: haku
+  REPLACE  ...haak u dilinde adı
+      metin  : katzimo dur
+      duyulan: katsimodur
+  REPLACE  ...dönerdi bugün de köyün
+      metin  : siluetinde
+      duyulan: silüetinde
+  INSERT   ...bu merdivenler göze çarpar
+      metin  : (yok)
+      duyulan: i ki
+  REPLACE  ...ilk avrupalılar yılında geldi
+      metin  : fransisko baskes de koronado
+      duyulan: francisco vasquez te coronado
+  REPLACE  ...nun şehirler arayan seferinden
+      metin  : ernando
+      duyulan: hernando
+  INSERT   ...etti asıl kırılma yarım
+      metin  : (yok)
+      duyulan: yıl
+  REPLACE  ...kırılma yarım sonra geldi
+      metin  : huan
+      duyulan: de juan
+  REPLACE  ...baş hayvan vardı yerleşimcilerin
+      metin  : yiyeceğe
+      duyulan: yiyeceği
+  INSERT   ...pueblo ambarlarından istendi aralık
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...istendi aralık nin yeğeni
+      metin  : huan
+      duyulan: juan
+  REPLACE  ...cezalandırma kararı aldı ocak
+      metin  : huan
+      duyulan: da juan
+  REPLACE  ...ocak huan ın kardeşi
+      metin  : visente
+      duyulan: vicente
+  INSERT   ...ardından yargılama geldi şubat
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...zorunlu hizmete verilmelerine hükmedildi
+      metin  : (yok)
+      duyulan: don
+  INSERT   ...yıllık hizmete mahkum edildi
+      metin  : (yok)
+      duyulan: don
+  REPLACE  ...ayak yıl boyunca kuşaktan
+      metin  : kuşağa
+      duyulan: kuşağı
+  REPLACE  ...spanyol tacı da sonunda
+      metin  : nin
+      duyulan: onyaten in
+  INSERT   ...sonunda nin yöntemlerini sorguladı
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...ne kadar canlı kaldığı
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...yakınlarındaki ziyaretçi merkezinde atlı
+      metin  : (yok)
+      duyulan: onyaten
+  REPLACE  ...kurucu ata kimisi için
+      metin  : cellat
+      duyulan: celat
+  REPLACE  ...kimisi için cellat olan
+      metin  : nin
+      duyulan: onyaten in
+  REPLACE  ...kilize civarında fransisken rahip
+      metin  : huan ramires
+      duyulan: juan ramírez
+  INSERT   ...geldi döneminde başlayan inşaat
+      metin  : (yok)
+      duyulan: lara
+  REPLACE  ...dağı nın yamaçlarından kesildi
+      metin  : haak u
+      duyulan: haku
+  INSERT   ...duygu yan yana durur
+      metin  : (yok)
+      duyulan: deki
+  REPLACE  ...tanınan zanaatı yaşar çömlek
+      metin  : haak u
+      duyulan: hahaku
+  REPLACE  ...görünen desendir başkası akoma
+      metin  : çömleğinin
+      duyulan: çömleyinin
+  REPLACE  ...simgelerinden haline gelen papağan
+      metin  : motifidir
+      duyulan: motividir
+  REPLACE  ...ailede açık havada hayvan
+      metin  : tezeği
+      duyulan: tezeyi
+  ... ve 14 fark daha
+
+metinde olup DUYULMAYAN: 56 kelime | duyulup metinde OLMAYAN: 68
+bölme/birleşme farkı (hata değil, elendi): 23
+
+duyulan metin: seyahat-2026-12-10.duyulan.txt

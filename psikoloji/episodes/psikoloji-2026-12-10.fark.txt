@@ -1,0 +1,61 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-10.mp3
+
+beklenen 1347 kelime | duyulan 1343 kelime | eşleşme %98.2
+sayı ifadesi: metinde 145, duyulanda 136  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...doktora sonrası araştırmacı olan
+      metin  : jordi kuadbak
+      duyulan: jordy quatbach
+  INSERT   ...çalışmayla ölçmeye karar verdiler
+      metin  : (yok)
+      duyulan: doğun
+  REPLACE  ...anda yaşındaki başka de
+      metin  : otuzundan
+      duyulan: undan
+  DELETE   ...sayı birbirine yakın çıkmalıydı
+      metin  : çıkmadı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yanılsamanın de başka var
+      metin  : kaliforniya
+      duyulan: california
+  REPLACE  ...üniversitesi nden psikolog hal
+      metin  : hershfield
+      duyulan: hirschfield
+  REPLACE  ...tercihlerini geri dönüşü zor
+      metin  : taahhütleer
+      duyulan: tahütleer
+  REPLACE  ...kapıyı kapatmadan ama tamamen
+      metin  : açık da
+      duyulan: açıkta
+  REPLACE  ...denemeleri daha cesur pahalı
+      metin  : taahhütleri
+      duyulan: tahütleri
+  DELETE   ...ne yaşadığınızı nelerden emin
+      metin  : olduğunuzu nelerden şüphe ettiğinizi anlatmak bunun yolu olabilir
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kendi hayal gücümüzden daha
+      metin  : dürüsttür
+      duyulan: dürüstür
+  INSERT   ...değişimi küçümsediğimiz gibi bugünkü
+      metin  : (yok)
+      duyulan: sıkıntılı mektup bu mektubun
+  REPLACE  ...yalnızca zamanla ve kendi
+      metin  : çabamızla
+      duyulan: çabamızda
+  REPLACE  ...donmuş göründüğü anlar bazen
+      metin  : dışarıdan
+      duyulan: dışardan
+  REPLACE  ...bugünden yer açmanızı sağlar
+      metin  : nöron
+      duyulan: neuron
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 22 kelime | duyulup metinde OLMAYAN: 20
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: psikoloji-2026-12-10.duyulan.txt

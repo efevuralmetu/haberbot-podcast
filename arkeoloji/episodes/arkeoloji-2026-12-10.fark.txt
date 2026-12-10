@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-10.mp3
+
+beklenen 3270 kelime | duyulan 3277 kelime | eşleşme %96.3
+sayı ifadesi: metinde 463, duyulanda 389  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...temmuz
+      metin  : (yok)
+      duyulan: da
+  DELETE   ...savaşçıların silahlarından sökülmüştü ve
+      metin  : yıl
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ve yıl önce buraya
+      metin  : gömüp
+      duyulan: gömük
+  INSERT   ...daha geri dönmemişti temmuz
+      metin  : (yok)
+      duyulan: un
+  REPLACE  ...lichfield kasabasına kilometer uzaklıktaki
+      metin  : hammerwich
+      duyulan: hammeridge
+  REPLACE  ...kararlı sinyal herbert çömelip
+      metin  : toprağı
+      duyulan: toprağa
+  INSERT   ...kalkmıyor i ngilteer de
+      metin  : (yok)
+      duyulan: dan
+  REPLACE  ...sisteminin bölgedeki görevlisi duncan
+      metin  : slarke
+      duyulan: slark
+  REPLACE  ...duncan slarke ı arıyor
+      metin  : slarke
+      duyulan: slark a
+  REPLACE  ...içinde savurmuş yani herbert
+      metin  : in
+      duyulan: ın
+  INSERT   ...ayına kadar sürüyor eylül
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kadar sürüyor eylül güney
+      metin  : staffordshier
+      duyulan: staffartshier
+  REPLACE  ...adli soruşturma memuru andrew
+      metin  : haigh
+      duyulan: haig
+  REPLACE  ...en sık anılan örnek
+      metin  : suffolk
+      duyulan: da sophok
+  INSERT   ...tarladakinin bile ulaşmıyordu kasım
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...birmingham müzesi ile stoke
+      metin  : trent teki potteries
+      duyulan: trenddeki pottery s
+  REPLACE  ...bilezikler yani yakalar takılırdı
+      metin  : definede
+      duyulan: wefsted
+  REPLACE  ...tür ganimet olduğunu getiriyor
+      metin  : mağlup
+      duyulan: malup
+  REPLACE  ...geri durmuyor paramparça olmuş
+      metin  : miğferin
+      duyulan: miferin
+  REPLACE  ...halinde hayvan figürleriyle süslenmiş
+      metin  : miğfer
+      duyulan: mifer
+  REPLACE  ...yana koymaya çalışacak sonunda
+      metin  : miğferin
+      duyulan: miferin
+  REPLACE  ...hristiyan inancına ait nesne
+      metin  : defineyle
+      duyulan: define ile
+  INSERT   ...kez daha taradı toprak
+      metin  : (yok)
+      duyulan: a
+  INSERT   ...parça daha verdi bunların
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...soyluların en gözde süsüydü
+      metin  : hammerwich definesinde
+      duyulan: hammeridge defines inde ü
+  REPLACE  ...geçirmez karanlık görünür anglo
+      metin  : sakson
+      duyulan: saxon
+  REPLACE  ...bizans sikkelerinden geliyordu yani
+      metin  : hammerwich
+      duyulan: hemmerich
+  REPLACE  ...parçalarda tellerin üstüne minicik
+      metin  : bilyeler
+      duyulan: bilgeler
+  REPLACE  ...kavramış kartalların gözleri ve
+      metin  : kanat
+      duyulan: kanaat
+  REPLACE  ...belki kılıç kınının belki
+      metin  : eyerin
+      duyulan: eğerin
+  REPLACE  ...ve bunlar bütün tabloyu
+      metin  : tersyüz
+      duyulan: ters
+  REPLACE  ...çıktı kollarından ucu yaklaşık
+      metin  : santimetreyi
+      duyulan: cm yi
+  REPLACE  ...taşınmıştı kilisenin belki de
+      metin  : piskoposun
+      duyulan: psikoposun
+  REPLACE  ...bu çelişkiyi derinleştiriyor yaklaşık
+      metin  : santimeter
+      duyulan: cm
+  DELETE   ...okunuyor türkçeye aktaracak olursak
+      metin  : kalk ya rab düşmanların dağılsın senden nefret edenler önünden kaçsın
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...önünden kaçsın bu cümle
+      metin  : kitab ı mukaddes
+      duyulan: kitabı mukaddesten
+  REPLACE  ...kitab ı mukaddes geliyor
+      metin  : tevradın
+      duyulan: tevrat ın
+  INSERT   ...sancılı din değişimi yaşanıyordu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yönetiliyordu penda penda anglo
+      metin  : sakson
+      duyulan: saxon
+  REPLACE  ...izin verdi ve oğlu
+      metin  : peada
+      duyulan: pada
+  ... ve 28 fark daha
+
+metinde olup DUYULMAYAN: 74 kelime | duyulup metinde OLMAYAN: 87
+bölme/birleşme farkı (hata değil, elendi): 26
+
+duyulan metin: arkeoloji-2026-12-10.duyulan.txt

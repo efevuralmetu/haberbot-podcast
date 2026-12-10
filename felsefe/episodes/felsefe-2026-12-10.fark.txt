@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-10.mp3
+
+beklenen 2076 kelime | duyulan 2082 kelime | eşleşme %94.1
+sayı ifadesi: metinde 261, duyulanda 197  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kudüs te
+      metin  : cam
+      duyulan: can
+  REPLACE  ...muhasebecisine benziyor adı adolf
+      metin  : ayhman
+      duyulan: ayman
+  INSERT   ...ayhman yıl önce mayıs
+      metin  : (yok)
+      duyulan: ta
+  REPLACE  ...i srail istihbaratı buenos
+      metin  : ayres
+      duyulan: aires
+  INSERT   ...örgütleyicilerinden olarak yargılanıyordu ocak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yargılanıyordu ocak berlin yakınlarındaki
+      metin  : vanze
+      duyulan: wannsee
+  REPLACE  ...vanze de avrupa yahudilerinin
+      metin  : topyekun
+      duyulan: topyekün
+  INSERT   ...toplantının tutanaklarını tutan oydu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...insanın trenleer bindirilip çoğunun
+      metin  : auşvitz
+      duyulan: auschwitz
+  INSERT   ...gönderilmesini düzenlemişti salondaki izleyicilerden
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...izleyicilerden almanya da doğmuş
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...olarak geçirmiş yahudi filozoftu
+      metin  : hana arent
+      duyulan: hannah arendt
+  REPLACE  ...göer yaşadığını iddia etti
+      metin  : arent
+      duyulan: arend
+  REPLACE  ...saçma buldu ama sonra
+      metin  : ayhman ın
+      duyulan: ayhmanda
+  REPLACE  ...fikrini yasa koyucunun yani
+      metin  : fürer in
+      duyulan: fürelerin
+  INSERT   ...yerine koymuştu dava aralık
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...aralık idam kararıyla sonuçlandı
+      metin  : ayhman
+      duyulan: ayman
+  REPLACE  ...ayının son gecesi asıldı
+      metin  : arent
+      duyulan: arend
+  REPLACE  ...geçerli olduğunu unutmuş gibiydi
+      metin  : arent
+      duyulan: arend te
+  REPLACE  ...en tartışmalı ifadelerinden oldu
+      metin  : arent
+      duyulan: arend
+  REPLACE  ...sıkıcı insanlar tarafından işlenebilirdi
+      metin  : ayhman
+      duyulan: ayman
+  REPLACE  ...kötü niyetin derinliği değil
+      metin  : arent
+      duyulan: arend
+  REPLACE  ...derinliği değil arent in
+      metin  : deyişiyle
+      duyulan: değişiyle
+  REPLACE  ...kopardı pek çok kişi
+      metin  : arent
+      duyulan: arend
+  REPLACE  ...çok kişi arent i
+      metin  : ayhman
+      duyulan: ayman
+  REPLACE  ...yakın yahudi mistisizmi uzmanı
+      metin  : gerşom şolem bile
+      duyulan: gershom scholembile
+  REPLACE  ...tarihçiler de itiraz etti
+      metin  : ayhman
+      duyulan: ayman
+  REPLACE  ...arjantin deyken hollandalı gazeteci
+      metin  : vilem sassen
+      duyulan: wilhelm sasen
+  REPLACE  ...bağlı adam vardı tarihçi
+      metin  : betina ştangnet
+      duyulan: bettina stangnet
+  REPLACE  ...olduğunu savundu peki bu
+      metin  : arent
+      duyulan: arend
+  REPLACE  ...geçersiz kılıyor mu belki
+      metin  : ayhman
+      duyulan: ayman
+  REPLACE  ...çünkü o makinede yalnızca
+      metin  : ayhman
+      duyulan: ayman
+  REPLACE  ...durdurabilecek olan şey neydi
+      metin  : arent
+      duyulan: arend
+  REPLACE  ...da zeki olmak değildir
+      metin  : ayhman
+      duyulan: ayman
+  REPLACE  ...lojistik işlerini başarıyla yürütmüştü
+      metin  : arent
+      duyulan: arend
+  REPLACE  ...girmesi bu fikrin kökünü
+      metin  : arent
+      duyulan: arend
+  REPLACE  ...kendimle çelişmek ne demektir
+      metin  : arent
+      duyulan: arend
+  REPLACE  ...de onlarla birlikte değişir
+      metin  : arent
+      duyulan: arendt
+  REPLACE  ...birlikte değişir arent in
+      metin  : ayhman
+      duyulan: ayman
+  ... ve 38 fark daha
+
+metinde olup DUYULMAYAN: 81 kelime | duyulup metinde OLMAYAN: 93
+bölme/birleşme farkı (hata değil, elendi): 23
+
+duyulan metin: felsefe-2026-12-10.duyulan.txt

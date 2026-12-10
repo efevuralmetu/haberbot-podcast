@@ -1,0 +1,100 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-10.mp3
+
+beklenen 3224 kelime | duyulan 3231 kelime | eşleşme %99.1
+sayı ifadesi: metinde 131, duyulanda 94  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...company his name is
+      metin  : adolf
+      duyulan: adolph
+  REPLACE  ...jews in january at
+      metin  : wannsee
+      duyulan: wanzi
+  DELETE   ...he arranged for nearly
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  INSERT   ...paperwork without a gap
+      metin  : (yok)
+      duyulan: but
+  REPLACE  ...phrases in century thought
+      metin  : arendt
+      duyulan: eichmann
+  REPLACE  ...defined thinking this way
+      metin  : a
+      duyulan: the
+  REPLACE  ...contradict myself being person
+      metin  : arendt
+      duyulan: eichmann
+  INSERT   ...version of the experiment
+      metin  : (yok)
+      duyulan: that s
+  DELETE   ...to the highest level
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...taught at the famous
+      metin  : nizamiyya
+      duyulan: nizamaya
+  REPLACE  ...everyday practice muhasaba and
+      metin  : muraqaba muraqaba
+      duyulan: murakaba murakaba
+  REPLACE  ...close this is to
+      metin  : arendt
+      duyulan: iran
+  REPLACE  ...forward most sharply was
+      metin  : nurettin topçu
+      duyulan: nuratan tapchu
+  REPLACE  ...born in istanbul in
+      metin  : topçu
+      duyulan: tapchu
+  REPLACE  ...revolt can be misleading
+      metin  : topçu
+      duyulan: tapchu
+  REPLACE  ...by traditions and rules
+      metin  : topçu
+      duyulan: tapchu
+  REPLACE  ...find around them for
+      metin  : topçu
+      duyulan: tapchu
+  REPLACE  ...does it and for
+      metin  : topçu
+      duyulan: tapchu
+  INSERT   ...for everything they do
+      metin  : (yok)
+      duyulan: that
+  REPLACE  ...al ghazali s imitation
+      metin  : topçu
+      duyulan: tapchu
+  REPLACE  ...topçu s conformity and
+      metin  : arendt
+      duyulan: aaron
+  INSERT   ...institution to a crowd
+      metin  : (yok)
+      duyulan: debt
+  REPLACE  ...the real weight of
+      metin  : arendt
+      duyulan: aaron
+  INSERT   ...forward an unsettling claim
+      metin  : (yok)
+      duyulan: that
+  INSERT   ...it at a hospital
+      metin  : (yok)
+      duyulan: that
+  INSERT   ...of anton schmid a
+      metin  : (yok)
+      duyulan: day
+  REPLACE  ...to arendt this story
+      metin  : proved
+      duyulan: proves
+  REPLACE  ...end of the day
+      metin  : topçu s
+      duyulan: top jews
+  INSERT   ...same room as himself
+      metin  : (yok)
+      duyulan: dot
+
+metinde olup DUYULMAYAN: 24 kelime | duyulup metinde OLMAYAN: 31
+bölme/birleşme farkı (hata değil, elendi): 0
+
+duyulan metin: philosophy-2026-12-10.duyulan.txt

@@ -1,0 +1,61 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-10.mp3
+
+beklenen 2871 kelime | duyulan 2868 kelime | eşleşme %99.4
+sayı ifadesi: metinde 141, duyulanda 105  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...eye cherenkov s mentor
+      metin  : sergey
+      duyulan: sergei
+  DELETE   ...solutions in the late
+      metin  : twenties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...twenties the french researcher
+      metin  : lucien
+      duyulan: lucian
+  REPLACE  ...direction at this point
+      metin  : vavilov
+      duyulan: vevilov
+  REPLACE  ...accumulated energy reaches the
+      metin  : ear
+      duyulan: air
+  REPLACE  ...ilya frank and igor
+      metin  : tamm
+      duyulan: tam
+  DELETE   ...of water is about
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...its motion frank and
+      metin  : tamm
+      duyulan: tam
+  REPLACE  ...according to frank and
+      metin  : tamm
+      duyulan: tam
+  REPLACE  ...door what frank and
+      metin  : tamm
+      duyulan: tam
+  REPLACE  ...among cherenkov frank and
+      metin  : tamm
+      duyulan: tam
+  DELETE   ...ice at depths between
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...depths between point and
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...very close to light
+      metin  : in
+      duyulan: and
+  REPLACE  ...angle formula frank and
+      metin  : tamm
+      duyulan: tam
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 17 kelime | duyulup metinde OLMAYAN: 13
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: science-2026-12-10.duyulan.txt

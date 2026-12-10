@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-10.mp3
+
+beklenen 1834 kelime | duyulan 1835 kelime | eşleşme %95.6
+sayı ifadesi: metinde 233, duyulanda 197  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...şöyle geçen sessiz yaratığı
+      metin  : ü
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yalnız gelmezdi televizyon yapımcısı
+      metin  : seyci
+      duyulan: seiji
+  REPLACE  ...ağaçların arasında koşturup dururdu
+      metin  : doksanların
+      duyulan: ların
+  INSERT   ...planı da vardı miyazaki
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ortasındaydı ve yorgundu ama
+      metin  : dağ
+      duyulan: daha
+  REPLACE  ...sonunda şekillendi japonca adı
+      metin  : sen to çihiro
+      duyulan: sento chihiro
+  REPLACE  ...sen to çihiro no
+      metin  : kamikakuşi
+      duyulan: kamikakushi
+  REPLACE  ...ruhların kaçışı özgün addaki
+      metin  : kamikakuşi
+      duyulan: kamikakushi
+  REPLACE  ...uyguladı hikaye şöyle başlar
+      metin  : çihiro
+      duyulan: chihiro
+  REPLACE  ...dünyası olduğu ortaya çıkar
+      metin  : çihiro
+      duyulan: chihiro
+  REPLACE  ...kızın adını elinden alır
+      metin  : çihiro
+      duyulan: chihiro
+  REPLACE  ...sahneleri canlandırmaya başladığında yönetmen
+      metin  : filmin
+      duyulan: filmi
+  REPLACE  ...ve miyazaki kaynaktan topladı
+      metin  : studio
+      duyulan: stüdyo
+  REPLACE  ...studio ghibli nin bulunduğu
+      metin  : koganey
+      duyulan: kogane
+  REPLACE  ...düşünülmüştü kazan dairesinde kollu
+      metin  : örümceğe
+      duyulan: örümceye
+  REPLACE  ...kollu örümceğe benzeyen yaşlı
+      metin  : kamaci
+      duyulan: kamacı
+  REPLACE  ...koşturan genç kadın lin
+      metin  : çihiro
+      duyulan: chihiro
+  REPLACE  ...vardır i lk sahnelerde
+      metin  : çihiro
+      duyulan: chihiro
+  REPLACE  ...hikaye saate sığmıyordu yapımcı
+      metin  : toşio
+      duyulan: toshio
+  REPLACE  ...asıl hesaplaşma yubaba ile
+      metin  : çihiro
+      duyulan: chihiro
+  REPLACE  ...benzeyen sessizce bekleyen adı
+      metin  : kaonaşi
+      duyulan: kaonashi
+  INSERT   ...dönük şey aldı konuşamaz
+      metin  : (yok)
+      duyulan: konuşamaz
+  REPLACE  ...onların kimliğini ödünç alır
+      metin  : çihiro
+      duyulan: chihiro
+  REPLACE  ...bedeninde aynaya dönüşür ama
+      metin  : çihiro
+      duyulan: chihiro
+  REPLACE  ...çarpışma değil yolculuk oldu
+      metin  : çihiro
+      duyulan: chihiro
+  REPLACE  ...şişmanlığından kurtulup yeniden sessizleşen
+      metin  : le
+      duyulan: yüzsüzle
+  REPLACE  ...her yanı denizle kaplıdır
+      metin  : vagonda
+      duyulan: wagonda
+  REPLACE  ...herkes kaçar yıkama işi
+      metin  : çihiro ya
+      duyulan: chihiroya
+  REPLACE  ...nun hikayesi de aynı
+      metin  : izleği
+      duyulan: izleyi
+  REPLACE  ...aynı izleği taşır sonunda
+      metin  : çihiro
+      duyulan: chihiro
+  REPLACE  ...dışarıdaki stüdyolara verildi bu
+      metin  : studio ghibli nin
+      duyulan: stüdyo giblinin
+  REPLACE  ...birleştirdiği ilk büyük yapımlardan
+      metin  : co hisaişi
+      duyulan: teo hisaishi
+  INSERT   ...film yetiştirildi ve temmuz
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yolunu bulmuştu şarkıcı ve
+      metin  : arp
+      duyulan: harp
+  REPLACE  ...inmedi gişe hasılatı yeni
+      metin  : aştı
+      duyulan: açtı
+  REPLACE  ...kadarki rekoru elinde tutan
+      metin  : titaniği
+      duyulan: titaniyi
+  REPLACE  ...yapan filmi oldu bu
+      metin  : unvanı
+      duyulan: ünvanı
+  INSERT   ...yıl korudu ve ancak
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...dış dünyanın tepkisiydi şubat
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...salonda gösterime girdi büyük
+      metin  : gişe
+      duyulan: kişi
+  ... ve 13 fark daha
+
+metinde olup DUYULMAYAN: 51 kelime | duyulup metinde OLMAYAN: 62
+bölme/birleşme farkı (hata değil, elendi): 16
+
+duyulan metin: film-2026-12-10.duyulan.txt

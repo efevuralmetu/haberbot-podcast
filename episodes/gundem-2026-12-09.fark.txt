@@ -1,0 +1,124 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-09.mp3
+
+beklenen 1362 kelime | duyulan 1357 kelime | eşleşme %95.3
+sayı ifadesi: metinde 200, duyulanda 108  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...da tansiyon tırmanıyor ve
+      metin  : husilerin
+      duyulan: hussilerin
+  REPLACE  ...deki i ran destekli
+      metin  : husi
+      duyulan: hussi
+  REPLACE  ...hep birlikte göz atalım
+      metin  : husiler
+      duyulan: hussiler
+  REPLACE  ...de yeni aşamaya girdi
+      metin  : abd
+      duyulan: efd
+  REPLACE  ...açıkladı hazine bakanı scott
+      metin  : bessent
+      duyulan: besant
+  REPLACE  ...ran dışişleri bakanı abbas
+      metin  : arakçi
+      duyulan: arakci
+  REPLACE  ...duyurdu almanya da aşırı
+      metin  : sağcı alternatif
+      duyulan: sadece alternativ
+  REPLACE  ...aşırı sağcı alternatif für
+      metin  : doyçland
+      duyulan: deutschland
+  REPLACE  ...doyçland yani almanya için
+      metin  : alternatif
+      duyulan: alternativ
+  REPLACE  ...seçimde yaklaşık oyla çıktığı
+      metin  : saksonya
+      duyulan: saxony a
+  REPLACE  ...bildiriliyor parti mutlak çoğunluğu
+      metin  : sandalyeyle
+      duyulan: sandalye ile
+  REPLACE  ...eyalet başbakanlığı için adayı
+      metin  : ulrih zigmund
+      duyulan: ulrich sigmund
+  DELETE   ...seçtirmeye çalışıyordu bu gelişme
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...a ait askeri noktalara
+      metin  : misilleme
+      duyulan: misileme
+  INSERT   ...amaçlı hava saldırıları düzenledi
+      metin  : (yok)
+      duyulan: i ki
+  REPLACE  ...srail de ize başbakan
+      metin  : binyamin
+      duyulan: benjamin
+  REPLACE  ...oylamasına yaklaşan rakibi gadi
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...parti nin tanınan isimlerinden
+      metin  : aleksandriya okasyo kortez
+      duyulan: alexandria ocasio cortez de
+  INSERT   ...mustafa suleyman da hükümetlerin
+      metin  : (yok)
+      duyulan: ye
+  INSERT   ...görüntü modeli nano banana
+      metin  : (yok)
+      duyulan: ü
+  REPLACE  ...ve web sitesi üretebilen
+      metin  : cora
+      duyulan: kora
+  REPLACE  ...gözü bu akşam açıklanacak
+      metin  : fed
+      duyulan: fet
+  REPLACE  ...kapattı nasdaq bileşik endeksi
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...vadelileri yaklaşık düştü ekonomist
+      metin  : mohamed
+      duyulan: muhammed
+  INSERT   ...ilişkiler de yakından izleniyor
+      metin  : (yok)
+      duyulan: dişi
+  REPLACE  ...ay yaptığı açıklamada yeni
+      metin  : parti ile
+      duyulan: partiyle
+  REPLACE  ...yi parti ve zafer
+      metin  : partisi ile ulusalcı
+      duyulan: partisiyle ulusalca
+  REPLACE  ...nun yargılandığı davalar sürüyor
+      metin  : casusluk
+      duyulan: çassusluk
+  INSERT   ...toplantısında kararını yarın saat
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ekim ayında politika faizini
+      metin  : baz
+      duyulan: bas
+  INSERT   ...faizini baz puan indirerek
+      metin  : (yok)
+      duyulan: ya
+  INSERT   ...ankette katılımcıların tamamı faizin
+      metin  : (yok)
+      duyulan: da
+  DELETE   ...beklentisi olarak çıkmıştı türkiye
+      metin  : i
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...nedeniyle eğitime ara verilmesi
+      metin  : gündemde
+      duyulan: gündemdi
+  REPLACE  ...konuların başında bu akşamki
+      metin  : fed
+      duyulan: fet
+  REPLACE  ...akşamki fed kararı ve
+      metin  : fed başkanı nın
+      duyulan: fet başkanının ye
+  REPLACE  ...seyredecek gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 40 kelime | duyulup metinde OLMAYAN: 47
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: gundem-2026-12-09.duyulan.txt
