@@ -1,0 +1,106 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-11.mp3
+
+beklenen 1931 kelime | duyulan 1934 kelime | eşleşme %97.9
+sayı ifadesi: metinde 175, duyulanda 155  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...yapıyor yaprağın kenarından başlayarak
+      metin  : yemeye
+      duyulan: yemeğe
+  REPLACE  ...aslında uzun süredir biliniyordu
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...aday hormonun yavaş yavaş
+      metin  : yaprağa
+      duyulan: yaprağı
+  REPLACE  ...olabilir bitkilerin savunma işinde
+      metin  : baş rolü
+      duyulan: başrolu
+  REPLACE  ...alıcılara benzeyen aile var
+      metin  : glutamat
+      duyulan: glütamat
+  REPLACE  ...alıcısına benzeyen kanallar hayvanlarda
+      metin  : glutamat
+      duyulan: glütamat
+  REPLACE  ...adı arabidopsis taliana yani
+      metin  : faer kulağı
+      duyulan: farekulağı
+  REPLACE  ...kapatıp ne olduğuna bakmak
+      metin  : faer kulağı
+      duyulan: farekulağı
+  REPLACE  ...yolu amerika da wisconsin
+      metin  : madison
+      duyulan: medicine
+  REPLACE  ...bitki biyoloğu masatsugu toyota
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...deney başladı bitkiyi floresan
+      metin  : mikroskobunun
+      duyulan: mikroskopunun
+  REPLACE  ...bitkiyi floresan mikroskobunun koydular
+      metin  : yaprağa
+      duyulan: yaprağı
+  REPLACE  ...ama bitkinin ölçeğinde düşünün
+      metin  : faer kulağı
+      duyulan: farekulağı
+  REPLACE  ...ve mineral taşıyan odun
+      metin  : borusu ile
+      duyulan: borusuyla
+  REPLACE  ...da var ekip yaraya
+      metin  : dışarıdan
+      duyulan: dışardan
+  REPLACE  ...yara ortama glutamat salıyor
+      metin  : glutamat
+      duyulan: gelutamat
+  REPLACE  ...uzak yapraklara vardığında da
+      metin  : jasmonik
+      duyulan: casmonik
+  INSERT   ...ın lozan daki ekibi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...çok cazip hale geliyor
+      metin  : glutamat
+      duyulan: golulutamat
+  INSERT   ...da tam burada alevleniyor
+      metin  : (yok)
+      duyulan: çi ki
+  DELETE   ...yeni alanın adını koydu
+      metin  : bitki nörobiyolojisi
+      duyulan: (YOK — atlanmış)
+  INSERT   ...yıl sonra aynı dergide
+      metin  : (yok)
+      duyulan: dan
+  REPLACE  ...savunmayı başlatıyor bu sinyallerde
+      metin  : glutamat
+      duyulan: glütamat
+  REPLACE  ...rol oynuyor ve hayvanların
+      metin  : glutamat
+      duyulan: glütamat
+  REPLACE  ...benzerliğin sınırına bakalım hayvanlarda
+      metin  : glutamat
+      duyulan: glütamat
+  REPLACE  ...böyle yapı yok bitkilerdeki
+      metin  : glutamat
+      duyulan: glütamat
+  REPLACE  ...organ geliştirdiği anlamına gelmiyor
+      metin  : çekiç
+      duyulan: çekiş
+  INSERT   ...dair hiçbir kanıt yok
+      metin  : (yok)
+      duyulan: ki da
+  REPLACE  ...fizyolojisinin tanınmış isimlerinden lincoln
+      metin  : taiz
+      duyulan: thys
+  REPLACE  ...geniş geçmişi de var
+      metin  : yetmişlerde
+      duyulan: lerde
+  REPLACE  ...ışığını ödünç almamız gerekti
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 33 kelime | duyulup metinde OLMAYAN: 32
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: bilim-2026-12-11.duyulan.txt

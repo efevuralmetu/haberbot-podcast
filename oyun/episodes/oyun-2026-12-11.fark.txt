@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-11.mp3
+
+beklenen 1628 kelime | duyulan 1653 kelime | eşleşme %95.3
+sayı ifadesi: metinde 224, duyulanda 149  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...el koydu gazetecilerin önünde
+      metin  : çekiçle
+      duyulan: çekişle
+  REPLACE  ...lakabıyla andığı belediye başkanıdır
+      metin  : fiyorello
+      duyulan: fiorello
+  REPLACE  ...belediye başkanıdır fiyorello la
+      metin  : gvardiya
+      duyulan: gavardia
+  REPLACE  ...kişisel savaşına dönüşür cevap
+      metin  : langırtın
+      duyulan: langerth ın
+  REPLACE  ...yıllarda ne olduğunda saklı
+      metin  : langırtı
+      duyulan: nin langerth ı
+  REPLACE  ...kalan her şey gibi
+      metin  : langırt da
+      duyulan: langerth a
+  REPLACE  ...suçla ilişkilendirilen ağların elindeydi
+      metin  : la gvardiya
+      duyulan: laguardia
+  REPLACE  ...karşı açık savaş yürütüyordu
+      metin  : langırt
+      duyulan: langerth
+  REPLACE  ...çocukların ve işçilerin cebindeki
+      metin  : sentlik sentlik
+      duyulan: centlik centlik
+  REPLACE  ...nin en yüksek mahkemesi
+      metin  : langırtın
+      duyulan: langerth ın
+  REPLACE  ...aletleriyle aynı kefeye koyuyordu
+      metin  : la gvardiya
+      duyulan: laguardia
+  REPLACE  ...vakit kaybetmedi polis komiseri
+      metin  : lewis
+      duyulan: louis
+  REPLACE  ...harekete geçti ve şehirdeki
+      metin  : langırt
+      duyulan: langerth
+  REPLACE  ...sağlam ahşap ayakları polislerin
+      metin  : coplarına
+      duyulan: koplarına
+  REPLACE  ...şehirler de benzer gerekçelerle
+      metin  : langırtı
+      duyulan: langerth ı
+  REPLACE  ...şin ironik yanı şu
+      metin  : la gvardiya
+      duyulan: laguardia
+  REPLACE  ...küçük parça ortaya çıkacaktı
+      metin  : langırtın
+      duyulan: langerth ın
+  REPLACE  ...her zaman chicago ydu
+      metin  : otuzların
+      duyulan: ların
+  REPLACE  ...en karanlık günlerinde david
+      metin  : gotlib
+      duyulan: gottlieb
+  REPLACE  ...david gotlib adlı girişimci
+      metin  : baffle
+      duyulan: buffalo
+  REPLACE  ...kendi başarılı makinesinden alan
+      metin  : bally
+      duyulan: balyo
+  REPLACE  ...kaldırıp sallayarak topu istedikleri
+      metin  : deliğe
+      duyulan: deliye
+  REPLACE  ...hassas dengedeki sarkaç bu
+      metin  : düzeneğe
+      duyulan: düzeneye
+  INSERT   ...vermiyor sınırlıyordu asıl kırılma
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...fabrikasında çalışan tasarımcı harry
+      metin  : mabs
+      duyulan: mops
+  REPLACE  ...yeni makine üzerinde çalışıyordu
+      metin  : mabs
+      duyulan: mops
+  REPLACE  ...oyuncunun düğmeyle hareket ettirebileceği
+      metin  : elektromıknatıslarla
+      duyulan: elektromignatıslarla
+  INSERT   ...dumpty adını taşıyordu ve
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...kalmaya başladı yıl sonra
+      metin  : gotlib
+      duyulan: de gottlieb
+  REPLACE  ...yasak meyve havasına büründü
+      metin  : ellilerin
+      duyulan: lerin
+  REPLACE  ...havasına büründü ellilerin ve
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...kötü şöhret çekiciliği kazandırdı
+      metin  : yetmişlerin
+      duyulan: lerin
+  INSERT   ...sıradan eğlenceydi los angeles
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...new york ize hala
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...de buldular roger sharpe
+      metin  : yetmişlerin
+      duyulan: in lerin
+  REPLACE  ...kanıtlamak için arıyordu sharpe
+      metin  : ın
+      duyulan: in
+  INSERT   ...ın adı önerildi nisan
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...adı önerildi nisan belediye
+      metin  : nda yasağı
+      duyulan: binasında yasağa
+  REPLACE  ...olmadığından bile kuşkulanıyorlardı sharpe
+      metin  : ın
+      duyulan: in
+  ... ve 16 fark daha
+
+metinde olup DUYULMAYAN: 53 kelime | duyulup metinde OLMAYAN: 75
+bölme/birleşme farkı (hata değil, elendi): 9
+
+duyulan metin: oyun-2026-12-11.duyulan.txt

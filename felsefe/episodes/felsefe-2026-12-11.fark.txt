@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-11.mp3
+
+beklenen 2381 kelime | duyulan 2380 kelime | eşleşme %96.5
+sayı ifadesi: metinde 237, duyulanda 206  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...fazlası da zarar mı
+      metin  : i ki
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...çevirirseniz tel gerilir ses
+      metin  : tizleşir
+      duyulan: dizleşir
+  REPLACE  ...bildiği kendini bil sözüydü
+      metin  : öteki
+      duyulan: ötteki
+  REPLACE  ...ölçüyü kaçırmak düzeni bozmak
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...kuzeyinde başka arayış sürüyordu
+      metin  : siddarta
+      duyulan: siddhartha
+  REPLACE  ...geliştirdi yunan tapınağı hint
+      metin  : ceylan
+      duyulan: çeylan
+  REPLACE  ...oğlunun adını taşıdığı söylenen
+      metin  : nikomakhos
+      duyulan: nikomakos
+  REPLACE  ...yani orta ortalama değildir
+      metin  : isabettir
+      duyulan: isabetdir
+  REPLACE  ...dediği yeteneği işaret eder
+      metin  : deneyimle
+      duyulan: deneğimle
+  REPLACE  ...başında ölen i bn
+      metin  : miskeveyh
+      duyulan: i miskevey
+  REPLACE  ...yaygınlaştıran yüzyılın büyük bilgini
+      metin  : nasirüddin
+      duyulan: nasiruddin
+  REPLACE  ...smaili valinin isteği üzerine
+      metin  : miskeveyh
+      duyulan: miskevey
+  REPLACE  ...yılında tamamlanan ahlak ı
+      metin  : nasıri
+      duyulan: nasiri
+  REPLACE  ...kelimesiyle karşılanır fazlaya ifrat
+      metin  : eksiğe
+      duyulan: eksiye
+  REPLACE  ...ana erdem sayar hikmet
+      metin  : şecaat
+      duyulan: şegat
+  REPLACE  ...ahmaklık ve ağır kavrayış
+      metin  : şecaatin
+      duyulan: şekaatin
+  REPLACE  ...nin ve sonra gelen
+      metin  : devvani
+      duyulan: devani
+  DELETE   ...gelen devvani nin eserlerini
+      metin  : temel
+      duyulan: (YOK — atlanmış)
+  DELETE   ...da ancak ölçüyü gözettiğinde
+      metin  : ayakta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yaşlı immanuel kant königsberg
+      metin  : de
+      duyulan: te
+  REPLACE  ...kant königsberg de ahlak
+      metin  : metafiziği adlı
+      duyulan: metafiziyi
+  REPLACE  ...eserini yayımladı kitabın erdemler
+      metin  : üzerine
+      duyulan: üzerini
+  REPLACE  ...arabasını sürmek isteyen oğlu
+      metin  : faeton
+      duyulan: phaeton
+  DELETE   ...diye öğüt verir kant
+      metin  : bu tür
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...bu tür sözlerin kulağa
+      metin  : bilgece
+      duyulan: gece
+  REPLACE  ...fazlasıysa ve savurganlık da
+      metin  : eksiğiyze
+      duyulan: eksi ize
+  REPLACE  ...savurgan insan tutumlu hale
+      metin  : gelmek
+      duyulan: almak
+  REPLACE  ...alan kişidir savurgan ize
+      metin  : anlık hazzın
+      duyulan: anlı kazdın
+  DELETE   ...hangi niyetle harcadığıdır doğruluk
+      metin  : örneği
+      duyulan: (YOK — atlanmış)
+  INSERT   ...hücrede yazılan mektuptur nisan
+      metin  : (yok)
+      duyulan: te
+  DELETE   ...kendilerini makul ve ılımlı
+      metin  : olarak
+      duyulan: (YOK — atlanmış)
+  INSERT   ...kağıt parçalarına yazmaya başladı
+      metin  : (yok)
+      duyulan: donald ın
+  REPLACE  ...en büyük engelin açık
+      metin  : ırkçılar
+      duyulan: hırçılar
+  REPLACE  ...uygunsuz zamanı hep erken
+      metin  : bulurlar
+      duyulan: var
+  REPLACE  ...söyler sonra bu sıfatı
+      metin  : tersyüz
+      duyulan: ters
+  DELETE   ...sıfatı tersyüz eder mesele
+      metin  : aşırı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yol mümkündür kant ın
+      metin  : ilke ile
+      duyulan: ilkeyle
+  REPLACE  ...deyim tarafın da zarar
+      metin  : görmediği
+      duyulan: dediği
+  REPLACE  ...burada eski bilgeleer şaşırtıcı
+      metin  : biçimde
+      duyulan: de
+  INSERT   ...şaşırtıcı biçimde hak veriyor
+      metin  : (yok)
+      duyulan: de
+  ... ve 13 fark daha
+
+metinde olup DUYULMAYAN: 58 kelime | duyulup metinde OLMAYAN: 52
+bölme/birleşme farkı (hata değil, elendi): 19
+
+duyulan metin: felsefe-2026-12-11.duyulan.txt

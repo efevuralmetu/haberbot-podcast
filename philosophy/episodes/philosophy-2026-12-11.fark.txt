@@ -1,0 +1,109 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-11.mp3
+
+beklenen 3728 kelime | duyulan 3727 kelime | eşleşme %98.8
+sayı ifadesi: metinde 121, duyulanda 106  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...same time thousands of
+      metin  : kilometres
+      duyulan: kilometers
+  REPLACE  ...this path into an
+      metin  : eightfold
+      duyulan: fold
+  REPLACE  ...nor self torment the
+      metin  : lute
+      duyulan: loot
+  REPLACE  ...actually comes from the
+      metin  : buddhist
+      duyulan: buddha s
+  REPLACE  ...the path wheer he
+      metin  : practized
+      duyulan: practiced
+  INSERT   ...that lies between vices
+      metin  : (yok)
+      duyulan: the
+  REPLACE  ...the islamic world ibn
+      metin  : miskawayh
+      duyulan: miskaway
+  REPLACE  ...work in arabic called
+      metin  : tahdhib
+      duyulan: tadeeb
+  REPLACE  ...the great century scholar
+      metin  : nasir
+      duyulan: nicir
+  REPLACE  ...set out to render
+      metin  : miskawayh s
+      duyulan: miskaway his
+  REPLACE  ...the result was the
+      metin  : nasirean
+      duyulan: nasirian
+  REPLACE  ...expressed by the word
+      metin  : itidal
+      duyulan: et idol
+  REPLACE  ...called ifrat and deficiency
+      metin  : tafrit
+      duyulan: tefret
+  REPLACE  ...the expression ifrat and
+      metin  : tefrit
+      duyulan: tefret
+  REPLACE  ...wel in the century
+      metin  : kınalızade
+      duyulan: kinalizadeh
+  REPLACE  ...the century kınalızade ali
+      metin  : efendi
+      duyulan: effendi
+  REPLACE  ...to be called the
+      metin  : akhlaq i alai
+      duyulan: akhlaqiyalai
+  REPLACE  ...madrasas and learned circles
+      metin  : kınalızade
+      duyulan: kinalizadeh
+  DELETE   ...measuer the same current
+      metin  : also
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...stretching from athens to
+      metin  : tusi
+      duyulan: tutsi
+  REPLACE  ...to tusi and from
+      metin  : tusi
+      duyulan: tutsi
+  REPLACE  ...and from tusi to
+      metin  : kınalızade
+      duyulan: kinalizadeh
+  REPLACE  ...sharp objection in in
+      metin  : königsberg
+      duyulan: konigsberg
+  REPLACE  ...as temperance recal what
+      metin  : tusi
+      duyulan: toosie
+  REPLACE  ...is possible the distinction
+      metin  : kant drew
+      duyulan: conter
+  REPLACE  ...the string of the
+      metin  : saz
+      duyulan: sass
+  REPLACE  ...anyone the courage that
+      metin  : tusi
+      duyulan: tussi
+  REPLACE  ...courage that tusi called
+      metin  : shajaa
+      duyulan: shaja
+  REPLACE  ...laid out in his
+      metin  : ahlak i alai tusi
+      duyulan: allah kiyali tussi
+  REPLACE  ...what the ancients called
+      metin  : itidal temperance
+      duyulan: a title deimperance
+  REPLACE  ...the string of the
+      metin  : saz
+      duyulan: sass
+  REPLACE  ...today s episode of
+      metin  : nöron felsefe
+      duyulan: neuron felsiphae
+
+metinde olup DUYULMAYAN: 40 kelime | duyulup metinde OLMAYAN: 39
+bölme/birleşme farkı (hata değil, elendi): 4
+
+duyulan metin: philosophy-2026-12-11.duyulan.txt

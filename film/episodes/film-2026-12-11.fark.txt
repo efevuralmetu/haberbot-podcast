@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-11.mp3
+
+beklenen 2231 kelime | duyulan 2237 kelime | eşleşme %95.5
+sayı ifadesi: metinde 246, duyulanda 203  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...nasıl öldüklerini anlatmasıyla açılacaktı
+      metin  : ön
+      duyulan: öncün
+  REPLACE  ...hiç de parlak göstermeyen
+      metin  : film
+      duyulan: filmdi
+  REPLACE  ...istemiyordu çözümü yönetmen george
+      metin  : cukor
+      duyulan: chukor
+  REPLACE  ...cukor getirdi gloria swanson
+      metin  : ı
+      duyulan: u
+  REPLACE  ...swanson ı önerdi swanson
+      metin  : yirmilerde
+      duyulan: lerde
+  INSERT   ...sinemaya geçişte kariyeri sönmüş
+      metin  : (yok)
+      duyulan: a
+  REPLACE  ...sınava girmesi gerektiğini sordu
+      metin  : cukor
+      duyulan: chukor
+  REPLACE  ...hayal kırıklığına uğramış genç
+      metin  : senaristti
+      duyulan: senaristi
+  REPLACE  ...bu rol için wilder
+      metin  : erih fon ştrohaym
+      duyulan: erich von stroheim
+  REPLACE  ...fon ştrohaym ı seçti
+      metin  : ştrohaym
+      duyulan: stroheim
+  REPLACE  ...yönetmeni düşmüş yönetmene oynattı
+      metin  : ve
+      duyulan: veve
+  REPLACE  ...bildiğimiz filmle başlamıyordu senaryonun
+      metin  : orijinal
+      duyulan: orjinal
+  REPLACE  ...gösterir tepkilerini ölçerdi sunset
+      metin  : bulvarı nın
+      duyulan: boulevard ının
+  REPLACE  ...boyunca hızla ilerleyen polis
+      metin  : motosikletleriyle
+      duyulan: motosikletleri ile
+  REPLACE  ...seitz ile wilder sorunu
+      metin  : hileyle
+      duyulan: hile ile
+  REPLACE  ...kaçınılmaz sonun gölgesinde duyuluyor
+      metin  : morg
+      duyulan: morgue
+  REPLACE  ...sahnesi ize aynı şeyi
+      metin  : imgeyle
+      duyulan: imge ile
+  REPLACE  ...değil wilshier bulvarı ndaydı
+      metin  : yirmilerde
+      duyulan: lerde
+  REPLACE  ...gömülü sinema perdesi max
+      metin  : in
+      duyulan: ın
+  REPLACE  ...perdesi max in çaldığı
+      metin  : org
+      duyulan: ork
+  REPLACE  ...dramına taşıyordu joe gillis
+      metin  : kont drakula
+      duyulan: count dracula
+  REPLACE  ...geçirdi norma nın akşam
+      metin  : joe ya
+      duyulan: joy a
+  REPLACE  ...gerçekten gloria swanson ın
+      metin  : erih fon ştrohaym
+      duyulan: da erich von schittroheim
+  REPLACE  ...girmemiş film queen kelly
+      metin  : ydi
+      duyulan: di
+  REPLACE  ...swanson ın kariyerini ve
+      metin  : ştrohaym
+      duyulan: schittroheim
+  REPLACE  ...perdeye yansıttı norma nın
+      metin  : briç
+      duyulan: bridge
+  REPLACE  ...gerçekti sessiz dönemin büyük
+      metin  : komedyeni
+      duyulan: komediyeni
+  REPLACE  ...i sa rolüyle tanınmış
+      metin  : h b warner ve i sveç kökenli yıldız anna q nilsson
+      duyulan: hague
+  REPLACE  ...norma senaryosunu yönetmesini umduğu
+      metin  : cecil
+      duyulan: cezil
+  REPLACE  ...umduğu cecil b demille
+      metin  : i
+      duyulan: yi
+  REPLACE  ...o sırada samson ve
+      metin  : delila
+      duyulan: delilah
+  REPLACE  ...kameralarını film çekimi sandığı
+      metin  : anla
+      duyulan: anda
+  REPLACE  ...sandığı anla sona eriyordu
+      metin  : max
+      duyulan: nokta
+  REPLACE  ...bize doğru yürüyerek demille
+      metin  : e
+      duyulan: ye
+  REPLACE  ...isimleri yapımcılar yönetmenler yıldızlar
+      metin  : çağrıldı
+      duyulan: çağırıldı
+  REPLACE  ...salonda tepkiler karışıktı barbara
+      metin  : stanwyck
+      duyulan: stanwick
+  REPLACE  ...kişisel tepkiden fazlasıydı sunset
+      metin  : bulvarı
+      duyulan: boulevard ı
+  REPLACE  ...anlatım dili yüzlerin ve
+      metin  : jestlerin
+      duyulan: ceslerin
+  DELETE   ...jestlerin dili geride bırakmıştı
+      metin  : norma kendi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...sıkıya sarılmış kadındı sunset
+      metin  : bulvarı
+      duyulan: boulevard ı
+  ... ve 31 fark daha
+
+metinde olup DUYULMAYAN: 93 kelime | duyulup metinde OLMAYAN: 94
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: film-2026-12-11.duyulan.txt

@@ -1,0 +1,46 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-11.mp3
+
+beklenen 1303 kelime | duyulan 1303 kelime | eşleşme %98.9
+sayı ifadesi: metinde 125, duyulanda 119  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...alıp anlatanın yakasına iliştirdi
+      metin  : psikologlar
+      duyulan: pesikologlar
+  REPLACE  ...amerikalı sosyal psikologlar john
+      metin  : skovronski
+      duyulan: sikovronski
+  REPLACE  ...psikologlar john skovronski ve
+      metin  : donal carlston doksanların
+      duyulan: donald carlson ların
+  REPLACE  ...umursamaz gibi kavramı uyandırır
+      metin  : psikoloji
+      duyulan: pesikoloji
+  REPLACE  ...uyanan kavramın kime bağlanacağı
+      metin  : skovronski
+      duyulan: skowronski
+  REPLACE  ...kime bağlanacağı skovronski ve
+      metin  : carlston
+      duyulan: karlstah
+  REPLACE  ...bilinçli hüküm değil çağrışım
+      metin  : olduğuydu
+      duyulan: olduydu
+  REPLACE  ...rachel brown ve john
+      metin  : bassili
+      duyulan: basili
+  DELETE   ...aktarıma daha az kapıldığını
+      metin  : ama
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...asıl soru burada başlıyor
+      metin  : madem
+      duyulan: adam
+  REPLACE  ...bana yapışmasını ister miydim
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 13 kelime | duyulup metinde OLMAYAN: 12
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: psikoloji-2026-12-11.duyulan.txt

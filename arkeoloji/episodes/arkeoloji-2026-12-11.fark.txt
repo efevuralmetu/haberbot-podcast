@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-11.mp3
+
+beklenen 2700 kelime | duyulan 2727 kelime | eşleşme %97.0
+sayı ifadesi: metinde 371, duyulanda 310  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...ucunda kil ocağı vardı
+      metin  : klyazma nehri nin
+      duyulan: kliyazma nehrinin
+  REPLACE  ...klyazma nehri nin kıyısında
+      metin  : ırmağa
+      duyulan: irmağa
+  REPLACE  ...buz tabakalarının ve soğuk
+      metin  : bozkırların
+      duyulan: boskırların
+  REPLACE  ...ağaçsız rüzgarın durmadan estiği
+      metin  : bozkır
+      duyulan: boskır
+  REPLACE  ...bilim insanları buna mamut
+      metin  : bozkırı
+      duyulan: boskırı
+  REPLACE  ...acımasızdı yine de bu
+      metin  : bozkır
+      duyulan: boskır
+  REPLACE  ...bu bozkır cimri değildi
+      metin  : ren geyiği
+      duyulan: rengeyi
+  INSERT   ...in sungir deki çalışmaları
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...deki çalışmaları başladı ve
+      metin  : (yok)
+      duyulan: ye
+  REPLACE  ...taş kıymığı kaydedilir toprak
+      metin  : elenir
+      duyulan: helenir
+  INSERT   ...eşyalarına ve ölülerine sürüyordu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...son buzul çağının kuzey
+      metin  : bozkırlarında
+      duyulan: boskırlarında
+  REPLACE  ...süs taşıyordu bu boyanmış
+      metin  : şist
+      duyulan: şiş
+  REPLACE  ...gözlerle incelendiğinde anlaşıldı antropolog
+      metin  : erik trinkaus
+      duyulan: erich trinkhaus
+  REPLACE  ...bu adam büyük olasılıkla
+      metin  : eceliyle
+      duyulan: eceli ile
+  INSERT   ...sonra boncuklar sayıldı sungir
+      metin  : (yok)
+      duyulan: nin
+  INSERT   ...ve çevresinde yaklaşık sungir
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...da sınırlı değildi sungir
+      metin  : (yok)
+      duyulan: nin
+  INSERT   ...sınırlı değildi sungir başında
+      metin  : (yok)
+      duyulan: tan
+  INSERT   ...dişi vardı belinde ize
+      metin  : (yok)
+      duyulan: den
+  INSERT   ...kollarında en az sungir
+      metin  : (yok)
+      duyulan: ün
+  INSERT   ...fildişi bilezik vardı sungir
+      metin  : (yok)
+      duyulan: nin
+  INSERT   ...mamut oyması duruyordu sungir
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...ucu da sivriydi boyları
+      metin  : santimeter
+      duyulan: cm
+  REPLACE  ...sivriydi boyları santimeter ile
+      metin  : meter santimeter
+      duyulan: cm
+  DELETE   ...neredeyze yarım daier çizer
+      metin  : buçuk
+      duyulan: (YOK — atlanmış)
+  INSERT   ...ürkütücü olanı buydu sungir
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...ilik boşluğu kızıl aşı
+      metin  : boyasıyla
+      duyulan: boyası ile
+  INSERT   ...kendi sırlarını taşıyordu sungir
+      metin  : (yok)
+      duyulan: ün
+  INSERT   ...yaşam sürdüğünü gösteriyordu sungir
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...kemiklerin toprakta olağan biçimde
+      metin  : çürümesiyle
+      duyulan: çürümesi ile
+  REPLACE  ...binlerce yıl önce buzul
+      metin  : çağı
+      duyulan: çağ
+  REPLACE  ...sungir in kemikleri bu
+      metin  : hikayeye
+      duyulan: hikaye
+  INSERT   ...çocukların bedenlerinden geldi sungir
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...eğri uyluk kemiklerini sungir
+      metin  : olağandışı
+      duyulan: nin olağan dışı
+  REPLACE  ...hatırlayın i talyan antropolog
+      metin  : vinçenzo formikola
+      duyulan: vincenzo formicola
+  REPLACE  ...benzer eğilim saptadı onların
+      metin  : deyişiyle
+      duyulan: değişiyle
+  REPLACE  ...olarak görsün gösterdikleri özen
+      metin  : yas
+      duyulan: yaz
+  REPLACE  ...arşiv okunabilir hale geldi
+      metin  : kopenhag
+      duyulan: ki de copenhague
+  REPLACE  ...üniversitesi nden martin sikora
+      metin  : ile eske vilerslev
+      duyulan: yla eski willerslev
+  ... ve 8 fark daha
+
+metinde olup DUYULMAYAN: 41 kelime | duyulup metinde OLMAYAN: 61
+bölme/birleşme farkı (hata değil, elendi): 21
+
+duyulan metin: arkeoloji-2026-12-11.duyulan.txt

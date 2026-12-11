@@ -1,0 +1,46 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-11.mp3
+
+beklenen 2926 kelime | duyulan 2925 kelime | eşleşme %99.4
+sayı ifadesi: metinde 94, duyulanda 85  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  DELETE   ...plants in the early
+      metin  : seventies
+      duyulan: (YOK — atlanmış)
+  INSERT   ...electrodes placed the leaf
+      metin  : (yok)
+      duyulan: s
+  REPLACE  ...madison working with masatsugu
+      metin  : toyota
+      duyulan: toyoda
+  REPLACE  ...normally kept quite poor
+      metin  : in
+      duyulan: and
+  REPLACE  ...for this protein into
+      metin  : thale cress
+      duyulan: thalacress
+  REPLACE  ...motion heer the researchers
+      metin  : looked
+      duyulan: look
+  REPLACE  ...been proven from what
+      metin  : has
+      duyulan: is
+  REPLACE  ...mean that both lineages
+      metin  : developed
+      duyulan: develop
+  REPLACE  ...group that included lincoln
+      metin  : taiz
+      duyulan: ties
+  DELETE   ...longer history in the
+      metin  : seventies
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...a handful of channels
+      metin  : and
+      duyulan: get in
+
+metinde olup DUYULMAYAN: 11 kelime | duyulup metinde OLMAYAN: 10
+bölme/birleşme farkı (hata değil, elendi): 4
+
+duyulan metin: science-2026-12-11.duyulan.txt

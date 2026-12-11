@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-11.mp3
+
+beklenen 2891 kelime | duyulan 2898 kelime | eşleşme %93.1
+sayı ifadesi: metinde 382, duyulanda 290  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...gerekiyordu paris in yaklaşık
+      metin  : kilometer
+      duyulan: km
+  REPLACE  ...in yaklaşık kilometer doğusunda
+      metin  : marn
+      duyulan: marne
+  REPLACE  ...yamaçta küçük köy var
+      metin  : kuver
+      duyulan: kouver
+  REPLACE  ...günü bu köyde simon
+      metin  : röne brayl
+      duyulan: rené braille
+  REPLACE  ...röne brayl ile karısı
+      metin  : monik
+      duyulan: monique
+  REPLACE  ...çocukları dünyaya geldi adını
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...atları için koşum takımı
+      metin  : eyer
+      duyulan: eğer
+  REPLACE  ...derinin keskin kokusu küçük
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...deri parçalarıyla oynardı yılında
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...göze de sıçradığı durumun
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...göz de bulanıklaşmaya başladı
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...ailesinin sırtında yaşardı simon
+      metin  : rené
+      duyulan: rene
+  REPLACE  ...yaşardı simon rené ile
+      metin  : monik
+      duyulan: monique
+  REPLACE  ...kadeer bırakmamaya kararlıydı baba
+      metin  : lui nin
+      duyulan: louis in
+  REPLACE  ...çalıştı köyün yeni rahibi
+      metin  : jak palüi
+      duyulan: jacques paluy
+  REPLACE  ...mevsimleri kuş seslerini tanıttı
+      metin  : lui nin
+      duyulan: louis in
+  REPLACE  ...fark eden de oydu
+      metin  : palüi
+      duyulan: paluy
+  REPLACE  ...oydu palüi köy öğretmeni
+      metin  : antuan
+      duyulan: antoine becher
+  REPLACE  ...çocuklarla aynı sıraya oturdu
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...dinleyerek öğrenmenin sınırı vardı
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...olduğunu biliyorlardı bölgenin soylularından
+      metin  : orviliye markisi nin
+      duyulan: orville ye markisinin
+  REPLACE  ...markisi nin de desteğiyle
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...yılının şubat ayında yaşındaki
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...çıktı gittikleri okulun adı
+      metin  : ensititüsyon ruayal
+      duyulan: institution royale
+  REPLACE  ...adı ensititüsyon ruayal de
+      metin  : jön zavögl
+      duyulan: jean zavogli
+  REPLACE  ...kurulmuş ilk okullardan kurucusu
+      metin  : valanten aüi
+      duyulan: valentin aviv
+  REPLACE  ...aüi adında kendisi gören
+      metin  : hayırseverdi aüi seksenlerin
+      duyulan: hayır severdi aviv lerin
+  INSERT   ...eğitilebileceğine okuyup çalışabileceğine inanıyordu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...çalışabileceğine inanıyordu okulunu açtı
+      metin  : aüi nün
+      duyulan: aviv in
+  REPLACE  ...alfabesini körlerin parmaklarına taşımaktı
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...paris e geldiğinde okul
+      metin  : sen nehri
+      duyulan: seinehri
+  REPLACE  ...ve suyla cezalandırılabiliyordu ama
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...dolusu hacme ulaşabiliyordu bu
+      metin  : basım
+      duyulan: basın
+  REPLACE  ...özgürlüğü ize hiç yoktu
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...parlak öğrenciydi ödüller kazandı
+      metin  : zanaat da
+      duyulan: zanaatta
+  REPLACE  ...tutkusu ize müzik oldu
+      metin  : viyolonsel
+      duyulan: violonsel
+  REPLACE  ...o kadar ustalaştı ki
+      metin  : ileriki
+      duyulan: ilerki
+  REPLACE  ...yıllarda paris teki kiliselerde
+      metin  : orgcu
+      duyulan: orcu
+  REPLACE  ...kafasında taşıyabilirdi belki de
+      metin  : lui nin
+      duyulan: louis in
+  REPLACE  ...yerden asker ocağından geldi
+      metin  : şarl barbiye dö
+      duyulan: charles barbier de
+  ... ve 95 fark daha
+
+metinde olup DUYULMAYAN: 170 kelime | duyulup metinde OLMAYAN: 181
+bölme/birleşme farkı (hata değil, elendi): 12
+
+duyulan metin: biyografi-2026-12-11.duyulan.txt

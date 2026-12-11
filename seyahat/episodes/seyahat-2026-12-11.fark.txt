@@ -1,0 +1,97 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-11.mp3
+
+beklenen 1678 kelime | duyulan 1689 kelime | eşleşme %97.1
+sayı ifadesi: metinde 155, duyulanda 131  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...gelirse adam ölecek dünyanın
+      metin  : bungee
+      duyulan: bunci
+  REPLACE  ...takımadalarının kuzeyinde aşağı yukarı
+      metin  : kilometer
+      duyulan: km
+  INSERT   ...yağmurlu kara parçası adını
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...buradan geçen fransız denizci
+      metin  : bugenvil
+      duyulan: bougainville
+  REPLACE  ...gördüğü gün hristiyan takviminde
+      metin  : pentekost
+      duyulan: pentecost
+  REPLACE  ...ama adanın güneyinde yaşayan
+      metin  : sa
+      duyulan: sağ
+  REPLACE  ...bu törenin yerel adı
+      metin  : naghol
+      duyulan: nagol
+  REPLACE  ...her şey nasıl başladı
+      metin  : sa
+      duyulan: sağ
+  REPLACE  ...çıkar yam taro muz
+      metin  : hindistancevizi
+      duyulan: hindistan tv
+  REPLACE  ...karıştırılır bezden süzülür ve
+      metin  : hindistancevizi
+      duyulan: hindistan tv
+  REPLACE  ...adasında olduğu gibi pentecost
+      metin  : ta
+      duyulan: a
+  INSERT   ...izlerle unesco bu geleneği
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...takvime uymayan misafir geldi
+      metin  : (yok)
+      duyulan: ün
+  DELETE   ...ayında i ngilteer kraliçesi
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ve ailesi için pentecost
+      metin  : ta
+      duyulan: a
+  REPLACE  ...henüz tören için gereken
+      metin  : esnekliğe
+      duyulan: esnekliye
+  REPLACE  ...tören kimin için yapılıyor
+      metin  : ellilerden
+      duyulan: lerden
+  REPLACE  ...bu kuleleri dünyaya tanıttı
+      metin  : yetmişlerde
+      duyulan: lerde
+  REPLACE  ...dünyaya tanıttı yetmişlerde ve
+      metin  : seksenlerde
+      duyulan: lerde
+  REPLACE  ...sarmaşık yerini lastik ipleer
+      metin  : yam
+      duyulan: yan
+  REPLACE  ...adrenalin turizmine bıraktı pentecost
+      metin  : ta
+      duyulan: a
+  INSERT   ...ta da turizm geldi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...görsellerden oldu başkent port
+      metin  : vila
+      duyulan: villa
+  INSERT   ...onlarındır sonra rüzgarlar geldi
+      metin  : (yok)
+      duyulan: nin
+  INSERT   ...bekliyordu adalılar toparlanmaya çalışırken
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...doğrudan yamın ve dolayısıyla
+      metin  : naghol
+      duyulan: nagol
+  REPLACE  ...hasat daha kutsanmış oluyor
+      metin  : nöron seyahat te
+      duyulan: neuron seyahatte
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: yeni hikayede yeniden buluşmak üzeer
+
+metinde olup DUYULMAYAN: 24 kelime | duyulup metinde OLMAYAN: 34
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: seyahat-2026-12-11.duyulan.txt

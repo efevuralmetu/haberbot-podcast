@@ -1,0 +1,85 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-11.mp3
+
+beklenen 1443 kelime | duyulan 1423 kelime | eşleşme %96.2
+sayı ifadesi: metinde 152, duyulanda 131  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...ortasında ordu konaklamış çelebi
+      metin  : mehmed
+      duyulan: mehmet
+  INSERT   ...bambaşka adla tanıyacak şeyhi
+      metin  : (yok)
+      duyulan: li
+  REPLACE  ...ran a uzanıyor ve
+      metin  : tezkirelerin
+      duyulan: teskirelerin
+  REPLACE  ...yapmaya başlamış beyliğin hükümdarı
+      metin  : yakub
+      duyulan: yakup
+  REPLACE  ...hasta sultanın yanına varıyor
+      metin  : tezkireler
+      duyulan: teskireler
+  REPLACE  ...ama şu kesin çelebi
+      metin  : mehmed
+      duyulan: mehmet
+  REPLACE  ...dirlik sahibine gidiyor çelebi
+      metin  : mehmed
+      duyulan: mehmet
+  REPLACE  ...kitap harname kısa eser
+      metin  : beyitten
+      duyulan: beytten
+  INSERT   ...sunulduğunu söylüyor kısmı da
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...da tahta çıkan oğlu
+      metin  : i kinci murad a
+      duyulan: murada
+  DELETE   ...buluş mu araştırmacılar burada
+      metin  : da
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...gerçekten tanımıyor nasıl çalıştıklarını
+      metin  : sabanın
+      duyulan: sabahın
+  REPLACE  ...dönen şair bu okumada
+      metin  : hiciv
+      duyulan: hicif
+  DELETE   ...başka büyük iş var
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ünlü aşk mesnevisi hüsrev
+      metin  : ü şirin i
+      duyulan: üşiğirini
+  INSERT   ...bu eseer yıllarını veriyor
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...eseer yıllarını veriyor yakın
+      metin  : beyitlik
+      duyulan: beytlik
+  REPLACE  ...kadar zaman ekleyemiyor hüsrev
+      metin  : ü şirin in
+      duyulan: üşiğirinin
+  REPLACE  ...büyük aşk destanı ötede
+      metin  : beyitlik
+      duyulan: beytlik
+  REPLACE  ...çocukların aklında genellikle hüsrev
+      metin  : ü şirin in
+      duyulan: üşiğirinin
+  REPLACE  ...ü şirin in uzun
+      metin  : beyitleri
+      duyulan: beytleri
+  REPLACE  ...dönüşmüş ama tokuzlu yolunda
+      metin  : dayağa
+      duyulan: dayağı
+  REPLACE  ...çok daha uzun yaşadı
+      metin  : nöron edebiyat ta
+      duyulan: neuron edebiyatta
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 32 kelime | duyulup metinde OLMAYAN: 25
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: edebiyat-2026-12-11.duyulan.txt

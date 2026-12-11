@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-11.mp3
+
+beklenen 2809 kelime | duyulan 2884 kelime | eşleşme %87.7
+sayı ifadesi: metinde 351, duyulanda 246  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...in kuzeyi aşağı yukarı
+      metin  : yüzyıldır
+      duyulan: yıldır
+  REPLACE  ...toprağı bu hükümdarın adı
+      metin  : fu dı
+      duyulan: fujiyendi
+  REPLACE  ...kuşağından gelen di halkındandı
+      metin  : kurduğu
+      duyulan: kudu
+  REPLACE  ...bakmak gerekiyor yüzyılın başında
+      metin  : cin
+      duyulan: çin
+  REPLACE  ...kendi kendini parçalamıştı kuzeyde
+      metin  : şiongnu şiyenbey
+      duyulan: xionglu xianbei
+  REPLACE  ...kuzeyde şiongnu şiyenbey di
+      metin  : çiyang
+      duyulan: qian
+  REPLACE  ...şiyenbey di çiyang ve
+      metin  : cie
+      duyulan: jiye
+  REPLACE  ...sonradan krallık dönemi dendi
+      metin  : cin
+      duyulan: çin
+  REPLACE  ...ve aydınlarla birlikte güneye
+      metin  : yangçı
+      duyulan: yangchi
+  REPLACE  ...ötesine çekildi ve bugünkü
+      metin  : nancing
+      duyulan: nanjing
+  REPLACE  ...ve bugünkü nancing olan
+      metin  : ciyenkang
+      duyulan: jiankang
+  REPLACE  ...tarihçiler bu devlete doğu
+      metin  : cin
+      duyulan: çin
+  REPLACE  ...meşru mirasçısı sayan saray
+      metin  : fu
+      duyulan: fujian de
+  REPLACE  ...getirdi sonra fetihler geldi
+      metin  : doğudaki şiyenbey
+      duyulan: de doğu daki xiyanbei
+  REPLACE  ...devleti ön yan çöktü
+      metin  : siçuan
+      duyulan: te sichuan
+  REPLACE  ...çöktü siçuan havzası alındı
+      metin  : kuzeybatıdaki
+      duyulan: da kuzeybatı daki
+  REPLACE  ...dai devleti de düştü
+      metin  : fu
+      duyulan: fujian
+  REPLACE  ...yollarının girişine kadar hükmediyordu
+      metin  : fu ı
+      duyulan: fujian i
+  REPLACE  ...prensleri genellikle kılıçtan geçirilirdi
+      metin  : fu
+      duyulan: fujian
+  REPLACE  ...fu öyle yapmadı ön
+      metin  : yan ın
+      duyulan: çin in
+  REPLACE  ...ın son imparatoru murong
+      metin  : vey yi sarayına
+      duyulan: wei sarayını
+  REPLACE  ...en yetenekli komutanı murong
+      metin  : çuey
+      duyulan: cui
+  REPLACE  ...kendi sarayındaki entrikalardan kaçıp
+      metin  : fu
+      duyulan: fujian
+  REPLACE  ...kaçıp fu a sığınmıştı
+      metin  : fu
+      duyulan: fujian
+  REPLACE  ...fu da bağrına bastı
+      metin  : çiyang
+      duyulan: qiang
+  REPLACE  ...çiyang halkının önderi yao
+      metin  : çang
+      duyulan: chang
+  REPLACE  ...kültür konusunda da cömertti
+      metin  : konfüçyüsçü
+      duyulan: konfüç
+  INSERT   ...budizme de kapılarını açtı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...açtı güneyin önemli kalesi
+      metin  : şiyangyang
+      duyulan: xiangyang
+  REPLACE  ...budist rahip daoan ı
+      metin  : çangan
+      duyulan: chang an
+  REPLACE  ...budizminin kurucu düşünürlerinden sayılır
+      metin  : fu
+      duyulan: fujian
+  INSERT   ...gören wang meng oldu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...meng oldu ölüm döşeğindeyken
+      metin  : fu
+      duyulan: fujian
+  REPLACE  ...a öğüt verdi güneydeki
+      metin  : cin
+      duyulan: çin
+  REPLACE  ...cin e saldırmamasıydı çünkü
+      metin  : cin
+      duyulan: çin
+  REPLACE  ...kincisi asıl tehlikenin içeride
+      metin  : olduğuydu şiyenbey
+      duyulan: olduydu xianbei
+  REPLACE  ...içeride olduğuydu şiyenbey ve
+      metin  : çiyang
+      duyulan: qiyang
+  REPLACE  ...değildi dikkat etmek gerekiyordu
+      metin  : fu
+      duyulan: fujian
+  REPLACE  ...ama öğütlerinin de uymadı
+      metin  : fu
+      duyulan: fujian
+  REPLACE  ...haritada tek parça kalıyordu
+      metin  : yangçı
+      duyulan: yangzhi
+  ... ve 178 fark daha
+
+metinde olup DUYULMAYAN: 272 kelime | duyulup metinde OLMAYAN: 353
+bölme/birleşme farkı (hata değil, elendi): 24
+
+duyulan metin: tarih-2026-12-11.duyulan.txt

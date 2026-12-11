@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-10.mp3
+
+beklenen 1264 kelime | duyulan 1263 kelime | eşleşme %93.5
+sayı ifadesi: metinde 218, duyulanda 123  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...yönetimi görevini sürdürecek partide
+      metin  : olağan kurultayın
+      duyulan: olan kurultay ın
+  REPLACE  ...sürdürecek geçici finansman tasarısını
+      metin  : dörde
+      duyulan: e
+  REPLACE  ...çalışıyor ve cuma günü
+      metin  : dolacak
+      duyulan: dolucak
+  REPLACE  ...gerekiyor uzlaşma olmazsa federal
+      metin  : hükümette
+      duyulan: hükumette
+  REPLACE  ...gerilim sürüyor boğazdan geçişin
+      metin  : fiilen
+      duyulan: filen
+  REPLACE  ...açıkladı abd petrol taşımacılığı
+      metin  : ağına
+      duyulan: ana
+  REPLACE  ...eski genelkurmay başkanı gadi
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...en geç aralığa kadar
+      metin  : knesset
+      duyulan: kneset
+  REPLACE  ...rubio ukrayna devlet başkanı
+      metin  : volodimir
+      duyulan: volodymyr
+  REPLACE  ...sahada ize rusya nın
+      metin  : taganrog
+      duyulan: taganrok
+  REPLACE  ...dan gelen haberde ize
+      metin  : kolombiya
+      duyulan: colombia
+  REPLACE  ...başkanı abelardo de la
+      metin  : espriyela
+      duyulan: espriella
+  INSERT   ...başlandığını savunarak abd de
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...smith e göer gönüllü
+      metin  : taahhütler
+      duyulan: tahütler
+  REPLACE  ...ve yasal çerçeve gerekiyor
+      metin  : anthropic
+      duyulan: anthropik
+  REPLACE  ...in ceo su dario
+      metin  : amodei
+      duyulan: amode yi
+  REPLACE  ...ara verilmesi tartışmasına katıldı
+      metin  : amodei
+      duyulan: amode yi
+  REPLACE  ...ancak çin i de
+      metin  : kapsayan
+      duyulan: kapseyan
+  REPLACE  ...çin e göndermekle suçlanan
+      metin  : şuvey şao
+      duyulan: xu weixiao
+  REPLACE  ...york times elon musk
+      metin  : ın
+      duyulan: un
+  DELETE   ...için tasarladığı muse ember
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...modelini yayımladı küresel piyasalar
+      metin  : fed
+      duyulan: fet
+  REPLACE  ...york ta gün içinde
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...büyük kısmı telafi edildi
+      metin  : esenpi
+      duyulan: s p
+  INSERT   ...içinde gözler bugün saat
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...düzeyinde ve ekim toplantısında
+      metin  : baz
+      duyulan: bas
+  INSERT   ...ekonomistlerle yapılan ankette kişiden
+      metin  : (yok)
+      duyulan: u
+  REPLACE  ...sabit bırakılmasını bekliyor yalnızca
+      metin  : baz
+      duyulan: bas
+  INSERT   ...indirim öngörüyor enflasyonun yeniden
+      metin  : (yok)
+      duyulan: un
+  INSERT   ...arındırılmış ana eğilimin ize
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...savaş olmasaydı bu oranın
+      metin  : (yok)
+      duyulan: nin
+  INSERT   ...bakan bütçe açığının gelirin
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...bist endeksi dün günü
+      metin  : yükselişle
+      duyulan: yükselişte
+  REPLACE  ...iptaline ilişkin karara yapılan
+      metin  : temyiz
+      duyulan: temiz
+  REPLACE  ...karara yapılan temyiz başvurusunu
+      metin  : dörde
+      duyulan: e
+  REPLACE  ...gerekçede parti tüzel kişiliğinin
+      metin  : temyizden
+      duyulan: temizden
+  REPLACE  ...temmuzda yargıtay a gelmiş
+      metin  : adli
+      duyulan: yargıtay
+  DELETE   ...hukuki sonuç olarak değerlendiriyor
+      metin  : ve kurultay takvimine odaklanıyor
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...nun kuruluş yıl dönümü
+      metin  : nedeniyle düzenlenecek
+      duyulan: dönenecek
+  REPLACE  ...programa katılacak enerji ve
+      metin  : tabii
+      duyulan: tabi
+  ... ve 9 fark daha
+
+metinde olup DUYULMAYAN: 52 kelime | duyulup metinde OLMAYAN: 55
+bölme/birleşme farkı (hata değil, elendi): 18
+
+duyulan metin: gundem-2026-12-10.duyulan.txt
