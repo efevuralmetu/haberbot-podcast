@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-12.mp3
+
+beklenen 2256 kelime | duyulan 2282 kelime | eşleşme %92.7
+sayı ifadesi: metinde 300, duyulanda 222  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...japonya da
+      metin  : mikrobiyoloji
+      duyulan: mikrobioloji
+  REPLACE  ...doldurmak için perdeye savaş
+      metin  : slaytları
+      duyulan: slide ları
+  REPLACE  ...edebiyatı o karardan doğar
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...kanallarla örülü su kenti
+      metin  : şaoşin
+      duyulan: shaoxin
+  REPLACE  ...alacak bu çocuğun adı
+      metin  : cou şujın
+      duyulan: ku shujun
+  REPLACE  ...kalem adıyla tanıyacak lu
+      metin  : şün
+      duyulan: shun
+  REPLACE  ...ilişkinin ilk düğümü olacak
+      metin  : cou
+      duyulan: ku
+  REPLACE  ...varlıklı saygın aileydi dede
+      metin  : cou fuçing imparatorluk
+      duyulan: ku fuqing i mparatorluk
+  INSERT   ...memurluğu yapmış bilgindi ama
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...servetini harcadı ardından baba
+      metin  : cou boyi
+      duyulan: ku boyu
+  REPLACE  ...ardına eve çağrıldı lu
+      metin  : şün
+      duyulan: shun
+  INSERT   ...ve hiçbiri işe yaramadı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yaramadı baba öldü lu
+      metin  : şün
+      duyulan: shun
+  REPLACE  ...sanki rahatsız olmuştu lu
+      metin  : şün
+      duyulan: shun
+  REPLACE  ...karşı derin öfke lu
+      metin  : şün
+      duyulan: shun
+  REPLACE  ...insanları kandırdığına inanmaya başladı
+      metin  : öteki
+      duyulan: ötteke
+  REPLACE  ...olmasını beklediği dönemde lu
+      metin  : şün
+      duyulan: shun
+  INSERT   ...şün başka yol seçti
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...kuramının çevirileriyle tanıştı ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kurmuş asya ülkesiydi lu
+      metin  : şün
+      duyulan: shun
+  REPLACE  ...sendai kentinin tıp okuluna
+      metin  : kaydoldu
+      duyulan: kayboldu
+  REPLACE  ...etkileyen kişi anatomi hocası
+      metin  : fucino
+      duyulan: fuchino
+  REPLACE  ...fucino genkuro oldu lu
+      metin  : şün
+      duyulan: shun
+  REPLACE  ...yıllar sonra kaleme aldığı
+      metin  : fucino sensey
+      duyulan: fuchino sensei
+  REPLACE  ...fucino sensey yani bay
+      metin  : fucino
+      duyulan: fuchino
+  REPLACE  ...resim kadar net kılık
+      metin  : kıyafetine
+      duyulan: kıyafetini
+  REPLACE  ...konuşan hoca gün lu
+      metin  : şün
+      duyulan: shun
+  REPLACE  ...defter geri geldiğinde lu
+      metin  : şün
+      duyulan: shun
+  REPLACE  ...lu şün şaşkınlıkla baktı
+      metin  : fucino
+      duyulan: fuchino
+  REPLACE  ...kan damarı çiziminde lu
+      metin  : şün
+      duyulan: shun
+  REPLACE  ...güzel görünsün diye kaydırmıştı
+      metin  : fucino
+      duyulan: fuchino
+  REPLACE  ...resim dersi değil damar
+      metin  : nerede ize
+      duyulan: neredeyze
+  REPLACE  ...kıskançlık da doğurdu lu
+      metin  : şün
+      duyulan: shun
+  REPLACE  ...geçince bazı japon öğrenciler
+      metin  : fucino
+      duyulan: fuchino
+  REPLACE  ...imzasız mektup yolladı lu
+      metin  : şün
+      duyulan: shun
+  REPLACE  ...görüntüyle gelecekti civarı lu
+      metin  : şün
+      duyulan: shun
+  REPLACE  ...tarafsız kalmak zorunda bırakılmıştı
+      metin  : mikrobiyoloji
+      duyulan: mikrobioloji
+  REPLACE  ...onlarca çinli seyirci olarak
+      metin  : lu şün un
+      duyulan: lushu nun
+  REPLACE  ...banzai diye bağırışlar yükseldi
+      metin  : lu şün
+      duyulan: lushun
+  ... ve 71 fark daha
+
+metinde olup DUYULMAYAN: 135 kelime | duyulup metinde OLMAYAN: 156
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: edebiyat-2026-12-12.duyulan.txt

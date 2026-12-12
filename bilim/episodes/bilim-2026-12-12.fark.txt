@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-12.mp3
+
+beklenen 2009 kelime | duyulan 2020 kelime | eşleşme %95.1
+sayı ifadesi: metinde 202, duyulanda 171  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...istatistiği olduğunu gösterir lastik
+      metin  : bant
+      duyulan: band
+  REPLACE  ...kendal kasabasında yaşayan john
+      metin  : gough
+      duyulan: goff
+  REPLACE  ...john gough a aitti
+      metin  : gough
+      duyulan: goff
+  REPLACE  ...öğrencileri arasında sonradan atom
+      metin  : kuramıyla
+      duyulan: kuramı ile
+  REPLACE  ...kanallardan okumak zorundadır ve
+      metin  : gough
+      duyulan: goff
+  REPLACE  ...edebiyat ve felsefe derneği
+      metin  : gough
+      duyulan: goff
+  REPLACE  ...felsefe derneği gough un
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...gözlemlerini yayımladı o zamanlar
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...yapışkan ve huysuz maddeydi
+      metin  : gough kauçuk
+      duyulan: goff kavçuk
+  REPLACE  ...da tuhaf gözlem vardı
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...büyük çoğunluğu genişler gerilmiş
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...yukarı kaldırıyordu sanki ısı
+      metin  : kauçuğa
+      duyulan: kavçuğa
+  REPLACE  ...ek çekme gücü veriyordu
+      metin  : gough
+      duyulan: goff
+  INSERT   ...sonra ortaya çıkacaktı yarım
+      metin  : (yok)
+      duyulan: yıl
+  REPLACE  ...şey değişti charles goodyear
+      metin  : kauçuğu
+      duyulan: kavçuğu
+  REPLACE  ...işlemi geliştirdi bu işlem
+      metin  : kauçuğu
+      duyulan: kavçuğu
+  REPLACE  ...üreticisinin oğlu james prescott
+      metin  : joule dü
+      duyulan: joulde
+  REPLACE  ...fırsat vermeden gerildiğinde ısınmalıydı
+      metin  : gough
+      duyulan: goof
+  REPLACE  ...birbirinden bağımsız gibi görünen
+      metin  : gözlemi
+      duyulan: gözleme
+  REPLACE  ...joule bunu sınamaya girişti
+      metin  : ellilerin
+      duyulan: lerin
+  REPLACE  ...girişti ellilerin sonunda vulkanize
+      metin  : kauçuk
+      duyulan: kavçuk
+  INSERT   ...dizileri yürüttü ve sonuçlarını
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...cemiyeti bünyesinde yayımladı ölçümler
+      metin  : gough
+      duyulan: goof
+  REPLACE  ...gough u doğruladı gerilen
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...kauçuk ısınıyor ağırlık altındaki
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...ölçülen sıcaklık değişimlerinin thomson
+      metin  : ın
+      duyulan: un
+  REPLACE  ...gösterdi bu olay bugün
+      metin  : gough
+      duyulan: goof
+  REPLACE  ...bağlı olduğunu söylüyordu ama
+      metin  : kauçuğun
+      duyulan: kavçuğun
+  REPLACE  ...bittiğini söylemiyordu çelik yayı
+      metin  : gerdiğinizde
+      duyulan: geldiğinizde
+  REPLACE  ...bağlar enerjilerini düşürmek ister
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...kauçuk böyle mi çalışıyordu
+      metin  : öyleyze
+      duyulan: örtle ize
+  REPLACE  ...daha sert çekiyordu yanıt
+      metin  : kauçuğun
+      duyulan: kavçuğun
+  REPLACE  ...kadar ilerlemiş kimyayı bekleyecekti
+      metin  : kauçuğun
+      duyulan: kavçuğun
+  REPLACE  ...şey tabak spagettiye benzer
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...uzun moleküllerden oluşur doğal
+      metin  : kauçukta
+      duyulan: kavçukta
+  REPLACE  ...bu zincirler hiç durmaz
+      metin  : isı mikroskobik
+      duyulan: i ısı mikroskopik
+  REPLACE  ...dolanmış çizginin ucunda olursunuz
+      metin  : polimer
+      duyulan: polymer
+  REPLACE  ...kavramıyla ölçer çok sayıda
+      metin  : mikroskobik düzenlemeyle
+      duyulan: mikroskopik düzenleme ile
+  REPLACE  ...entropik yay bu fikir
+      metin  : otuzlarda
+      duyulan: larda
+  REPLACE  ...otuzlarda olgunlaştı kurt mayer
+      metin  : herman
+      duyulan: hermann
+  ... ve 37 fark daha
+
+metinde olup DUYULMAYAN: 85 kelime | duyulup metinde OLMAYAN: 94
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: bilim-2026-12-12.duyulan.txt

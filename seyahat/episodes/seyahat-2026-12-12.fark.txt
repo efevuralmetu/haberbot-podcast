@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-12.mp3
+
+beklenen 2098 kelime | duyulan 2105 kelime | eşleşme %95.5
+sayı ifadesi: metinde 216, duyulanda 153  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...yaşlılar kilisenin çan kulesini
+      metin  : kumulun
+      duyulan: kumunun
+  REPLACE  ...büyük lagün arasına gerilmiş
+      metin  : kilometrelik
+      duyulan: km lik
+  REPLACE  ...kum şeridi var litvanlar
+      metin  : kurşiu neriya
+      duyulan: kurşu neri ya
+  REPLACE  ...kurişe nerung der biz
+      metin  : kuron
+      duyulan: kron
+  REPLACE  ...kadar en geniş yerinde
+      metin  : kilometreyi
+      duyulan: km yi
+  REPLACE  ...gri dalgaları öbür yanında
+      metin  : kuron lagünü nün
+      duyulan: kronla gününün
+  REPLACE  ...parçası gibi görünür oysa
+      metin  : kuron kumsalı nın
+      duyulan: kron kumsalının
+  REPLACE  ...bunların en çok anılanı
+      metin  : karvayçey
+      duyulan: karvayçay
+  INSERT   ...de ünlü evladı vardı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...evladı vardı orada doğan
+      metin  : ludvig
+      duyulan: ludwig
+  REPLACE  ...edebiyatının kurucu eserlerinden sayılan
+      metin  : kristiyonas donelaytis
+      duyulan: christianas donelaitis
+  REPLACE  ...balık ve göğün yolcuları
+      metin  : kuron
+      duyulan: kron
+  REPLACE  ...konuşan komşuları bu insanlara
+      metin  : kreenbayser
+      duyulan: krehenbeiser
+  INSERT   ...beklenmedik mirası da oldu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...mirası da oldu alman
+      metin  : kuşbilimci yohannes tineman
+      duyulan: kuş bilimci johannes thineman
+  REPLACE  ...kuş gözlemevi ni kurdu
+      metin  : tineman
+      duyulan: thineman
+  REPLACE  ...asıl ekmeği ize lagündü
+      metin  : kuron lagünü
+      duyulan: kron lagün ü
+  REPLACE  ...bolca yaşardı kumsal halkı
+      metin  : kuronlar
+      duyulan: kronlar
+  INSERT   ...asıl şöhreti direklerinin tepesindeydi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...anmak yerinde olur sonbahar
+      metin  : sabahı lagünde sis
+      duyulan: sabahıla gündesiz
+  REPLACE  ...kumul müfettişi olarak çalışan
+      metin  : vilhelm frants efa dır
+      duyulan: wilhelm franz effader
+  INSERT   ...tepelerini görür kumulun tepesinde
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...saati inşa edildi saat
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yıl önce fosilleşmiş çam
+      metin  : reçinesiyle
+      duyulan: recinesiyle
+  REPLACE  ...bu toplayıcılık sanayiye dönüştü
+      metin  : ştantin
+      duyulan: stantin
+  REPLACE  ...beker adlı şirket almanların
+      metin  : şvartsort
+      duyulan: schwarzort
+  REPLACE  ...almanların şvartsort dediği bugünkü
+      metin  : yuodkrante
+      duyulan: jotkrante
+  REPLACE  ...kazarak tonlarca kehribar çıkardı
+      metin  : yuodkrante
+      duyulan: jotkrante
+  REPLACE  ...insan ve hayvan figürleri
+      metin  : yuodkrante
+      duyulan: jotkrante
+  INSERT   ...diye anılan bu koleksiyon
+      metin  : (yok)
+      duyulan: ü
+  REPLACE  ...ve königsbergli bilim insanı
+      metin  : rihard
+      duyulan: rehard
+  REPLACE  ...insanı rihard klebs tarafından
+      metin  : yayımlandı
+      duyulan: de yayınlandı
+  DELETE   ...kısmı saklandıkları königsberg de
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ünü getiren ziyaretçi yazardı
+      metin  : tomas man
+      duyulan: thomas mann
+  REPLACE  ...esinlenmiş yazlık ev yaptırdı
+      metin  : man
+      duyulan: mann
+  REPLACE  ...kum tepeleri arasında yazılıyordu
+      metin  : man
+      duyulan: mann
+  INSERT   ...bu yazlar uzun sürmedi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...da naziler iktidara geldi
+      metin  : man
+      duyulan: mann
+  REPLACE  ...veriyor ve her yaz
+      metin  : tomas man festivali ne
+      duyulan: thomas mann festivaline
+  INSERT   ...için asıl kırılma oldu
+      metin  : (yok)
+      duyulan: te
+  ... ve 6 fark daha
+
+metinde olup DUYULMAYAN: 60 kelime | duyulup metinde OLMAYAN: 67
+bölme/birleşme farkı (hata değil, elendi): 20
+
+duyulan metin: seyahat-2026-12-12.duyulan.txt

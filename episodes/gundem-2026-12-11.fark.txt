@@ -1,0 +1,133 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-11.mp3
+
+beklenen 1378 kelime | duyulan 1385 kelime | eşleşme %94.8
+sayı ifadesi: metinde 198, duyulanda 108  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...birlikte göz atalım gadi
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...sert düşüşlerinden yol açtı
+      metin  : ayzenkot
+      duyulan: aizenkot
+  INSERT   ...i srail meclisi nde
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...hükümeti olarak göreve başladı
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...iddiaları doğrulamadı katar ize
+      metin  : lng
+      duyulan: leylenci
+  REPLACE  ...hong kong daki şirketleri
+      metin  : kapsayan
+      duyulan: kapseyen
+  REPLACE  ...ize boğazın koşulsuz ve
+      metin  : hızla
+      duyulan: hızlı
+  REPLACE  ...savaşın ancak rusya nın
+      metin  : donbas
+      duyulan: dombass
+  REPLACE  ...ev sahipliği yapacağı ve
+      metin  : pazartesi ile
+      duyulan: pazartesiyle
+  DELETE   ...nın doral kentinde toplanacak
+      metin  : gyirmi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ile çin devlet başkanı
+      metin  : şi cinping
+      duyulan: xi jinping
+  REPLACE  ...mahkemesi yüksek mahkeme başkanı
+      metin  : ço hi de
+      duyulan: chohide
+  REPLACE  ...street teki düşüşün ardından
+      metin  : dördün
+      duyulan: ün
+  REPLACE  ...hisseleri düşüşle dolara geriledi
+      metin  : alphabet
+      duyulan: alfabet
+  REPLACE  ...openai ize chatgpt ve
+      metin  : codex
+      duyulan: kodeks
+  INSERT   ...şirket bu hesaplamada temmuz
+      metin  : (yok)
+      duyulan: daki
+  DELETE   ...yayımladı enstitü bu taslağı
+      metin  : gyirmi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...çarşamba günü politika faizini
+      metin  : baz
+      duyulan: pas
+  REPLACE  ...tüketim harcamaları fiyat endeksi
+      metin  : ekim de
+      duyulan: ekimde e
+  INSERT   ...ekim de ulaşmış yani
+      metin  : (yok)
+      duyulan: lik
+  INSERT   ...olduğunu vurguladı yeni projeksiyonlar
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...jones endeksi düşüşle puana
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...ize kayıpla puana geriledi
+      metin  : esenpi
+      duyulan: s p deki
+  INSERT   ...bilinen vix gün içinde
+      metin  : (yok)
+      duyulan: a
+  INSERT   ...faiz beklentisi etkisini gösterdi
+      metin  : (yok)
+      duyulan: ın
+  REPLACE  ...kaybederek dolar dolaylarına indi
+      metin  : brent petrolün
+      duyulan: brand petrol ün
+  REPLACE  ...borsa i stanbul da
+      metin  : bist
+      duyulan: beast
+  REPLACE  ...reddetti haberleer göer karar
+      metin  : dörde
+      duyulan: e
+  INSERT   ...kararını sert dille eleştirdi
+      metin  : (yok)
+      duyulan: özgür
+  REPLACE  ...ın başvurusu hakkında ize
+      metin  : daier nin
+      duyulan: dairenin
+  REPLACE  ...suriye halk meclisi başkanı
+      metin  : abdülhamit
+      duyulan: abdülhamid
+  REPLACE  ...un ize suriye cumhurbaşkanı
+      metin  : ahmed şara
+      duyulan: ahmet şahar a
+  REPLACE  ...edilmesi bekleniyor program kapsamında
+      metin  : emevi
+      duyulan: mev
+  REPLACE  ...nde cuma namazı kılınacak
+      metin  : selahaddin eyyubi
+      duyulan: selahattin eyübi
+  REPLACE  ...sosyal güvenlik bakanı vedat
+      metin  : işıkhan
+      duyulan: i şikan
+  REPLACE  ...günü florida da toplanacak
+      metin  : gyirmi
+      duyulan: girmi
+  REPLACE  ...asya ve avrupa borsalarının
+      metin  : seyri ile
+      duyulan: seyriyle
+  REPLACE  ...de ize gök gürültülü
+      metin  : sağanak
+      duyulan: sanak
+  REPLACE  ...olacak gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+  INSERT   ...kalın yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 42 kelime | duyulup metinde OLMAYAN: 51
+bölme/birleşme farkı (hata değil, elendi): 16
+
+duyulan metin: gundem-2026-12-11.duyulan.txt

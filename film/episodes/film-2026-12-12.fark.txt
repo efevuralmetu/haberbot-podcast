@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-12.mp3
+
+beklenen 2076 kelime | duyulan 2078 kelime | eşleşme %95.8
+sayı ifadesi: metinde 206, duyulanda 174  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...alarm adıyla çıktı ne
+      metin  : parodiydi
+      duyulan: parodi idi
+  INSERT   ...komedisi bu dönüşümün mimarı
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...yazarı terry southern oldu
+      metin  : southern ın
+      duyulan: sultanın
+  REPLACE  ...muffley sovyet liderininki dimitri
+      metin  : kissoff tu
+      duyulan: kissoft u
+  REPLACE  ...gülünç gelen kelime oyunlarıydı
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...oyunlarıydı romanın ciddi subayları
+      metin  : hiciv
+      duyulan: hicif
+  REPLACE  ...da başlı başına şakaydı
+      metin  : dr
+      duyulan: doctor
+  REPLACE  ...sevmeyi nasıl öğrendim romanda
+      metin  : dr
+      duyulan: doktor
+  REPLACE  ...bilir washington da başkan
+      metin  : muffley
+      duyulan: maffley
+  DELETE   ...sovyet lideri sürprizleri sever
+      metin  : dr
+      duyulan: (YOK — atlanmış)
+  INSERT   ...ngilteer de buldu film
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...parlamıştı filmin yapımcısı columbia
+      metin  : stüdyosu
+      duyulan: studios u
+  REPLACE  ...oldu sellers ripper ın
+      metin  : üssünde
+      duyulan: üstünde
+  REPLACE  ...subayı grup lionel mandrake
+      metin  : i
+      duyulan: yi
+  REPLACE  ...akılcı giderek çaresizleşen başkan
+      metin  : muffley
+      duyulan: maffley
+  REPLACE  ...ziyaret eden ünlü fotoğrafçı
+      metin  : weegee nin
+      duyulan: wiggins in
+  REPLACE  ...zor tuttuğu bilinir başkan
+      metin  : muffley
+      duyulan: maffley
+  REPLACE  ...büyük ölçüde doğaçlamanın ürünüdür
+      metin  : muffley
+      duyulan: maffley
+  REPLACE  ...muffley sarhoş olduğu anlaşılan
+      metin  : kissoff
+      duyulan: kissof
+  REPLACE  ...columbia nın planında sellers
+      metin  : ın
+      duyulan: in
+  REPLACE  ...sovyetleer doğru uçan b
+      metin  : ikilerden
+      duyulan: lerden
+  REPLACE  ...ikilerden pilotu teksaslı t
+      metin  : j
+      duyulan: joy
+  REPLACE  ...kasetler kaydetti sonunda sellers
+      metin  : ın
+      duyulan: in
+  REPLACE  ...hala tartışılır rol gerçek
+      metin  : rodeo
+      duyulan: radyo
+  REPLACE  ...rodeo geçmişi olan çoğunlukla
+      metin  : kovboy
+      duyulan: cowboy
+  REPLACE  ...pickens a gitti pickens
+      metin  : ın
+      duyulan: in
+  REPLACE  ...dolarlık bütçenin yarısından fazlası
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...cümleyle özetleyecekti oyuncuyu oyuncunun
+      metin  : fiyatına
+      duyulan: fiyatını
+  REPLACE  ...kadar dikkat çekiciydi general
+      metin  : turgidson
+      duyulan: turgitson
+  REPLACE  ...general turgidson rolünde george
+      metin  : c
+      duyulan: t
+  REPLACE  ...dev planlarla anıta dönüştürür
+      metin  : ve b
+      duyulan: vb ile
+  REPLACE  ...odası nı tasarladı kubrick
+      metin  : le
+      duyulan: ile
+  REPLACE  ...vardı kubrick masanın yeşil
+      metin  : çuhayla
+      duyulan: çuha ile
+  REPLACE  ...james bond filmlerinin dev
+      metin  : yeraltı
+      duyulan: yer
+  REPLACE  ...fotoğraf çekerken yakalanır ve
+      metin  : turgidson
+      duyulan: turgitson
+  REPLACE  ...la boğuşmaya başlar başkan
+      metin  : muffley
+      duyulan: mufly
+  REPLACE  ...pasta masaya getirilecek ve
+      metin  : turgidson
+      duyulan: turgitson
+  REPLACE  ...çekimin ortasında pasta başkan
+      metin  : muffley
+      duyulan: moffley
+  REPLACE  ...nin isabet eder ve
+      metin  : turgidson
+      duyulan: turgitson
+  REPLACE  ...yeer serildi sahnenin sonunda
+      metin  : dr
+      duyulan: doktor
+  ... ve 13 fark daha
+
+metinde olup DUYULMAYAN: 58 kelime | duyulup metinde OLMAYAN: 61
+bölme/birleşme farkı (hata değil, elendi): 19
+
+duyulan metin: film-2026-12-12.duyulan.txt

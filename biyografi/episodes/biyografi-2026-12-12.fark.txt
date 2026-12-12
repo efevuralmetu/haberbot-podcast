@@ -1,0 +1,109 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-12.mp3
+
+beklenen 2363 kelime | duyulan 2386 kelime | eşleşme %97.7
+sayı ifadesi: metinde 311, duyulanda 241  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...felaketi önledi petrov eylül
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...okulunda eğitim gördü ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kadar artıyordu i ki
+      metin  : taraf da
+      duyulan: tarafta
+  REPLACE  ...uydularla amerika daki füze
+      metin  : üslerini
+      duyulan: üstlerini
+  REPLACE  ...yakalayıp alarm verecekti petrov
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...güneyinde ormanlık alanda gizlenmiş
+      metin  : tesisti
+      duyulan: tesis idi
+  INSERT   ...kriz dönemlerinden olacaktı eylül
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...amerika birleşik devletleri ndeki
+      metin  : üsten kıtalararası
+      duyulan: üstten kıtalar arası
+  REPLACE  ...gerilmiş olduğunu sonrasında yudum
+      metin  : votka
+      duyulan: vodka
+  REPLACE  ...yakınlarla dahi paylaşılmazdı eşi
+      metin  : raisa
+      duyulan: raysa
+  INSERT   ...krizi geçirdiğinden söz edecekti
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...en büyük acı eşi
+      metin  : raisa
+      duyulan: raysa
+  INSERT   ...oldu komutan yuri votintsev
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...şimdi dünyanın yanından gelen
+      metin  : muhabirleer
+      duyulan: muhabirleri
+  INSERT   ...bulunan dünya yurttaşları derneği
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...küçük para ödülü verdi
+      metin  : (yok)
+      duyulan: ki da
+  INSERT   ...insanlarıyla konuştu takdirler sürdü
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...anthony nin çektiği ve
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...hem de canlandırma sahneleriyle
+      metin  : dünyaya
+      duyulan: dünyayı
+  REPLACE  ...kaldı hayatının son yıllarını
+      metin  : fryazino
+      duyulan: friazino
+  REPLACE  ...geçiriyordu stanislav petrov mayıs
+      metin  : fryazino
+      duyulan: de friazino
+  REPLACE  ...haberi duyurdu aylar boyunca
+      metin  : fryazino
+      duyulan: friazino
+  REPLACE  ...alman siyasi aktivist karl
+      metin  : şumahır
+      duyulan: schumacher
+  INSERT   ...aktivist karl şumahır eylül
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...açan petrov un oğlu
+      metin  : dmitri ydi dmitri
+      duyulan: dimitri idi dimitri
+  REPLACE  ...mayıs ayında öldüğünü söyledi
+      metin  : şumahır
+      duyulan: schumacher
+  INSERT   ...hikayesi yeni anlam kazandı
+      metin  : (yok)
+      duyulan: ki de
+  INSERT   ...insanın bulunması gerektiği fikri
+      metin  : (yok)
+      duyulan: noto
+  REPLACE  ...gerçek vladivostok ta doğan
+      metin  : pilot oğlunun fryazino
+      duyulan: pilotoğlunun friazino
+  INSERT   ...dairede sona eren hayatı
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...bugün bile adını bilmiyor
+      metin  : nöron biyografi
+      duyulan: neuron biografi
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 25 kelime | duyulup metinde OLMAYAN: 44
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: biyografi-2026-12-12.duyulan.txt

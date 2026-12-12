@@ -1,0 +1,64 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-12.mp3
+
+beklenen 3077 kelime | duyulan 3073 kelime | eşleşme %99.4
+sayı ifadesi: metinde 78, duyulanda 63  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...lengthening like a metal
+      metin  : would
+      duyulan: wood
+  REPLACE  ...heat with its surroundings
+      metin  : gough
+      duyulan: goff
+  DELETE   ...this in the late
+      metin  : fifties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...thermometers and different weights
+      metin  : and
+      duyulan: then
+  REPLACE  ...society the measurements confirmed
+      metin  : gough
+      duyulan: goff
+  REPLACE  ...known today as the
+      metin  : gough
+      duyulan: goff
+  REPLACE  ...isolated system moves spontaneously
+      metin  : toward
+      duyulan: towards
+  DELETE   ...idea matured in the
+      metin  : thirties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...such as kurt meyer
+      metin  : herman
+      duyulan: hermann
+  REPLACE  ...is entropic both of
+      metin  : gough
+      duyulan: goff
+  DELETE   ...entropic springs in the
+      metin  : nineties
+      duyulan: (YOK — atlanmış)
+  DELETE   ...same trick every day
+      metin  : it
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...and it came from
+      metin  : ichiro
+      duyulan: ichirō
+  DELETE   ...a temperatuer difference of
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...his lips centuries ago
+      metin  : gough
+      duyulan: goff
+  REPLACE  ...up joule measured it
+      metin  : thomson
+      duyulan: thompson
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron bilym
+
+metinde olup DUYULMAYAN: 18 kelime | duyulup metinde OLMAYAN: 13
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: science-2026-12-12.duyulan.txt

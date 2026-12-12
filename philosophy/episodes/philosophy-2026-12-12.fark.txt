@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-12.mp3
+
+beklenen 3473 kelime | duyulan 3469 kelime | eşleşme %98.5
+sayı ifadesi: metinde 160, duyulanda 148  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...far sharper form in
+      metin  : surah
+      duyulan: sura
+  REPLACE  ...trade lawful and forbidden
+      metin  : riba
+      duyulan: reba
+  REPLACE  ...and forbidden riba in
+      metin  : surah
+      duyulan: sura
+  REPLACE  ...theer is mention of
+      metin  : riba
+      duyulan: reba
+  REPLACE  ...compounded amounts in arabic
+      metin  : riba
+      duyulan: reba
+  REPLACE  ...freedom the jurists divided
+      metin  : riba
+      duyulan: reba
+  REPLACE  ...in his major work
+      metin  : ihya ulum
+      duyulan: iyawlum
+  REPLACE  ...the same way the
+      metin  : dirham
+      duyulan: durum
+  REPLACE  ...through ottoman cities the
+      metin  : cash waqf
+      duyulan: kashwakuf
+  REPLACE  ...and bathhouses in a
+      metin  : cash waqf
+      duyulan: kashwakuf
+  REPLACE  ...imagine a benefactor leaves
+      metin  : akçe
+      duyulan: ekchats
+  DELETE   ...extra amount of roughly
+      metin  : to
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...s imam repaired the
+      metin  : neighbourhood
+      duyulan: neighborhood
+  REPLACE  ...a device known as
+      metin  : muamele i şeriyye
+      duyulan: muamal e sharia
+  REPLACE  ...istanbul in broke out
+      metin  : çivizade muhyiddin
+      duyulan: shavizad muhedin
+  REPLACE  ...out çivizade muhyiddin mehmed
+      metin  : efendi
+      duyulan: effendi
+  REPLACE  ...mehmed efendi who became
+      metin  : shaykh
+      duyulan: sheikh
+  REPLACE  ...the magnificent argued that
+      metin  : cash waqfs
+      duyulan: kashwaks
+  REPLACE  ...the essence of a
+      metin  : waqf
+      duyulan: yaqf
+  REPLACE  ...waqf is property whose
+      metin  : principal
+      duyulan: principle
+  REPLACE  ...simply riba in disguize
+      metin  : çivizade
+      duyulan: shavizad
+  REPLACE  ...the other side stood
+      metin  : ebussuud efendi
+      duyulan: ibi isoudi effendi
+  REPLACE  ...the ottomans ever produced
+      metin  : ebussuud
+      duyulan: abbasud
+  REPLACE  ...defending the permissibility of
+      metin  : cash waqfs
+      duyulan: kashwakafs
+  REPLACE  ...and mosques madrasas and
+      metin  : neighbourhood
+      duyulan: neighborhood
+  REPLACE  ...charitable institutions overnight in
+      metin  : ebussuud
+      duyulan: abbasud
+  REPLACE  ...the hanafi method of
+      metin  : istihsan
+      duyulan: isti san
+  INSERT   ...later the moralist scholar
+      metin  : (yok)
+      duyulan: berghivi
+  REPLACE  ...the moralist scholar mehmed
+      metin  : efendi
+      duyulan: effendi
+  REPLACE  ...up his pen against
+      metin  : cash waqfs
+      duyulan: kashwakafs
+  REPLACE  ...name of doing good
+      metin  : ebussuud
+      duyulan: abbasud
+  REPLACE  ...victory was a practical
+      metin  : cash waqfs
+      duyulan: kashwak
+  REPLACE  ...the summer of in
+      metin  : krichev
+      duyulan: krikchev
+  REPLACE  ...published under the title
+      metin  : defence
+      duyulan: defense
+  REPLACE  ...the rent goes unpaid
+      metin  : is
+      duyulan: does in
+  INSERT   ...peasant loses his land
+      metin  : (yok)
+      duyulan: he
+  REPLACE  ...of wine aristotle s
+      metin  : barren metal ebussuud
+      duyulan: baron medal ebisud
+  REPLACE  ...payment is the saddest
+      metin  : scene
+      duyulan: seen
+  DELETE   ...prayed during his prayers
+      metin  : o
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...and from debt when
+      metin  : aisha
+      duyulan: isha
+  ... ve 2 fark daha
+
+metinde olup DUYULMAYAN: 53 kelime | duyulup metinde OLMAYAN: 49
+bölme/birleşme farkı (hata değil, elendi): 0
+
+duyulan metin: philosophy-2026-12-12.duyulan.txt

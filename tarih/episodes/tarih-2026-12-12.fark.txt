@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-12.mp3
+
+beklenen 2793 kelime | duyulan 2804 kelime | eşleşme %94.7
+sayı ifadesi: metinde 365, duyulanda 246  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kemerin meter ötesinde ize
+      metin  : hazreti
+      duyulan: hz
+  REPLACE  ...antik çağda bu topraklarda
+      metin  : ktesifon
+      duyulan: kitesifon
+  INSERT   ...yıl önce gelmişti kasım
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...yazında amaer düştü eylül
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...aşağısında yapılan muharebeden sonra
+      metin  : kut ül
+      duyulan: kutul
+  INSERT   ...ve şöhrete düşkün subaydı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...sonunda karar çıktı tümen
+      metin  : bağdada
+      duyulan: bağdat a
+  REPLACE  ...karşılarında nurettin bey vardı
+      metin  : irak
+      duyulan: selman pak
+  DELETE   ...dağıtmadan çekmeyi başarmış selman
+      metin  : ı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kurdurmuştu siperler sıra halindeydi
+      metin  : tabyalarla
+      duyulan: tabialarla
+  REPLACE  ...sürdü ve kasım da
+      metin  : taraf da
+      duyulan: tarafta
+  REPLACE  ...arasında yürüyordu aralık ta
+      metin  : ümmü t tubul de
+      duyulan: ümmüttübulde
+  INSERT   ...yine parça kopardı aralık
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...askerleri kut a girdi
+      metin  : kut ül
+      duyulan: kütül
+  REPLACE  ...mantıklı hem de gerekliydi
+      metin  : kut
+      duyulan: küt
+  REPLACE  ...de gerekliydi kut dicle
+      metin  : ile
+      duyulan: yle
+  REPLACE  ...paylaşılacak ekmeğin daha çok
+      metin  : ağıza
+      duyulan: ağza
+  INSERT   ...anlamına geliyordu kuşatma aralık
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yaşlı alman mareşali kolmar
+      metin  : fon
+      duyulan: von
+  REPLACE  ...mareşali kolmar fon der
+      metin  : golts
+      duyulan: goltz
+  REPLACE  ...çalışmış ve türk subaylarınca
+      metin  : golts paşa
+      duyulan: goltzpaşa
+  INSERT   ...noel arifesinde görüldü aralık
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...bu kanlı sabahın ardından
+      metin  : golts
+      duyulan: golds
+  REPLACE  ...i hsan bey taşıyordu
+      metin  : kut un kilometer
+      duyulan: kutun km
+  REPLACE  ...un kilometer kadar aşağısında
+      metin  : dicle
+      duyulan: diçle
+  INSERT   ...karşıdan gelmek zorundaydı ocak
+      metin  : (yok)
+      duyulan: nın
+  REPLACE  ...ocak ilk haftasında şeyh
+      metin  : sait
+      duyulan: said
+  DELETE   ...ve sel cephanesi kıt
+      metin  : birlikler tarafından yapıldı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...daha eriyordu mart ayında
+      metin  : aylmer
+      duyulan: aymer
+  REPLACE  ...aylmer dolambaç denedi plan
+      metin  : dicle nin
+      duyulan: dichlan ın
+  REPLACE  ...kut un hemen aşağısındaki
+      metin  : dücayle tabyasına
+      duyulan: düca ile tabya sına
+  REPLACE  ...ve yerine korgeneral george
+      metin  : gorringe
+      duyulan: goringe
+  REPLACE  ...getirildi nisanın ilk haftasında
+      metin  : gorringe
+      duyulan: goringe
+  REPLACE  ...dar geçitte kurulmuş olan
+      metin  : sannaiyat mevziiydi
+      duyulan: sannayat mevziydi
+  REPLACE  ...sannaiyat mevziiydi burası nehirle
+      metin  : suveyke
+      duyulan: süveike
+  REPLACE  ...beyt i sa da
+      metin  : kısmi
+      duyulan: kısmı
+  REPLACE  ...geri aldı nisan da
+      metin  : sannaiyat
+      duyulan: sannayat
+  REPLACE  ...dini sebeplerle at eti
+      metin  : yemeyi
+      duyulan: yemeği
+  REPLACE  ...oldu o zamana kadar
+      metin  : iskorbüt
+      duyulan: çoğu iskorbut
+  REPLACE  ...hatlarına düştü uçakların kısmı
+      metin  : arızalandı
+      duyulan: ağrızalandı
+  ... ve 28 fark daha
+
+metinde olup DUYULMAYAN: 77 kelime | duyulup metinde OLMAYAN: 83
+bölme/birleşme farkı (hata değil, elendi): 44
+
+duyulan metin: tarih-2026-12-12.duyulan.txt

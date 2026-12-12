@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-12.mp3
+
+beklenen 3087 kelime | duyulan 3104 kelime | eşleşme %97.2
+sayı ifadesi: metinde 363, duyulanda 291  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...yetecek kadar eşya vardı
+      metin  : turba
+      duyulan: turbağa
+  REPLACE  ...çürütüyor yılının ağustos ayı
+      metin  : norvecin
+      duyulan: norveç in
+  REPLACE  ...ağustos ayı norvecin güneydoğusunda
+      metin  : oslo fiyordu nun
+      duyulan: oslofjordunun
+  REPLACE  ...çiftçi tarlasının ortasındaki büyük
+      metin  : tümseğe
+      duyulan: tümseye
+  REPLACE  ...için bu kocaman toprak
+      metin  : yığını
+      duyulan: yağını
+  REPLACE  ...oslo nun adı daha
+      metin  : kristiania
+      duyulan: christiania
+  REPLACE  ...i sveçli arkeolog gabriel
+      metin  : gustafson
+      duyulan: gustafsson
+  REPLACE  ...gabriel gustafson u buluyor
+      metin  : gustafson
+      duyulan: gustafsson
+  REPLACE  ...bu ilk yoklama geminin
+      metin  : pruvasını
+      duyulan: provasını
+  REPLACE  ...geminin pruvasını ortaya çıkarıyor
+      metin  : pruva
+      duyulan: prova
+  REPLACE  ...alan yasa yok toprağın
+      metin  : sahibi ile
+      duyulan: sahibiyle
+  REPLACE  ...höyük yapmak büyük emek
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...yüzlerce belki binlerce çim
+      metin  : keseği
+      duyulan: keseyi
+  REPLACE  ...kat üst üste yığılmış
+      metin  : gemiyi
+      duyulan: gemeği
+  REPLACE  ...gövde ezilmiş tahtalar kırılmış
+      metin  : pruva
+      duyulan: pıruva
+  INSERT   ...kenarına hafifçe her yanda
+      metin  : (yok)
+      duyulan: er
+  REPLACE  ...sularına uygun kılıyor ama
+      metin  : oseberg
+      duyulan: o seberk
+  REPLACE  ...bütün üslup dönemine verilmiş
+      metin  : oseberg
+      duyulan: o seberk
+  INSERT   ...sorunun cevabı çok sonra
+      metin  : (yok)
+      duyulan: lu
+  REPLACE  ...kazılmış uzun çukura yerleştirilmiş
+      metin  : pruva
+      duyulan: kruva
+  REPLACE  ...bıçaklar odanın dışında geminin
+      metin  : pruvasına
+      duyulan: provasına
+  REPLACE  ...bu ağaç halkalarının verdiği
+      metin  : yazı ile
+      duyulan: yazıyla
+  REPLACE  ...eden daha vardı geminin
+      metin  : pruva
+      duyulan: prova
+  REPLACE  ...atılan ve ayak parmaklarıyla
+      metin  : arp
+      duyulan: ark
+  REPLACE  ...de akının ganimeti olarak
+      metin  : norvece
+      duyulan: norveç e
+  REPLACE  ...viking çağının başında britanya
+      metin  : adaları ile
+      duyulan: adalarıyla
+  REPLACE  ...daha doğudan orta asya
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...uzanan yollardan gelmiş yılında
+      metin  : oslo fiyordu nun
+      duyulan: oslofjord unun
+  REPLACE  ...ettiği o tünel oseberg
+      metin  : gustafson
+      duyulan: gustafsson
+  REPLACE  ...kralları destanlarına göer osa
+      metin  : vestfold
+      duyulan: westfald
+  REPLACE  ...kara halfdan torunu ize
+      metin  : norveci
+      duyulan: norveç i
+  INSERT   ...başka sorular ekledi kemikler
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...uzun süer müzede kaldı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...müzede kaldı tabut içinde
+      metin  : höyüğe
+      duyulan: höyüye
+  INSERT   ...içinde höyüğe geri gömüldü
+      metin  : (yok)
+      duyulan: ki de
+  INSERT   ...arap gezgin i bn
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...kölenin öldürüldüğünü ayrıntılarıyla anlatır
+      metin  : oseberg deki
+      duyulan: o seberteki
+  INSERT   ...noktada kesin olan şu
+      metin  : (yok)
+      duyulan: i ki
+  INSERT   ...yüksek statülü topluluğun parçasıydı
+      metin  : (yok)
+      duyulan: i kisi
+  INSERT   ...isteyenlerin iyi niyetli hatası
+      metin  : (yok)
+      duyulan: te
+  ... ve 15 fark daha
+
+metinde olup DUYULMAYAN: 49 kelime | duyulup metinde OLMAYAN: 65
+bölme/birleşme farkı (hata değil, elendi): 19
+
+duyulan metin: arkeoloji-2026-12-12.duyulan.txt

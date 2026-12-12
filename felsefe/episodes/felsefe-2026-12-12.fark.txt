@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-12.mp3
+
+beklenen 2242 kelime | duyulan 2235 kelime | eşleşme %96.2
+sayı ifadesi: metinde 211, duyulanda 179  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...sonra nasıl lira oluyor
+      metin  : i ki
+      duyulan: (YOK — atlanmış)
+  INSERT   ...ve kimin cebinden çıkıyor
+      metin  : (yok)
+      duyulan: ne
+  REPLACE  ...paris te ders veren
+      metin  : dominiken
+      duyulan: dominikhen
+  REPLACE  ...hristiyan ilahiyatıyla buluşturmaya girişti
+      metin  : tomas akuinas
+      duyulan: thomas aquinas
+  REPLACE  ...olmayan şeyi satmış olursunuz
+      metin  : akuinas
+      duyulan: aquinas
+  INSERT   ...kanaati yaptırıma da dönüştürdü
+      metin  : (yok)
+      duyulan: daki
+  REPLACE  ...değişiminde ortaya çıkan fazlalıktır
+      metin  : hz peygamber e
+      duyulan: hets peygambeer
+  REPLACE  ...gazali dir büyük eseri
+      metin  : i hyau ulumi d din de
+      duyulan: ihya ı ulu middinde
+  REPLACE  ...para değişim için icat
+      metin  : edildi
+      duyulan: edildiği
+  REPLACE  ...bu işlem muamele i
+      metin  : şer iyye
+      duyulan: şeriye
+  REPLACE  ...şeyhülislamlık makamına gelen çivizade
+      metin  : muhyiddin mehmed
+      duyulan: muhiddin mehmet
+  REPLACE  ...de en etkili hukukçusu
+      metin  : ebussuud
+      duyulan: ebu suud
+  REPLACE  ...hukukçusu ebussuud efendi duruyordu
+      metin  : ebussuud
+      duyulan: ebu suud
+  REPLACE  ...caiz olduğunu savunan risale
+      metin  : kaleme
+      duyulan: kalemi
+  REPLACE  ...tercih ve yerleşik örf
+      metin  : ebussuud
+      duyulan: ebu suud
+  REPLACE  ...yıl sonra ahlakçı alim
+      metin  : mehmed
+      duyulan: mehmet
+  REPLACE  ...da iyilik adına meşrulaştırılıyordu
+      metin  : ebussuud
+      duyulan: ebu suud
+  REPLACE  ...mparatorluğu nun ücra köşesindeki
+      metin  : kriçev
+      duyulan: krichev
+  INSERT   ...sırada i ngilteer de
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...bu mektuplar ertesi yıl
+      metin  : defence
+      duyulan: defense
+  REPLACE  ...ertesi yıl defence of
+      metin  : usury
+      duyulan: usuri
+  REPLACE  ...o dönüşümün ürettiği değerden
+      metin  : alacaklıya
+      duyulan: alacaklığa
+  INSERT   ...çünkü kimse o riski
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...kitabından yaklaşık yıl sonra
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...almak zorunda olan anne
+      metin  : ekin
+      duyulan: sakin
+  DELETE   ...da krallar tahta çıktıklarında
+      metin  : ya da
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...en zarif büyüsü budur
+      metin  : akuinas
+      duyulan: aminas
+  REPLACE  ...aristoteles in kısır madeni
+      metin  : ebussuud
+      duyulan: ebussud
+  DELETE   ...benliğimizi hep olduğundan daha
+      metin  : güçlü daha
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...öder ve yarınki ben
+      metin  : bugünkünün
+      duyulan: bugünküünün
+  REPLACE  ...de hissedilir alman filozof
+      metin  : fridrih niçe
+      duyulan: friedrich nietzsche
+  REPLACE  ...filozof fridrih niçe ahlakın
+      metin  : soykütüğü
+      duyulan: soykütü
+  REPLACE  ...ilginç akrabalığa dikkat çeker
+      metin  : şuld
+      duyulan: schult
+  REPLACE  ...de borç anlamına gelir
+      metin  : niçe
+      duyulan: nietzsche
+  REPLACE  ...aynı zamanda kusurlu hisseder
+      metin  : ödenmemiş
+      duyulan: ötlödenmemiş
+  REPLACE  ...bize de yabancı değil
+      metin  : hz peygamber in
+      duyulan: hertz peygamberin
+  REPLACE  ...dua ettiği rivayet edilir
+      metin  : hz
+      duyulan: hertz
+  DELETE   ...insan ruhuna etkisini anlatan
+      metin  : en sade tespitlerden
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...toparlanmaya ayağa kalkmaya iter
+      metin  : bentham
+      duyulan: ben tam
+  REPLACE  ...bankaları deniyor bu kurumlar
+      metin  : ebussuud
+      duyulan: ebussud
+  ... ve 5 fark daha
+
+metinde olup DUYULMAYAN: 64 kelime | duyulup metinde OLMAYAN: 58
+bölme/birleşme farkı (hata değil, elendi): 15
+
+duyulan metin: felsefe-2026-12-12.duyulan.txt

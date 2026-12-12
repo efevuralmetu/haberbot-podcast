@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-12.mp3
+
+beklenen 1723 kelime | duyulan 1736 kelime | eşleşme %94.0
+sayı ifadesi: metinde 275, duyulanda 201  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...atari nin ismi vardı
+      metin  : dan
+      duyulan: don
+  REPLACE  ...hitchens ve oyunları programlayan
+      metin  : tod frye
+      duyulan: todd fry
+  INSERT   ...earthworld yani toprak dünyası
+      metin  : (yok)
+      duyulan: i kincisi
+  REPLACE  ...dünyası yahudi mistisizminin yani
+      metin  : kabala
+      duyulan: kabbala
+  REPLACE  ...kadim kehanet kitabı i
+      metin  : çing
+      duyulan: çin
+  REPLACE  ...senaryolarını roy thomas ve
+      metin  : gerry
+      duyulan: gary
+  REPLACE  ...aranan imzalarıydı hikayenin kahramanları
+      metin  : tarra
+      duyulan: tara
+  REPLACE  ...hikayenin kahramanları tarra ve
+      metin  : torr
+      duyulan: thor
+  REPLACE  ...kardeşlerdi karşılarında zalim kral
+      metin  : tiranus
+      duyulan: tyrannus
+  REPLACE  ...tiranus ve hizmetindeki büyücü
+      metin  : konjuro
+      duyulan: conjuro
+  REPLACE  ...kizler dünyadan dünyaya geçerek
+      metin  : tiranus
+      duyulan: tyrannus
+  REPLACE  ...mint e yani franklin
+      metin  : darphanesi ne
+      duyulan: darfenesine
+  REPLACE  ...platin ve kadeh yani
+      metin  : işık
+      duyulan: ışık
+  REPLACE  ...elmas yakut safir ve
+      metin  : akuamarinlerle
+      duyulan: akumarinlerle
+  DELETE   ...ve akuamarinlerle bezeli som
+      metin  : taçtı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...üzerinde büyük ödül vardı
+      metin  : nihai
+      duyulan: nihayi
+  INSERT   ...tılsıma uzanan bu zincir
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...cevap ulaştı bunların yalnızca
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...bu kişi kaliforniya nın
+      metin  : sunnyvale
+      duyulan: sunivayla
+  INSERT   ...genel merkezine davet edildi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...çöküşün tam ortasında duran
+      metin  : şirket de
+      duyulan: şirkette
+  REPLACE  ...duran şirket de atari
+      metin  : ydi
+      duyulan: idi
+  REPLACE  ...ve platin ile yapılmış
+      metin  : işık kadehi ni
+      duyulan: ışık kadehini
+  REPLACE  ...ortasında şirketin başındaki ray
+      metin  : kassar
+      duyulan: kasar
+  REPLACE  ...ait olmayan hazine avının
+      metin  : taahhütleriyle
+      duyulan: tahütleriyle
+  REPLACE  ...kabul etmesi gerekiyordu michael
+      metin  : rideout
+      duyulan: redout
+  REPLACE  ...steven bel ve michael
+      metin  : rideout
+      duyulan: redout
+  REPLACE  ...tamamen kayboldu atari tarihçisi
+      metin  : curt vendel
+      duyulan: kurt wendel
+  REPLACE  ...curt vendel ve michael
+      metin  : rideout
+      duyulan: redout
+  REPLACE  ...ediyordu diskin üzerindeki minik
+      metin  : kılıcı
+      duyulan: parçası
+  REPLACE  ...akıbeti daha mutlu michael
+      metin  : rideout
+      duyulan: redout
+  INSERT   ...kasasında sakladığını söyledi ve
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...olarak var olduğu bilinen
+      metin  : tek
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...sis perdesinin arkasında duruyor
+      metin  : curt vendel
+      duyulan: kurt wendel
+  REPLACE  ...ileri sürdü ama aynı
+      metin  : vendel
+      duyulan: wendel
+  REPLACE  ...var felsefe taşı ve
+      metin  : nihai
+      duyulan: nihayi
+  DELETE   ...benzer kılıç görüldüğüne dair
+      metin  : anlatılar
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...dair anlatılar dolaştı ama
+      metin  : vendel
+      duyulan: wendel
+  REPLACE  ...ailesine ait başka yadigardı
+      metin  : vendel
+      duyulan: wendel
+  ... ve 22 fark daha
+
+metinde olup DUYULMAYAN: 63 kelime | duyulup metinde OLMAYAN: 69
+bölme/birleşme farkı (hata değil, elendi): 25
+
+duyulan metin: oyun-2026-12-12.duyulan.txt
