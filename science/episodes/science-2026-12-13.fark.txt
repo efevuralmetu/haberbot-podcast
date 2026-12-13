@@ -1,0 +1,91 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-13.mp3
+
+beklenen 3260 kelime | duyulan 3256 kelime | eşleşme %99.2
+sayı ifadesi: metinde 164, duyulanda 128  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...the french botanist aimé
+      metin  : bonpland
+      duyulan: bonplant
+  REPLACE  ...have been crossing the
+      metin  : llanos
+      duyulan: lanos
+  REPLACE  ...was being stored in
+      metin  : leyden
+      duyulan: laden
+  DELETE   ...been named in the
+      metin  : seventies
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...through the mud at
+      metin  : calabozo
+      duyulan: calaboso
+  REPLACE  ...of zinc and copper
+      metin  : discs
+      duyulan: disks
+  REPLACE  ...a fish with metal
+      metin  : discs
+      duyulan: disks
+  REPLACE  ...the tail sits the
+      metin  : sachs
+      duyulan: sac s
+  REPLACE  ...prey or enemies the
+      metin  : sachs
+      duyulan: sac s
+  REPLACE  ...another at least times
+      metin  : and
+      duyulan: that
+  REPLACE  ...weak pulses of the
+      metin  : sachs
+      duyulan: sac s
+  REPLACE  ...electric field around itself
+      metin  : special
+      duyulan: electrical
+  REPLACE  ...and stays perfectly stil
+      metin  : a motionless
+      duyulan: emotionless
+  DELETE   ...about to change for
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...shield the is electrophorus
+      metin  : varii
+      duyulan: virii
+  REPLACE  ...the fish specialist richard
+      metin  : vari
+      duyulan: verri
+  REPLACE  ...researchers named it electrophorus
+      metin  : voltai
+      duyulan: volti
+  DELETE   ...organ lent his name
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  DELETE   ...of this species reached
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...researchers documented moer than
+      metin  : voltai
+      duyulan: volti
+  REPLACE  ...the banks of the
+      metin  : iriri
+      duyulan: ariri
+  REPLACE  ...from the university of
+      metin  : fribourg
+      duyulan: freiburg
+  DELETE   ...when they lined up
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  DELETE   ...a row they produced
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  DELETE   ...and a species of
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 28 kelime | duyulup metinde OLMAYAN: 23
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: science-2026-12-13.duyulan.txt

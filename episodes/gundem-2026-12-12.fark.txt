@@ -1,0 +1,124 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-12.mp3
+
+beklenen 1233 kelime | duyulan 1234 kelime | eşleşme %94.6
+sayı ifadesi: metinde 224, duyulanda 120  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...doğruladı ukrayna devlet başkanı
+      metin  : volodimir
+      duyulan: volodymyr
+  REPLACE  ...bazı haberleer göer abu
+      metin  : dabi
+      duyulan: dhabi
+  REPLACE  ...yeni dönem başladı gadi
+      metin  : ayzenkot knesset
+      duyulan: aizenkot kaneset
+  INSERT   ...nde yapılan güven oylamasını
+      metin  : (yok)
+      duyulan: ye
+  REPLACE  ...eski genelkurmay başkanı olan
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...trump ize oylamadan önce
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...arasındaki gerilim nedeniyle boğaz
+      metin  : ticari
+      duyulan: ticariği
+  REPLACE  ...başkanı azil yargılamasına başladı
+      metin  : tayland da
+      duyulan: taylanda
+  REPLACE  ...tayland da başbakan anutin
+      metin  : çarnvirakul
+      duyulan: çarvirakul
+  REPLACE  ...ize devlet başkanı eski
+      metin  : farc
+      duyulan: fark
+  REPLACE  ...büyük uyuşturucu kartellerinden gulf
+      metin  : clan
+      duyulan: klan
+  REPLACE  ...tarihi sonuç alındı özbekistanlı
+      metin  : cavohir
+      duyulan: kavohir
+  REPLACE  ...dünya şampiyonluğu maçında hindistanlı
+      metin  : gukeş dommaracu yu
+      duyulan: gukes domaracı yı e
+  REPLACE  ...şirketlerinin borsa serüvenine çevrildi
+      metin  : claude
+      duyulan: clot
+  REPLACE  ...geliştiricisi anthropic in halka
+      metin  : arz
+      duyulan: arts
+  REPLACE  ...işlem görmesi planlanan halka
+      metin  : arzın
+      duyulan: arts ın
+  DELETE   ...kaynaklarına göer şirket gpt
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...başladı bazı raporlar modelin
+      metin  : testte
+      duyulan: teste
+  DELETE   ...rakibi anthropic in fable
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...midjourney sürümünü yayımladı google
+      metin  : ceminay
+      duyulan: gemini
+  REPLACE  ...hisselerindeki toparlanmayla satışlar durdu
+      metin  : esenpi
+      duyulan: s p
+  INSERT   ...endeksi günü puandan nasdaq
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...da güney koer nin
+      metin  : kospi
+      duyulan: cosbi
+  INSERT   ...yatırımcıların satış yapacağı endişesiyle
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...söyledi chicago fed başkanı
+      metin  : austan goolsbee
+      duyulan: austin goolsby
+  INSERT   ...kurulu toplantısında politika faizini
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...tüketici fiyatlarının ana eğilimde
+      metin  : gerilemeye
+      duyulan: gerilemeyi
+  INSERT   ...belirtti ancak yıllık enflasyon
+      metin  : (yok)
+      duyulan: den e
+  REPLACE  ...daier partinin tüzel kişiliği
+      metin  : temyizden
+      duyulan: temizden
+  REPLACE  ...ayında yaklaşık milletvekiliyle birlikte
+      metin  : chp
+      duyulan: ccp
+  REPLACE  ...ele alınıyor bu süreçte
+      metin  : meclis e
+      duyulan: meclize
+  INSERT   ...davanın sonraki duruşması ocak
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...savcı değişikliği nedeniyle nisan
+      metin  : (yok)
+      duyulan: ye
+  REPLACE  ...süreci kapsamında toplantı yapacak
+      metin  : bartın daki
+      duyulan: vartındaki
+  REPLACE  ...ve doğu da kar
+      metin  : yağışı
+      duyulan: yağ işe
+  REPLACE  ...yumuşama piyasaların gündeminde olacak
+      metin  : abd
+      duyulan: ebedi
+  REPLACE  ...gelecek yeni açıklamalar ve
+      metin  : anthropic
+      duyulan: antropik
+
+metinde olup DUYULMAYAN: 37 kelime | duyulup metinde OLMAYAN: 44
+bölme/birleşme farkı (hata değil, elendi): 16
+
+duyulan metin: gundem-2026-12-12.duyulan.txt

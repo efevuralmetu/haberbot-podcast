@@ -1,0 +1,127 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: history-2026-12-13.mp3
+
+beklenen 4653 kelime | duyulan 4654 kelime | eşleşme %99.0
+sayı ifadesi: metinde 293, duyulanda 226  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...approval of king george
+      metin  : the
+      duyulan: iii
+  REPLACE  ...a collier named the
+      metin  : bethia
+      duyulan: bethea
+  REPLACE  ...new name less than
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...a young sailor he
+      metin  : favoured
+      duyulan: favored
+  REPLACE  ...up a friendship with
+      metin  : tinah
+      duyulan: tina
+  REPLACE  ...woman the islanders called
+      metin  : mauatua
+      duyulan: mawatua
+  REPLACE  ...sailors charles churchil william
+      metin  : muspratt
+      duyulan: muspritt
+  DELETE   ...bounty left tahiti with
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...in bewilderment the master
+      metin  : fryer
+      duyulan: friar
+  REPLACE  ...an open launch about
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...barely a hand s
+      metin  : breadth
+      duyulan: breath
+  REPLACE  ...was no room the
+      metin  : armourer
+      duyulan: armorer
+  REPLACE  ...wine and roughly a
+      metin  : litres
+      duyulan: liters
+  REPLACE  ...distance was moer than
+      metin  : kilometres
+      duyulan: km
+  REPLACE  ...divided whole blood and
+      metin  : entrails
+      duyulan: end trails
+  REPLACE  ...landed a smal island
+      metin  : because
+      duyulan: as
+  REPLACE  ...tofua bligh had covered
+      metin  : kilometres
+      duyulan: km
+  REPLACE  ...to the island of
+      metin  : tubuai
+      duyulan: tuboi
+  REPLACE  ...with the islanders many
+      metin  : tubuaians
+      duyulan: tuboians
+  REPLACE  ...wrong longitude hundreds of
+      metin  : kilometres
+      duyulan: kilometers
+  REPLACE  ...of the mutineers matthew
+      metin  : quintal
+      duyulan: quintil
+  REPLACE  ...weer planted christian and
+      metin  : mauatua
+      duyulan: mawatua
+  REPLACE  ...from a cliff while
+      metin  : drunk and
+      duyulan: drunken
+  REPLACE  ...died a year later
+      metin  : quintal
+      duyulan: quintil
+  REPLACE  ...dropping anchor coleman the
+      metin  : armourer
+      duyulan: armorer
+  REPLACE  ...remained loyal to bligh
+      metin  : rowed
+      duyulan: rode
+  REPLACE  ...own accord then peter
+      metin  : heywood
+      duyulan: haywood
+  REPLACE  ...cel was built roughly
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...others he never called
+      metin  : at
+      duyulan: it
+  REPLACE  ...launch was kept peter
+      metin  : heywood
+      duyulan: haywood
+  REPLACE  ...the king pardoned them
+      metin  : heywood
+      duyulan: haywood
+  REPLACE  ...heavily in that decision
+      metin  : muspratt
+      duyulan: muspritt
+  REPLACE  ...the caribbean islands of
+      metin  : saint
+      duyulan: st
+  REPLACE  ...in the botanical garden
+      metin  : saint
+      duyulan: st
+  REPLACE  ...the island in the
+      metin  : rumours
+      duyulan: rumors
+  REPLACE  ...drew the accounts of
+      metin  : heywood
+      duyulan: haywood
+  REPLACE  ...morrison to publish a
+      metin  : defence
+      duyulan: defense
+  REPLACE  ...ever since but nothing
+      metin  : fuelled
+      duyulan: fueled
+
+metinde olup DUYULMAYAN: 39 kelime | duyulup metinde OLMAYAN: 38
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: history-2026-12-13.duyulan.txt

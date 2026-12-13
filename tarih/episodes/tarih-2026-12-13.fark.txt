@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-13.mp3
+
+beklenen 3098 kelime | duyulan 3133 kelime | eşleşme %92.5
+sayı ifadesi: metinde 394, duyulanda 290  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...sabah gün doğarken kaptan
+      metin  : kamarasında
+      duyulan: kamerasında
+  REPLACE  ...ekim sonunda tahiti nin
+      metin  : matavai koyu na
+      duyulan: matavay koyuna
+  REPLACE  ...geminin adı bounty idi
+      metin  : türkçesiyle
+      duyulan: türkçesi ile
+  REPLACE  ...isyanına dönüşecekti her şey
+      metin  : bitkiyle
+      duyulan: bitki ile
+  REPLACE  ...joseph banks bu ağacın
+      metin  : karayipler e
+      duyulan: karayıplara
+  REPLACE  ...savunuyordu amaç açıkça yazılmıştı
+      metin  : jamaika
+      duyulan: jamaica
+  REPLACE  ...george un onayıyla amirallik
+      metin  : bethia
+      duyulan: betia
+  REPLACE  ...geçirdi ve adını değiştirdi
+      metin  : güvertesi
+      duyulan: üvertesi
+  REPLACE  ...metreyi bulmayan bu gemi
+      metin  : kamaraları
+      duyulan: kameraları
+  REPLACE  ...küçültülerek seraya çevrildi kaptan
+      metin  : kamarası
+      duyulan: kamerası
+  REPLACE  ...saksılarına ayrılmıştı komutaya william
+      metin  : bligh
+      duyulan: bleak
+  REPLACE  ...komutaya william bligh getirildi
+      metin  : bligh
+      duyulan: bleak
+  REPLACE  ...subayı olarak bulunmuş yani
+      metin  : pasifiği
+      duyulan: pasifiye
+  REPLACE  ...bulunmuş yani pasifiği ve
+      metin  : tahiti yi
+      duyulan: tahitiye
+  REPLACE  ...keskindi ama rütbesi yalnızca
+      metin  : teğmendi
+      duyulan: teymendi
+  REPLACE  ...yoktu kişilik mürettebatın başındaki
+      metin  : bligh
+      duyulan: bleak
+  DELETE   ...tutan kişi de oydu
+      metin  : lütuf
+      duyulan: (YOK — atlanmış)
+  INSERT   ...de oydu lütuf aralık
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...horn burnu nu dolanıp
+      metin  : pasifiğe
+      duyulan: pasifiye
+  REPLACE  ...ve tek ilerleyemedi sonunda
+      metin  : bligh
+      duyulan: bleak
+  REPLACE  ...vekaleten teğmenliğe yükseltti christian
+      metin  : bligh den
+      duyulan: bleak
+  REPLACE  ...ngilteer nin kuzeyinde cumberland
+      metin  : den
+      duyulan: dan
+  REPLACE  ...ve daha önce de
+      metin  : bligh
+      duyulan: bleak
+  REPLACE  ...geminin seyir subayı john
+      metin  : fryer
+      duyulan: friar
+  REPLACE  ...ı christian ın bıraktı
+      metin  : fryer
+      duyulan: friar
+  REPLACE  ...ın bıraktı fryer ile
+      metin  : bligh
+      duyulan: bleak
+  REPLACE  ...mürettebat için bambaşka hayattı
+      metin  : bligh
+      duyulan: bleak
+  REPLACE  ...hayatı karşısında giderek gevşedi
+      metin  : bligh
+      duyulan: bleak
+  REPLACE  ...verdi geminin cerrahı thomas
+      metin  : huggan
+      duyulan: hogan
+  REPLACE  ...küflenmiş bazı malzemeler çalınmıştı
+      metin  : bligh ihmalkar
+      duyulan: bleak ihmalker
+  REPLACE  ...denizci charles churchil william
+      metin  : muspratt
+      duyulan: maspratt
+  REPLACE  ...adil not düşmek gerekir
+      metin  : bligh
+      duyulan: bleak
+  REPLACE  ...incelediği gemi kayıtlarına göer
+      metin  : lütuf
+      duyulan: lutuf
+  REPLACE  ...gemisine kıyasla az uygulanmıştı
+      metin  : bligh
+      duyulan: bleak
+  REPLACE  ...christian a yöneliyordu nisan
+      metin  : lütuf
+      duyulan: da lutuf
+  REPLACE  ...havadaki gerginlik de arttı
+      metin  : bligh
+      duyulan: bleak
+  REPLACE  ...balta ve çapa kaybedildi
+      metin  : bligh
+      duyulan: bleak
+  REPLACE  ...büyük olan olay yaşandı
+      metin  : bligh
+      duyulan: bleak
+  REPLACE  ...yaşandı bligh güvertede istiflenmiş
+      metin  : hindistancevizlerinin
+      duyulan: hindistan tvizlerinin
+  REPLACE  ...suç olmadığını düşündüğünü söyledi
+      metin  : bligh
+      duyulan: bleak
+  ... ve 113 fark daha
+
+metinde olup DUYULMAYAN: 178 kelime | duyulup metinde OLMAYAN: 220
+bölme/birleşme farkı (hata değil, elendi): 22
+
+duyulan metin: tarih-2026-12-13.duyulan.txt

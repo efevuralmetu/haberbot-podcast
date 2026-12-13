@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-13.mp3
+
+beklenen 1713 kelime | duyulan 1731 kelime | eşleşme %96.2
+sayı ifadesi: metinde 234, duyulanda 135  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...bırakmadı çocukları jetonla oynatıp
+      metin  : pizzayla
+      duyulan: pizza ile
+  REPLACE  ...çocukluğunu oyun salonuna sokacaktı
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...oyun salonuna girdiğinizi düşünün
+      metin  : loş
+      duyulan: loj
+  REPLACE  ...atılan her çeyreklik yani
+      metin  : sentlik
+      duyulan: centlik
+  REPLACE  ...meselenin içinde büyümüş gençliğinde
+      metin  : utah taki
+      duyulan: yutataki
+  INSERT   ...geçirmek için para harcıyordu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...için para harcıyordu ted
+      metin  : dabney
+      duyulan: dubna
+  REPLACE  ...iş planını hazırlaması için
+      metin  : gene
+      duyulan: jenna
+  INSERT   ...çalıştı ama zamanlama karışıktı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...denemeyi yaptı mayısında san
+      metin  : hoze
+      duyulan: jose
+  REPLACE  ...san hoze de winchester
+      metin  : bulvarı
+      duyulan: boulevard ı
+  DELETE   ...adı chuck e cheese
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  INSERT   ...yönetim tarzı konusunda anlaşamıyorlardı
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...yanına şey aldı haziran
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...bushnel in ilk aklındaki
+      metin  : maskot
+      duyulan: mascot
+  REPLACE  ...lk önerdiği ad rick
+      metin  : rat
+      duyulan: ratt
+  REPLACE  ...rick rat oldu yani
+      metin  : faer
+      duyulan: fair
+  REPLACE  ...yapan şirketin insanları şimdi
+      metin  : pnömatik
+      duyulan: pneumatik
+  REPLACE  ...ortada ev sahibi chuck
+      metin  : e
+      duyulan: a
+  REPLACE  ...uzun kulaklı köpek jasper
+      metin  : t jowls
+      duyulan: tay jolls
+  REPLACE  ...bıyıklı i talyan aşçı
+      metin  : pasqually
+      duyulan: pasquale
+  REPLACE  ...şarkı söyleyen tavuk helen
+      metin  : henny
+      duyulan: hennie
+  REPLACE  ...sert ve sınırlıydı ama
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...demesi düzenli müşteri akışı
+      metin  : demekti
+      duyulan: demektir
+  INSERT   ...şubelerini açmasına izin verdi
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...işletmecisi robert brock eyalette
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...robert brock eyalette kadar
+      metin  : chuck
+      duyulan: çak
+  REPLACE  ...ülkenin orta kesimine yayılması
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...gördü florida da aaron
+      metin  : fechter
+      duyulan: feshter
+  INSERT   ...e cheese anlaşmasından çekildi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...önünde yaşandı pizza zamanı
+      metin  : tiyatrosu ile
+      duyulan: tiyatrosuyla
+  REPLACE  ...payı savaşıydı bu yarış
+      metin  : seksenlerin
+      duyulan: lerin
+  INSERT   ...o robotların yanındaki makinelerdi
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...göer zincir iflastan önce
+      metin  : (yok)
+      duyulan: tan
+  INSERT   ...borç yükü de büyüktü
+      metin  : (yok)
+      duyulan: ün
+  INSERT   ...şirketin başından çekildi mart
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...söylüyor kimi satın almayı
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...kimi işlemin tamamlanmasını mayıs
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...yeni şirket çıktı böylece
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...zincir yıl içinde chuck
+      metin  : e
+      duyulan: a
+  ... ve 14 fark daha
+
+metinde olup DUYULMAYAN: 43 kelime | duyulup metinde OLMAYAN: 60
+bölme/birleşme farkı (hata değil, elendi): 8
+
+duyulan metin: oyun-2026-12-13.duyulan.txt

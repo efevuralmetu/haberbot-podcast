@@ -1,0 +1,58 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-13.mp3
+
+beklenen 1204 kelime | duyulan 1211 kelime | eşleşme %98.1
+sayı ifadesi: metinde 118, duyulanda 101  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kalkışı gülümseme belki küçük
+      metin  : aa
+      duyulan: a
+  REPLACE  ...nden jeff galak julian
+      metin  : givi
+      duyulan: givy
+  REPLACE  ...galak julian givi ve
+      metin  : elanor
+      duyulan: eleanor
+  INSERT   ...givi ve elanor williams
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...amerikalı ekonomist joel waldfogel
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...flynn ile harvard dan
+      metin  : françeska cino
+      duyulan: francesca gino de
+  REPLACE  ...aynı soruyu bu kez
+      metin  : çevrimiçi
+      duyulan: çevrimiçe
+  REPLACE  ...meselesi francis flynn in
+      metin  : gabrielle
+      duyulan: gabriele
+  INSERT   ...in gabrielle adams ile
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...eğer düşüncelilik sürprizde değilse
+      metin  : nerede
+      duyulan: neer
+  REPLACE  ...koymak demek flynn ve
+      metin  : cino
+      duyulan: chino
+  REPLACE  ...ihtiyacı da yerini bulur
+      metin  : kişisellik
+      duyulan: kişiselik
+  REPLACE  ...da söylemek gerek julian
+      metin  : givi
+      duyulan: givy
+  INSERT   ...givi ve jeff galak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kez gerçekten dinlendiğini hissetmektir
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 12 kelime | duyulup metinde OLMAYAN: 17
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: psikoloji-2026-12-13.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-13.mp3
+
+beklenen 1807 kelime | duyulan 1821 kelime | eşleşme %95.1
+sayı ifadesi: metinde 280, duyulanda 169  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kız sedyeye yatırılıyor ağzına
+      metin  : kauçuk
+      duyulan: kavcuk
+  REPLACE  ...sahne korku filminden alınmadı
+      metin  : altmışların
+      duyulan: ların
+  INSERT   ...göer tezer özlü eylül
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...özlü ye göer aslında
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...dan ödemiş e oradan
+      metin  : gerede ye
+      duyulan: gerideye
+  REPLACE  ...lisesi ne rahibelerin yönettiği
+      metin  : sankt georg
+      duyulan: st george
+  INSERT   ...şeyden önce yabancılık duygusudur
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...neredeyze damgaydı babasının isteğiyle
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ve yazar güner sümer
+      metin  : le
+      duyulan: ile te
+  INSERT   ...içinde başka şey kaynamaktadır
+      metin  : (yok)
+      duyulan: den ye
+  REPLACE  ...stanbul daki çeşitli hastanelerin
+      metin  : psikiyatri
+      duyulan: psikiyatrik
+  REPLACE  ...ve sinir hastalıkları hastanesinin
+      metin  : koğuşlarına
+      duyulan: kovuşlarına
+  INSERT   ...sümer le yolları ayrılır
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...boşanırlar ardından yönetmen erden
+      metin  : kıral
+      duyulan: kral
+  INSERT   ...kıral la tanışır ve
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...la tanışır ve evlenirler
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ın yaban çilekleri senaryosunu
+      metin  : haynrih
+      duyulan: heinrich
+  INSERT   ...bahçe adlı öykü kitabını
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...kitap yıl sonra gelir
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...bıraktığı soğuk yıllarca geçmez
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...şeyi anlatır elektroşok masasını
+      metin  : koğuşları
+      duyulan: kovuşları
+  REPLACE  ...yapan şey de cesaretidir
+      metin  : seksenlerin
+      duyulan: lerin
+  REPLACE  ...bu cesaret yalnızlaştırdığı kadar
+      metin  : özgürleştirir de
+      duyulan: özgürleştirirdi
+  REPLACE  ...yoğun mektuplaşma sürdürür ferit
+      metin  : edgü dür
+      duyulan: edgüdür dan
+  REPLACE  ...zorunda kalmıştır tezer de
+      metin  : seksenlerin
+      duyulan: lerin
+  REPLACE  ...verir o hayaletin adı
+      metin  : çezaer paveze
+      duyulan: cezaer pavese
+  REPLACE  ...talyan şair ve romancı
+      metin  : paveze
+      duyulan: pavese
+  INSERT   ...ve romancı paveze eylül
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...rastlantıyı işaret gibi okur
+      metin  : paveze
+      duyulan: pavese
+  REPLACE  ...şey yalnızca tarih değildir
+      metin  : paveze
+      duyulan: pavese
+  INSERT   ...düşüncesiyle boğuşmuştu ve ağustos
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...nın içlerine doğru ilerler
+      metin  : prag
+      duyulan: prague
+  REPLACE  ...ya varır ertesi gün
+      metin  : paveze
+      duyulan: pavese
+  REPLACE  ...bağların ve tepelerin arasında
+      metin  : paveze
+      duyulan: pavese
+  REPLACE  ...unutulmaz sahnesi buradadır tezer
+      metin  : otelde paveze
+      duyulan: otel de pavese
+  REPLACE  ...o duvarın arasında durur
+      metin  : paveze
+      duyulan: pavese
+  REPLACE  ...içindeki ölüm isteğiyle gelir
+      metin  : paveze
+      duyulan: pavese
+  INSERT   ...kitap önce almanca yazılır
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...almanca yazılır auf den
+      metin  : şpuren aynes zelbstmords
+      duyulan: schuren eines zelpmords
+  INSERT   ...gibi türkçeye çevirmekle yetinmez
+      metin  : (yok)
+      duyulan: te
+  ... ve 17 fark daha
+
+metinde olup DUYULMAYAN: 47 kelime | duyulup metinde OLMAYAN: 68
+bölme/birleşme farkı (hata değil, elendi): 19
+
+duyulan metin: edebiyat-2026-12-13.duyulan.txt

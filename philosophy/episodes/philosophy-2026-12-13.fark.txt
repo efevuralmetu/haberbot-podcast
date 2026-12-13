@@ -1,0 +1,73 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-13.mp3
+
+beklenen 3474 kelime | duyulan 3484 kelime | eşleşme %99.3
+sayı ifadesi: metinde 155, duyulanda 139  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...the chief judge of
+      metin  : córdoba
+      duyulan: cordoba
+  INSERT   ...no difference between options
+      metin  : (yok)
+      duyulan: that
+  REPLACE  ...he loves his fiancée
+      metin  : regine
+      duyulan: regina
+  REPLACE  ...make neither him nor
+      metin  : regine
+      duyulan: regina
+  INSERT   ...written under pseudonyms either
+      metin  : (yok)
+      duyulan: slash
+  INSERT   ...the volume of either
+      metin  : (yok)
+      duyulan: slash
+  REPLACE  ...the moment of decision
+      metin  : istikhara
+      duyulan: istikara
+  REPLACE  ...prophet taught his companions
+      metin  : istikhara
+      duyulan: istikara
+  REPLACE  ...the quran the word
+      metin  : istikhara
+      duyulan: istikara
+  REPLACE  ...widespread belief that after
+      metin  : istikhara
+      duyulan: istikara
+  REPLACE  ...many scholars say that
+      metin  : istikhara
+      duyulan: istikara
+  REPLACE  ...in direction nor is
+      metin  : istikhara
+      duyulan: istikara
+  REPLACE  ...not regret what makes
+      metin  : istikhara
+      duyulan: istikara
+  REPLACE  ...yourself take the responsibility
+      metin  : istikhara
+      duyulan: istikara
+  REPLACE  ...the other is softened
+      metin  : because
+      duyulan: as
+  REPLACE  ...hand in philosophers edna
+      metin  : ullmann
+      duyulan: ullman
+  REPLACE  ...ullmann margalit and sidney
+      metin  : morgenbesser
+      duyulan: morgan besser
+  REPLACE  ...turns out badly you
+      metin  : weer
+      duyulan: aer
+  REPLACE  ...today s episode of
+      metin  : nöron felsefe
+      duyulan: noron felsife
+  INSERT   ...in a new story
+      metin  : (yok)
+      duyulan: see you next time
+
+metinde olup DUYULMAYAN: 17 kelime | duyulup metinde OLMAYAN: 25
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: philosophy-2026-12-13.duyulan.txt

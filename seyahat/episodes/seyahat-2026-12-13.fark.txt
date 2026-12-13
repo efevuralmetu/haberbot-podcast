@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-13.mp3
+
+beklenen 2244 kelime | duyulan 2228 kelime | eşleşme %93.9
+sayı ifadesi: metinde 198, duyulanda 158  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kapıdan yalnızca kral rahip
+      metin  : başı ile
+      duyulan: başıyla
+  REPLACE  ...vadisi koca baca gibi
+      metin  : uğuldamaya
+      duyulan: kutlamaya
+  REPLACE  ...olduğu ağaçsız çıplak yayla
+      metin  : coğrafyacıların
+      duyulan: goğrafyacıların
+  REPLACE  ...boyunca anlamı vardı tuz
+      metin  : tibedin
+      duyulan: tibet in
+  REPLACE  ...kayıtlara göer krallığın kurucusu
+      metin  : ame
+      duyulan: ahme
+  REPLACE  ...küçük toplar haline getirilir
+      metin  : dağ
+      duyulan: daha
+  REPLACE  ...azığı budur arpa ve
+      metin  : karabuğday
+      duyulan: karabuday
+  INSERT   ...çekildiği meditasyon hücreleri olarak
+      metin  : (yok)
+      duyulan: kiyki
+  REPLACE  ...duran duvar resimleri vardı
+      metin  : samdzong
+      duyulan: samzon
+  INSERT   ...soğuk savaş ın sırrıydı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...çin halk kurtuluş ordusu
+      metin  : tibede
+      duyulan: tibet e
+  REPLACE  ...kurtuluş ordusu tibede girdi
+      metin  : lasa
+      duyulan: da lhasa
+  REPLACE  ...daki ayaklanma bastırıldı ve
+      metin  : dalay
+      duyulan: dalai
+  REPLACE  ...bırakmaya niyetli değildi doğu
+      metin  : tibedin kham
+      duyulan: tibet in kamp
+  REPLACE  ...bölgesinden gelen savaşçılıklarıyla tanınan
+      metin  : khampalar
+      duyulan: kampalar
+  REPLACE  ...silahlı direniş örgütlemişti direnişin
+      metin  : üssü
+      duyulan: üstü
+  REPLACE  ...üssü olarak seçtikleri yer
+      metin  : tibede
+      duyulan: tibet e
+  INSERT   ...bu vadi oldu mustang
+      metin  : (yok)
+      duyulan: tan
+  REPLACE  ...gözü önünde olmasını istemiyordu
+      metin  : yetmişlerin
+      duyulan: lerin
+  INSERT   ...gerillaların silah bırakmasını istedi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...sonra olağanüstü şey oldu
+      metin  : dalay
+      duyulan: dalai
+  REPLACE  ...canına kıydı direnişin lideri
+      metin  : gyato vangdu
+      duyulan: giyato vandu
+  REPLACE  ...pusuya düşürülüp öldürüldü mustang
+      metin  : daki
+      duyulan: taki
+  REPLACE  ...sürüyordu zamana karşı mücadele
+      metin  : lo mantang
+      duyulan: luomantang
+  REPLACE  ...edilmiş büyük tapınak yükselir
+      metin  : tubçen
+      duyulan: tupchen
+  REPLACE  ...tapınak yükselir tubçen ve
+      metin  : campa campa
+      duyulan: kampa kampa
+  REPLACE  ...budası olarak kabul edilen
+      metin  : maytreya
+      duyulan: maitraya
+  REPLACE  ...maytreya nın tibetçe adıyla
+      metin  : campa
+      duyulan: kampa
+  REPLACE  ...etrafına inşa edilmiş gibidir
+      metin  : tubçen
+      duyulan: tupchen
+  REPLACE  ...içinde zar zor seçiliyordu
+      metin  : doksanların
+      duyulan: ların
+  DELETE   ...geldi ekibin başını çeken
+      metin  : luici
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...uzmanlarına dönüştü bu süreç
+      metin  : gerilimsiz
+      duyulan: elimsiz
+  REPLACE  ...ve keşişler için silinmiş
+      metin  : tanrı
+      duyulan: kararı
+  REPLACE  ...eksikleri tamamladı bu tartışma
+      metin  : korumak
+      duyulan: koruma
+  DELETE   ...gelir tici nin anlattığı
+      metin  : hikaye
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kesmiştir halkı kurtarmak için
+      metin  : dorce cono
+      duyulan: dorche kono
+  REPLACE  ...dev dini resmi yani
+      metin  : thangkayı aşağı
+      duyulan: tankayı kaba
+  REPLACE  ...her köşesine damlara pencereleer
+      metin  : doluşur
+      duyulan: durur
+  REPLACE  ...parıldar i kinci gün
+      metin  : dorce cono
+      duyulan: dorche kono
+  INSERT   ...dansı aynı vadide geçti
+      metin  : (yok)
+      duyulan: i kisi
+  ... ve 38 fark daha
+
+metinde olup DUYULMAYAN: 89 kelime | duyulup metinde OLMAYAN: 94
+bölme/birleşme farkı (hata değil, elendi): 28
+
+duyulan metin: seyahat-2026-12-13.duyulan.txt

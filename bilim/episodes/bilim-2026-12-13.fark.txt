@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-13.mp3
+
+beklenen 2186 kelime | duyulan 2228 kelime | eşleşme %94.4
+sayı ifadesi: metinde 260, duyulanda 208  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...venezuela nın iç kesiminde
+      metin  : kalaboso
+      duyulan: calaboso
+  REPLACE  ...bekliyor prusyalı doğa bilimci
+      metin  : aleksander fon humbolt
+      duyulan: alexander von humboldt
+  REPLACE  ...fransız botanikçi arkadaşı eme
+      metin  : bonplan
+      duyulan: bomplan
+  REPLACE  ...arkadaşı eme bonplan haftalardır
+      metin  : yanos
+      duyulan: janos
+  REPLACE  ...haftalardır yanos denen ufka
+      metin  : kadar
+      duyulan: kayaçlar
+  REPLACE  ...dokunanı yeer seren balık
+      metin  : humbolt
+      duyulan: humboldt
+  REPLACE  ...yanaşmıyor balıkçıların yöntemi var
+      metin  : humbolt
+      duyulan: humboldt
+  REPLACE  ...toplanıyor ve hayvanlar bağırışlar
+      metin  : sopalar
+      duyulan: topalar
+  REPLACE  ...eşliğinde göletin içine sürülüyor
+      metin  : humbolt
+      duyulan: humboldt
+  REPLACE  ...çamurun içinden anda uzun
+      metin  : kurşuni
+      duyulan: kurşunu
+  REPLACE  ...adamlar yeniden suya itiyor
+      metin  : humbolt
+      duyulan: humboldt
+  DELETE   ...suya itiyor humbolt a
+      metin  : göer
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...zıpkınlarla tanesini kıyıya çekiyor
+      metin  : humbolt
+      duyulan: humboldt
+  REPLACE  ...yılanbalığı bu hayvan gerçek
+      metin  : yılanbalıklarıyla akraba
+      duyulan: yılan balıklarıyla
+  REPLACE  ...solunum için havaya muhtaç
+      metin  : oksijeninin
+      duyulan: oksijenin
+  REPLACE  ...akciğer gibi çalışıyor bu
+      metin  : humbolt
+      duyulan: humboldt
+  REPLACE  ...bu humbolt un gördüğü
+      metin  : sığ
+      duyulan: sı
+  REPLACE  ...çamurlu göletlerde rahatça yaşayabiliyor
+      metin  : humbolt
+      duyulan: humboldt
+  REPLACE  ...verici ve en tartışmalı
+      metin  : konusuydu
+      duyulan: duydu
+  REPLACE  ...konmamış başka kuvvet mi
+      metin  : yetmişlerde
+      duyulan: lerde
+  DELETE   ...in elektrikli torpil balıklarıyla
+      metin  : çalışarak
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ve tam bu sırada
+      metin  : humbolt kalaboso
+      duyulan: humboldt kalabosso
+  REPLACE  ...bilim tarihinin en önemli
+      metin  : mektuplarından
+      duyulan: sorularından
+  REPLACE  ...dizen sütundu volta bu
+      metin  : düzeneğe
+      duyulan: düzeneye
+  REPLACE  ...mantığını elektrikli balıkların organlarına
+      metin  : benzetiyordu
+      duyulan: yazıyordu
+  REPLACE  ...masasındaki sütundan çok daha
+      metin  : güçlüsünü
+      duyulan: doğal arasını
+  REPLACE  ...sıkıştırılmış vücudun geri kalanı
+      metin  : yaklaşık
+      duyulan: i
+  INSERT   ...elektrositler kas hücrelerinden türemiş
+      metin  : (yok)
+      duyulan: kiki
+  REPLACE  ...negatif bunun nedeni zarın
+      metin  : sodyum
+      duyulan: sodyüm
+  REPLACE  ...sinirden komut geldiğinde arka
+      metin  : sodyum
+      duyulan: sodyüm
+  REPLACE  ...anda açılıyor pozitif yüklü
+      metin  : sodyum
+      duyulan: sodyüm
+  INSERT   ...gerilimi tersine dönüyor ön
+      metin  : (yok)
+      duyulan: tü
+  INSERT   ...milivoltluk yani voltun yaklaşık
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...içe kullanıyor hem de
+      metin  : humbolt
+      duyulan: humboldt
+  INSERT   ...bile edemeyeceği kadar kurnazca
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...üniversitesi nden biyolog kenneth
+      metin  : katanya
+      duyulan: catania
+  REPLACE  ...uzaktan kumanda gibi kullandığıydı
+      metin  : katanya
+      duyulan: catania
+  REPLACE  ...çalışma prensibine çok benziyor
+      metin  : katanya
+      duyulan: catania
+  REPLACE  ...şaşırtıcı olanı yılanbalığının bu
+      metin  : düzeneği
+      duyulan: düzeni
+  REPLACE  ...hayvanın bütün kaslarını anda
+      metin  : seğirtiyor seğirme
+      duyulan: seyirtiyor seyirme
+  ... ve 24 fark daha
+
+metinde olup DUYULMAYAN: 58 kelime | duyulup metinde OLMAYAN: 73
+bölme/birleşme farkı (hata değil, elendi): 38
+
+duyulan metin: bilim-2026-12-13.duyulan.txt

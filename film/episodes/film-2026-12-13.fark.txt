@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-13.mp3
+
+beklenen 1701 kelime | duyulan 1702 kelime | eşleşme %95.2
+sayı ifadesi: metinde 232, duyulanda 172  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...girmeyen mahalle var watts
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...kurardı adı charles burnett
+      metin  : ti
+      duyulan: i
+  INSERT   ...yani koyun katili burnett
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...katili burnett mississippi nin
+      metin  : vicksburg
+      duyulan: wicksburg
+  REPLACE  ...daha iyi hayat umuduyla
+      metin  : kaliforniya
+      duyulan: ornia
+  INSERT   ...mahalleyi içeriden tanıyarak büyüdü
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ve sonunda kendini ucla
+      metin  : nın
+      duyulan: nin
+  DELETE   ...süper kahraman gibi dolaşan
+      metin  : sert
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...lisans bitirme tezi olarak
+      metin  : doğdu
+      duyulan: doldu
+  INSERT   ...yayılan hafta sonlarında yapıldı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...sonlarında yapıldı bazı ek
+      metin  : çekimler
+      duyulan: dinler
+  REPLACE  ...ruhla kuruldu başroldeki stan
+      metin  : i
+      duyulan: ı
+  REPLACE  ...oyunculuk eğitimi almış henry
+      metin  : gayle
+      duyulan: gale
+  REPLACE  ...gayle sanders canlandırdı stan
+      metin  : in
+      duyulan: ın
+  REPLACE  ...canlandırdı stan in karısını
+      metin  : kaycee
+      duyulan: h b
+  REPLACE  ...çoğunluğu profesyonel oyuncu değildi
+      metin  : watts ın
+      duyulan: watson
+  REPLACE  ...ın kendi insanlarıydı stan
+      metin  : in
+      duyulan: ın
+  REPLACE  ...in yeğeni angela burnett
+      metin  : ti
+      duyulan: i
+  DELETE   ...hollywood dan değil başka
+      metin  : yerlerden geliyordu
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...çekilmiş film normalde sınıfta
+      metin  : gösterilir
+      duyulan: verilir
+  REPLACE  ...çalışır her gün koyunları
+      metin  : ağıllardan
+      duyulan: ağılardan
+  REPLACE  ...ulaşmaya çalışır ama stan
+      metin  : in
+      duyulan: ın
+  REPLACE  ...kenarında birbirine taş atarak
+      metin  : savaş oyunu
+      duyulan: oyun
+  REPLACE  ...rüya gibi kalır stan
+      metin  : in
+      duyulan: ın
+  REPLACE  ...ahlaki sınav da stan
+      metin  : in
+      duyulan: ın
+  REPLACE  ...ortak etmek ister stan
+      metin  : in
+      duyulan: ın
+  REPLACE  ...sert biçimde kovar erkeklik
+      metin  : diye sundukları
+      duyulan: yaptıkları
+  REPLACE  ...çok bilinen sahnesi gelir
+      metin  : loş
+      duyulan: loj
+  DELETE   ...stan ile karısı yavaşça
+      metin  : dans
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...karısı yavaşça dans eder
+      metin  : pikapta dinah
+      duyulan: pickup ta dina
+  REPLACE  ...bitter earth yani bu
+      metin  : acı
+      duyulan: ağacı
+  REPLACE  ...amerikan müziği antolojisi gibidir
+      metin  : dinah
+      duyulan: dina
+  REPLACE  ...un derin sesi blues
+      metin  : armonikasının
+      duyulan: harmonikasının
+  INSERT   ...little walter earth wind
+      metin  : (yok)
+      duyulan: and
+  REPLACE  ...dönemin grupları ve hatta
+      metin  : rahmaninof
+      duyulan: rahmaninoff
+  DELETE   ...ve hatta rahmaninof un
+      metin  : piyano
+      duyulan: (YOK — atlanmış)
+  INSERT   ...şeye dönüşecekti koyun katili
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sürede küçük çevrelerde konuşulmaya
+      metin  : başlandı
+      duyulan: kazandı de
+  REPLACE  ...kapı açılmadı filmi sinemalarda
+      metin  : ticari
+      duyulan: tarih
+  REPLACE  ...demekti burnett buna razı
+      metin  : olmadı
+      duyulan: oldu
+  ... ve 21 fark daha
+
+metinde olup DUYULMAYAN: 61 kelime | duyulup metinde OLMAYAN: 66
+bölme/birleşme farkı (hata değil, elendi): 12
+
+duyulan metin: film-2026-12-13.duyulan.txt

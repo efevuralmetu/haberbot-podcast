@@ -1,0 +1,112 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-13.mp3
+
+beklenen 2405 kelime | duyulan 2408 kelime | eşleşme %97.7
+sayı ifadesi: metinde 217, duyulanda 191  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...ukrayna da dinyeper ile
+      metin  : güney bug
+      duyulan: güneybuk
+  REPLACE  ...sürülmüş ekin biçilmiş köylüler
+      metin  : sabanın
+      duyulan: sabahının
+  REPLACE  ...da küçük kilden kadın
+      metin  : heykelciği
+      duyulan: heykelciyi
+  REPLACE  ...için yukarı çıkmak gerekiyordu
+      metin  : altmışlarda
+      duyulan: larda
+  REPLACE  ...alan kalıyordu şişkin bulgularını
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...jeofizikçi vladimir dudkin in
+      metin  : manyetometreyle
+      duyulan: manyetometer ile
+  REPLACE  ...kil duvarlar ve tabanlar
+      metin  : seramiğe
+      duyulan: seramiye
+  REPLACE  ...kuzeydoğusundaki kukuteni köyü yakınlarında
+      metin  : seksenlerde
+      duyulan: lerde
+  REPLACE  ...çömlekler bulunmuştu yıl sonra
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...sonra doksanların sonunda arkeolog
+      metin  : vikentiy hvoyka da
+      duyulan: vikentiye vojkada
+  REPLACE  ...topluluklarından oluşuyordu ama ne
+      metin  : hvoyka
+      duyulan: hevoyka
+  REPLACE  ...yerleşimlerin en parlak döneminin
+      metin  : mö
+      duyulan: melatö
+  REPLACE  ...parlak döneminin mö ile
+      metin  : mö
+      duyulan: melatö
+  INSERT   ...varsaydı ve talyanki için
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...kaplar gövdelidir ve ortalarından
+      metin  : köprüyle
+      duyulan: köprü ile
+  REPLACE  ...gibi duruyor bu kadar
+      metin  : insanı
+      duyulan: insanın
+  REPLACE  ...da büyük savunma yapıları
+      metin  : görülmüyor
+      duyulan: görünmüyor
+  REPLACE  ...bu yapı bilinen haliyle
+      metin  : mö binyılda
+      duyulan: melatya yılda
+  REPLACE  ...savunuyor nebelivka yı kazan
+      metin  : durham
+      duyulan: duram
+  REPLACE  ...ekibinden john chapman ve
+      metin  : bisserka
+      duyulan: biserka
+  REPLACE  ...ev yangını ahşap ve
+      metin  : dalla
+      duyulan: dallı
+  REPLACE  ...başvurdu romanya da arkeolog
+      metin  : dragoş georgiu
+      duyulan: dragos georgiou
+  REPLACE  ...hatta sağlam bırakılmış çömleklerin
+      metin  : figürinlerin
+      duyulan: figurinlerin
+  REPLACE  ...mühürlüyordu ya da yanmış
+      metin  : seramiğe
+      duyulan: seramiye
+  DELETE   ...yerine yenileri yapılmaz oldu
+      metin  : mö
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...oldu mö civarında talyanki
+      metin  : maydanetske
+      duyulan: maydanezke
+  REPLACE  ...da yerleşimlerin çevresindeki ormanların
+      metin  : hızla
+      duyulan: hızlı
+  REPLACE  ...düşünülüyor ama kil ekibinin
+      metin  : maydanetske
+      duyulan: maydanezke
+  REPLACE  ...toplumsal boyut ekledi robert
+      metin  : hofmann
+      duyulan: hoffman
+  REPLACE  ...özellikle litvanya kökenli arkeolog
+      metin  : mariya
+      duyulan: maria
+  REPLACE  ...kuran gruplar ortaya çıktı
+      metin  : mö binyılın
+      duyulan: yılın
+  REPLACE  ...ilk şehirlerinden bıraktığı izler
+      metin  : nöron
+      duyulan: neuron
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: yeni hikayede yeniden buluşmak üzeer
+
+metinde olup DUYULMAYAN: 37 kelime | duyulup metinde OLMAYAN: 41
+bölme/birleşme farkı (hata değil, elendi): 11
+
+duyulan metin: arkeoloji-2026-12-13.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-13.mp3
+
+beklenen 2510 kelime | duyulan 2532 kelime | eşleşme %96.2
+sayı ifadesi: metinde 340, duyulanda 257  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...yazmaya üşendiği adamın hikayesi
+      metin  : leicester
+      duyulan: lester
+  REPLACE  ...ve joseph ömür boyu
+      metin  : topallayarak
+      duyulan: toparlayarak
+  REPLACE  ...lakabın ilk tohumu olacaktı
+      metin  : merrick ailesinin
+      duyulan: mary kailesinin
+  REPLACE  ...yaşındayken annesi mary jane
+      metin  : zatürreden
+      duyulan: zatürer den
+  REPLACE  ...kadın olan emma wood
+      metin  : antil
+      duyulan: antille
+  INSERT   ...soğuk hatta acı doludur
+      metin  : (yok)
+      duyulan: don
+  INSERT   ...amcasına yük olmak istemez
+      metin  : (yok)
+      duyulan: dawn
+  INSERT   ...tek kapı kalmıştır aralık
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kalmıştır aralık joseph merrick
+      metin  : leicester
+      duyulan: lester
+  REPLACE  ...erkekler ve çocuklar ayrı
+      metin  : koğuşlara
+      duyulan: kovuşlara
+  INSERT   ...konuşmasını neredeyze imkansız kılar
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ve joseph geleceğinin bu
+      metin  : koğuşlarda
+      duyulan: kovuşlarda
+  REPLACE  ...karar verir leicester da
+      metin  : müzikhol
+      duyulan: müzikol
+  REPLACE  ...da müzikhol işleten sam
+      metin  : torr
+      duyulan: thor
+  REPLACE  ...çıkmanın neredeyze tek yoluydu
+      metin  : torr
+      duyulan: thor
+  INSERT   ...kazanç fırsatı sezer ağustos
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...joseph düşkünler evinden ayrılır
+      metin  : torr
+      duyulan: thor
+  REPLACE  ...ya taşınır ve tanınmış
+      metin  : şovmen
+      duyulan: showman
+  REPLACE  ...hikayesini anlatacak olan cerrahın
+      metin  : tasviriyle
+      duyulan: tasvir ile
+  INSERT   ...yani londra hastanesi kasım
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...santimetreyi bulmaktadır treves aralık
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...deki günleri uzun sürmez
+      metin  : seksenlerin
+      duyulan: lerin
+  INSERT   ...gözlerini avrupa kıtasına çevirir
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yetkililer gösterileer izin vermemektedir
+      metin  : brüksel
+      duyulan: bruxelles
+  REPLACE  ...pes etmez bu kez
+      metin  : antverpen
+      duyulan: antwerpen
+  INSERT   ...tren yolculuğu daha haziran
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...joseph cebinden şey çıkarır
+      metin  : (yok)
+      duyulan: i ki
+  REPLACE  ...i ki yıl boyunca
+      metin  : brüksel
+      duyulan: bruxelles
+  REPLACE  ...yönetim kurulu başkanı francis
+      metin  : carr gomm
+      duyulan: cargom
+  INSERT   ...seçer kamuoyuna seslenir aralık
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...gazetesi the times da
+      metin  : carr gomm
+      duyulan: cargom
+  REPLACE  ...anlatır düşkünler evini gösterileri
+      metin  : brüksel
+      duyulan: bruxelles
+  REPLACE  ...üstlenir odada ayna yoktur
+      metin  : treves
+      duyulan: travis
+  REPLACE  ...olduğunu yazacaktır ve zamanla
+      metin  : treves
+      duyulan: travis
+  REPLACE  ...joseph arasında şey değişir
+      metin  : treves
+      duyulan: travis
+  REPLACE  ...başta güçlük çeker ama
+      metin  : kulağı
+      duyulan: kulağa
+  REPLACE  ...broşürü ilahi yazarı isaac
+      metin  : watts ın
+      duyulan: watson
+  REPLACE  ...ben yapan bedenim değil
+      metin  : aklım
+      duyulan: noklum
+  REPLACE  ...der bu dizeler kabaca
+      metin  : treves
+      duyulan: travis
+  REPLACE  ...kadının elini uzattığı andır
+      metin  : treves
+      duyulan: travis
+  ... ve 29 fark daha
+
+metinde olup DUYULMAYAN: 62 kelime | duyulup metinde OLMAYAN: 81
+bölme/birleşme farkı (hata değil, elendi): 15
+
+duyulan metin: biyografi-2026-12-13.duyulan.txt
