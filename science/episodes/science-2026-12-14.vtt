@@ -1,0 +1,761 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.210
+Pick a number.
+
+2
+00:00:02.210 --> 00:00:09.380
+If it's even, divide it by two; if it's odd, multiply it by three and add one, and keep repeating.
+
+3
+00:00:09.380 --> 00:00:17.670
+Every number ever tested has sooner or later fallen to one, yet the world's finest mathematicians still cannot prove that no number escapes forever.
+
+4
+00:00:17.670 --> 00:00:23.080
+According to Paul Erdős, mathematics was simply not yet ready for questions like this.
+
+5
+00:00:31.280 --> 00:00:35.090
+Take a sheet of paper and think of any positive whole number.
+
+6
+00:00:35.090 --> 00:00:37.780
+Now we'll apply just two rules.
+
+7
+00:00:37.780 --> 00:00:41.910
+If the number is even, divide it by two.
+
+8
+00:00:41.910 --> 00:00:45.720
+If the number is odd, multiply it by three and add one.
+
+9
+00:00:45.720 --> 00:00:50.010
+Then apply the same rules again to the result, and keep going.
+
+10
+00:00:50.010 --> 00:00:52.540
+Let's say you started with six.
+
+11
+00:00:52.540 --> 00:00:55.710
+Six is even, so half of it is three.
+
+12
+00:00:55.710 --> 00:01:00.320
+Three is odd: three times three is nine, plus one makes ten.
+
+13
+00:01:00.320 --> 00:01:02.370
+Half of ten is five.
+
+14
+00:01:02.370 --> 00:01:07.300
+Five is odd: three times five plus one is sixteen.
+
+15
+00:01:07.300 --> 00:01:10.470
+Then eight, four, two, and one.
+
+16
+00:01:10.470 --> 00:01:13.320
+When you reach one, you'll notice something else.
+
+17
+00:01:13.320 --> 00:01:21.610
+Since one is odd, three times one plus one makes four, and from four you drop to two, and from two back to one again.
+
+18
+00:01:21.610 --> 00:01:27.980
+In other words, you've been caught in a little loop that cycles four, two, one, and you can never get out of it.
+
+19
+00:01:27.980 --> 00:01:32.110
+You could explain this to a primary school student in five minutes.
+
+20
+00:01:32.110 --> 00:01:35.280
+The question is just as simple.
+
+21
+00:01:35.280 --> 00:01:39.730
+No matter which number you start with, will you always end up at one?
+
+22
+00:01:39.730 --> 00:01:45.460
+For roughly ninety years, mathematicians have been unable to give a definitive answer.
+
+23
+00:01:45.460 --> 00:01:54.550
+The problem's best-known name comes from the German mathematician Lothar Collatz, who wrote it in his notebook in the nineteen-thirties, when he was still a young researcher.
+
+24
+00:01:54.550 --> 00:02:02.840
+But because the question spread by word of mouth, from generation to generation and from conference to conference, it has picked up many names.
+
+25
+00:02:02.840 --> 00:02:10.650
+Some call it the "three n plus one problem," others call it the "Syracuse problem," because it circulated at Syracuse University.
+
+26
+00:02:10.650 --> 00:02:17.980
+It has also been associated with the names of Helmut Hasse, Stanisław Ulam and Shizuo Kakutani.
+
+27
+00:02:17.980 --> 00:02:21.470
+This crowd of names tells us something.
+
+28
+00:02:21.470 --> 00:02:27.680
+This question never stayed at a single desk; everyone who looked at it carried it on to the next person.
+
+29
+00:02:27.680 --> 00:02:31.010
+So why is such a simple rule so stubborn?
+
+30
+00:02:31.010 --> 00:02:35.300
+The best way to see this is to follow a small, innocent-looking number.
+
+31
+00:02:35.300 --> 00:02:37.670
+Let's try twenty-seven.
+
+32
+00:02:37.670 --> 00:02:42.600
+Twenty-seven is odd, so three times it plus one makes eighty-two.
+
+33
+00:02:42.600 --> 00:02:45.130
+Half of eighty-two is forty-one.
+
+34
+00:02:45.130 --> 00:02:51.500
+From forty-one we climb to one hundred twenty-four, then descend to sixty-two, and to thirty-one.
+
+35
+00:02:51.500 --> 00:03:01.230
+From thirty-one to ninety-four, forty-seven, one hundred forty-two, seventy-one, two hundred fourteen, one hundred seven, three hundred twenty-two...
+
+36
+00:03:01.230 --> 00:03:06.960
+The number rises and falls, but the trend is worrying, because overall it keeps climbing.
+
+37
+00:03:06.960 --> 00:03:10.610
+A few dozen steps later, we're into the thousands.
+
+38
+00:03:10.610 --> 00:03:15.060
+At one point we shoot all the way up to nine thousand two hundred thirty-two.
+
+39
+00:03:15.060 --> 00:03:18.870
+That's more than three hundred times the number we started with.
+
+40
+00:03:18.870 --> 00:03:23.000
+Then, without any warning, the descent begins.
+
+41
+00:03:23.000 --> 00:03:27.770
+The number goes down and up, down and up, but this time the falls win out.
+
+42
+00:03:27.770 --> 00:03:32.380
+In the end we reach sixteen, eight, four, two, and one.
+
+43
+00:03:32.380 --> 00:03:35.550
+The total number of steps is one hundred eleven.
+
+44
+00:03:35.550 --> 00:03:44.800
+So a mere two-digit number makes a journey of one hundred eleven steps to get back home, and along the way it climbs more than three hundred times higher than itself.
+
+45
+00:03:44.800 --> 00:03:55.490
+That's why these sequences are sometimes called "hailstone sequences." Hailstones are tossed up and down inside a cloud, growing as they go, and in the end they always fall to the ground.
+
+46
+00:03:55.490 --> 00:04:02.980
+Collatz sequences are the same: they perform a chaotic dance, but so far every one of them has come back down to earth.
+
+47
+00:04:02.980 --> 00:04:06.950
+What's truly unsettling is how unpredictable this dance is.
+
+48
+00:04:06.950 --> 00:04:10.440
+Twenty-six reaches one in just ten steps.
+
+49
+00:04:10.440 --> 00:04:15.530
+Yet twenty-seven, right next to it, needs one hundred eleven steps.
+
+50
+00:04:15.530 --> 00:04:19.180
+Neighboring numbers can follow completely different paths.
+
+51
+00:04:19.180 --> 00:04:24.590
+Looking at the rule, there's no way to say how high a number will rise or when it will come down.
+
+52
+00:04:24.590 --> 00:04:28.720
+The only way to find out is to take the steps one by one.
+
+53
+00:04:28.720 --> 00:04:32.690
+Still, it's possible to build a rough intuition.
+
+54
+00:04:32.690 --> 00:04:40.980
+When you multiply an odd number by three and add one, the result is always even, so right afterward you divide by two at least once.
+
+55
+00:04:40.980 --> 00:04:46.550
+The combined effect of these two steps is to make the number roughly one and a half times larger.
+
+56
+00:04:46.550 --> 00:04:51.960
+But some even numbers get halved twice, some three times, and some even more.
+
+57
+00:04:51.960 --> 00:04:58.330
+When you work out the average, you find that each odd step is followed, on average, by two divisions.
+
+58
+00:04:58.330 --> 00:05:05.500
+That means multiplying by three and dividing by four, in other words shrinking to three quarters of the size with each round.
+
+59
+00:05:05.500 --> 00:05:09.470
+On paper, the numbers seem doomed to shrink on average.
+
+60
+00:05:09.470 --> 00:05:12.800
+But here the words "on average" are crucial.
+
+61
+00:05:12.800 --> 00:05:16.610
+An average doesn't tell you what each individual number will do.
+
+62
+00:05:16.610 --> 00:05:21.860
+What if there's some strange number whose path is arranged to keep climbing, growing forever?
+
+63
+00:05:21.860 --> 00:05:28.710
+Or what if there's another loop, one nobody has seen yet, that keeps circling within itself without ever passing through one?
+
+64
+00:05:28.710 --> 00:05:40.040
+For a mathematician, there is a chasm between "almost certain" and "certain." And it's this very chasm that turns a question that looks like child's play into one of the most famous open problems in mathematics.
+
+65
+00:05:40.040 --> 00:05:46.410
+Everyone who comes across this question has the same first reflex: switch on a computer and try it out.
+
+66
+00:05:46.410 --> 00:05:51.180
+And since the nineteen-fifties, that's exactly what has been done.
+
+67
+00:05:51.180 --> 00:05:55.630
+First hundreds, then thousands, then millions of numbers were checked.
+
+68
+00:05:55.630 --> 00:06:01.200
+As computers got faster, the boundary was pushed further and further out.
+
+69
+00:06:01.200 --> 00:06:06.450
+Where things stand today is so far away that the human mind can barely grasp it.
+
+70
+00:06:06.450 --> 00:06:17.780
+In twenty twenty, a computing project led by the Czech mathematician and computer scientist David Barina confirmed that every number smaller than two to the sixty-eighth power eventually falls to one.
+
+71
+00:06:17.780 --> 00:06:21.590
+That number is roughly two hundred ninety-five quintillion.
+
+72
+00:06:21.590 --> 00:06:27.000
+In other words, take two hundred ninety-five and add eighteen more zeros after it.
+
+73
+00:06:27.000 --> 00:06:33.050
+Even if you could count every grain of sand on every beach in the world, you wouldn't come close to this number.
+
+74
+00:06:33.050 --> 00:06:40.700
+Every single number in this range has been tested, and every one of them, without exception, fell into the four, two, one loop.
+
+75
+00:06:40.700 --> 00:06:44.990
+After a result like that, it's tempting to call the problem solved.
+
+76
+00:06:44.990 --> 00:06:53.440
+But the history of mathematics holds a sobering list of claims that looked true all the way out to unimaginably large numbers, and then collapsed.
+
+77
+00:06:53.440 --> 00:07:01.570
+For some conjectures about prime numbers, the first counterexample is hidden among numbers so vast that no computer today could ever reach them.
+
+78
+00:07:01.570 --> 00:07:07.940
+Two hundred ninety-five quintillion sounds enormous, but next to infinity it's no different from zero.
+
+79
+00:07:07.940 --> 00:07:13.670
+There are infinitely many whole numbers, and we have looked at only a thin slice at the very beginning.
+
+80
+00:07:13.670 --> 00:07:18.440
+What's more, it's not even clear what a counterexample would look like.
+
+81
+00:07:18.440 --> 00:07:22.890
+There are two different ways to topple the Collatz conjecture.
+
+82
+00:07:22.890 --> 00:07:27.820
+The first is to find a number that keeps growing forever and never comes back down.
+
+83
+00:07:27.820 --> 00:07:33.710
+The second is to find a new loop, one that circles back on itself without ever passing through one.
+
+84
+00:07:33.710 --> 00:07:40.080
+A computer search can offer some evidence against only the first of these, and even that evidence is limited.
+
+85
+00:07:40.080 --> 00:07:45.170
+On the loop side, mathematicians made progress with theoretical tools.
+
+86
+00:07:45.170 --> 00:07:56.020
+In nineteen ninety-three, Shalom Eliahou showed that if such a hidden loop exists, it must be at least seventeen million, eighty-seven thousand, nine hundred and fifteen steps long.
+
+87
+00:07:56.020 --> 00:07:59.830
+Later work pushed that lower bound much higher still.
+
+88
+00:07:59.830 --> 00:08:04.760
+So we are not saying that no loop other than four, two, one can exist.
+
+89
+00:08:04.760 --> 00:08:14.170
+What we can say is this: if one does exist, it must be a monster, unimaginably long and passing through unimaginably large numbers.
+
+90
+00:08:14.170 --> 00:08:18.140
+This picture leaves a strange feeling in those who work on the problem.
+
+91
+00:08:18.140 --> 00:08:22.430
+The evidence piles up and piles up, yet none of it is ever enough.
+
+92
+00:08:22.430 --> 00:08:30.880
+Over the years this uncertainty earned the problem a legendary reputation, and part of that reputation comes from the very people who have wrestled with it.
+
+93
+00:08:30.880 --> 00:08:35.810
+The Japanese-born mathematician Shizuo Kakutani told a story about it.
+
+94
+00:08:35.810 --> 00:08:41.060
+In the nineteen-sixties, Kakutani circulated the question at Yale University.
+
+95
+00:08:41.060 --> 00:08:46.630
+As he told it, for about a month everyone on campus worked on it, and no one got anywhere.
+
+96
+00:08:46.630 --> 00:08:58.600
+When something similar happened at the University of Chicago, a half-joking rumor began to spread: the problem was a distraction, leaked in from abroad during the Cold War to slow down American mathematics.
+
+97
+00:08:58.600 --> 00:09:01.930
+It was a joke, of course.
+
+98
+00:09:01.930 --> 00:09:07.500
+But it captures how easy it is to get drawn into the question, and how hard it is to get out.
+
+99
+00:09:07.500 --> 00:09:10.830
+There are more serious warnings, too.
+
+100
+00:09:10.830 --> 00:09:19.920
+Paul Erdős, one of the most prolific mathematicians of the twentieth century, is said to have remarked that mathematics is not yet ready for problems like this one.
+
+101
+00:09:19.920 --> 00:09:24.370
+Erdős also offered a five-hundred-dollar prize for a solution.
+
+102
+00:09:24.370 --> 00:09:33.780
+The American mathematician Jeffrey Lagarias, who has followed the problem for decades and written comprehensive surveys of it, came to a similar conclusion:
+
+103
+00:09:33.780 --> 00:09:38.390
+the question appears to be completely out of reach of present-day mathematics.
+
+104
+00:09:38.390 --> 00:09:46.040
+Even the advice experts give to young researchers is famous: if you're at the start of your career, don't bury yourself in this problem.
+
+105
+00:09:46.040 --> 00:09:48.090
+So why?
+
+106
+00:09:48.090 --> 00:09:53.180
+Why does such a simple rule resist humanity's most powerful mathematical tools?
+
+107
+00:09:53.180 --> 00:09:58.110
+Part of the answer lies in the way the rule smashes two different worlds together.
+
+108
+00:09:58.110 --> 00:10:04.960
+Dividing by two is an operation tied to a number's structure in binary, that is, written using only zeros and ones.
+
+109
+00:10:04.960 --> 00:10:11.170
+Multiplying by three and adding one, on the other hand, scrambles that structure completely.
+
+110
+00:10:11.170 --> 00:10:19.780
+The tools for studying numbers in base two or base three are very powerful, but when these two systems are mixed together, the result is chaotic behavior.
+
+111
+00:10:19.780 --> 00:10:24.390
+There is still no general theory that can bring such a mixture under control.
+
+112
+00:10:24.390 --> 00:10:30.120
+Another problem is this: there seems to be no shortcut for predicting a number's sequence.
+
+113
+00:10:30.120 --> 00:10:38.570
+In mathematics, proving something often means finding a pattern, capturing an invariant, or defining a measure that strictly shrinks at every step.
+
+114
+00:10:38.570 --> 00:10:42.380
+No such measure has been found for Collatz sequences.
+
+115
+00:10:42.380 --> 00:10:48.270
+The numbers rise and fall, and everything depends on the fine details of the particular number.
+
+116
+00:10:48.270 --> 00:10:52.720
+This reputation has also turned the question into something of a trap.
+
+117
+00:10:52.720 --> 00:11:00.050
+Every year, many people from around the world, amateurs and professionals alike, announce that they have found a proof.
+
+118
+00:11:00.050 --> 00:11:06.580
+So far, every one of them has turned out, on closer inspection, to have a gap somewhere.
+
+119
+00:11:06.580 --> 00:11:15.510
+The prizes have grown: in twenty twenty-one, a Japanese company, Bakuage, announced a prize of one hundred twenty million yen for a solution.
+
+120
+00:11:15.510 --> 00:11:20.280
+But no matter how large the prize, the question hasn't budged.
+
+121
+00:11:20.280 --> 00:11:24.570
+Real progress, meanwhile, came quietly, from the edges.
+
+122
+00:11:24.570 --> 00:11:34.140
+Unable to reach a definitive verdict for all numbers, mathematicians asked a humbler question: even if not for every number, can we say something about most numbers?
+
+123
+00:11:34.140 --> 00:11:39.070
+The first serious step in this new approach came in nineteen seventy-six.
+
+124
+00:11:39.070 --> 00:11:46.720
+The American mathematician Riho Terras showed that for almost all numbers, the sequence eventually drops below its starting value.
+
+125
+00:11:46.720 --> 00:11:52.930
+Here, "almost all" is used not in its everyday sense but in a precise mathematical one.
+
+126
+00:11:52.930 --> 00:11:56.420
+Think of the numbers in blocks that keep getting larger.
+
+127
+00:11:56.420 --> 00:12:01.030
+As the blocks grow, the proportion of exceptions approaches zero.
+
+128
+00:12:01.030 --> 00:12:03.880
+This doesn't mean there are no exceptions.
+
+129
+00:12:03.880 --> 00:12:10.410
+There could even be infinitely many, but they form a minority that grows ever sparser among the numbers, fading away.
+
+130
+00:12:10.410 --> 00:12:15.180
+In the decades that followed, this result was strengthened step by step.
+
+131
+00:12:15.180 --> 00:12:22.350
+It could now be shown that almost every number dropped not just below its starting value, but far, far below it.
+
+132
+00:12:22.350 --> 00:12:28.240
+Yet each new result still fell short of covering that last, decisive distance.
+
+133
+00:12:28.240 --> 00:12:37.970
+In September twenty nineteen, Terence Tao, one of the most celebrated mathematicians in the world, published a paper that narrowed this distance as far as it could go.
+
+134
+00:12:37.970 --> 00:12:49.620
+What Tao showed was, roughly, this: pick any function that grows toward infinity, no matter how slowly it grows, and the sequence of almost every number will at some point drop below that function's value.
+
+135
+00:12:49.620 --> 00:12:56.950
+To make this concrete, Tao offered an example of his own choosing: the logarithm of the logarithm of the logarithm of the logarithm of the number.
+
+136
+00:12:56.950 --> 00:13:00.600
+This is a value that grows unimaginably slowly.
+
+137
+00:13:00.600 --> 00:13:05.370
+Even for a number with quintillions of digits, it stays in the single digits.
+
+138
+00:13:05.370 --> 00:13:12.060
+Tao's result says that almost every number, somewhere along its sequence, falls below a value this small.
+
+139
+00:13:12.060 --> 00:13:15.550
+The idea Tao used was intriguing as well.
+
+140
+00:13:15.550 --> 00:13:24.000
+Rather than tracking individual numbers one by one, he studied what kind of statistical distribution the numbers showed as the sequence moved forward.
+
+141
+00:13:24.000 --> 00:13:33.090
+To do this, he borrowed a technique from partial differential equations, the equations that describe phenomena like the spread of heat or the motion of waves.
+
+142
+00:13:33.090 --> 00:13:39.460
+In this technique, instead of the chaotic details of a system, you look at how it "mixes" over the long run.
+
+143
+00:13:39.460 --> 00:13:49.190
+Tao showed that Collatz sequences also mix well enough, meaning they spread out without getting stuck in any particular pattern, and that as a result most numbers are pulled downward.
+
+144
+00:13:49.190 --> 00:13:54.600
+The paper made a great stir in scientific circles and was published in twenty twenty-two.
+
+145
+00:13:54.600 --> 00:14:00.810
+But when he announced his result, Tao also made a point of stressing that the problem had not been solved.
+
+146
+00:14:00.810 --> 00:14:09.260
+Because "almost all" is still not "all." That set of exceptional numbers, thinning out until it vanishes, may not be empty.
+
+147
+00:14:09.260 --> 00:14:13.390
+And a single number is enough to bring down the Collatz conjecture.
+
+148
+00:14:13.390 --> 00:14:20.400
+Even if a billion numbers obey the rule, if just one stubborn number climbs forever, the conjecture collapses.
+
+149
+00:14:20.400 --> 00:14:25.970
+Because Tao's method is statistical by its very nature, it cannot catch that one number.
+
+150
+00:14:25.970 --> 00:14:33.780
+Tao himself said candidly that methods of this kind are not expected to lead to a complete proof, and that a new idea would be needed for that.
+
+151
+00:14:33.780 --> 00:14:37.270
+So what if that new idea never comes?
+
+152
+00:14:37.270 --> 00:14:41.720
+What if this is a question that, in principle, cannot be answered?
+
+153
+00:14:41.720 --> 00:14:49.690
+The first person to take this possibility seriously was the English mathematician John Horton Conway, in nineteen seventy-two.
+
+154
+00:14:49.690 --> 00:15:02.140
+To understand this, we first need to unpack the concept of "undecidability." In the nineteen thirties, Alan Turing and others showed that some questions cannot, in general, be answered by any algorithm,
+
+155
+00:15:02.140 --> 00:15:04.830
+by any computer program.
+
+156
+00:15:04.830 --> 00:15:14.720
+The most famous example is this: there is no general method that, given a program and an input, can always tell you whether the program will eventually stop.
+
+157
+00:15:14.720 --> 00:15:18.530
+Questions like these are called undecidable questions.
+
+158
+00:15:18.530 --> 00:15:22.340
+Conway took up a generalized version of the Collatz rule.
+
+159
+00:15:22.340 --> 00:15:32.390
+The rules no longer depended only on whether a number was even or odd; they could change according to the remainder when the number was divided by three, four, five, or some other number.
+
+160
+00:15:32.390 --> 00:15:37.000
+For each remainder, you multiplied the number by a particular fraction.
+
+161
+00:15:37.000 --> 00:15:45.610
+What Conway showed was astonishing: rules this simple-looking were in fact as powerful as a computer capable of carrying out any calculation at all.
+
+162
+00:15:45.610 --> 00:15:52.940
+In other words, by choosing the right rules, you could imitate any computer program you liked with a Collatz-like sequence.
+
+163
+00:15:52.940 --> 00:16:02.030
+The consequence was inescapable: for this general family, there could be no method that answers the question "will this sequence eventually reach one?" in every case.
+
+164
+00:16:02.030 --> 00:16:09.840
+Later, building on this idea, Conway even created a playful programming language that works with nothing but a list of fractions.
+
+165
+00:16:09.840 --> 00:16:15.890
+In two thousand seven, Stuart Kurtz and Janos Simon sharpened this result even further.
+
+166
+00:16:15.890 --> 00:16:27.540
+They showed that, within the family of Collatz-like rules, the question "does every starting number eventually reach one?" belongs to an especially difficult class, even among undecidable questions.
+
+167
+00:16:27.540 --> 00:16:31.190
+There is a very important distinction to keep in mind here.
+
+168
+00:16:31.190 --> 00:16:37.880
+The results of Conway, and of Kurtz and Simon, do not prove that the Collatz rule itself is undecidable.
+
+169
+00:16:37.880 --> 00:16:43.450
+What they prove is that the broad family the Collatz rule lives in is undecidable in general.
+
+170
+00:16:43.450 --> 00:16:51.100
+The three-times-plus-one rule we know is just one member of that family, and it is still possible that this particular member can be answered.
+
+171
+00:16:51.100 --> 00:16:58.910
+But we now know this much: the Collatz problem lives in a neighborhood very close to some of the deepest limits of mathematics.
+
+172
+00:16:58.910 --> 00:17:02.240
+Perhaps one day a proof will come.
+
+173
+00:17:02.240 --> 00:17:10.050
+Or perhaps it will turn out that, even though the conjecture is true, it cannot be proven with the basic axioms of today's mathematics.
+
+174
+00:17:10.050 --> 00:17:15.300
+That second possibility is, for now, only speculation; no one has shown it.
+
+175
+00:17:15.300 --> 00:17:20.390
+But after Conway, it is no longer an unthinkable possibility either.
+
+176
+00:17:20.390 --> 00:17:24.840
+This also shows us the true legacy the Collatz problem has left behind.
+
+177
+00:17:24.840 --> 00:17:29.770
+The question turns our intuitions about where complexity comes from upside down.
+
+178
+00:17:29.770 --> 00:17:34.540
+We tend to assume that complex behavior springs from complex rules.
+
+179
+00:17:34.540 --> 00:17:40.430
+Collatz whispers the opposite: a rule just two lines long can produce endless unpredictability.
+
+180
+00:17:40.430 --> 00:17:44.080
+The same lesson turns up today in other fields as well.
+
+181
+00:17:44.080 --> 00:17:55.250
+In cellular automata, grids in which each cell changes according to simple rules by looking at its neighbors, and in chaotic systems like the weather, simple rules give rise to boundless complexity.
+
+182
+00:17:55.250 --> 00:18:04.180
+Today, this problem is also a frequent proving ground for computer-assisted proof tools and AI-assisted mathematical research.
+
+183
+00:18:04.180 --> 00:18:11.830
+Some researchers try expressing the problem in terms of a finite number of states and letting machines search for a proof automatically.
+
+184
+00:18:11.830 --> 00:18:19.960
+These efforts have not yet solved the problem, but they have turned Collatz into a touchstone that measures how far the tools of mathematics can reach.
+
+185
+00:18:19.960 --> 00:18:25.850
+And perhaps the most beautiful part is that this frontier is still within everyone's reach.
+
+186
+00:18:25.850 --> 00:18:31.100
+A sheet of paper, a pencil, and any number you care to pick are all you need.
+
+187
+00:18:31.100 --> 00:18:39.710
+Just like the one-hundred-eleven-step journey of twenty-seven, every step you take carries you to the very edge of one of the deepest questions in mathematics.
+
+188
+00:18:39.710 --> 00:18:44.160
+As for who will be the first to look beyond that edge, no one knows yet.
+
+189
+00:18:44.160 --> 00:18:47.810
+We've come to the end of today's episode of Nöron Bilim.
+
+190
+00:18:47.810 --> 00:18:50.180
+Until we meet again in a new story.

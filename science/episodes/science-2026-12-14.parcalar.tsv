@@ -1,0 +1,191 @@
+sira	karakter	saniye	kar_sn	metin
+1	14	1.760	7.95	Pick a number.
+2	98	6.720	14.58	If it's even, divide it by two; if it's odd, multiply it by 
+3	148	7.840	18.88	Every number ever tested has sooner or later fallen to one, 
+4	86	4.960	17.34	According to Paul Erdős, mathematics was simply not yet read
+5	61	3.360	18.15	Take a sheet of paper and think of any positive whole number
+6	31	2.240	13.84	Now we'll apply just two rules.
+7	40	3.680	10.87	If the number is even, divide it by two.
+8	55	3.360	16.37	If the number is odd, multiply it by three and add one.
+9	62	3.840	16.15	Then apply the same rules again to the result, and keep goin
+10	31	2.080	14.90	Let's say you started with six.
+11	36	2.720	13.24	Six is even, so half of it is three.
+12	60	4.160	14.42	Three is odd: three times three is nine, plus one makes ten.
+13	20	1.600	12.50	Half of ten is five.
+14	50	4.480	11.16	Five is odd: three times five plus one is sixteen.
+15	31	2.720	11.40	Then eight, four, two, and one.
+16	49	2.400	20.42	When you reach one, you'll notice something else.
+17	117	7.840	14.92	Since one is odd, three times one plus one makes four, and f
+18	112	5.920	18.92	In other words, you've been caught in a little loop that cyc
+19	67	3.680	18.21	You could explain this to a primary school student in five m
+20	31	2.720	11.40	The question is just as simple.
+21	69	4.000	17.25	No matter which number you start with, will you always end u
+22	86	5.280	16.29	For roughly ninety years, mathematicians have been unable to
+23	174	8.640	20.14	The problem's best-known name comes from the German mathemat
+24	143	7.840	18.24	But because the question spread by word of mouth, from gener
+25	129	7.360	17.53	Some call it the "three n plus one problem," others call it 
+26	95	6.880	13.81	It has also been associated with the names of Helmut Hasse, 
+27	39	3.040	12.83	This crowd of names tells us something.
+28	104	5.760	18.06	This question never stayed at a single desk; everyone who lo
+29	41	2.880	14.24	So why is such a simple rule so stubborn?
+30	71	3.840	18.49	The best way to see this is to follow a small, innocent-look
+31	23	1.920	11.98	Let's try twenty-seven.
+32	65	4.480	14.51	Twenty-seven is odd, so three times it plus one makes eighty
+33	32	2.080	15.38	Half of eighty-two is forty-one.
+34	97	5.920	16.39	From forty-one we climb to one hundred twenty-four, then des
+35	149	9.280	16.06	From thirty-one to ninety-four, forty-seven, one hundred for
+36	89	5.280	16.86	The number rises and falls, but the trend is worrying, becau
+37	50	3.200	15.62	A few dozen steps later, we're into the thousands.
+38	77	4.000	19.25	At one point we shoot all the way up to nine thousand two hu
+39	64	3.360	19.05	That's more than three hundred times the number we started w
+40	46	3.680	12.50	Then, without any warning, the descent begins.
+41	74	4.320	17.13	The number goes down and up, down and up, but this time the 
+42	55	4.160	13.22	In the end we reach sixteen, eight, four, two, and one.
+43	48	2.720	17.65	The total number of steps is one hundred eleven.
+44	166	8.800	18.86	So a mere two-digit number makes a journey of one hundred el
+45	187	10.240	18.26	That's why these sequences are sometimes called "hailstone s
+46	119	7.040	16.90	Collatz sequences are the same: they perform a chaotic dance
+47	59	3.520	16.76	What's truly unsettling is how unpredictable this dance is.
+48	41	3.040	13.49	Twenty-six reaches one in just ten steps.
+49	67	4.640	14.44	Yet twenty-seven, right next to it, needs one hundred eleven
+50	58	3.200	18.12	Neighboring numbers can follow completely different paths.
+51	97	4.960	19.56	Looking at the rule, there's no way to say how high a number
+52	57	3.680	15.49	The only way to find out is to take the steps one by one.
+53	48	3.520	13.64	Still, it's possible to build a rough intuition.
+54	132	7.840	16.84	When you multiply an odd number by three and add one, the re
+55	97	5.120	18.95	The combined effect of these two steps is to make the number
+56	77	4.960	15.52	But some even numbers get halved twice, some three times, an
+57	101	5.920	17.06	When you work out the average, you find that each odd step i
+58	125	6.720	18.60	That means multiplying by three and dividing by four, in oth
+59	55	3.520	15.62	On paper, the numbers seem doomed to shrink on average.
+60	44	2.880	15.28	But here the words "on average" are crucial.
+61	64	3.360	19.05	An average doesn't tell you what each individual number will
+62	93	4.800	19.38	What if there's some strange number whose path is arranged t
+63	125	6.400	19.53	Or what if there's another loop, one nobody has seen yet, th
+64	211	10.880	19.39	For a mathematician, there is a chasm between "almost certai
+65	103	5.920	17.40	Everyone who comes across this question has the same first r
+66	66	4.320	15.28	And since the nineteen-fifties, that's exactly what has been
+67	70	4.000	17.50	First hundreds, then thousands, then millions of numbers wer
+68	73	5.120	14.26	As computers got faster, the boundary was pushed further and
+69	80	4.800	16.67	Where things stand today is so far away that the human mind 
+70	200	10.880	18.38	In twenty twenty, a computing project led by the Czech mathe
+71	59	3.360	17.56	That number is roughly two hundred ninety-five quintillion.
+72	82	4.960	16.53	In other words, take two hundred ninety-five and add eightee
+73	112	5.600	20.00	Even if you could count every grain of sand on every beach i
+74	127	7.200	17.64	Every single number in this range has been tested, and every
+75	67	3.840	17.45	After a result like that, it's tempting to call the problem 
+76	146	8.000	18.25	But the history of mathematics holds a sobering list of clai
+77	144	7.680	18.75	For some conjectures about prime numbers, the first countere
+78	102	5.920	17.23	Two hundred ninety-five quintillion sounds enormous, but nex
+79	103	5.280	19.51	There are infinitely many whole numbers, and we have looked 
+80	71	4.320	16.44	What's more, it's not even clear what a counterexample would
+81	62	4.000	15.50	There are two different ways to topple the Collatz conjectur
+82	83	4.480	18.53	The first is to find a number that keeps growing forever and
+83	99	5.440	18.20	The second is to find a new loop, one that circles back on i
+84	109	5.920	18.41	A computer search can offer some evidence against only the f
+85	70	4.640	15.09	On the loop side, mathematicians made progress with theoreti
+86	181	10.400	17.40	In nineteen ninety-three, Shalom Eliahou showed that if such
+87	53	3.360	15.77	Later work pushed that lower bound much higher still.
+88	70	4.480	15.62	So we are not saying that no loop other than four, two, one 
+89	131	8.960	14.62	What we can say is this: if one does exist, it must be a mon
+90	71	3.520	20.17	This picture leaves a strange feeling in those who work on t
+91	66	3.840	17.19	The evidence piles up and piles up, yet none of it is ever e
+92	156	8.000	19.50	Over the years this uncertainty earned the problem a legenda
+93	70	4.480	15.62	The Japanese-born mathematician Shizuo Kakutani told a story
+94	77	4.800	16.04	In the nineteen-sixties, Kakutani circulated the question at
+95	90	5.120	17.58	As he told it, for about a month everyone on campus worked o
+96	206	11.520	17.88	When something similar happened at the University of Chicago
+97	25	2.880	8.68	It was a joke, of course.
+98	93	5.120	18.16	But it captures how easy it is to get drawn into the questio
+99	37	2.880	12.85	There are more serious warnings, too.
+100	164	8.640	18.98	Paul Erdős, one of the most prolific mathematicians of the t
+101	62	4.000	15.50	Erdős also offered a five-hundred-dollar prize for a solutio
+102	156	8.960	17.41	The American mathematician Jeffrey Lagarias, who has followe
+103	78	4.160	18.75	the question appears to be completely out of reach of presen
+104	136	7.200	18.89	Even the advice experts give to young researchers is famous:
+105	7	1.600	4.38	So why?
+106	79	4.640	17.03	Why does such a simple rule resist humanity's most powerful 
+107	82	4.480	18.30	Part of the answer lies in the way the rule smashes two diff
+108	115	6.400	17.97	Dividing by two is an operation tied to a number's structure
+109	92	5.760	15.97	Multiplying by three and adding one, on the other hand, scra
+110	154	8.160	18.87	The tools for studying numbers in base two or base three are
+111	77	4.160	18.51	There is still no general theory that can bring such a mixtu
+112	90	5.280	17.05	Another problem is this: there seems to be no shortcut for p
+113	147	8.000	18.38	In mathematics, proving something often means finding a patt
+114	53	3.360	15.77	No such measure has been found for Collatz sequences.
+115	95	5.440	17.46	The numbers rise and fall, and everything depends on the fin
+116	70	4.000	17.50	This reputation has also turned the question into something 
+117	119	6.880	17.30	Every year, many people from around the world, amateurs and 
+118	88	6.080	14.47	So far, every one of them has turned out, on closer inspecti
+119	141	8.480	16.63	The prizes have grown: in twenty twenty-one, a Japanese comp
+120	62	4.320	14.35	But no matter how large the prize, the question hasn't budge
+121	55	3.840	14.32	Real progress, meanwhile, came quietly, from the edges.
+122	165	9.120	18.09	Unable to reach a definitive verdict for all numbers, mathem
+123	73	4.480	16.29	The first serious step in this new approach came in nineteen
+124	130	7.200	18.06	The American mathematician Riho Terras showed that for almos
+125	87	5.760	15.10	Here, "almost all" is used not in its everyday sense but in 
+126	56	3.040	18.42	Think of the numbers in blocks that keep getting larger.
+127	65	4.160	15.62	As the blocks grow, the proportion of exceptions approaches 
+128	42	2.400	17.50	This doesn't mean there are no exceptions.
+129	117	6.080	19.24	There could even be infinitely many, but they form a minorit
+130	72	4.320	16.67	In the decades that followed, this result was strengthened s
+131	112	6.720	16.67	It could now be shown that almost every number dropped not j
+132	78	5.440	14.34	Yet each new result still fell short of covering that last, 
+133	167	9.280	18.00	In September twenty nineteen, Terence Tao, one of the most c
+134	205	11.200	18.30	What Tao showed was, roughly, this: pick any function that g
+135	146	6.880	21.22	To make this concrete, Tao offered an example of his own cho
+136	47	3.200	14.69	This is a value that grows unimaginably slowly.
+137	77	4.320	17.82	Even for a number with quintillions of digits, it stays in t
+138	105	6.240	16.83	Tao's result says that almost every number, somewhere along 
+139	41	3.040	13.49	The idea Tao used was intriguing as well.
+140	150	8.000	18.75	Rather than tracking individual numbers one by one, he studi
+141	158	8.640	18.29	To do this, he borrowed a technique from partial differentia
+142	108	5.920	18.24	In this technique, instead of the chaotic details of a syste
+143	183	9.280	19.72	Tao showed that Collatz sequences also mix well enough, mean
+144	89	4.960	17.94	The paper made a great stir in scientific circles and was pu
+145	106	5.760	18.40	But when he announced his result, Tao also made a point of s
+146	123	8.000	15.38	Because "almost all" is still not "all." That set of excepti
+147	67	3.680	18.21	And a single number is enough to bring down the Collatz conj
+148	110	6.560	16.77	Even if a billion numbers obey the rule, if just one stubbor
+149	88	5.120	17.19	Because Tao's method is statistical by its very nature, it c
+150	143	7.360	19.43	Tao himself said candidly that methods of this kind are not 
+151	37	3.040	12.17	So what if that new idea never comes?
+152	66	4.000	16.50	What if this is a question that, in principle, cannot be ans
+153	126	7.520	16.76	The first person to take this possibility seriously was the 
+154	202	12.000	16.83	To understand this, we first need to unpack the concept of "
+155	24	2.240	10.71	by any computer program.
+156	157	9.440	16.63	The most famous example is this: there is no general method 
+157	54	3.360	16.07	Questions like these are called undecidable questions.
+158	57	3.360	16.96	Conway took up a generalized version of the Collatz rule.
+159	187	9.600	19.48	The rules no longer depended only on whether a number was ev
+160	71	4.160	17.07	For each remainder, you multiplied the number by a particula
+161	148	8.160	18.14	What Conway showed was astonishing: rules this simple-lookin
+162	123	6.880	17.88	In other words, by choosing the right rules, you could imita
+163	166	8.640	19.21	The consequence was inescapable: for this general family, th
+164	129	7.360	17.53	Later, building on this idea, Conway even created a playful 
+165	87	5.600	15.54	In two thousand seven, Stuart Kurtz and Janos Simon sharpene
+166	198	11.200	17.68	They showed that, within the family of Collatz-like rules, t
+167	59	3.200	18.44	There is a very important distinction to keep in mind here.
+168	104	6.240	16.67	The results of Conway, and of Kurtz and Simon, do not prove 
+169	93	5.120	18.16	What they prove is that the broad family the Collatz rule li
+170	142	7.200	19.72	The three-times-plus-one rule we know is just one member of 
+171	127	7.360	17.26	But we now know this much: the Collatz problem lives in a ne
+172	34	2.880	11.81	Perhaps one day a proof will come.
+173	135	7.360	18.34	Or perhaps it will turn out that, even though the conjecture
+174	75	4.800	15.62	That second possibility is, for now, only speculation; no on
+175	68	4.640	14.66	But after Conway, it is no longer an unthinkable possibility
+176	71	4.000	17.75	This also shows us the true legacy the Collatz problem has l
+177	80	4.480	17.86	The question turns our intuitions about where complexity com
+178	67	4.320	15.51	We tend to assume that complex behavior springs from complex
+179	95	5.440	17.46	Collatz whispers the opposite: a rule just two lines long ca
+180	55	3.200	17.19	The same lesson turns up today in other fields as well.
+181	198	10.720	18.47	In cellular automata, grids in which each cell changes accor
+182	126	8.480	14.86	Today, this problem is also a frequent proving ground for co
+183	136	7.200	18.89	Some researchers try expressing the problem in terms of a fi
+184	151	7.680	19.66	These efforts have not yet solved the problem, but they have
+185	91	5.440	16.73	And perhaps the most beautiful part is that this frontier is
+186	77	4.800	16.04	A sheet of paper, a pencil, and any number you care to pick 
+187	159	8.160	19.49	Just like the one-hundred-eleven-step journey of twenty-seve
+188	72	4.000	18.00	As for who will be the first to look beyond that edge, no on
+189	56	3.200	17.50	We've come to the end of today's episode of Nöron Bilim.
+190	35	1.920	18.23	Until we meet again in a new story.
