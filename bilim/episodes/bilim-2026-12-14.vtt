@@ -1,0 +1,769 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.730
+Bir sayı seçin.
+
+2
+00:00:01.730 --> 00:00:06.820
+Çiftse ikiye bölün, tekse üçle çarpıp bir ekleyin ve bunu tekrarlayın.
+
+3
+00:00:06.820 --> 00:00:17.350
+Bugüne kadar denenen her sayı er ya da geç 1'e düştü, ama dünyanın en iyi matematikçileri hiçbir sayının sonsuza kadar kaçamayacağını hâlâ kanıtlayamadı.
+
+4
+00:00:17.350 --> 00:00:22.120
+Paul Erdős'e göre matematik bu tür sorulara henüz hazır değildi.
+
+5
+00:00:30.320 --> 00:00:34.930
+Bir kâğıt alın ve aklınızdan herhangi bir pozitif tam sayı tutun.
+
+6
+00:00:34.930 --> 00:00:37.940
+Şimdi yalnızca iki kural uygulayacağız.
+
+7
+00:00:37.940 --> 00:00:39.990
+Sayı çiftse ikiye bölün.
+
+8
+00:00:39.990 --> 00:00:43.000
+Sayı tekse üçle çarpın, bir ekleyin.
+
+9
+00:00:43.000 --> 00:00:47.930
+Sonra çıkan sonuca aynı kuralları yeniden uygulayın ve böyle devam edin.
+
+10
+00:00:47.930 --> 00:00:50.780
+Diyelim ki 6 ile başladınız.
+
+11
+00:00:50.780 --> 00:00:53.150
+6 çift, yarısı 3.
+
+12
+00:00:53.150 --> 00:00:57.120
+3 tek, üç katı 9, bir fazlası 10.
+
+13
+00:00:57.120 --> 00:00:59.170
+10'un yarısı 5.
+
+14
+00:00:59.170 --> 00:01:02.660
+5 tek, üç katı artı bir 16.
+
+15
+00:01:02.660 --> 00:01:06.150
+Sonra 8, 4, 2 ve 1.
+
+16
+00:01:06.150 --> 00:01:09.800
+Bir'e ulaştığınızda bir şey daha fark edeceksiniz.
+
+17
+00:01:09.800 --> 00:01:16.970
+1 tek olduğu için üç katı artı bir 4 eder, 4'ten 2'ye, 2'den yeniden 1'e düşersiniz.
+
+18
+00:01:16.970 --> 00:01:23.660
+Yani 4, 2, 1 diye dönen küçük bir döngüye kapılmışsınızdır ve oradan bir daha çıkamazsınız.
+
+19
+00:01:23.660 --> 00:01:28.110
+Bunu bir ilkokul öğrencisine beş dakikada anlatabilirsiniz.
+
+20
+00:01:28.110 --> 00:01:30.480
+Soru da aynı ölçüde basit.
+
+21
+00:01:30.480 --> 00:01:35.570
+Hangi sayıyla başlarsanız başlayın, sonunda her zaman 1'e varır mısınız?
+
+22
+00:01:35.570 --> 00:01:40.500
+Matematikçiler bu soruya yaklaşık 90 yıldır kesin bir cevap veremiyor.
+
+23
+00:01:40.500 --> 00:01:50.550
+Problemin en çok bilinen adı, onu 1930'larda, henüz genç bir araştırmacıyken defterine yazan Alman matematikçi Lothar Collatz'tan geliyor.
+
+24
+00:01:50.550 --> 00:01:57.400
+Ama soru kuşaktan kuşağa, kongreden kongreye ağızdan ağıza yayıldığı için birçok ad almış.
+
+25
+00:01:57.400 --> 00:02:05.050
+Kimisi "3n artı 1 problemi" der, kimisi Syracuse Üniversitesi'nde dolaştığı için "Syracuse problemi" der.
+
+26
+00:02:05.050 --> 00:02:11.580
+Helmut Hasse, Stanisław Ulam ve Shizuo Kakutani'nin adlarıyla da anıldığı olmuştur.
+
+27
+00:02:11.580 --> 00:02:14.270
+Bu adların kalabalığı bir şey anlatıyor.
+
+28
+00:02:14.270 --> 00:02:20.640
+Bu soru hiçbir zaman tek bir masada kalmadı, ona bakan herkes onu bir sonrakine taşıdı.
+
+29
+00:02:20.640 --> 00:02:23.970
+Peki bu kadar basit bir kural neden bu kadar inatçı?
+
+30
+00:02:23.970 --> 00:02:29.060
+Bunu görmenin en iyi yolu, küçük ve masum görünen bir sayıyı izlemek.
+
+31
+00:02:29.060 --> 00:02:30.950
+27'yi deneyelim.
+
+32
+00:02:30.950 --> 00:02:35.560
+27 tek, üç katı artı bir 82 eder.
+
+33
+00:02:35.560 --> 00:02:38.250
+82'nin yarısı 41.
+
+34
+00:02:38.250 --> 00:02:43.820
+41'den 124'e çıkarız, sonra 62'ye, 31'e iniriz.
+
+35
+00:02:43.820 --> 00:02:52.590
+31'den 94'e, 47'ye, 142'ye, 71'e, 214'e, 107'ye, 322'ye...
+
+36
+00:02:52.590 --> 00:02:58.800
+Sayı bir yükselip bir alçalıyor ama gidişat endişe verici, çünkü genel olarak yukarı tırmanıyor.
+
+37
+00:02:58.800 --> 00:03:02.610
+Birkaç düzine adım sonra binli sayılara geçeriz.
+
+38
+00:03:02.610 --> 00:03:06.580
+Bir ara 9232'ye kadar fırlarız.
+
+39
+00:03:06.580 --> 00:03:10.230
+Başladığımız sayının 300 katından fazlası bu.
+
+40
+00:03:10.230 --> 00:03:13.880
+Sonra, hiçbir uyarı vermeden, düşüş başlar.
+
+41
+00:03:13.880 --> 00:03:18.650
+Sayı inip çıkar, inip çıkar, ama bu kez inişler ağır basar.
+
+42
+00:03:18.650 --> 00:03:23.740
+Sonunda 16'ya, 8'e, 4'e, 2'ye ve 1'e varırız.
+
+43
+00:03:23.740 --> 00:03:26.430
+Toplam adım sayısı 111.
+
+44
+00:03:26.430 --> 00:03:36.800
+Yani yalnızca iki basamaklı bir sayı, yuvasına dönmek için 111 adımlık bir yolculuk yapıyor ve yolda kendinin 300 katından fazla yükseğe çıkıyor.
+
+45
+00:03:36.800 --> 00:03:41.090
+Bu yüzden bu dizilere bazen "dolu tanesi dizileri" deniyor.
+
+46
+00:03:41.090 --> 00:03:47.300
+Dolu taneleri bulutun içinde yukarı aşağı savrulup büyür ve sonunda mutlaka yere düşer.
+
+47
+00:03:47.300 --> 00:03:53.190
+Collatz dizileri de böyle: kaotik bir dans ediyor ama şimdiye kadar hepsi yere indi.
+
+48
+00:03:53.190 --> 00:03:57.160
+Asıl rahatsız edici olan da bu dansın öngörülemezliği.
+
+49
+00:03:57.160 --> 00:04:00.330
+26 sadece 10 adımda 1'e varıyor.
+
+50
+00:04:00.330 --> 00:04:04.780
+Hemen yanındaki 27'ninse 111 adıma ihtiyacı var.
+
+51
+00:04:04.780 --> 00:04:09.230
+Komşu sayılar birbirinden tamamen farklı yollar izleyebiliyor.
+
+52
+00:04:09.230 --> 00:04:15.120
+Kurala bakarak bir sayının ne kadar yükseleceğini ya da ne zaman ineceğini söylemek mümkün değil.
+
+53
+00:04:15.120 --> 00:04:18.770
+Bunu öğrenmenin tek yolu adımları tek tek atmak.
+
+54
+00:04:18.770 --> 00:04:21.460
+Yine de kaba bir sezgi kurmak mümkün.
+
+55
+00:04:21.460 --> 00:04:29.590
+Bir tek sayıyı üçle çarpıp bir eklediğinizde sonuç her zaman çifttir, yani hemen ardından en az bir kez ikiye bölersiniz.
+
+56
+00:04:29.590 --> 00:04:34.520
+Bu iki adımın birlikte etkisi sayıyı kabaca bir buçuk katına çıkarmak.
+
+57
+00:04:34.520 --> 00:04:41.210
+Ama çift sayıların bir kısmı iki kez, bir kısmı üç kez, bazıları daha çok kez ikiye bölünür.
+
+58
+00:04:41.210 --> 00:04:47.100
+Ortalamayı hesapladığınızda her tek adıma ortalama iki bölme düştüğünü görürsünüz.
+
+59
+00:04:47.100 --> 00:04:52.350
+Üçle çarpıp dörde bölmek, yani her turda dörtte üçüne inmek demek bu.
+
+60
+00:04:52.350 --> 00:04:57.120
+Kâğıt üzerinde, sayılar ortalamada küçülmeye mahkûm görünüyor.
+
+61
+00:04:57.120 --> 00:05:00.770
+Ama burada "ortalamada" sözcüğü kilit önemde.
+
+62
+00:05:00.770 --> 00:05:04.740
+Ortalama, tek tek her sayının ne yapacağını söylemez.
+
+63
+00:05:04.740 --> 00:05:10.630
+Ya yolu hep yukarı tırmanacak şekilde dizilmiş, sonsuza dek büyüyen tuhaf bir sayı varsa?
+
+64
+00:05:10.630 --> 00:05:17.160
+Ya da 1'e hiç uğramadan kendi içinde dönüp duran, henüz kimsenin görmediği başka bir döngü varsa?
+
+65
+00:05:17.160 --> 00:05:22.410
+Bir matematikçi için "neredeyse kesin" ile "kesin" arasında bir uçurum vardır.
+
+66
+00:05:22.410 --> 00:05:29.420
+İşte bu uçurum, çocuk oyunu gibi görünen bu soruyu matematiğin en ünlü açık problemlerinden biri yapıyor.
+
+67
+00:05:29.420 --> 00:05:34.830
+Bu soruyla karşılaşan herkesin ilk refleksi aynıdır: bilgisayar açıp denemek.
+
+68
+00:05:34.830 --> 00:05:39.280
+1950'lerden beri yapılan da tam olarak bu oldu.
+
+69
+00:05:39.280 --> 00:05:43.730
+Önce yüzler, sonra binler, sonra milyonlar tarandı.
+
+70
+00:05:43.730 --> 00:05:48.500
+Bilgisayarlar hızlandıkça sınır da kilometrelerce ileri itildi.
+
+71
+00:05:48.500 --> 00:05:53.590
+Bugün ulaşılan yer, insan aklının pek kavrayamayacağı kadar uzak.
+
+72
+00:05:53.590 --> 00:06:05.080
+Çek matematikçi ve bilgisayar bilimci David Barina'nın yürüttüğü bir hesaplama projesi 2020'de, 2 üzeri 68'den küçük bütün sayıların sonunda 1'e indiğini doğruladı.
+
+73
+00:06:05.080 --> 00:06:08.570
+Bu sayı kabaca 295 kentilyon.
+
+74
+00:06:08.570 --> 00:06:13.500
+Yani 295'in arkasına 18 sıfır daha ekleyin.
+
+75
+00:06:13.500 --> 00:06:19.870
+Dünyadaki bütün kumsallardaki kum tanelerini sayabilseydiniz bile bu sayıya yaklaşamazdınız.
+
+76
+00:06:19.870 --> 00:06:25.920
+Bu aralığın her sayısı denendi ve hepsi istisnasız 4, 2, 1 döngüsüne düştü.
+
+77
+00:06:25.920 --> 00:06:30.690
+Böyle bir sonuçtan sonra insan problemi çözülmüş saymak istiyor.
+
+78
+00:06:30.690 --> 00:06:38.980
+Ama matematik tarihinde, akıl almaz büyüklükteki sayılara kadar doğru görünen ve sonra çöken iddiaların hazin bir listesi var.
+
+79
+00:06:38.980 --> 00:06:47.750
+Asal sayılarla ilgili bazı tahminlerin ilk aykırı örneği, bugünkü bilgisayarların asla tarayamayacağı kadar büyük sayılarda saklanıyor.
+
+80
+00:06:47.750 --> 00:06:54.280
+295 kentilyon kulağa devasa geliyor ama sonsuzluğun yanında sıfırdan farksız.
+
+81
+00:06:54.280 --> 00:06:59.850
+Sonsuz sayıda tam sayı var ve biz bunların en başındaki ince bir dilime baktık.
+
+82
+00:06:59.850 --> 00:07:04.780
+Üstelik olası bir aykırı örneğin neye benzeyeceği de kafa karıştırıcı.
+
+83
+00:07:04.780 --> 00:07:08.750
+Collatz sanısını iki farklı şekilde yıkabilirsiniz.
+
+84
+00:07:08.750 --> 00:07:13.840
+Birincisi, durmaksızın büyüyen, hiç geri inmeyen bir sayı bulmak.
+
+85
+00:07:13.840 --> 00:07:18.770
+İkincisi, 1'e hiç uğramadan kendi etrafında dönen yeni bir döngü bulmak.
+
+86
+00:07:18.770 --> 00:07:25.460
+Bilgisayar taraması bu ikisinden yalnızca ilkine karşı biraz kanıt sunabilir, o da sınırlı.
+
+87
+00:07:25.460 --> 00:07:29.910
+Döngü tarafındaysa matematikçiler kuramsal araçlarla ilerledi.
+
+88
+00:07:29.910 --> 00:07:40.920
+1993'te Shalom Eliahou, böyle gizli bir döngü varsa en az 17 milyon 87 bin 915 adımdan oluşması gerektiğini gösterdi.
+
+89
+00:07:40.920 --> 00:07:44.890
+Sonraki çalışmalar bu alt sınırı çok daha yukarı çekti.
+
+90
+00:07:44.890 --> 00:07:49.020
+Yani 4, 2, 1'den başka bir döngü olamaz demiyoruz.
+
+91
+00:07:49.020 --> 00:07:56.830
+Diyebildiğimiz şu: varsa bile akıl almayacak kadar uzun ve akıl almayacak kadar büyük sayılardan geçen bir canavar olmalı.
+
+92
+00:07:56.830 --> 00:08:01.120
+Bu tablo, problemle uğraşanlarda tuhaf bir duygu bırakıyor.
+
+93
+00:08:01.120 --> 00:08:06.530
+Kanıtlar yığılıyor, yığılıyor, ama hiçbiri yeterli olmuyor.
+
+94
+00:08:06.530 --> 00:08:15.300
+Bu belirsizlik yıllar içinde efsanevi bir ün kazandı ve bu ünün bir kısmı bizzat problemle uğraşanların sözlerinden geliyor.
+
+95
+00:08:15.300 --> 00:08:20.230
+Japon asıllı matematikçi Shizuo Kakutani'nin anlattığı bir hikâye var.
+
+96
+00:08:20.230 --> 00:08:26.440
+Kakutani 1960'larda soruyu Yale Üniversitesi'nde dolaşıma sokmuş.
+
+97
+00:08:26.440 --> 00:08:33.610
+Anlattığına göre yaklaşık bir ay boyunca kampüsteki herkes bu soruyla uğraşmış ve kimse sonuç alamamış.
+
+98
+00:08:33.610 --> 00:08:46.860
+Benzer bir şey Chicago Üniversitesi'nde de yaşanınca ortalıkta yarı şaka bir söylenti dolaşmaya başlamış: bu problem, Amerikan matematiğini yavaşlatmak için Soğuk Savaş döneminde dışarıdan sızdırılmış bir oyalamaymış.
+
+99
+00:08:46.860 --> 00:08:48.910
+Tabii bu bir espri.
+
+100
+00:08:48.910 --> 00:08:54.320
+Ama soruya kapılmanın ne kadar kolay, kurtulmanın ne kadar zor olduğunu iyi anlatıyor.
+
+101
+00:08:54.320 --> 00:08:56.690
+Daha ciddi uyarılar da var.
+
+102
+00:08:56.690 --> 00:09:06.900
+Yirminci yüzyılın en üretken matematikçilerinden biri olan Paul Erdős'ün, bu problem hakkında matematiğin böyle sorulara henüz hazır olmadığını söylediği aktarılır.
+
+103
+00:09:06.900 --> 00:09:11.190
+Erdős, çözüm için 500 dolarlık bir ödül de koymuştu.
+
+104
+00:09:11.190 --> 00:09:24.760
+Problemi on yıllardır izleyen, üzerine kapsamlı derlemeler yazan Amerikalı matematikçi Jeffrey Lagarias da benzer bir sonuca vardı: bu soru, bugünkü matematiğin erişiminin tamamen dışında görünüyor.
+
+105
+00:09:24.760 --> 00:09:32.250
+Uzmanların genç araştırmacılara verdiği tavsiye bile meşhurdur: kariyerinizin başındaysanız bu probleme gömülmeyin.
+
+106
+00:09:32.250 --> 00:09:33.500
+Peki neden?
+
+107
+00:09:33.500 --> 00:09:39.390
+Neden bu kadar basit bir kural, insanlığın en güçlü matematiksel araçlarına direniyor?
+
+108
+00:09:39.390 --> 00:09:45.440
+Cevabın bir kısmı, kuralın iki farklı dünyayı birbirine çarpıştırmasında yatıyor.
+
+109
+00:09:45.440 --> 00:09:53.410
+İkiye bölmek, bir sayının ikili sistemdeki, yani yalnızca sıfır ve birlerle yazılmış hâlindeki yapısıyla ilgili bir işlem.
+
+110
+00:09:53.410 --> 00:09:57.860
+Üçle çarpıp bir eklemekse bu yapıyı tamamen karıştırıyor.
+
+111
+00:09:57.860 --> 00:10:06.950
+Sayıları ikili ya da üçlü düzende inceleyen araçlar çok güçlüdür, ama bu iki düzen birbirine karıştığında ortaya kaotik bir davranış çıkıyor.
+
+112
+00:10:06.950 --> 00:10:11.400
+Böyle bir karışımı denetim altına alacak genel bir kuram henüz yok.
+
+113
+00:10:11.400 --> 00:10:16.970
+Bir başka sorun da şu: bir sayının dizisini tahmin etmenin kısayolu yok gibi görünüyor.
+
+114
+00:10:16.970 --> 00:10:26.220
+Matematikte bir şeyi kanıtlamak çoğu zaman bir kalıp bulmak, bir değişmezi yakalamak, her adımda kesin olarak küçülen bir ölçü tanımlamak demektir.
+
+115
+00:10:26.220 --> 00:10:29.710
+Collatz dizilerinde böyle bir ölçü bulunamadı.
+
+116
+00:10:29.710 --> 00:10:35.600
+Sayılar bir yükselip bir alçalıyor ve her şey o sayının ince ayrıntılarına bağlı.
+
+117
+00:10:35.600 --> 00:10:39.090
+Bu ün, soruyu biraz da bir tuzağa çevirdi.
+
+118
+00:10:39.090 --> 00:10:45.300
+Her yıl dünyanın dört bir yanından amatör ve profesyonel pek çok kişi kanıt bulduğunu duyuruyor.
+
+119
+00:10:45.300 --> 00:10:51.510
+Bunların hepsi, şimdiye kadar, incelendiğinde bir yerinde gedik açık veren çalışmalar oldu.
+
+120
+00:10:51.510 --> 00:11:00.440
+Ödüller büyüdü: 2021'de bir Japon şirketi, Bakuage, çözüm için 120 milyon yenlik bir ödül açıkladı.
+
+121
+00:11:00.440 --> 00:11:04.730
+Ama ödül ne kadar büyürse büyüsün, soru yerinden kımıldamadı.
+
+122
+00:11:04.730 --> 00:11:08.860
+Gerçek ilerleme ise sessizce, kenarlardan geldi.
+
+123
+00:11:08.860 --> 00:11:19.710
+Matematikçiler tüm sayılar için kesin bir hüküm veremeyince, daha alçakgönüllü bir soru sordular: bütün sayılar için değilse bile, çoğu sayı için bir şey söyleyebilir miyiz?
+
+124
+00:11:19.710 --> 00:11:24.960
+Bu yeni yaklaşımın ilk ciddi adımı 1976'da geldi.
+
+125
+00:11:24.960 --> 00:11:33.090
+Amerikalı matematikçi Riho Terras, neredeyse bütün sayıların dizisinin bir noktada başlangıç değerinin altına indiğini gösterdi.
+
+126
+00:11:33.090 --> 00:11:40.100
+Buradaki "neredeyse bütün" ifadesi gündelik anlamıyla değil, kesin bir matematiksel anlamla kullanılıyor.
+
+127
+00:11:40.100 --> 00:11:43.910
+Sayıları giderek büyüyen bloklar hâlinde düşünün.
+
+128
+00:11:43.910 --> 00:11:48.360
+İstisnaların oranı, bloklar büyüdükçe sıfıra yaklaşıyor.
+
+129
+00:11:48.360 --> 00:11:52.010
+Bu, hiç istisna olmadığı anlamına gelmiyor.
+
+130
+00:11:52.010 --> 00:12:00.300
+Sonsuz sayıda istisna bile olabilir, ama bunlar sayıların arasında giderek seyrelen, kaybolan bir azınlık oluşturuyor.
+
+131
+00:12:00.300 --> 00:12:04.430
+Sonraki onyıllarda bu sonuç adım adım güçlendirildi.
+
+132
+00:12:04.430 --> 00:12:11.760
+Artık neredeyse her sayının sadece başlangıcının altına değil, ondan çok daha aşağıya indiği gösterilebiliyordu.
+
+133
+00:12:11.760 --> 00:12:18.130
+Ama her yeni sonuç, o sonuncu, belirleyici mesafeyi kat etmekte yetersiz kalıyordu.
+
+134
+00:12:18.130 --> 00:12:27.860
+Eylül 2019'da, dünyanın en çok tanınan matematikçilerinden biri olan Terence Tao, bu mesafeyi olabildiğince daraltan bir makale yayınladı.
+
+135
+00:12:27.860 --> 00:12:42.230
+Tao'nun gösterdiği şey kabaca şuydu: sonsuza doğru büyüyen hangi fonksiyonu seçerseniz seçin, ne kadar yavaş büyürse büyüsün, neredeyse bütün sayıların dizisi bir noktada o fonksiyonun değerinin altına iner.
+
+136
+00:12:42.230 --> 00:12:51.160
+Bunu somutlaştırmak için Tao'nun kendi seçtiği bir örnek var: sayının logaritmasının logaritmasının logaritmasının logaritması.
+
+137
+00:12:51.160 --> 00:12:55.130
+Bu, akıl almayacak kadar yavaş büyüyen bir değer.
+
+138
+00:12:55.130 --> 00:12:59.580
+Kentilyonlarca basamaklı bir sayı için bile tek haneli kalıyor.
+
+139
+00:12:59.580 --> 00:13:07.710
+Tao'nun sonucu şunu söylüyor: neredeyse her sayı, dizisinin bir yerinde bu kadar küçük bir değerin altına düşüyor.
+
+140
+00:13:07.710 --> 00:13:10.880
+Tao'nun kullandığı fikir de ilginçti.
+
+141
+00:13:10.880 --> 00:13:19.970
+Doğrudan tek tek sayıları izlemek yerine, sayıların dizinin ilerleyen adımlarında nasıl bir istatistiksel dağılım gösterdiğini inceledi.
+
+142
+00:13:19.970 --> 00:13:30.660
+Bunu yaparken, kısmi diferansiyel denklemlerde, yani ısının yayılması ya da dalgaların hareketi gibi olayları anlatan denklemlerde kullanılan bir tekniği ödünç aldı.
+
+143
+00:13:30.660 --> 00:13:37.190
+Bu teknikte, sistemin kaotik ayrıntıları yerine onun uzun vadede nasıl "karıştığına" bakılır.
+
+144
+00:13:37.190 --> 00:13:46.760
+Tao, Collatz dizilerinin de yeterince karıştığını, yani belirli bir kalıba takılmadan dağıldığını, dolayısıyla çoğu sayının aşağı çekildiğini gösterdi.
+
+145
+00:13:46.760 --> 00:13:52.810
+Makale bilim çevrelerinde büyük yankı uyandırdı ve 2022'de yayımlandı.
+
+146
+00:13:52.810 --> 00:13:58.540
+Ama Tao, sonucunu duyururken problemin çözülmediğinin de altını özellikle çizdi.
+
+147
+00:13:58.540 --> 00:14:03.150
+Çünkü "neredeyse hepsi" hâlâ "hepsi" değil.
+
+148
+00:14:03.150 --> 00:14:07.760
+Seyrelerek kaybolan o istisnai sayılar kümesi boş olmayabilir.
+
+149
+00:14:07.760 --> 00:14:11.890
+Ve Collatz sanısının yıkılması için tek bir sayı yeterli.
+
+150
+00:14:11.890 --> 00:14:18.420
+Bir milyar tane sayı kurala uysa da, tek bir dik kafalı sayı sonsuza kadar tırmansa sanı çöker.
+
+151
+00:14:18.420 --> 00:14:24.310
+Tao'nun yöntemi doğası gereği istatistiksel olduğu için, bu tek sayıyı yakalayamıyor.
+
+152
+00:14:24.310 --> 00:14:32.760
+Tao da açık yüreklilikle, bu tür yöntemlerin tam bir kanıta götürmesinin beklenmediğini, bunun için yeni bir fikir gerektiğini söyledi.
+
+153
+00:14:32.760 --> 00:14:35.770
+Peki ya o yeni fikir hiç gelmeyecekse?
+
+154
+00:14:35.770 --> 00:14:40.540
+Ya bu soru, ilkesel olarak cevaplanamayacak türden bir soruysa?
+
+155
+00:14:40.540 --> 00:14:48.030
+Bu ihtimali ciddiye alan ilk kişi, 1972'de İngiliz matematikçi John Horton Conway oldu.
+
+156
+00:14:48.030 --> 00:14:52.800
+Bunu anlamak için önce "karar verilemezlik" kavramını açmak gerekiyor.
+
+157
+00:14:52.800 --> 00:15:02.850
+1930'larda Alan Turing ve başkaları, bazı soruların hiçbir algoritmayla, hiçbir bilgisayar programıyla genel olarak cevaplanamayacağını gösterdi.
+
+158
+00:15:02.850 --> 00:15:12.260
+En ünlü örnek şu: elinize bir program ve bir girdi verildiğinde, programın bir gün durup durmayacağını her zaman söyleyen genel bir yöntem yoktur.
+
+159
+00:15:12.260 --> 00:15:15.430
+Böyle sorulara karar verilemez sorular denir.
+
+160
+00:15:15.430 --> 00:15:20.040
+Conway, Collatz kuralının genelleştirilmiş bir hâlini ele aldı.
+
+161
+00:15:20.040 --> 00:15:29.770
+Kurallar yalnızca çift ve tek ayrımına bağlı değil, sayının üçe, dörde, beşe ya da başka bir sayıya bölümünden kalana göre değişebiliyordu.
+
+162
+00:15:29.770 --> 00:15:33.900
+Her kalan için sayıyı belirli bir kesirle çarpıyordunuz.
+
+163
+00:15:33.900 --> 00:15:42.350
+Conway'in gösterdiği şaşırtıcıydı: bu tür basit görünen kurallar, aslında her türlü hesaplamayı yapabilen bir bilgisayar kadar güçlüydü.
+
+164
+00:15:42.350 --> 00:15:49.200
+Yani uygun kurallar seçerek bir Collatz benzeri diziyle istediğiniz bilgisayar programını taklit edebiliyordunuz.
+
+165
+00:15:49.200 --> 00:15:58.450
+Bunun sonucu da kaçınılmazdı: bu genel aile için "bu dizi bir gün 1'e varır mı?" sorusuna her durumda cevap veren bir yöntem olamazdı.
+
+166
+00:15:58.450 --> 00:16:06.740
+Conway daha sonra bu fikirden yola çıkarak, yalnızca kesirlerden oluşan bir listeyle çalışan, şakacı bir programlama dili bile kurdu.
+
+167
+00:16:06.740 --> 00:16:12.150
+2007'de Stuart Kurtz ve Janos Simon bu sonucu daha da keskinleştirdi.
+
+168
+00:16:12.150 --> 00:16:23.640
+Collatz benzeri kurallar ailesinde "her başlangıç sayısı sonunda 1'e varır mı?" sorusunun, karar verilemez sorular arasında bile özellikle zor bir sınıfa ait olduğunu gösterdiler.
+
+169
+00:16:23.640 --> 00:16:27.450
+Burada dikkat edilmesi gereken çok önemli bir ayrım var.
+
+170
+00:16:27.450 --> 00:16:34.140
+Conway'in ve Kurtz ile Simon'ın sonuçları, Collatz kuralının kendisinin karar verilemez olduğunu kanıtlamıyor.
+
+171
+00:16:34.140 --> 00:16:40.670
+Kanıtladıkları şey, Collatz kuralının içinde yaşadığı geniş ailenin genel olarak karar verilemez olduğu.
+
+172
+00:16:40.670 --> 00:16:49.280
+Bizim tanıdığımız üç kat artı bir, bu ailenin tek bir üyesi ve bu üyenin özel olarak cevaplanabilir olması hâlâ mümkün.
+
+173
+00:16:49.280 --> 00:16:56.770
+Ama artık şunu biliyoruz: Collatz problemi, matematiğin bazı en derin sınırlarına çok yakın bir mahallede oturuyor.
+
+174
+00:16:56.770 --> 00:16:59.300
+Belki bir gün bir kanıt gelecek.
+
+175
+00:16:59.300 --> 00:17:06.470
+Belki de sanı doğru olduğu hâlde, bugünkü matematiğin temel aksiyomlarıyla kanıtlanamayacağı ortaya çıkacak.
+
+176
+00:17:06.470 --> 00:17:11.880
+Bu ikinci ihtimal şu an yalnızca bir spekülasyon, kimse bunu göstermiş değil.
+
+177
+00:17:11.880 --> 00:17:15.850
+Ama Conway'den sonra artık düşünülemez bir ihtimal de değil.
+
+178
+00:17:15.850 --> 00:17:20.460
+Bu, Collatz probleminin bize bıraktığı asıl mirası da gösteriyor.
+
+179
+00:17:20.460 --> 00:17:25.710
+Bu soru, karmaşıklığın nereden geldiğine dair sezgilerimizi altüst ediyor.
+
+180
+00:17:25.710 --> 00:17:31.280
+Biz karmaşık davranışın karmaşık kurallardan doğduğunu düşünmeye eğilimliyiz.
+
+181
+00:17:31.280 --> 00:17:37.810
+Collatz bunun tersini fısıldıyor: iki satırlık bir kural, sonsuz bir öngörülemezlik üretebilir.
+
+182
+00:17:37.810 --> 00:17:41.460
+Aynı ders bugün başka alanlarda da karşımıza çıkıyor.
+
+183
+00:17:41.460 --> 00:17:54.550
+Hücresel otomatlarda, yani her hücrenin komşularına bakarak basit kurallarla değiştiği ızgaralarda, ya da hava durumu gibi kaotik sistemlerde de basit kurallar sınırsız karmaşıklık doğuruyor.
+
+184
+00:17:54.550 --> 00:18:03.320
+Bugün bu problem, bilgisayar destekli kanıt araçlarının ve yapay zekâ destekli matematik araştırmalarının da sık sık sınandığı bir hedef.
+
+185
+00:18:03.320 --> 00:18:09.690
+Kimisi problemi sonlu sayıda durumla ifade edip makinelerin otomatik olarak kanıt aramasını deniyor.
+
+186
+00:18:09.690 --> 00:18:17.980
+Bu çabalar henüz problemi çözmedi ama Collatz'ı, matematiğin araçlarının nereye kadar uzandığını ölçen bir mihenk taşına çevirdi.
+
+187
+00:18:17.980 --> 00:18:23.550
+Ve belki de en güzel tarafı, bu sınırın hâlâ herkesin erişiminde olması.
+
+188
+00:18:23.550 --> 00:18:28.640
+Bir kâğıt, bir kalem ve aklınızdan tuttuğunuz herhangi bir sayı yeterli.
+
+189
+00:18:28.640 --> 00:18:37.250
+Tıpkı 27'nin 111 adımlık yolculuğu gibi, attığınız her adım sizi matematiğin en derin sorularından birinin tam kıyısına götürüyor.
+
+190
+00:18:37.250 --> 00:18:42.660
+O kıyıdan öteye bakan ilk kişinin kim olacağını ise henüz kimse bilmiyor.
+
+191
+00:18:42.660 --> 00:18:45.990
+Nöron Bilim'de bugünkü bölümün sonuna geldik.
+
+192
+00:18:45.990 --> 00:18:49.160
+Yeni bir hikâyede yeniden buluşmak üzere.

@@ -1,0 +1,84 @@
+[MOOD: kesif]
+Bir sayı seçin. Çiftse ikiye bölün, tekse üçle çarpıp bir ekleyin ve bunu tekrarlayın. Bugüne kadar denenen her sayı er ya da geç bire düştü, ama dünyanın en iyi matematikçileri hiçbir sayının sonsuza kadar kaçamayacağını hâlâ kanıtlayamadı. Pol Erdöş'e göre matematik bu tür sorulara henüz hazır değildi.
+
+[JINGLE] jingle/haberjingle.mp3
+
+[MOOD: kesif]
+Bir kâğıt alın ve aklınızdan herhangi bir pozitif tam sayı tutun. Şimdi yalnızca iki kural uygulayacağız. Sayı çiftse ikiye bölün. Sayı tekse üçle çarpın, bir ekleyin. Sonra çıkan sonuca aynı kuralları yeniden uygulayın ve böyle devam edin.
+
+Diyelim ki altı ile başladınız. altı çift, yarısı üç. üç tek, üç katı dokuz, bir fazlası on. onun yarısı beş. beş tek, üç katı artı bir on altı. Sonra sekiz, dört, iki ve bir. Bir'e ulaştığınızda bir şey daha fark edeceksiniz. bir tek olduğu için üç katı artı bir dört eder, dörtten ikiye, ikiden yeniden bire düşersiniz. Yani dört, iki, bir diye dönen küçük bir döngüye kapılmışsınızdır ve oradan bir daha çıkamazsınız.
+
+Bunu bir ilkokul öğrencisine beş dakikada anlatabilirsiniz. Soru da aynı ölçüde basit. Hangi sayıyla başlarsanız başlayın, sonunda her zaman bire varır mısınız? Matematikçiler bu soruya yaklaşık doksan yıldır kesin bir cevap veremiyor.
+
+Problemin en çok bilinen adı, onu bin dokuz yüz otuzlarda, henüz genç bir araştırmacıyken defterine yazan Alman matematikçi Lotar Kollats'tan geliyor. Ama soru kuşaktan kuşağa, kongreden kongreye ağızdan ağıza yayıldığı için birçok ad almış. Kimisi "üçn artı bir problemi" der, kimisi Syracuse Üniversitesi'nde dolaştığı için "Syracuse problemi" der. Helmut Hasse, Stanislav Ulam ve Şizuo Kakutani'nin adlarıyla da anıldığı olmuştur. Bu adların kalabalığı bir şey anlatıyor. Bu soru hiçbir zaman tek bir masada kalmadı, ona bakan herkes onu bir sonrakine taşıdı.
+
+Peki bu kadar basit bir kural neden bu kadar inatçı? Bunu görmenin en iyi yolu, küçük ve masum görünen bir sayıyı izlemek. yirmi yediyi deneyelim.
+
+yirmi yedi tek, üç katı artı bir seksen iki eder. seksen ikinin yarısı kırk bir. kırk birden yüz yirmi dörde çıkarız, sonra altmış ikiye, otuz bire iniriz. otuz birden doksan dörde, kırk yediye, yüz kırk ikiye, yetmiş bire, iki yüz on dörde, yüz yediye, üç yüz yirmi ikiye... Sayı bir yükselip bir alçalıyor ama gidişat endişe verici, çünkü genel olarak yukarı tırmanıyor. Birkaç düzine adım sonra binli sayılara geçeriz. Bir ara dokuz bin iki yüz otuz ikiye kadar fırlarız. Başladığımız sayının üç yüz katından fazlası bu.
+
+Sonra, hiçbir uyarı vermeden, düşüş başlar. Sayı inip çıkar, inip çıkar, ama bu kez inişler ağır basar. Sonunda on altıya, sekize, dörde, ikiye ve bire varırız. Toplam adım sayısı yüz on bir. Yani yalnızca iki basamaklı bir sayı, yuvasına dönmek için yüz on bir adımlık bir yolculuk yapıyor ve yolda kendinin üç yüz katından fazla yükseğe çıkıyor.
+
+Bu yüzden bu dizilere bazen "dolu tanesi dizileri" deniyor. Dolu taneleri bulutun içinde yukarı aşağı savrulup büyür ve sonunda mutlaka yere düşer. Kollats dizileri de böyle: kaotik bir dans ediyor ama şimdiye kadar hepsi yere indi.
+
+Asıl rahatsız edici olan da bu dansın öngörülemezliği. yirmi altı sadece on adımda bire varıyor. Hemen yanındaki yirmi yedininse yüz on bir adıma ihtiyacı var. Komşu sayılar birbirinden tamamen farklı yollar izleyebiliyor. Kurala bakarak bir sayının ne kadar yükseleceğini ya da ne zaman ineceğini söylemek mümkün değil. Bunu öğrenmenin tek yolu adımları tek tek atmak.
+
+Yine de kaba bir sezgi kurmak mümkün. Bir tek sayıyı üçle çarpıp bir eklediğinizde sonuç her zaman çifttir, yani hemen ardından en az bir kez ikiye bölersiniz. Bu iki adımın birlikte etkisi sayıyı kabaca bir buçuk katına çıkarmak. Ama çift sayıların bir kısmı iki kez, bir kısmı üç kez, bazıları daha çok kez ikiye bölünür. Ortalamayı hesapladığınızda her tek adıma ortalama iki bölme düştüğünü görürsünüz. Üçle çarpıp dörde bölmek, yani her turda dörtte üçüne inmek demek bu. Kâğıt üzerinde, sayılar ortalamada küçülmeye mahkûm görünüyor.
+
+Ama burada "ortalamada" sözcüğü kilit önemde. Ortalama, tek tek her sayının ne yapacağını söylemez. Ya yolu hep yukarı tırmanacak şekilde dizilmiş, sonsuza dek büyüyen tuhaf bir sayı varsa? Ya da bire hiç uğramadan kendi içinde dönüp duran, henüz kimsenin görmediği başka bir döngü varsa? Bir matematikçi için "neredeyse kesin" ile "kesin" arasında bir uçurum vardır. İşte bu uçurum, çocuk oyunu gibi görünen bu soruyu matematiğin en ünlü açık problemlerinden biri yapıyor.
+
+[MOOD: gerilim]
+Bu soruyla karşılaşan herkesin ilk refleksi aynıdır: bilgisayar açıp denemek. bin dokuz yüz ellilerden beri yapılan da tam olarak bu oldu. Önce yüzler, sonra binler, sonra milyonlar tarandı. Bilgisayarlar hızlandıkça sınır da kilometrelerce ileri itildi.
+
+Bugün ulaşılan yer, insan aklının pek kavrayamayacağı kadar uzak. Çek matematikçi ve bilgisayar bilimci David Barina'nın yürüttüğü bir hesaplama projesi iki bin yirmide, iki üzeri altmış sekizden küçük bütün sayıların sonunda bire indiğini doğruladı. Bu sayı kabaca iki yüz doksan beş kentilyon. Yani iki yüz doksan beşin arkasına on sekiz sıfır daha ekleyin. Dünyadaki bütün kumsallardaki kum tanelerini sayabilseydiniz bile bu sayıya yaklaşamazdınız. Bu aralığın her sayısı denendi ve hepsi istisnasız dört, iki, bir döngüsüne düştü.
+
+Böyle bir sonuçtan sonra insan problemi çözülmüş saymak istiyor. Ama matematik tarihinde, akıl almaz büyüklükteki sayılara kadar doğru görünen ve sonra çöken iddiaların hazin bir listesi var. Asal sayılarla ilgili bazı tahminlerin ilk aykırı örneği, bugünkü bilgisayarların asla tarayamayacağı kadar büyük sayılarda saklanıyor. iki yüz doksan beş kentilyon kulağa devasa geliyor ama sonsuzluğun yanında sıfırdan farksız. Sonsuz sayıda tam sayı var ve biz bunların en başındaki ince bir dilime baktık.
+
+Üstelik olası bir aykırı örneğin neye benzeyeceği de kafa karıştırıcı. Kollats sanısını iki farklı şekilde yıkabilirsiniz. Birincisi, durmaksızın büyüyen, hiç geri inmeyen bir sayı bulmak. İkincisi, bire hiç uğramadan kendi etrafında dönen yeni bir döngü bulmak. Bilgisayar taraması bu ikisinden yalnızca ilkine karşı biraz kanıt sunabilir, o da sınırlı. Döngü tarafındaysa matematikçiler kuramsal araçlarla ilerledi. bin dokuz yüz doksan üçte Şalom Eliyahu, böyle gizli bir döngü varsa en az on yedi milyon seksen yedi bin dokuz yüz on beş adımdan oluşması gerektiğini gösterdi. Sonraki çalışmalar bu alt sınırı çok daha yukarı çekti. Yani dört, iki, birden başka bir döngü olamaz demiyoruz. Diyebildiğimiz şu: varsa bile akıl almayacak kadar uzun ve akıl almayacak kadar büyük sayılardan geçen bir canavar olmalı.
+
+Bu tablo, problemle uğraşanlarda tuhaf bir duygu bırakıyor. Kanıtlar yığılıyor, yığılıyor, ama hiçbiri yeterli olmuyor. Bu belirsizlik yıllar içinde efsanevi bir ün kazandı ve bu ünün bir kısmı bizzat problemle uğraşanların sözlerinden geliyor.
+
+Japon asıllı matematikçi Şizuo Kakutani'nin anlattığı bir hikâye var. Kakutani bin dokuz yüz altmışlarda soruyu Yale Üniversitesi'nde dolaşıma sokmuş. Anlattığına göre yaklaşık bir ay boyunca kampüsteki herkes bu soruyla uğraşmış ve kimse sonuç alamamış. Benzer bir şey Chicago Üniversitesi'nde de yaşanınca ortalıkta yarı şaka bir söylenti dolaşmaya başlamış: bu problem, Amerikan matematiğini yavaşlatmak için Soğuk Savaş döneminde dışarıdan sızdırılmış bir oyalamaymış. Tabii bu bir espri. Ama soruya kapılmanın ne kadar kolay, kurtulmanın ne kadar zor olduğunu iyi anlatıyor.
+
+Daha ciddi uyarılar da var. Yirminci yüzyılın en üretken matematikçilerinden biri olan Pol Erdöş'ün, bu problem hakkında matematiğin böyle sorulara henüz hazır olmadığını söylediği aktarılır. Erdöş, çözüm için beş yüz dolarlık bir ödül de koymuştu. Problemi on yıllardır izleyen, üzerine kapsamlı derlemeler yazan Amerikalı matematikçi Jeffrey Lagarias da benzer bir sonuca vardı: bu soru, bugünkü matematiğin erişiminin tamamen dışında görünüyor. Uzmanların genç araştırmacılara verdiği tavsiye bile meşhurdur: kariyerinizin başındaysanız bu probleme gömülmeyin.
+
+Peki neden? Neden bu kadar basit bir kural, insanlığın en güçlü matematiksel araçlarına direniyor?
+
+Cevabın bir kısmı, kuralın iki farklı dünyayı birbirine çarpıştırmasında yatıyor. İkiye bölmek, bir sayının ikili sistemdeki, yani yalnızca sıfır ve birlerle yazılmış hâlindeki yapısıyla ilgili bir işlem. Üçle çarpıp bir eklemekse bu yapıyı tamamen karıştırıyor. Sayıları ikili ya da üçlü düzende inceleyen araçlar çok güçlüdür, ama bu iki düzen birbirine karıştığında ortaya kaotik bir davranış çıkıyor. Böyle bir karışımı denetim altına alacak genel bir kuram henüz yok.
+
+Bir başka sorun da şu: bir sayının dizisini tahmin etmenin kısayolu yok gibi görünüyor. Matematikte bir şeyi kanıtlamak çoğu zaman bir kalıp bulmak, bir değişmezi yakalamak, her adımda kesin olarak küçülen bir ölçü tanımlamak demektir. Kollats dizilerinde böyle bir ölçü bulunamadı. Sayılar bir yükselip bir alçalıyor ve her şey o sayının ince ayrıntılarına bağlı.
+
+Bu ün, soruyu biraz da bir tuzağa çevirdi. Her yıl dünyanın dört bir yanından amatör ve profesyonel pek çok kişi kanıt bulduğunu duyuruyor. Bunların hepsi, şimdiye kadar, incelendiğinde bir yerinde gedik açık veren çalışmalar oldu. Ödüller büyüdü: iki bin yirmi birde bir Japon şirketi, Bakuage, çözüm için yüz yirmi milyon yenlik bir ödül açıkladı. Ama ödül ne kadar büyürse büyüsün, soru yerinden kımıldamadı.
+
+Gerçek ilerleme ise sessizce, kenarlardan geldi. Matematikçiler tüm sayılar için kesin bir hüküm veremeyince, daha alçakgönüllü bir soru sordular: bütün sayılar için değilse bile, çoğu sayı için bir şey söyleyebilir miyiz?
+
+[MOOD: kesif]
+Bu yeni yaklaşımın ilk ciddi adımı bin dokuz yüz yetmiş altıda geldi. Amerikalı matematikçi Riho Terras, neredeyse bütün sayıların dizisinin bir noktada başlangıç değerinin altına indiğini gösterdi. Buradaki "neredeyse bütün" ifadesi gündelik anlamıyla değil, kesin bir matematiksel anlamla kullanılıyor. Sayıları giderek büyüyen bloklar hâlinde düşünün. İstisnaların oranı, bloklar büyüdükçe sıfıra yaklaşıyor. Bu, hiç istisna olmadığı anlamına gelmiyor. Sonsuz sayıda istisna bile olabilir, ama bunlar sayıların arasında giderek seyrelen, kaybolan bir azınlık oluşturuyor.
+
+Sonraki onyıllarda bu sonuç adım adım güçlendirildi. Artık neredeyse her sayının sadece başlangıcının altına değil, ondan çok daha aşağıya indiği gösterilebiliyordu. Ama her yeni sonuç, o sonuncu, belirleyici mesafeyi kat etmekte yetersiz kalıyordu.
+
+Eylül iki bin on dokuzda, dünyanın en çok tanınan matematikçilerinden biri olan Terence Tao, bu mesafeyi olabildiğince daraltan bir makale yayınladı. Tao'nun gösterdiği şey kabaca şuydu: sonsuza doğru büyüyen hangi fonksiyonu seçerseniz seçin, ne kadar yavaş büyürse büyüsün, neredeyse bütün sayıların dizisi bir noktada o fonksiyonun değerinin altına iner. Bunu somutlaştırmak için Tao'nun kendi seçtiği bir örnek var: sayının logaritmasının logaritmasının logaritmasının logaritması. Bu, akıl almayacak kadar yavaş büyüyen bir değer. Kentilyonlarca basamaklı bir sayı için bile tek haneli kalıyor. Tao'nun sonucu şunu söylüyor: neredeyse her sayı, dizisinin bir yerinde bu kadar küçük bir değerin altına düşüyor.
+
+Tao'nun kullandığı fikir de ilginçti. Doğrudan tek tek sayıları izlemek yerine, sayıların dizinin ilerleyen adımlarında nasıl bir istatistiksel dağılım gösterdiğini inceledi. Bunu yaparken, kısmi diferansiyel denklemlerde, yani ısının yayılması ya da dalgaların hareketi gibi olayları anlatan denklemlerde kullanılan bir tekniği ödünç aldı. Bu teknikte, sistemin kaotik ayrıntıları yerine onun uzun vadede nasıl "karıştığına" bakılır. Tao, Kollats dizilerinin de yeterince karıştığını, yani belirli bir kalıba takılmadan dağıldığını, dolayısıyla çoğu sayının aşağı çekildiğini gösterdi. Makale bilim çevrelerinde büyük yankı uyandırdı ve iki bin yirmi ikide yayımlandı.
+
+Ama Tao, sonucunu duyururken problemin çözülmediğinin de altını özellikle çizdi. Çünkü "neredeyse hepsi" hâlâ "hepsi" değil. Seyrelerek kaybolan o istisnai sayılar kümesi boş olmayabilir. Ve Kollats sanısının yıkılması için tek bir sayı yeterli. Bir milyar tane sayı kurala uysa da, tek bir dik kafalı sayı sonsuza kadar tırmansa sanı çöker. Tao'nun yöntemi doğası gereği istatistiksel olduğu için, bu tek sayıyı yakalayamıyor. Tao da açık yüreklilikle, bu tür yöntemlerin tam bir kanıta götürmesinin beklenmediğini, bunun için yeni bir fikir gerektiğini söyledi.
+
+Peki ya o yeni fikir hiç gelmeyecekse? Ya bu soru, ilkesel olarak cevaplanamayacak türden bir soruysa? Bu ihtimali ciddiye alan ilk kişi, bin dokuz yüz yetmiş ikide İngiliz matematikçi John Horton Conway oldu.
+
+Bunu anlamak için önce "karar verilemezlik" kavramını açmak gerekiyor. bin dokuz yüz otuzlarda Alan Turing ve başkaları, bazı soruların hiçbir algoritmayla, hiçbir bilgisayar programıyla genel olarak cevaplanamayacağını gösterdi. En ünlü örnek şu: elinize bir program ve bir girdi verildiğinde, programın bir gün durup durmayacağını her zaman söyleyen genel bir yöntem yoktur. Böyle sorulara karar verilemez sorular denir.
+
+Conway, Kollats kuralının genelleştirilmiş bir hâlini ele aldı. Kurallar yalnızca çift ve tek ayrımına bağlı değil, sayının üçe, dörde, beşe ya da başka bir sayıya bölümünden kalana göre değişebiliyordu. Her kalan için sayıyı belirli bir kesirle çarpıyordunuz. Conway'in gösterdiği şaşırtıcıydı: bu tür basit görünen kurallar, aslında her türlü hesaplamayı yapabilen bir bilgisayar kadar güçlüydü. Yani uygun kurallar seçerek bir Kollats benzeri diziyle istediğiniz bilgisayar programını taklit edebiliyordunuz. Bunun sonucu da kaçınılmazdı: bu genel aile için "bu dizi bir gün bire varır mı?" sorusuna her durumda cevap veren bir yöntem olamazdı. Conway daha sonra bu fikirden yola çıkarak, yalnızca kesirlerden oluşan bir listeyle çalışan, şakacı bir programlama dili bile kurdu.
+
+iki bin yedide Stuart Kurtz ve Yanoş Simon bu sonucu daha da keskinleştirdi. Kollats benzeri kurallar ailesinde "her başlangıç sayısı sonunda bire varır mı?" sorusunun, karar verilemez sorular arasında bile özellikle zor bir sınıfa ait olduğunu gösterdiler.
+
+Burada dikkat edilmesi gereken çok önemli bir ayrım var. Conway'in ve Kurtz ile Simon'ın sonuçları, Kollats kuralının kendisinin karar verilemez olduğunu kanıtlamıyor. Kanıtladıkları şey, Kollats kuralının içinde yaşadığı geniş ailenin genel olarak karar verilemez olduğu. Bizim tanıdığımız üç kat artı bir, bu ailenin tek bir üyesi ve bu üyenin özel olarak cevaplanabilir olması hâlâ mümkün. Ama artık şunu biliyoruz: Kollats problemi, matematiğin bazı en derin sınırlarına çok yakın bir mahallede oturuyor. Belki bir gün bir kanıt gelecek. Belki de sanı doğru olduğu hâlde, bugünkü matematiğin temel aksiyomlarıyla kanıtlanamayacağı ortaya çıkacak. Bu ikinci ihtimal şu an yalnızca bir spekülasyon, kimse bunu göstermiş değil. Ama Conway'den sonra artık düşünülemez bir ihtimal de değil.
+
+Bu, Kollats probleminin bize bıraktığı asıl mirası da gösteriyor. Bu soru, karmaşıklığın nereden geldiğine dair sezgilerimizi altüst ediyor. Biz karmaşık davranışın karmaşık kurallardan doğduğunu düşünmeye eğilimliyiz. Kollats bunun tersini fısıldıyor: iki satırlık bir kural, sonsuz bir öngörülemezlik üretebilir. Aynı ders bugün başka alanlarda da karşımıza çıkıyor. Hücresel otomatlarda, yani her hücrenin komşularına bakarak basit kurallarla değiştiği ızgaralarda, ya da hava durumu gibi kaotik sistemlerde de basit kurallar sınırsız karmaşıklık doğuruyor.
+
+Bugün bu problem, bilgisayar destekli kanıt araçlarının ve yapay zekâ destekli matematik araştırmalarının da sık sık sınandığı bir hedef. Kimisi problemi sonlu sayıda durumla ifade edip makinelerin otomatik olarak kanıt aramasını deniyor. Bu çabalar henüz problemi çözmedi ama Kollats'ı, matematiğin araçlarının nereye kadar uzandığını ölçen bir mihenk taşına çevirdi.
+
+Ve belki de en güzel tarafı, bu sınırın hâlâ herkesin erişiminde olması. Bir kâğıt, bir kalem ve aklınızdan tuttuğunuz herhangi bir sayı yeterli. Tıpkı yirmi yedinin yüz on bir adımlık yolculuğu gibi, attığınız her adım sizi matematiğin en derin sorularından birinin tam kıyısına götürüyor. O kıyıdan öteye bakan ilk kişinin kim olacağını ise henüz kimse bilmiyor.
+
+[MOOD: sakin]
+Nöron Bilim'de bugünkü bölümün sonuna geldik. Yeni bir hikâyede yeniden buluşmak üzere.
+
+[JINGLE] jingle/haberjingle.mp3
