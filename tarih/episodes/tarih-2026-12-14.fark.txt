@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-14.mp3
+
+beklenen 3168 kelime | duyulan 3168 kelime | eşleşme %95.9
+sayı ifadesi: metinde 312, duyulanda 255  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...dokunulmamış erzak ambarları buldular
+      metin  : sağ
+      duyulan: sağa
+  REPLACE  ...tek adama borçluyuz romalıların
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...diye andığı asıl adı
+      metin  : yosef
+      duyulan: joseph
+  REPLACE  ...matityahu olan yahudi tarihçiye
+      metin  : yosefus
+      duyulan: josephus
+  INSERT   ...ilk tahkim eden herodes
+      metin  : (yok)
+      duyulan: yıl
+  REPLACE  ...giderken ailesini annesini nişanlısı
+      metin  : mariamne
+      duyulan: maryamne
+  REPLACE  ...un kuvvetleri kayayı kuşattı
+      metin  : yosefus a
+      duyulan: yusuf usa
+  REPLACE  ...oluşan ambar bloğu yükseliyordu
+      metin  : yosefus
+      duyulan: josefus
+  REPLACE  ...akar herodes in ustaları
+      metin  : batıdaki
+      duyulan: bağatıdaki
+  REPLACE  ...hem barınak olarak kullanılabiliyordu
+      metin  : yosefus
+      duyulan: josefus
+  REPLACE  ...kıvrılarak yükselen dar patikaydı
+      metin  : yosefus
+      duyulan: josefus
+  REPLACE  ...başlarında menahem in akrabası
+      metin  : eleazar
+      duyulan: el azhar
+  REPLACE  ...in akrabası eleazar ben
+      metin  : yair
+      duyulan: yahir
+  REPLACE  ...yair vardı bu grubu
+      metin  : yosefus
+      duyulan: josefus
+  REPLACE  ...bildiğimiz hemen her şey
+      metin  : yosefus
+      duyulan: josefus
+  REPLACE  ...yosefus tan gelir ve
+      metin  : yosefus
+      duyulan: josefus
+  REPLACE  ...teki savaşa pek karışmadılar
+      metin  : yosefus
+      duyulan: josefus
+  REPLACE  ...hamursuz bayramı sırasında saldırdılar
+      metin  : yosefus
+      duyulan: josefus
+  REPLACE  ...hala direniyordu yeni vali
+      metin  : lukilius
+      duyulan: lucilius
+  REPLACE  ...deniz in doğu kıyısındaki
+      metin  : makheros
+      duyulan: makeros
+  REPLACE  ...bassus görevdeyken öldü yerine
+      metin  : lukius
+      duyulan: lucius
+  REPLACE  ...doğru yola çıkardı legio
+      metin  : dekima
+      duyulan: decima
+  REPLACE  ...arasında olduğunu tahmin eder
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...yaparsın kayanın batı tarafında
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...batı tarafında yosefus un
+      metin  : leuke
+      duyulan: leuque
+  REPLACE  ...rampa yavaş yavaş yükseliyordu
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...romalıların eklediği yapay dolgu
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...iyi okuduklarını gösterir ama
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...kadar sürdüğü de tartışmalıdır
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...bu çorak arazide yazın
+      metin  : acımasız
+      duyulan: acıması
+  REPLACE  ...ama savunmacılar boş durmamıştı
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...kuru ahşap kolayca tutuştu
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...savunmacıların duvarına geri sürdü
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...tepesinde neler olduğunu yalnızca
+      metin  : yosefus tan
+      duyulan: josephustan
+  REPLACE  ...yalnızca yosefus tan biliyoruz
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...sözlerdir bunu akılda tutarak
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...artık imkansız olduğunu anlamıştı
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...nın bıraktığı son lütuftu
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...konuşma bittiğinde diye yazar
+      metin  : yosefus
+      duyulan: josephus
+  REPLACE  ...koyulmak için acele ettiler
+      metin  : yosefus
+      duyulan: josephus
+  ... ve 29 fark daha
+
+metinde olup DUYULMAYAN: 70 kelime | duyulup metinde OLMAYAN: 79
+bölme/birleşme farkı (hata değil, elendi): 37
+
+duyulan metin: tarih-2026-12-14.duyulan.txt
