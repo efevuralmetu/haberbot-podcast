@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-14.mp3
+
+beklenen 2371 kelime | duyulan 2370 kelime | eşleşme %93.2
+sayı ifadesi: metinde 364, duyulanda 223  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...geldi nüfus kağıdındaki adı
+      metin  : amalie ydi
+      duyulan: amalia idi
+  REPLACE  ...ama ailesi hep adıyla
+      metin  : emmy
+      duyulan: emmi
+  REPLACE  ...emmy diye seslendi babası
+      metin  : maks
+      duyulan: max
+  REPLACE  ...matematikçiydi annesi i da
+      metin  : amalya
+      duyulan: amalia
+  REPLACE  ...i da amalya kaufman
+      metin  : köln ün
+      duyulan: köylün
+  REPLACE  ...tüccar ailesinden geliyordu evde
+      metin  : emmy
+      duyulan: emmi
+  REPLACE  ...erkek kardeş büyüdü bunlardan
+      metin  : frits
+      duyulan: fritz
+  REPLACE  ...da ileride matematikçi olacaktı
+      metin  : emmy
+      duyulan: emmi
+  REPLACE  ...belki öğretmenlik sonra evlilik
+      metin  : emmy
+      duyulan: emmi
+  INSERT   ...kurulu yalnızca yıl önce
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...tek tek izin vermesiyle
+      metin  : emmy
+      duyulan: emmi
+  INSERT   ...izinleri tek tek aldı
+      metin  : (yok)
+      duyulan: den ye
+  INSERT   ...bekleyemiyordu yine de dinledi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...almanya nın matematik başkenti
+      metin  : sayılan
+      duyulan: erlangen
+  REPLACE  ...olarak david hilbert i
+      metin  : feliks klayn ı
+      duyulan: felix klein i
+  REPLACE  ...feliks klayn ı herman
+      metin  : minkovski
+      duyulan: minkowski
+  REPLACE  ...kış belleğine kazımış olmalı
+      metin  : bavyera
+      duyulan: te bavyara
+  REPLACE  ...olarak kaydolmasına izin verdi
+      metin  : emmy
+      duyulan: emmi
+  REPLACE  ...kaydoldu babasının yakın paul
+      metin  : gordan
+      duyulan: gordon
+  REPLACE  ...gordan ın öğrencisi oldu
+      metin  : gordan
+      duyulan: gordon
+  REPLACE  ...öğrencisi oldu gordan değişmezler
+      metin  : denen
+      duyulan: denilen
+  REPLACE  ...kaldığını hesaplayan alandı bu
+      metin  : gordan
+      duyulan: gordon
+  REPLACE  ...ağır ve hesaba dayalıydı
+      metin  : emmy
+      duyulan: emmi
+  INSERT   ...emmy de bu yöntemle
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...türdeki ifadeler için tam
+      metin  : ayrı
+      duyulan: (YOK — atlanmış)
+  INSERT   ...çalılığı olarak anacaktı ama
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...emi nöter erlangen matematik
+      metin  : enstitüsü nde
+      duyulan: üsünde
+  REPLACE  ...bu sessiz yıllar boşa
+      metin  : geçmedi gordan
+      duyulan: gelmedi gordon da
+  REPLACE  ...emekli oldu yerine önce
+      metin  : erhart şmit
+      duyulan: erhard schmidt
+  REPLACE  ...erhart şmit ardından ernst
+      metin  : fişer
+      duyulan: fischer
+  REPLACE  ...ardından ernst fişer geldi
+      metin  : fişer emmy
+      duyulan: fischer emmi
+  REPLACE  ...yapma biçimiyle tanıştırdı bu
+      metin  : gordan
+      duyulan: gordon
+  REPLACE  ...yapısını kavrayarak çözmeye dayanıyordu
+      metin  : emmy
+      duyulan: emmi
+  INSERT   ...çeken makaleler yayımlamaya başladı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...davet geldi hilbert ve
+      metin  : klayn emi nöter
+      duyulan: klein emin öter
+  REPLACE  ...zamanlama tesadüf değildi albert
+      metin  : aynştayn
+      duyulan: einstein
+  DELETE   ...e gelip kütleçekimi üzerine
+      metin  : yeni
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kuramın kalbinde tam da
+      metin  : emmy nin
+      duyulan: emminin
+  REPLACE  ...ders verebilmek için doçentlik
+      metin  : yeterliliğinden
+      duyulan: güzelliğinden
+  REPLACE  ...açıkça kapatıyordu hilbert ve
+      metin  : klayn
+      duyulan: klein
+  ... ve 80 fark daha
+
+metinde olup DUYULMAYAN: 128 kelime | duyulup metinde OLMAYAN: 132
+bölme/birleşme farkı (hata değil, elendi): 20
+
+duyulan metin: biyografi-2026-12-14.duyulan.txt
