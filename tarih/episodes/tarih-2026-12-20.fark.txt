@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-20.mp3
+
+beklenen 2959 kelime | duyulan 2997 kelime | eşleşme %95.0
+sayı ifadesi: metinde 322, duyulanda 214  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...yüzlerce kilometreye dağılmış köyleer
+      metin  : ip
+      duyulan: (YOK — atlanmış)
+  INSERT   ...törenleri yöneten yaşlılardı sayıları
+      metin  : (yok)
+      duyulan: idi
+  REPLACE  ...sayıları i spanyol valisi
+      metin  : huan fransisko trevinyo
+      duyulan: juan francisco trevino
+  REPLACE  ...yıl geriye gitmek gerekiyor
+      metin  : huan
+      duyulan: de juan
+  REPLACE  ...huan de askerleri yerleşimcileri
+      metin  : fransisken
+      duyulan: fransizken
+  REPLACE  ...ad değil çeşitliliği örtüyordu
+      metin  : tewa tiwa towa
+      duyulan: teva tiva tova
+  INSERT   ...fetih baştan sert başladı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...başladı kayalık tepenin üzerindeki
+      metin  : akoma
+      duyulan: acoma
+  REPLACE  ...yıkıldı yüzlerce kişi öldürüldü
+      metin  : sağ
+      duyulan: sağa
+  REPLACE  ...ders çoktan verilmişti sonraki
+      metin  : onyıllarda
+      duyulan: yıllarda
+  REPLACE  ...hayatı yükün ezildi ekonomikti
+      metin  : enkomiyenda
+      duyulan: encomienda
+  REPLACE  ...belki daha derinden yaralıyordu
+      metin  : fransisken
+      duyulan: pofransisken
+  INSERT   ...doğa da sırt çevirdi
+      metin  : (yok)
+      duyulan: lı
+  INSERT   ...da sırt çevirdi ve
+      metin  : (yok)
+      duyulan: li
+  REPLACE  ...art arda geldi kıtlık
+      metin  : apaçi
+      duyulan: apacı
+  REPLACE  ...geldi kıtlık apaçi ve
+      metin  : navaho
+      duyulan: navajo
+  INSERT   ...fazla olan pueblo nüfusu
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...olduğunu düşünüyordu atalara ve
+      metin  : kaçinalara
+      duyulan: kaçınalara
+  INSERT   ...felaketleer başka gözle bakıyordu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...olduğuna karar verildi vali
+      metin  : trevinyo
+      duyulan: trevino
+  REPLACE  ...yeterli asker yoktu ve
+      metin  : apaçi
+      duyulan: apaçı
+  REPLACE  ...pueblo savaşçılarının desteğine muhtaçtı
+      metin  : trevinyo
+      duyulan: trevino
+  REPLACE  ...serbest kalanların arasında san
+      metin  : huan
+      duyulan: juan
+  REPLACE  ...arasında san huan köyünden
+      metin  : tewa
+      duyulan: teva
+  REPLACE  ...i spanyol belgelerinde adı
+      metin  : pope
+      duyulan: pop
+  REPLACE  ...merkezine en uzak köylerden
+      metin  : pope
+      duyulan: pop
+  REPLACE  ...ve plan yapmaya başladı
+      metin  : trevinyo
+      duyulan: trevino
+  REPLACE  ...sanıldığı kadar güçlü değildi
+      metin  : pope nin
+      duyulan: popay ın
+  REPLACE  ...pope tek başına değildi
+      metin  : pikuris
+      duyulan: picuris
+  REPLACE  ...santo domingo dan alonso
+      metin  : katiti
+      duyulan: catiti
+  REPLACE  ...zuni ye ve neredeyze
+      metin  : kilometer
+      duyulan: km
+  REPLACE  ...ifadelerden ne kadarının pope
+      metin  : nin
+      duyulan: nın
+  REPLACE  ...dil engeli ortadan kalkıyordu
+      metin  : tewa
+      duyulan: teva
+  REPLACE  ...gizlilik hayati önemdeydi ve
+      metin  : pope
+      duyulan: pop
+  REPLACE  ...kendi damadı olan san
+      metin  : huan
+      duyulan: juan
+  REPLACE  ...san huan köyünün yöneticisi
+      metin  : nikolas bua nın
+      duyulan: nicolás buan ın
+  REPLACE  ...ağ tamamen sızdırmaz olamazdı
+      metin  : ağustosun
+      duyulan: ağustos un unda
+  REPLACE  ...tesuke köyünden genç koşucu
+      metin  : nikolas katua
+      duyulan: nicolás catua
+  REPLACE  ...nikolas katua ve pedro
+      metin  : omtua
+      duyulan: omtoa
+  REPLACE  ...bildirdi valinin adı artık
+      metin  : trevinyo
+      duyulan: trevino
+  ... ve 67 fark daha
+
+metinde olup DUYULMAYAN: 106 kelime | duyulup metinde OLMAYAN: 137
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: tarih-2026-12-20.duyulan.txt

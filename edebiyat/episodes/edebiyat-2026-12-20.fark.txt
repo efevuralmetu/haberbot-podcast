@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-20.mp3
+
+beklenen 2025 kelime | duyulan 2040 kelime | eşleşme %94.7
+sayı ifadesi: metinde 264, duyulanda 191  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...ve kendini yakmayı seçti
+      metin  : (yok)
+      duyulan: rus i mparatorluğu
+  REPLACE  ...a geldi adı nikolay
+      metin  : vasilyeviç gogol dü
+      duyulan: vasilyevich gogoldü
+  REPLACE  ...kimse özellikle dikkat etmiyordu
+      metin  : gogol
+      duyulan: gogold
+  REPLACE  ...sıkıcı yıllar boşa geçmedi
+      metin  : gogol
+      duyulan: gogold
+  REPLACE  ...gogol o dairelerin havasını
+      metin  : unvan
+      duyulan: ünvan
+  REPLACE  ...şey egzotik merak uyandırıyordu
+      metin  : gogol
+      duyulan: gogold
+  REPLACE  ...neşeli ve tuhaf kitaptı
+      metin  : gogol puşkin
+      duyulan: gogold pushkin
+  REPLACE  ...gülmekten kendilerini tutamadığını anlatır
+      metin  : puşkin
+      duyulan: pushkin
+  REPLACE  ...şöhret kahkahanın kapısından gelmişti
+      metin  : puşkin
+      duyulan: pushkin
+  REPLACE  ...puşkin le tanışıklığı gogol
+      metin  : ün
+      duyulan: un
+  INSERT   ...dair hikayeler birbirini izledi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...anlatıyordu oyun nisanında petersburg
+      metin  : da
+      duyulan: ta
+  REPLACE  ...e okumuştu bile gogol
+      metin  : ün
+      duyulan: un
+  INSERT   ...şin püf noktası şuydu
+      metin  : (yok)
+      duyulan: i ki
+  REPLACE  ...canlar ın kahramanı pavel
+      metin  : i vanoviç çiçikov
+      duyulan: ivanovich chichikov
+  REPLACE  ...ölüler için vergi ödemeyeceklerdir
+      metin  : çiçikov
+      duyulan: chichikov
+  REPLACE  ...ettirip gerçek para alacaktır
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...ölülerden canlı para çıkarmak
+      metin  : çiçikov
+      duyulan: chichikov
+  REPLACE  ...eder ama hiçbirine başlamaz
+      metin  : çiçikov
+      duyulan: chichikov
+  REPLACE  ...yağmurlu gecede yolunu kaybeden
+      metin  : çiçikov koroboçka
+      duyulan: chichikov korobochka
+  REPLACE  ...dul kadının evine düşer
+      metin  : koroboçka
+      duyulan: korobochka
+  REPLACE  ...gibi pazarlık eder gogol
+      metin  : ün
+      duyulan: un
+  REPLACE  ...bu tutumda insan hayatının
+      metin  : değeri ile
+      duyulan: değeriyle
+  REPLACE  ...yarısını yoldurarak dönen adam
+      metin  : çiçikov
+      duyulan: chichikov
+  REPLACE  ...uşaklarına dövdürmeye kalkar ardından
+      metin  : sobakeviç
+      duyulan: sobakovich
+  REPLACE  ...en karanlık portresi ize
+      metin  : plyuşkin
+      duyulan: plushkin
+  REPLACE  ...öyle perişan giyinir ki
+      metin  : çiçikov
+      duyulan: chichikov
+  REPLACE  ...gördüğünde kahya kadın sanır
+      metin  : plyuşkin
+      duyulan: plushkin
+  REPLACE  ...hiçbir şeyi atamayan insanlara
+      metin  : plyuşkin
+      duyulan: plushkin
+  REPLACE  ...canlılar asıl ölü canlardır
+      metin  : puşkin
+      duyulan: plushkin
+  INSERT   ...kahkahanın sızan derin keder
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...sızan derin keder başında
+      metin  : puşkin
+      duyulan: pushkin
+  REPLACE  ...olarak adlandırdı dante nin
+      metin  : i lahi komedya sı
+      duyulan: ilahi komediyası
+  REPLACE  ...olacak rusya nın bütün
+      metin  : bayağılığını
+      duyulan: bayalığını
+  REPLACE  ...gösterecekti sonraki ciltlerde ize
+      metin  : çiçikov
+      duyulan: çiçekov
+  INSERT   ...ruhu yeniden doğacaktı kitap
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...bile vardı sonunda kitap
+      metin  : çiçikov
+      duyulan: çiçekov
+  REPLACE  ...bu aynayı şiier çevirdi
+      metin  : çiçikov
+      duyulan: çiçekov
+  REPLACE  ...un arabası atın çektiği
+      metin  : troyka
+      duyulan: troika
+  INSERT   ...atın çektiği troyka gibi
+      metin  : (yok)
+      duyulan: nala
+  ... ve 33 fark daha
+
+metinde olup DUYULMAYAN: 80 kelime | duyulup metinde OLMAYAN: 95
+bölme/birleşme farkı (hata değil, elendi): 12
+
+duyulan metin: edebiyat-2026-12-20.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-20.mp3
+
+beklenen 2205 kelime | duyulan 2218 kelime | eşleşme %95.3
+sayı ifadesi: metinde 289, duyulanda 196  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...ekranda empier state
+      metin  : nı
+      duyulan: binasını
+  REPLACE  ...yatırdı seyircinin hiç görmediği
+      metin  : sahne ize
+      duyulan: sahneyze
+  REPLACE  ...yerinde aranıyor yılının gecesinde
+      metin  : merian
+      duyulan: maryann
+  REPLACE  ...savaşı nda pilotluk yapmış
+      metin  : uçağı
+      duyulan: uçağa
+  REPLACE  ...kaçarak kurtulur kameraman ernest
+      metin  : şodsak
+      duyulan: schotzak
+  REPLACE  ...yıllara rastlar i kili
+      metin  : yirmilerde
+      duyulan: lerde
+  INSERT   ...teknolojisi devi rca nın
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...selznick eski cooper ı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yardımcı olarak alır cooper
+      metin  : rko
+      duyulan: sko
+  REPLACE  ...bulur adı creation yani
+      metin  : yaradılış tır
+      duyulan: yaratılıştır
+  REPLACE  ...önce arthur conan doyle
+      metin  : un
+      duyulan: ın
+  REPLACE  ...ettirerek seyirciyi büyülemiş ustadır
+      metin  : yaradılış
+      duyulan: yaratılış
+  REPLACE  ...ustadır yaradılış ize para
+      metin  : yutup
+      duyulan: youtube
+  INSERT   ...wallace taslak hazırlar ama
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...şubat ayında hollywood da
+      metin  : zatürreden
+      duyulan: zatürer den
+  REPLACE  ...creelman ın sonra da
+      metin  : şodsak
+      duyulan: shottsak
+  REPLACE  ...konuşma biçimini cooper ile
+      metin  : şodsak
+      duyulan: shottsak
+  REPLACE  ...avlayan aristokratı anlatır ve
+      metin  : şodsak
+      duyulan: shottsak
+  REPLACE  ...filmde de aynı oyuncular
+      metin  : fay
+      duyulan: fy
+  REPLACE  ...kapı ize yapılmamıştır cecil
+      metin  : b
+      duyulan: bay
+  REPLACE  ...yapılmamıştır cecil b demille
+      metin  : in
+      duyulan: nin
+  REPLACE  ...geçirilerek kullanılır başrol oyuncusu
+      metin  : fay
+      duyulan: fy
+  REPLACE  ...başrol erkeğiyle oynayacağını söyler
+      metin  : wray an
+      duyulan: ray
+  REPLACE  ...yapan heykeltıraş meksika doğumlu
+      metin  : marsel
+      duyulan: marcel
+  REPLACE  ...üzerine kas yerine geçen
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...maketlerle çözülemez kong un
+      metin  : fay wray
+      duyulan: fier ray
+  REPLACE  ...el ve kol yapılır
+      metin  : wray
+      duyulan: ray
+  REPLACE  ...de kaer kaer ilerler
+      metin  : fay wray
+      duyulan: fier ray
+  REPLACE  ...resimlerle sağlanır ressamlar mario
+      metin  : larrinaga
+      duyulan: larinaga
+  REPLACE  ...mario larrinaga ve byron
+      metin  : crabbe
+      duyulan: krabbe
+  INSERT   ...cooper ın ilham kaynağı
+      metin  : (yok)
+      duyulan: y
+  REPLACE  ...ilham kaynağı fransız ressamı
+      metin  : güstav
+      duyulan: gustave
+  REPLACE  ...film boyunca sabit değildir
+      metin  : adada
+      duyulan: oda da
+  REPLACE  ...kalmasın seyirciyi aynı derecede
+      metin  : ezsin
+      duyulan: etsin
+  REPLACE  ...görüntüsü kadar özenle kurulur
+      metin  : rko
+      duyulan: arkeo
+  REPLACE  ...ses ekibinin başındaki murray
+      metin  : spivack
+      duyulan: spivak
+  REPLACE  ...uyandıran kükremedir kong un
+      metin  : fay wray
+      duyulan: fier ray
+  REPLACE  ...sakin sahnelerdeki homurtular ize
+      metin  : spivack
+      duyulan: spivak
+  REPLACE  ...kullanılmasını ister avusturyalı besteci
+      metin  : maks ştayner
+      duyulan: max steiner
+  REPLACE  ...karşılayacağını söylediği anlatılır sonuçta
+      metin  : ştayner
+      duyulan: steiner
+  ... ve 35 fark daha
+
+metinde olup DUYULMAYAN: 75 kelime | duyulup metinde OLMAYAN: 93
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: film-2026-12-20.duyulan.txt

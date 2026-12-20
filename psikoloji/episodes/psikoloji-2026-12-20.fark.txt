@@ -1,0 +1,52 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-20.mp3
+
+beklenen 1402 kelime | duyulan 1401 kelime | eşleşme %98.8
+sayı ifadesi: metinde 118, duyulanda 111  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...tamamen farklı almanya daki
+      metin  : manhaym
+      duyulan: mannheim
+  REPLACE  ...nden sosyal psikolog anna
+      metin  : bruk
+      duyulan: brugge
+  REPLACE  ...bruk ile meslektaşları zabine
+      metin  : şol
+      duyulan: schol
+  REPLACE  ...zabine şol ve herbert
+      metin  : bless
+      duyulan: blast
+  INSERT   ...bu çelişkinin peşine düştüler
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yapacağın sunumu düşündüğünde aklına
+      metin  : slaytlar
+      duyulan: slidlar
+  REPLACE  ...de bakış açısını değiştirmekte
+      metin  : manhaym
+      duyulan: mannheim
+  DELETE   ...cömertliği kendine de uyguluyorsun
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...üniversitesi nden psikolog ethan
+      metin  : kross
+      duyulan: cross
+  REPLACE  ...de en derini aynı
+      metin  : manhaym
+      duyulan: mannheim
+  INSERT   ...derini aynı manhaym ekibi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...öz şefkatin rolüne baktı
+      metin  : öz
+      duyulan: öt
+  REPLACE  ...olarak cesaret gibi görünüyor
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 12 kelime | duyulup metinde OLMAYAN: 12
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: psikoloji-2026-12-20.duyulan.txt

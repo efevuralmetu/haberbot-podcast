@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-20.mp3
+
+beklenen 2947 kelime | duyulan 2954 kelime | eşleşme %95.5
+sayı ifadesi: metinde 278, duyulanda 240  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...irmak vadisine indiği yerde
+      metin  : çinghay
+      duyulan: qinghai
+  REPLACE  ...kırmızımsı kil ve yumuşak
+      metin  : lös
+      duyulan: löz
+  REPLACE  ...yumuşak lös topraktan oluşur
+      metin  : lös
+      duyulan: löz
+  REPLACE  ...mısır ve buğday tarlaları
+      metin  : kerpiç
+      duyulan: karpiç
+  REPLACE  ...bağlı arkeoloji enstitüsü ile
+      metin  : çinghay eyaletinin
+      duyulan: qinghai eyaleti nin
+  REPLACE  ...eyaletinin arkeologları bu havzada
+      metin  : laciya köyünün
+      duyulan: latya köyü nün
+  REPLACE  ...bu buluntular adını gansu
+      metin  : eyaletindeki çiciyaping köyünden
+      duyulan: eyaleti ndeki çiciyapin köyü nden
+  REPLACE  ...sveçli jeolog ve arkeolog
+      metin  : yohan
+      duyulan: johan
+  REPLACE  ...ve arkeolog yohan gunnar
+      metin  : anderson
+      duyulan: andersson
+  REPLACE  ...da yeni yeni tanıyorlardı
+      metin  : laciya yı çiciya kültürünün
+      duyulan: laciye yi çiciyakültürü nün
+  REPLACE  ...yukarı doğru fışkırmış üstteki
+      metin  : toprağı
+      duyulan: toprağa
+  REPLACE  ...üstteki toprağı yararak çıkmıştı
+      metin  : jeologlar
+      duyulan: geologlar
+  REPLACE  ...damarları kum volkancıkları bırakır
+      metin  : laciya nın
+      duyulan: laciye nin
+  REPLACE  ...evleri de ayrıca ilginçti
+      metin  : laciya
+      duyulan: laciye
+  REPLACE  ...vermişlerdi bunların içinde tanesi
+      metin  : laciya
+      duyulan: lassia
+  REPLACE  ...yazdı buluntu müzelerde sergilendi
+      metin  : laciya
+      duyulan: lassia
+  INSERT   ...yakında duran kimse oydu
+      metin  : (yok)
+      duyulan: öte
+  REPLACE  ...bu insanları ne öldürdü
+      metin  : laciya yı
+      duyulan: laciye yi
+  REPLACE  ...tam da buydu i
+      metin  : skeletlerin
+      duyulan: skaletlerin
+  REPLACE  ...kazılıp yeniden doldurulmuş mezarları
+      metin  : laciya
+      duyulan: laciha
+  REPLACE  ...vardı bunlardan yıl sonra
+      metin  : laciya
+      duyulan: lasia
+  INSERT   ...alanında da ünlü yapacaktı
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...nden yer bilimci lu
+      metin  : hovyüen
+      duyulan: hov yuen
+  REPLACE  ...geçti lu bitki kalıntılarının
+      metin  : mikroskobik
+      duyulan: mikroskopik
+  REPLACE  ...kanıttan çok gururla tartışılır
+      metin  : laciya
+      duyulan: lacia
+  REPLACE  ...buğday unu suyla yoğrulduğunda
+      metin  : gluten
+      duyulan: glüten
+  REPLACE  ...bu ağdır darıda ize
+      metin  : gluten
+      duyulan: glüten
+  REPLACE  ...darı unu ve sudan
+      metin  : laciya dakiler
+      duyulan: lasiyadakiler
+  REPLACE  ...ipliğin şeklini kendiliğinden verir
+      metin  : lu
+      duyulan: nu
+  REPLACE  ...lu ve meslektaşları da
+      metin  : glutensiz
+      duyulan: glütensiz
+  REPLACE  ...erişteler yapılabileceğini gösterdiler yani
+      metin  : laciya daki
+      duyulan: lasiyadaki
+  REPLACE  ...sıkılarak yapılmış bölgenin bugünkü
+      metin  : yemeklerine
+      duyulan: yemeklerini
+  REPLACE  ...koyan dünya nasıl dünyaydı
+      metin  : çiciya
+      duyulan: çiciye
+  REPLACE  ...gelenekleri bu topluluklarda buluşur
+      metin  : çiciya
+      duyulan: çiciye
+  REPLACE  ...izleri arasında sayılır ama
+      metin  : laciya
+      duyulan: lasya
+  REPLACE  ...çok eski şeydi darı
+      metin  : havzanın lös
+      duyulan: havza nın löz
+  REPLACE  ...yani çin arkeolojisinde bi
+      metin  : denen
+      duyulan: denilen
+  REPLACE  ...içi yuvarlak tüp biçimli
+      metin  : tsong
+      duyulan: toks
+  REPLACE  ...yapılırdı bi diskinin ve
+      metin  : tsong
+      duyulan: tonson
+  REPLACE  ...çalgı buldular çin de
+      metin  : çing
+      duyulan: çin
+  ... ve 42 fark daha
+
+metinde olup DUYULMAYAN: 97 kelime | duyulup metinde OLMAYAN: 106
+bölme/birleşme farkı (hata değil, elendi): 20
+
+duyulan metin: arkeoloji-2026-12-20.duyulan.txt

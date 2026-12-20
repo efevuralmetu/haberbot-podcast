@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-20.mp3
+
+beklenen 2881 kelime | duyulan 2877 kelime | eşleşme %95.2
+sayı ifadesi: metinde 343, duyulanda 248  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...çok daha zor oldu
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...en önemli kentlerinden olan
+      metin  : kolojvar dır
+      duyulan: kolos vardır
+  REPLACE  ...yapısı vardır macarlar almanlar
+      metin  : romenler
+      duyulan: romanlar
+  REPLACE  ...güçlüdür bu kollardan de
+      metin  : hristiyanlığın
+      duyulan: hıristiyanlığın
+  REPLACE  ...bulunduğu öğretisini reddeden üniteryenlerdir
+      metin  : kolojvar
+      duyulan: kolos var
+  REPLACE  ...şudur bu genç gün
+      metin  : kolojvar
+      duyulan: kolocvar
+  REPLACE  ...ayrılış yolculuk değil esarettir
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...yaşadığı dönüşümün derinliğini gösterir
+      metin  : kolojvar daki
+      duyulan: kolajvardaki
+  REPLACE  ...eski hayatı geride bırakmak
+      metin  : kolozsvarlı
+      duyulan: kolosvarlı
+  REPLACE  ...neden müslüman olduğunu anlatır
+      metin  : hristiyanlığın
+      duyulan: hıristiyanlığın
+  REPLACE  ...teslis inancını eleştirir ve
+      metin  : hz
+      duyulan: hazreti
+  REPLACE  ...risalenin ilginç yanı yazarın
+      metin  : hristiyan
+      duyulan: hıristiyan
+  REPLACE  ...çeşitli görevlerle görevlendirilen seçkin
+      metin  : maiyet
+      duyulan: mayet
+  REPLACE  ...esir pazarında satılmış olan
+      metin  : kolozsvarlı
+      duyulan: kolos varlı
+  REPLACE  ...başlatmış olan macar prensi
+      metin  : i kinci ferents
+      duyulan: ferenç
+  REPLACE  ...isimlerden i brahim müteferrika
+      metin  : ydı
+      duyulan: idi
+  REPLACE  ...sözlüklerin bilim kitaplarının binlerce
+      metin  : nüsha
+      duyulan: nüşe
+  REPLACE  ...stanbul a yabancı değildi
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...ilk matbaayı kurmuş i
+      metin  : branice
+      duyulan: braniçe
+  REPLACE  ...basılı belgelerdir başka deyişle
+      metin  : kolozsvarlı
+      duyulan: kolos varlı
+  REPLACE  ...gerekiyordu i kisi de
+      metin  : yirmilerin
+      duyulan: lerin
+  REPLACE  ...adını verdiği dönemdi padişah
+      metin  : ahmed
+      duyulan: ahmet
+  REPLACE  ...e elçi olarak giden
+      metin  : yirmisekiz mehmed
+      duyulan: mehmet
+  REPLACE  ...nin oğlu said efendi
+      metin  : ydi
+      duyulan: idi
+  REPLACE  ...değil kalemle girdi yılında
+      metin  : vesiletü t tıbaa
+      duyulan: vesile tüttübağı
+  REPLACE  ...diye açıklanabilir bu metin
+      metin  : mucidin
+      duyulan: mücidin
+  REPLACE  ...hatırlatır elle yazılmış kitabın
+      metin  : nüshası
+      duyulan: nüşası
+  REPLACE  ...oysa basılmış kitap yüzlerce
+      metin  : nüsha
+      duyulan: nüşa
+  REPLACE  ...açar müstensihlerin elinden çıkan
+      metin  : nüshalarda
+      duyulan: nüssalarda
+  REPLACE  ...düzeltilmiş baskı ize her
+      metin  : nüshada
+      duyulan: nüşada
+  REPLACE  ...en etkileyici iddiası devletin
+      metin  : itibarıyla
+      duyulan: itibarı ile
+  REPLACE  ...kincisi temmuz tarihli sultan
+      metin  : ahmed
+      duyulan: ahmet
+  REPLACE  ...ferman i brahim müteferrika
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...i stanbul kadısı i
+      metin  : shak
+      duyulan: şhak
+  REPLACE  ...shak efendi selanik kadısı
+      metin  : sahib
+      duyulan: sahip
+  REPLACE  ...geniş meslek grubu vardı
+      metin  : hat
+      duyulan: hatt
+  REPLACE  ...mabedin süsü kadar değerliydi
+      metin  : matbaa
+      duyulan: matbağa
+  REPLACE  ...ve ilk kitabı basmak
+      metin  : matbaa
+      duyulan: matbağa
+  REPLACE  ...lk kitap sözlüktü vankulu
+      metin  : lügati
+      duyulan: lugati
+  REPLACE  ...ki büyük cilt halinde
+      metin  : nüsha
+      duyulan: nüşa
+  ... ve 31 fark daha
+
+metinde olup DUYULMAYAN: 85 kelime | duyulup metinde OLMAYAN: 89
+bölme/birleşme farkı (hata değil, elendi): 28
+
+duyulan metin: biyografi-2026-12-20.duyulan.txt

@@ -1,0 +1,79 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-20.mp3
+
+beklenen 2079 kelime | duyulan 2073 kelime | eşleşme %97.1
+sayı ifadesi: metinde 241, duyulanda 209  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...alay yalan gıybet yersiz
+      metin  : övgü
+      duyulan: övgüt
+  REPLACE  ...nun daha uzak ucunda
+      metin  : laozi ye
+      duyulan: lauziye
+  REPLACE  ...sonra bambaşka gelenekten gelen
+      metin  : ludvig vitgenştayn da
+      duyulan: ludwig wittgenstein de
+  REPLACE  ...i kincisi epistemolojik yani
+      metin  : bilgiyle
+      duyulan: bilgi ile
+  REPLACE  ...ve yeni platoncu filozof
+      metin  : i amblikhos
+      duyulan: iambikos
+  REPLACE  ...da buluruz yüzyılda yaşamış
+      metin  : kuşeyri nin
+      duyulan: kuşehir in
+  REPLACE  ...dikkat çekici ayrıntı var
+      metin  : kuşeyri nin
+      duyulan: kuşehir inin
+  REPLACE  ...bölümünde hocası ebu ali
+      metin  : ed dekkak
+      duyulan: eddekyak
+  REPLACE  ...oysa kaynağı bu sufi
+      metin  : üstattır
+      duyulan: üstad dır
+  INSERT   ...anlam yüklemeye başlar ve
+      metin  : (yok)
+      duyulan: ve
+  INSERT   ...ünlü latince formülü var
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...latince formülü var papa
+      metin  : (yok)
+      duyulan: viii
+  REPLACE  ...girişimlerden bizim hukuk tarihimizde
+      metin  : ahmed
+      duyulan: ahmet
+  INSERT   ...geçen kağıt parçalarına yazdı
+      metin  : (yok)
+      duyulan: donaltı
+  REPLACE  ...düşünüyor alman iletişim bilimci
+      metin  : elizabet nöle noyman
+      duyulan: elisabeth neule neumann
+  REPLACE  ...elizabet nöle noyman ize
+      metin  : yetmişlerde
+      duyulan: lerde
+  REPLACE  ...bu durumu dikkate alan
+      metin  : müslim in
+      duyulan: müslüman
+  INSERT   ...yetmezse kalbiyle karşı çıksın
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...suskunluğunu kabul etmesinden gelir
+      metin  : holokost
+      duyulan: holocaust
+  REPLACE  ...tan sağ kurtulan yazar
+      metin  : eli vizel
+      duyulan: elie wieselda
+  REPLACE  ...susmak laozi nin ve
+      metin  : vitgenştayn
+      duyulan: wittgenstein
+  REPLACE  ...sessizliğim kimin adına konuşacak
+      metin  : nöron felsefe de
+      duyulan: neuron felsefede
+
+metinde olup DUYULMAYAN: 30 kelime | duyulup metinde OLMAYAN: 32
+bölme/birleşme farkı (hata değil, elendi): 18
+
+duyulan metin: felsefe-2026-12-20.duyulan.txt

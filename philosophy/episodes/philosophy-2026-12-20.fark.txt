@@ -1,0 +1,88 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-20.mp3
+
+beklenen 3294 kelime | duyulan 3291 kelime | eşleşme %99.3
+sayı ifadesi: metinde 116, duyulanda 100  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...is often attributed to
+      metin  : luqman
+      duyulan: lookmen
+  REPLACE  ...belong to us alone
+      metin  : versions
+      duyulan: sometimes
+  REPLACE  ...t take it back
+      metin  : yunus emer
+      duyulan: eunice emery
+  REPLACE  ...whoever believes in god
+      metin  : and
+      duyulan: in
+  REPLACE  ...at the same point
+      metin  : language
+      duyulan: knowledge
+  REPLACE  ...the neoplatonist philosopher iamblichus
+      metin  : pass
+      duyulan: passed
+  REPLACE  ...speaking but with listening
+      metin  : peki
+      duyulan: peaky
+  DELETE   ...for its turn pythagoras
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...out the pen name
+      metin  : khamush
+      duyulan: kamush
+  REPLACE  ...teacher abu ali al
+      metin  : daqqaq
+      duyulan: dakhaq
+  REPLACE  ...source is in fact
+      metin  : this
+      duyulan: the
+  REPLACE  ...law in pope boniface
+      metin  : the
+      duyulan: viii
+  REPLACE  ...own legal history the
+      metin  : mecelle
+      duyulan: masele
+  REPLACE  ...commission headed by ahmed
+      metin  : cevdet
+      duyulan: shevdet
+  DELETE   ...principles befoer it moves
+      metin  : to
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...rule according to the
+      metin  : mecelle
+      duyulan: masele
+  REPLACE  ...the right is lost
+      metin  : heer
+      duyulan: hear
+  REPLACE  ...the language of the
+      metin  : mecelle
+      duyulan: micelle
+  REPLACE  ...make a statement the
+      metin  : clergymen
+      duyulan: clergyman
+  DELETE   ...do something in the
+      metin  : seventies
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...then with his tongue
+      metin  : and
+      duyulan: then
+  REPLACE  ...a declaration of consent
+      metin  : yet
+      duyulan: but
+  REPLACE  ...the half of the
+      metin  : mecelle
+      duyulan: micelle
+  REPLACE  ...is that honest silence
+      metin  : laozi
+      duyulan: lausi
+  REPLACE  ...today s episode of
+      metin  : nöron
+      duyulan: noron
+
+metinde olup DUYULMAYAN: 26 kelime | duyulup metinde OLMAYAN: 23
+bölme/birleşme farkı (hata değil, elendi): 0
+
+duyulan metin: philosophy-2026-12-20.duyulan.txt

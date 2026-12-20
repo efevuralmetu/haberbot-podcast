@@ -1,0 +1,127 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-20.mp3
+
+beklenen 1624 kelime | duyulan 1628 kelime | eşleşme %97.2
+sayı ifadesi: metinde 195, duyulanda 132  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...oyuncaklarının neden kilitlendiğini anlamıyordu
+      metin  : hiroşi yamauçi
+      duyulan: hiroshi yamauchi
+  REPLACE  ...nintendo merkezinde şirketin başkanı
+      metin  : hiroşi yamauçi
+      duyulan: hiroshi yamauchi
+  REPLACE  ...yamauçi kısa talimat verdi
+      metin  : yamauçi
+      duyulan: yamauchi
+  REPLACE  ...kişi ize masayuki uemura
+      metin  : ydı yamauçi
+      duyulan: idi yamauchi
+  REPLACE  ...bilgisayarları bunun katına satılıyordu
+      metin  : yamauçi
+      duyulan: yamauchi
+  INSERT   ...nintendo yu tanıdı ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...bu deneyim önemliydi ama
+      metin  : yamauçi
+      duyulan: yamauchi
+  INSERT   ...donkey kong nintendo nun
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...büyük miktarlarda üretilirse düşebilirdi
+      metin  : yamauçi
+      duyulan: yamauchi
+  REPLACE  ...içinde çip sipariş edeceğini
+      metin  : taahhüt
+      duyulan: tahüt
+  REPLACE  ...kesinleşmemiş makine için verilmiş
+      metin  : sözdü
+      duyulan: sözlü
+  REPLACE  ...bilindi bütün kısıtlamalara rağmen
+      metin  : yamauçi
+      duyulan: yamauchi
+  INSERT   ...olduğunu anlayacaktı famicom temmuz
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...kong donkey kong jr
+      metin  : (yok)
+      duyulan: nokta
+  INSERT   ...ev oyun makinesi sg
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...zaten kalabalıktı epoch un
+      metin  : cassette vision ı
+      duyulan: kaset vizyonu
+  REPLACE  ...ortaya çıktı sorun tek
+      metin  : tük
+      duyulan: türk
+  REPLACE  ...ve satışları durdurmamak rakiplerle
+      metin  : kıyasıya
+      duyulan: kıyasaya
+  REPLACE  ...ve rakibe sahayı bırakmak
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...anlamına da geliyordu kararı
+      metin  : hiroşi yamauçi
+      duyulan: hiroshi yamauchi
+  REPLACE  ...kendini kanıtlayamamış ürüne verilmiş
+      metin  : çiplik
+      duyulan: çiftlik
+  REPLACE  ...şimdi satışlar da durmuştu
+      metin  : yamauçi nin
+      duyulan: yamaucunun
+  REPLACE  ...düğmeleri kaer biçimli ve
+      metin  : kauçuktandı
+      duyulan: kavçuktandı
+  REPLACE  ...japon ailelerinin şans verip
+      metin  : vermeyeceğiydi
+      duyulan: vermeyecekti
+  REPLACE  ...ev oyun konsoluna dönüşmüştü
+      metin  : yamauçi
+      duyulan: yamauchi
+  REPLACE  ...ürün haline gelmişti sega
+      metin  : yla
+      duyulan: ile
+  INSERT   ...oyun yapmaya başlamasıyla geldi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...namco nun salonlardan tanınan
+      metin  : galaxian ı
+      duyulan: galaksiyanı
+  REPLACE  ...modelinin ilk örneklerinden oldu
+      metin  : yamauçi
+      duyulan: yamauchi
+  INSERT   ...nasıl yetişileceği oldu eylül
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...super mario bros çıktı
+      metin  : şigeru
+      duyulan: shigeru
+  INSERT   ...devam etti üretim ancak
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...erdi şirket resmi hizmetini
+      metin  : (yok)
+      duyulan: ye
+  INSERT   ...sürdürdü tasarımına ilk kez
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...çeyrek asrı aşan sorumluluk
+      metin  : demekti
+      duyulan: demektir
+  INSERT   ...kültürü üzerine dersler verdi
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...güven uğruna feda edilmesi
+      metin  : (yok)
+      duyulan: dokta
+  REPLACE  ...tarihini kalıcı biçimde değiştirdi
+      metin  : nöron oyun da
+      duyulan: neuron oyunda
+
+metinde olup DUYULMAYAN: 36 kelime | duyulup metinde OLMAYAN: 44
+bölme/birleşme farkı (hata değil, elendi): 4
+
+duyulan metin: oyun-2026-12-20.duyulan.txt

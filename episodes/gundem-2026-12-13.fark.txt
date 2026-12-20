@@ -1,0 +1,124 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-13.mp3
+
+beklenen 1432 kelime | duyulan 1429 kelime | eşleşme %95.8
+sayı ifadesi: metinde 266, duyulanda 141  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...yarın miami de başlayacak
+      metin  : gyirmi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...doğruladı ukrayna devlet başkanı
+      metin  : volodimir
+      duyulan: volodymyr
+  REPLACE  ...görüşmede kasım ayında abu
+      metin  : dabi
+      duyulan: dhabi
+  DELETE   ...trump ın ev sahipliğinde
+      metin  : gyirmi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...toplanacak çin devlet başkanı
+      metin  : şi cinping
+      duyulan: xi jinping
+  REPLACE  ...yı zirvede dışişleri bakanı
+      metin  : sergey
+      duyulan: sergei
+  REPLACE  ...abd hazine bakanı scott
+      metin  : bessent
+      duyulan: besant
+  INSERT   ...temsilciler meclisi nde de
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...kentinde cuma namazı sırasında
+      metin  : islamic dawah
+      duyulan: i slamik dava
+  INSERT   ...türkiye saldırıya tepki gösterdi
+      metin  : (yok)
+      duyulan: al
+  REPLACE  ...dergisinin yılın kişisi olarak
+      metin  : anthropic
+      duyulan: antropik
+  DELETE   ...ceo su dario amodei
+      metin  : yi
+      duyulan: (YOK — atlanmış)
+  DELETE   ...seçmesi oldu dergi amodei
+      metin  : yi
+      duyulan: (YOK — atlanmış)
+  INSERT   ...isim olarak tanımladı kapak
+      metin  : (yok)
+      duyulan: tan
+  REPLACE  ...kişiyle yapılan görüşmeleer dayanıyor
+      metin  : anthropic
+      duyulan: antropik
+  REPLACE  ...desteklediği nscale şirketi batı
+      metin  : virginia daki
+      duyulan: virjinyada ki
+  DELETE   ...günü politika faizini artırarak
+      metin  : ile
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yol açtı perşembe günü
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...toparlanmayla nasdaq yükselerek puandan
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...günü tamamladı haftalık bazda
+      metin  : esenpi
+      duyulan: s p
+  INSERT   ...faizini beklentileer paralel olarak
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...yıl sonu enflasyon beklentisi
+      metin  : (yok)
+      duyulan: e
+  DELETE   ...recep tayyip erdoğan ın
+      metin  : gyirmi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...hava savunma sistemleri ve
+      metin  : caatsa
+      duyulan: çeatsa
+  REPLACE  ...yaptırımların ele alınması bekleniyor
+      metin  : chp
+      duyulan: thp
+  REPLACE  ...bekleniyor chp deki mutlak
+      metin  : butlan
+      duyulan: putlan
+  REPLACE  ...tüzel kişiliği adına yapılan
+      metin  : temyiz
+      duyulan: temiz
+  REPLACE  ...esasa girmeden reddetti karar
+      metin  : dörde
+      duyulan: e
+  REPLACE  ...ve milletvekili temmuz ayında
+      metin  : chp
+      duyulan: siyahp
+  REPLACE  ...hakan fidan da genel
+      metin  : kurul
+      duyulan: kurulu
+  REPLACE  ...yapılması planlanıyor dün ayrıca
+      metin  : di sk
+      duyulan: dsi k
+  REPLACE  ...ayrıca di sk kesk
+      metin  : tmmob
+      duyulan: tmöb
+  REPLACE  ...stanbul dahil il için
+      metin  : sağanak
+      duyulan: sanak
+  DELETE   ...yarın miami de başlayacak
+      metin  : gyirmi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yakından izlenecek trump ile
+      metin  : şi cinping
+      duyulan: xi jinping
+  REPLACE  ...maratonu aralık taki genel
+      metin  : oylamaya
+      duyulan: oynamaya
+  REPLACE  ...belirleyici olmaya devam edecek
+      metin  : chp
+      duyulan: ccp
+
+metinde olup DUYULMAYAN: 37 kelime | duyulup metinde OLMAYAN: 39
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: gundem-2026-12-13.duyulan.txt

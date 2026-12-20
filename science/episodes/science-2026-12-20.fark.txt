@@ -1,0 +1,73 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-20.mp3
+
+beklenen 3571 kelime | duyulan 3567 kelime | eşleşme %99.4
+sayı ifadesi: metinde 171, duyulanda 132  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...shape beginning in the
+      metin  : fifties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the british chemist john
+      metin  : amooer
+      duyulan: amor
+  REPLACE  ...that fit these shapes
+      metin  : amooer
+      duyulan: amor
+  DELETE   ...new in the late
+      metin  : twenties
+      duyulan: (YOK — atlanmış)
+  DELETE   ...twenties and into the
+      metin  : thirties
+      duyulan: (YOK — atlanmış)
+  DELETE   ...of molecules from the
+      metin  : fifties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the bonds in the
+      metin  : molecule
+      duyulan: molecules
+  REPLACE  ...andreas keller and leslie
+      metin  : vosshal
+      duyulan: voschel
+  REPLACE  ...acetophenone which has a
+      metin  : sweetish
+      duyulan: swedish
+  REPLACE  ...carrying far moer hydrogen
+      metin  : cyclopentadecanone
+      duyulan: cyclopentadiconone
+  DELETE   ...american chemists in the
+      metin  : twenties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...in caroline bushdid leslie
+      metin  : vosshal
+      duyulan: voschel
+  DELETE   ...that number they had
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...appeared came from richard
+      metin  : gerkin
+      duyulan: gerken
+  REPLACE  ...castro the other from
+      metin  : markus
+      duyulan: marcus
+  REPLACE  ...produce a similar result
+      metin  : gerkin
+      duyulan: gerken
+  REPLACE  ...to the mosquito repellent
+      metin  : deet
+      duyulan: d e t
+  REPLACE  ...until the teams of
+      metin  : aashish
+      duyulan: ashish
+  REPLACE  ...human odor receptor called
+      metin  : o r e
+      duyulan: that
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 23 kelime | duyulup metinde OLMAYAN: 17
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: science-2026-12-20.duyulan.txt

@@ -1,0 +1,109 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-20.mp3
+
+beklenen 1900 kelime | duyulan 1902 kelime | eşleşme %97.1
+sayı ifadesi: metinde 180, duyulanda 167  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...burası hindistan ın en
+      metin  : kuzeydoğusundaki arunaçal pradeş
+      duyulan: kuzey doğusundaki arunacal pradesh
+  REPLACE  ...ve ay a yani
+      metin  : donyi
+      duyulan: doni
+  INSERT   ...kuşağından gibi artık yalnızca
+      metin  : (yok)
+      duyulan: ini ini
+  REPLACE  ...apatani dilinde bu dövmeleer
+      metin  : tippei
+      duyulan: tippey
+  REPLACE  ...burun tıkaçlarının adı ize
+      metin  : yaping hurlo
+      duyulan: yapinkurlu
+  REPLACE  ...birlikte yüzyıllar boyunca apatani
+      metin  : kadınını
+      duyulan: kadını
+  REPLACE  ...da sert ağaçtan oyulmuş
+      metin  : isle
+      duyulan: iste
+  REPLACE  ...küçük dövme ve tepede
+      metin  : topuz
+      duyulan: tokuz
+  INSERT   ...bu geleneği sorgulamaya başladı
+      metin  : (yok)
+      duyulan: li
+  REPLACE  ...sonra doğan kızların hiçbirinin
+      metin  : tippei
+      duyulan: tippey
+  REPLACE  ...tarlaya suyun içine ziro
+      metin  : vadisi ne yukarıdan
+      duyulan: vadisine yukardan
+  REPLACE  ...hakemlik yapıyor avusturyalı antropolog
+      metin  : kristof fon fürer haymendorf kırklarda
+      duyulan: christoph von führer heimendorf larda
+  REPLACE  ...otların kısmını yiyor dışkılarıyla
+      metin  : toprağı
+      duyulan: toprağa
+  INSERT   ...yazısı gibi bu ilişki
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...dünya mirası olmaya aday
+      metin  : yerlerin listesine
+      duyulan: yerlerinin listesi ne
+  REPLACE  ...tarlalar sürülmeyi beklerken köylerde
+      metin  : myoko
+      duyulan: miyoko
+  REPLACE  ...köylerde myoko bayramı başlıyor
+      metin  : myoko
+      duyulan: miyoko
+  REPLACE  ...seni kendi evinde ağırlayacak
+      metin  : myoko
+      duyulan: miyoko
+  REPLACE  ...geleneksel rahipleri apatani dilinde
+      metin  : nyibu
+      duyulan: nibu
+  REPLACE  ...beyazı içki ve işte
+      metin  : myoko
+      duyulan: miyoko
+  DELETE   ...kısmını sıkı sıkı tuttular
+      metin  : ziro
+      duyulan: (YOK — atlanmış)
+  DELETE   ...gitar sesi yayılıyor burası
+      metin  : ziro
+      duyulan: (YOK — atlanmış)
+  INSERT   ...burası ziro müzik festivali
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...çıkma yemek tezgahlarında apatani
+      metin  : mutfağı
+      duyulan: mutfağa
+  REPLACE  ...ama ziro da başka
+      metin  : hareket de
+      duyulan: harekette
+  REPLACE  ...fotoğraflarla belgeliyor bazıları turistleer
+      metin  : vadiyi
+      duyulan: vadi
+  REPLACE  ...yıl içinde ziro da
+      metin  : tippei
+      duyulan: tippey
+  REPLACE  ...tippei ile işaretli burnunda
+      metin  : yaping
+      duyulan: yapink
+  REPLACE  ...çamlar yine rüzgarda sallanacak
+      metin  : myoko
+      duyulan: miyoko
+  REPLACE  ...gibi kuşaktan kuşağa akıtmak
+      metin  : nöron
+      duyulan: neuron
+  REPLACE  ...kuşağa akıtmak nöron seyahat
+      metin  : te
+      duyulan: ta
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 38 kelime | duyulup metinde OLMAYAN: 43
+bölme/birleşme farkı (hata değil, elendi): 10
+
+duyulan metin: seyahat-2026-12-20.duyulan.txt
