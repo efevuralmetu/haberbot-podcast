@@ -1,0 +1,124 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-14.mp3
+
+beklenen 2873 kelime | duyulan 2869 kelime | eşleşme %98.5
+sayı ifadesi: metinde 286, duyulanda 210  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...forever according to paul
+      metin  : erdős
+      duyulan: erdos
+  REPLACE  ...the german mathematician lothar
+      metin  : collatz
+      duyulan: kollatz
+  DELETE   ...his notebook in the
+      metin  : thirties
+      duyulan: (YOK — atlanmış)
+  DELETE   ...some cal it the
+      metin  : n
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...names of helmut hasse
+      metin  : stanisław
+      duyulan: stanislaw
+  DELETE   ...at it carried it
+      metin  : to
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...this time the falls
+      metin  : win
+      duyulan: went
+  REPLACE  ...sequences aer sometimes called
+      metin  : hailstone
+      duyulan: hailstones
+  REPLACE  ...fal to the ground
+      metin  : collatz
+      duyulan: collat
+  DELETE   ...out and since the
+      metin  : fifties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...theoretical tools in shalom
+      metin  : eliahou
+      duyulan: eliyahu
+  DELETE   ...must be at least
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  DELETE   ...about it in the
+      metin  : sixties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...serious warnings too paul
+      metin  : erdős
+      duyulan: erdos
+  REPLACE  ...for problems like this
+      metin  : erdős
+      duyulan: erdos
+  DELETE   ...erdős also offered a
+      metin  : dollar
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the american mathematician jeffrey
+      metin  : lagarias
+      duyulan: lagarius
+  INSERT   ...to a similar conclusion
+      metin  : (yok)
+      duyulan: that
+  REPLACE  ...has been found for
+      metin  : collatz
+      duyulan: collapse
+  REPLACE  ...in a japanese company
+      metin  : bakuage
+      duyulan: bakuagi
+  REPLACE  ...in the american mathematician
+      metin  : riho terras
+      duyulan: rehotaris
+  REPLACE  ...decisive distance in september
+      metin  : terence
+      duyulan: terrence
+  DELETE   ...of his own choosing
+      metin  : the logarithm of
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...run tao showed that
+      metin  : collatz
+      duyulan: collapse
+  REPLACE  ...to bring down the
+      metin  : collatz
+      duyulan: collapse
+  DELETE   ...of undecidability in the
+      metin  : thirties
+      duyulan: (YOK — atlanmış)
+  INSERT   ...answered by any algorithm
+      metin  : (yok)
+      duyulan: but
+  REPLACE  ...generalized version of the
+      metin  : collatz
+      duyulan: collet s
+  REPLACE  ...you liked with a
+      metin  : collatz
+      duyulan: collet s
+  REPLACE  ...within the family of
+      metin  : collatz
+      duyulan: collet s
+  REPLACE  ...not prove that the
+      metin  : collatz
+      duyulan: collet s
+  REPLACE  ...the broad family the
+      metin  : collatz
+      duyulan: collet s
+  REPLACE  ...know this much the
+      metin  : collatz
+      duyulan: collet s
+  REPLACE  ...the true legacy the
+      metin  : collatz
+      duyulan: collet s
+  REPLACE  ...springs from complex rules
+      metin  : collatz
+      duyulan: collet s
+  REPLACE  ...but they have turned
+      metin  : collatz
+      duyulan: collet s
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 39 kelime | duyulup metinde OLMAYAN: 38
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: science-2026-12-14.duyulan.txt
