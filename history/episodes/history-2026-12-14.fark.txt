@@ -1,0 +1,97 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: history-2026-12-14.mp3
+
+beklenen 4733 kelime | duyulan 4728 kelime | eşleşme %99.4
+sayı ifadesi: metinde 214, duyulanda 175  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...silence inside they found
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...a cliff of roughly
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...perfectly flat plateau about
+      metin  : and metres
+      duyulan: meters
+  REPLACE  ...metres long and around
+      metin  : and metres
+      duyulan: meters
+  REPLACE  ...the traces of that
+      metin  : colourful
+      duyulan: colorful
+  REPLACE  ...bear a latin inscription
+      metin  : to herod
+      duyulan: teherid
+  REPLACE  ...to the west and
+      metin  : channelled
+      duyulan: channeled
+  REPLACE  ...of thousands of cubic
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...a double wal about
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...was menahem s kinsman
+      metin  : eleazar
+      duyulan: eliezer
+  REPLACE  ...the same name the
+      metin  : sicarii
+      duyulan: sicaria
+  REPLACE  ...desert the legio decima
+      metin  : fretensis
+      duyulan: fritensis
+  INSERT   ...source lay kilometers away
+      metin  : (yok)
+      duyulan: dot
+  REPLACE  ...the cliffs moer than
+      metin  : kilometres
+      duyulan: kilometers
+  REPLACE  ...the cliffs hundreds of
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...spur that josephus calls
+      metin  : leuke
+      duyulan: luca
+  DELETE   ...women and children as
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...was a relative of
+      metin  : eleazar
+      duyulan: eliezer
+  REPLACE  ...of victory at the
+      metin  : sight
+      duyulan: site
+  REPLACE  ...single name read ben
+      metin  : yair
+      duyulan: yar
+  REPLACE  ...ukrainian born poet yitzhak
+      metin  : lamdan
+      duyulan: lambdin
+  DELETE   ...fal again in the
+      metin  : forties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...educator and researcher named
+      metin  : shmaryahu
+      duyulan: shmeryahu
+  DELETE   ...over surrender from the
+      metin  : seventies
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...defending the fortress of
+      metin  : yodfat
+      duyulan: yadfat
+  REPLACE  ...rebels ignored the raid
+      metin  : ein gedi
+      duyulan: engedi
+  REPLACE  ...today s episode of
+      metin  : nöron tarih
+      duyulan: neuron taer
+  INSERT   ...in a new story
+      metin  : (yok)
+      duyulan: the end
+
+metinde olup DUYULMAYAN: 31 kelime | duyulup metinde OLMAYAN: 26
+bölme/birleşme farkı (hata değil, elendi): 0
+
+duyulan metin: history-2026-12-14.duyulan.txt
