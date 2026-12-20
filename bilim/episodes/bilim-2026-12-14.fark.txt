@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-14.mp3
+
+beklenen 1932 kelime | duyulan 1972 kelime | eşleşme %96.0
+sayı ifadesi: metinde 390, duyulanda 304  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kadar kaçamayacağını hala kanıtlayamadı
+      metin  : pol erdöş e
+      duyulan: paul erdoş a
+  INSERT   ...yarısı tek katı fazlası
+      metin  : (yok)
+      duyulan: donun
+  DELETE   ...katı artı sonra ve
+      metin  : e
+      duyulan: (YOK — atlanmış)
+  INSERT   ...için katı artı eder
+      metin  : (yok)
+      duyulan: den den
+  REPLACE  ...en çok bilinen adı
+      metin  : otuzlarda
+      duyulan: larda
+  REPLACE  ...yazan alman matematikçi lotar
+      metin  : kollats
+      duyulan: kollatz
+  INSERT   ...için ad almış kimisi
+      metin  : (yok)
+      duyulan: n
+  REPLACE  ...artı problemi der kimisi
+      metin  : syracuse üniversitesi nde
+      duyulan: sirkükyüz üniversitesinde
+  REPLACE  ...üniversitesi nde dolaştığı için
+      metin  : syracuse
+      duyulan: sirküs
+  INSERT   ...masum görünen sayıyı izlemek
+      metin  : (yok)
+      duyulan: yi
+  INSERT   ...tek katı artı eder
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...katı artı eder yarısı
+      metin  : dörde
+      duyulan: den e
+  INSERT   ...yarısı dörde çıkarız sonra
+      metin  : (yok)
+      duyulan: ye e
+  REPLACE  ...dörde çıkarız sonra iniriz
+      metin  : dörde dörde
+      duyulan: den ye ye e e ye ye
+  INSERT   ...sonra sayılara geçeriz ara
+      metin  : (yok)
+      duyulan: ye
+  REPLACE  ...inişler ağır basar sonunda
+      metin  : dörde
+      duyulan: ya e e ye
+  INSERT   ...basar sonunda dörde ve
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...sonunda mutlaka yeer düşer
+      metin  : kollats
+      duyulan: kollat
+  INSERT   ...dansın öngörülemezliği sadece adımda
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...adımda varıyor hemen yanındaki
+      metin  : yedininse
+      duyulan: in ize
+  INSERT   ...kurmak mümkün tek sayıyı
+      metin  : (yok)
+      duyulan: le
+  REPLACE  ...eklediğinizde sonuç her zaman
+      metin  : çifttir
+      duyulan: çiftir
+  DELETE   ...birlikte etkisi sayıyı kabaca
+      metin  : buçuk
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...aynıdır bilgisayar açıp denemek
+      metin  : ellilerden
+      duyulan: lerden
+  INSERT   ...nın yürüttüğü hesaplama projesi
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...yürüttüğü hesaplama projesi üzeri
+      metin  : (yok)
+      duyulan: den
+  INSERT   ...sayı kabaca kentilyon yani
+      metin  : (yok)
+      duyulan: in
+  INSERT   ...kadar büyük sayılarda saklanıyor
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...benzeyeceği de kafa karıştırıcı
+      metin  : kollats
+      duyulan: kollat
+  REPLACE  ...matematikçiler kuramsal araçlarla ilerledi
+      metin  : şalom
+      duyulan: te shalom
+  INSERT   ...daha yukarı çekti yani
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...geliyor japon asıllı matematikçi
+      metin  : şizuo
+      duyulan: shizuo
+  REPLACE  ...anlattığı hikaye var kakutani
+      metin  : altmışlarda
+      duyulan: larda
+  REPLACE  ...var kakutani altmışlarda soruyu
+      metin  : yale üniversitesi nde
+      duyulan: yalin üniversitesinde
+  REPLACE  ...en üretken matematikçilerinden olan
+      metin  : pol erdöş ün
+      duyulan: paul erdoş un
+  REPLACE  ...hazır olmadığını söylediği aktarılır
+      metin  : erdöş
+      duyulan: erdoş
+  REPLACE  ...amerikalı matematikçi jeffrey lagarias
+      metin  : da
+      duyulan: ta
+  REPLACE  ...sistemdeki yani yalnızca ve
+      metin  : birlerle
+      duyulan: lerle
+  REPLACE  ...küçülen ölçü tanımlamak demektir
+      metin  : kollats
+      duyulan: collatz
+  INSERT   ...çalışmalar oldu ödüller büyüdü
+      metin  : (yok)
+      duyulan: de
+  ... ve 25 fark daha
+
+metinde olup DUYULMAYAN: 50 kelime | duyulup metinde OLMAYAN: 90
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: bilim-2026-12-14.duyulan.txt
