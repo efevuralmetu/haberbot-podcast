@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-14.mp3
+
+beklenen 1942 kelime | duyulan 1932 kelime | eşleşme %95.4
+sayı ifadesi: metinde 247, duyulanda 185  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...the jazz singer yani
+      metin  : caz şarkıcısı ydı
+      duyulan: jazz şarkıcısıydı
+  DELETE   ...ve dar ceketiyle tanınan
+      metin  : şarlo karakterini
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...inat değil sanat anlayışıydı
+      metin  : şarlo nun
+      duyulan: charlie nın
+  DELETE   ...sesli filmi geçici heves
+      metin  : gibi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...da çalkantılıydı lita grey
+      metin  : ile
+      duyulan: le
+  INSERT   ...manşet yaptığı boşanma davası
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...city lights yani şehir
+      metin  : işıkları
+      duyulan: ışıkları
+  REPLACE  ...yaşanan aşk hikayesi şehir
+      metin  : işıkları nın
+      duyulan: ışıklarının
+  INSERT   ...şehir işıkları nın çekimleri
+      metin  : (yok)
+      duyulan: in
+  DELETE   ...stüdyonun bahçesinde dolaşıyordu kayıtlara
+      metin  : göer
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...çekim takviminin büyük kısmı
+      metin  : fiilen
+      duyulan: filen
+  REPLACE  ...ilk dakikasına koydu şehir
+      metin  : işıkları
+      duyulan: ışıkları
+  REPLACE  ...belediye temsilcileri ve hanımefendiler
+      metin  : nutuk atar
+      duyulan: okatar
+  REPLACE  ...benzeri çalgıdan çıkan anlamsız
+      metin  : vıraklamalar
+      duyulan: bıraklamalar
+  REPLACE  ...komedisi çarpışır bu açılış
+      metin  : manifestodur
+      duyulan: testodur
+  REPLACE  ...konuşturmayacağım gerçekten de şehir
+      metin  : işıkları
+      duyulan: ışıkları
+  REPLACE  ...kısmını aldı müzik üzerindeki
+      metin  : denetimi
+      duyulan: resmi
+  REPLACE  ...profesyonel oyuncuya değil yaşlarında
+      metin  : illinois li
+      duyulan: lino ile
+  DELETE   ...miyoptu karşısındakine bakarken gözleri
+      metin  : hafifçe
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...üstü vermek için el
+      metin  : yordamıyla
+      duyulan: yordamı ile
+  DELETE   ...bölüm sinema tarihinin en
+      metin  : uzun
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...tekrarlandı sorun çoğu zaman
+      metin  : cherril
+      duyulan: cheril
+  REPLACE  ...bile duyulması gereken tonlama
+      metin  : cherril
+      duyulan: chaplin
+  REPLACE  ...aralarındaki gerilim sonbaharında patladı
+      metin  : cherril
+      duyulan: chaplin
+  DELETE   ...erken ayrılmak istedi anlatılanlara
+      metin  : göer
+      duyulan: (YOK — atlanmış)
+  INSERT   ...görüntüler onlarca yıl sonra
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ve david gil in
+      metin  : hazırladığı
+      duyulan: adladığı
+  REPLACE  ...hesap daha yaptı cherril
+      metin  : le
+      duyulan: e
+  DELETE   ...baştan başlamak zaten iflasın
+      metin  : eşiğine
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...belki yıl daha eklemek
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...clive oynuyordu serserinin neher
+      metin  : atlamaktan
+      duyulan: çaktan
+  REPLACE  ...her sabah kapı dışarı
+      metin  : ettirir
+      duyulan: durur
+  REPLACE  ...ama iyiliğini hisseder şehir
+      metin  : işıkları nın
+      duyulan: ışıklarının
+  REPLACE  ...burada yatar gerçekten görmek
+      metin  : gözle mi
+      duyulan: gözleme
+  REPLACE  ...kirasını ödemek gözlerini tedavi
+      metin  : ettirecek
+      duyulan: edecek
+  INSERT   ...müziğe ne kadar yakın
+      metin  : (yok)
+      duyulan: her
+  REPLACE  ...hapse girer kızın gözleri
+      metin  : ameliyatla
+      duyulan: hayatla
+  REPLACE  ...değil i spanyol besteci
+      metin  : hose padiya
+      duyulan: jose padilla
+  REPLACE  ...hose padiya nın la
+      metin  : viyoletera
+      duyulan: violetera
+  ... ve 36 fark daha
+
+metinde olup DUYULMAYAN: 86 kelime | duyulup metinde OLMAYAN: 76
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: film-2026-12-14.duyulan.txt
