@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-14.mp3
+
+beklenen 2014 kelime | duyulan 2026 kelime | eşleşme %93.7
+sayı ifadesi: metinde 257, duyulanda 175  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...geriye gitmek gerekiyor kazancakis
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kendi ayaklanmasını yaşadığı yerdi
+      metin  : hristiyan
+      duyulan: hıristiyan
+  REPLACE  ...babası ayaklanmanın ardından asılmış
+      metin  : hristiyanların
+      duyulan: hıristiyanların
+  INSERT   ...süer pier ye kaçtı
+      metin  : (yok)
+      duyulan: deki
+  REPLACE  ...ize kazancakis ege deki
+      metin  : naksos
+      duyulan: naxos
+  REPLACE  ...e geçti orada filozof
+      metin  : anri
+      duyulan: henri
+  REPLACE  ...bergson un derslerini dinledi
+      metin  : niçe
+      duyulan: nietzsche
+  REPLACE  ...kendi sınırlarını nasıl aşar
+      metin  : ruh mu
+      duyulan: ruhumu
+  REPLACE  ...bedene üstün gelir beden
+      metin  : mi
+      duyulan: ve
+  REPLACE  ...kıyı köyüne gitti amacı
+      metin  : linyit
+      duyulan: linyet
+  INSERT   ...ustabaşı vardı georgios zorbas
+      metin  : (yok)
+      duyulan: lı
+  INSERT   ...i kisi daha önce
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...maden tuttu mu tutmadı
+      metin  : linyit
+      duyulan: linyet
+  INSERT   ...bulmak zordu para eridi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kavga etti aşık oldu
+      metin  : yas
+      duyulan: yaz
+  REPLACE  ...homeros un buda nın
+      metin  : niçe
+      duyulan: nietzsche
+  REPLACE  ...nın niçe nin ve
+      metin  : bergson
+      duyulan: berkson
+  INSERT   ...sonra yolları tamamen ayrılmadı
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...daldı arada mektuplaştılar ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...aldığında kazancakis ege deki
+      metin  : egine adasında
+      duyulan: egini adası nda
+  INSERT   ...yazıldı ve savaştan sonra
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yayımlandı özgün adı uzundu
+      metin  : aleksis
+      duyulan: alexis
+  REPLACE  ...dünya ize tek kelimeyle
+      metin  : tanıyacaktı
+      duyulan: yapacaktı
+  REPLACE  ...vurduğu kahvehanede başlar anlatıcı
+      metin  : giride
+      duyulan: girdi de
+  DELETE   ...alaya alan dostundadır bu
+      metin  : da
+      duyulan: (YOK — atlanmış)
+  INSERT   ...görevinde yanında olan ve
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...tanımadığı bu genci kendisini
+      metin  : giride
+      duyulan: girdi de
+  REPLACE  ...anlatıcının yıllarca kitaplarda aradığı
+      metin  : niçe
+      duyulan: nietzsche
+  REPLACE  ...ve anlatamadığını bedeniyle söyler
+      metin  : romanın giridi
+      duyulan: romamın giriti
+  REPLACE  ...ütopya değildir köyde dul
+      metin  : kadın
+      duyulan: an
+  REPLACE  ...geçmiş gençliğinin anılarıyla yaşayan
+      metin  : madam ortans
+      duyulan: madame hortense
+  REPLACE  ...vermeden köylüler evini yağmalamaya
+      metin  : başlar
+      duyulan: gelir
+  REPLACE  ...zorba dağdaki manastırın ormanından
+      metin  : keresteyi
+      duyulan: keresteği
+  REPLACE  ...ortasında kumların üzerinde zorba
+      metin  : yla
+      duyulan: ile
+  INSERT   ...asıl dünya çapındaki patlama
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...geldi kıbrıslı yönetmen mihalis
+      metin  : kakoyannis
+      duyulan: kakoiannis
+  REPLACE  ...quinn oynadı müziğini mikis
+      metin  : teodorakis
+      duyulan: theodorakis
+  REPLACE  ...yaptı filmin sonunda kumsaldaki
+      metin  : o danslı
+      duyulan: kıbrıslı
+  REPLACE  ...çok insan bugün bile
+      metin  : sirtakiyi yüzyıllık
+      duyulan: sirtaki yi yıllık
+  REPLACE  ...artık bütün dünyanın tanıdığı
+      metin  : efsaneydi
+      duyulan: taneydi
+  ... ve 40 fark daha
+
+metinde olup DUYULMAYAN: 76 kelime | duyulup metinde OLMAYAN: 98
+bölme/birleşme farkı (hata değil, elendi): 27
+
+duyulan metin: edebiyat-2026-12-14.duyulan.txt
