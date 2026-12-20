@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-14.mp3
+
+beklenen 2404 kelime | duyulan 2402 kelime | eşleşme %95.9
+sayı ifadesi: metinde 295, duyulanda 195  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...tarafından çalındı uşağın batısında
+      metin  : güer köyünün
+      duyulan: güreköy ünün
+  REPLACE  ...köylüler bunlara kuşaklar boyunca
+      metin  : i kiztepe toptepe aktepe
+      duyulan: tepe top tepe ak tepe
+  REPLACE  ...anılır son büyük kralı
+      metin  : kroisos
+      duyulan: croesus
+  REPLACE  ...zengin deyimi oradan gelir
+      metin  : kroisos
+      duyulan: croesus
+  REPLACE  ...krallığı perslerin eline geçti
+      metin  : güer deki
+      duyulan: yüredeki
+  REPLACE  ...aslında bu eşyaların doğrudan
+      metin  : kroisos
+      duyulan: croesus
+  REPLACE  ...da hep öyle anılacak
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...başladı anadolu da kuşaktan
+      metin  : kuşağa
+      duyulan: kuşağı
+  REPLACE  ...ize ertesi yıl i
+      metin  : kiztepe de
+      duyulan: kis tepede
+  REPLACE  ...giysileer dikilen küçük aplikler
+      metin  : cam
+      duyulan: dokçam
+  REPLACE  ...kimse tarafından görülmeyecekti kazılar
+      metin  : i kiztepe yle
+      duyulan: tepeyle
+  INSERT   ...son büyük kaçak kazının
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...parçalar el değiştirdikten sonra
+      metin  : atlantiğin
+      duyulan: atlantin in
+  REPLACE  ...art yani metropolitan müzesi
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...başında o yıllarda thomas
+      metin  : hoving
+      duyulan: hoewink
+  REPLACE  ...roma eserleri bölümünü ize
+      metin  : ditrih fon botmer
+      duyulan: dietrich von bothmer
+  INSERT   ...yoktu türkiye de ize
+      metin  : (yok)
+      duyulan: dan
+  REPLACE  ...neyi ne zaman bildiği
+      metin  : ilerde
+      duyulan: ileride
+  REPLACE  ...olaylar başka yönde ilerliyordu
+      metin  : güer deki
+      duyulan: güredeki
+  DELETE   ...söylentilerdi şeylerin büyük hazineyle
+      metin  : birlikte
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kişilerin hayatları sonraki yıllarda
+      metin  : ard
+      duyulan: art
+  REPLACE  ...lanetin gerçek olup olmadığını
+      metin  : tartışmak
+      duyulan: konuşmak
+  INSERT   ...ta sessizce bekledi sonra
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yanındaki etikette anadolu dan
+      metin  : lidya dan ya da uşak tan
+      duyulan: uşaktan
+  REPLACE  ...eserlerin hangi topraktan geldiğini
+      metin  : söylemiyordu
+      duyulan: bilmiyordu
+  REPLACE  ...kaçakçılığı üzerine yazan ilk
+      metin  : gazetecilerden yetmişlerden
+      duyulan: eserlerden lerden
+  REPLACE  ...dünyadaki izlerini takip ediyordu
+      metin  : güer deki
+      duyulan: güredeki
+  INSERT   ...bildirdi konunun takipçisi oldu
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kendi mahkemelerinde yargıya taşıması
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...olayın üzerinden çok zaman
+      metin  : geçtiğiydi
+      duyulan: geçtiydi
+  INSERT   ...başlamadan bitecekti ama mahkeme
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...parçalar müzedeki parçalarla karşılaştırılabilecek
+      metin  : kanıttı
+      duyulan: tanıttı
+  REPLACE  ...alma politikalarının da sorgulanması
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...kalıntıları bu yalnızca türkiye
+      metin  : için
+      duyulan: en
+  REPLACE  ...vardı eserler çıktıkları yeer
+      metin  : güer nin
+      duyulan: güren in
+  DELETE   ...gibi büyük turizm rotalarının
+      metin  : dışında
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...da daha görünür olmuştu
+      metin  : güer deki
+      duyulan: güredeki
+  DELETE   ...korumanın da en az
+      metin  : bu kadar
+      duyulan: (YOK — atlanmış)
+  INSERT   ...tam olarak düşünmedi çünkü
+      metin  : (yok)
+      duyulan: teki
+  INSERT   ...bittiği izlenimini veriyordu bitmemişti
+      metin  : (yok)
+      duyulan: ki
+  ... ve 19 fark daha
+
+metinde olup DUYULMAYAN: 69 kelime | duyulup metinde OLMAYAN: 65
+bölme/birleşme farkı (hata değil, elendi): 21
+
+duyulan metin: arkeoloji-2026-12-14.duyulan.txt
