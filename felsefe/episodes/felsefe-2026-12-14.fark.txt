@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-14.mp3
+
+beklenen 2539 kelime | duyulan 2558 kelime | eşleşme %96.4
+sayı ifadesi: metinde 256, duyulanda 236  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...hatip robert ingersol lincoln
+      metin  : ü
+      duyulan: u
+  REPLACE  ...bu övgüyü zamanla lincoln
+      metin  : ün
+      duyulan: un
+  REPLACE  ...atılan olarak anlatır ve
+      metin  : trasimakos
+      duyulan: trasimakost
+  REPLACE  ...çıkarından başka şey değildir
+      metin  : trasimakos
+      duyulan: trasimakost
+  REPLACE  ...buna sonradan çok ünlenecek
+      metin  : benzetmeyle
+      duyulan: benzetme ile
+  REPLACE  ...devamında platon un ağabeyi
+      metin  : glaukon
+      duyulan: glaucon
+  REPLACE  ...ve tahtı ele geçirir
+      metin  : glaukon
+      duyulan: glaucon
+  REPLACE  ...sorulmayan görülmeyen cezalandırılamayan güç
+      metin  : glaukon
+      duyulan: glaucon
+  REPLACE  ...neredeyze yıl geçer yılında
+      metin  : floransa
+      duyulan: florensa
+  REPLACE  ...evine çekilmiş devlet memuru
+      metin  : nikolo makyavelli
+      duyulan: niccolo machiavelli
+  REPLACE  ...ortaya çıkan küçük kitap
+      metin  : i l prinçipe
+      duyulan: il principe
+  INSERT   ...yani hükümdar ölümünden sonra
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...siyaset düşüncesini kökünden sarsacaktır
+      metin  : makyavelli
+      duyulan: machiavelli
+  REPLACE  ...korkusu daha sıkı bağlar
+      metin  : makyavelli
+      duyulan: machiavelli
+  REPLACE  ...açısından son derece önemli
+      metin  : makyavelli
+      duyulan: machiavelli
+  REPLACE  ...yoksa görevin gereği mi
+      metin  : makyavelli
+      duyulan: machiavelli
+  REPLACE  ...cambridge den meslektaşı mandel
+      metin  : creighton
+      duyulan: crayton
+  REPLACE  ...a uzun mektup yazar
+      metin  : creighton
+      duyulan: crayton
+  REPLACE  ...zaman kötü adamlardır acton
+      metin  : ın
+      duyulan: un
+  REPLACE  ...değil gücün kime ait
+      metin  : olduğuydu
+      duyulan: olduydu
+  REPLACE  ...türk bilgini yusuf has
+      metin  : hacib
+      duyulan: hacip
+  REPLACE  ...yusuf has hacib yaklaşık
+      metin  : beyitlik
+      duyulan: beytlik
+  REPLACE  ...da karahanlı hükümdarı tabgaç
+      metin  : buğra han
+      duyulan: burahan
+  REPLACE  ...a sunar eserin adı
+      metin  : kutadgu bilig
+      duyulan: kutat gubilik
+  REPLACE  ...ki yusuf a has
+      metin  : hacib
+      duyulan: hacip
+  REPLACE  ...has hacib yani saray
+      metin  : başmabeyincisi
+      duyulan: başma beyinçisi
+  REPLACE  ...siyaset ve ahlak kitabıdır
+      metin  : kutadgu bilig
+      duyulan: kutat gubilik
+  REPLACE  ...kavramı temsil eder hükümdar
+      metin  : küntogdı
+      duyulan: kün toktu
+  REPLACE  ...hükümdar küntogdı adaleti veziri
+      metin  : aytoldı
+      duyulan: aytoldu
+  REPLACE  ...ve devleti vezirin oğlu
+      metin  : ögdülmiş
+      duyulan: ögdülmüş
+  REPLACE  ...aklı inzivaya çekilmiş derviş
+      metin  : odgurmış
+      duyulan: odgurmuş
+  REPLACE  ...temsil eden karakterin adı
+      metin  : aytoldı
+      duyulan: aytoldu
+  REPLACE  ...sonra eksilir yusuf has
+      metin  : hacib
+      duyulan: hacip
+  REPLACE  ...adına gömerek anlatıyor eserde
+      metin  : aytoldı nın
+      duyulan: aytoldu nun
+  REPLACE  ...kendi malı gibi harcayamaz
+      metin  : kutadgu bilig de
+      duyulan: kutatgu te
+  REPLACE  ...ödemezse düzen bozulur ama
+      metin  : kutadgu bilig
+      duyulan: kutatgu
+  REPLACE  ...de en dokunaklı yanı
+      metin  : odgurmış
+      duyulan: odgurmuş
+  REPLACE  ...saraya devlet hizmetine çağırır
+      metin  : odgurmış
+      duyulan: odgurmuş
+  REPLACE  ...yerdir yani yusuf has
+      metin  : hacib
+      duyulan: hacip
+  REPLACE  ...bu sesi küçümsemez saygıyla
+      metin  : yer açar
+      duyulan: yaraçar
+  ... ve 16 fark daha
+
+metinde olup DUYULMAYAN: 73 kelime | duyulup metinde OLMAYAN: 85
+bölme/birleşme farkı (hata değil, elendi): 9
+
+duyulan metin: felsefe-2026-12-14.duyulan.txt
