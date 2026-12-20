@@ -1,0 +1,130 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-14.mp3
+
+beklenen 3954 kelime | duyulan 3963 kelime | eşleşme %98.8
+sayı ifadesi: metinde 102, duyulanda 88  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...to complain about together
+      metin  : and
+      duyulan: then
+  REPLACE  ...from chalcedon today s
+      metin  : kadıköy
+      duyulan: catechae
+  DELETE   ...those laws to be
+      metin  : justice
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...by a shepherd named
+      metin  : gyges
+      duyulan: gigas
+  REPLACE  ...what that person already
+      metin  : is
+      duyulan: possesses
+  REPLACE  ...in acton s phrase
+      metin  : tends
+      duyulan: tens
+  INSERT   ...they had felt powerful
+      metin  : (yok)
+      duyulan: then
+  DELETE   ...had felt powerful and
+      metin  : then
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...born in balasagun yusuf
+      metin  : khass
+      duyulan: qaz
+  REPLACE  ...in kashgar to the
+      metin  : karakhanid
+      duyulan: karakanid
+  REPLACE  ...work was called the
+      metin  : kutadgu
+      duyulan: qutad gu
+  REPLACE  ...the knowledge that grants
+      metin  : kut
+      duyulan: qut
+  REPLACE  ...gave yusuf the title
+      metin  : khass
+      duyulan: qaz
+  REPLACE  ...within islamic civilization the
+      metin  : kutadgu
+      duyulan: qutad gu
+  REPLACE  ...an idea the ruler
+      metin  : kuntoghdi
+      duyulan: kuntagdi
+  REPLACE  ...for justice his vizier
+      metin  : aytoldi
+      duyulan: itoldi
+  REPLACE  ...his vizier aytoldi for
+      metin  : kut
+      duyulan: qut
+  REPLACE  ...the vizier s son
+      metin  : ogdulmish
+      duyulan: ogdilmish
+  REPLACE  ...and the hermit dervish
+      metin  : odgurmish
+      duyulan: odgirmish
+  REPLACE  ...the character who represents
+      metin  : kut
+      duyulan: qut
+  REPLACE  ...power and fortune is
+      metin  : aytoldi
+      duyulan: itoldi
+  REPLACE  ...then it wanes yusuf
+      metin  : khass
+      duyulan: qaz
+  REPLACE  ...that the thing called
+      metin  : kut
+      duyulan: qut
+  REPLACE  ...be yours today and
+      metin  : pass
+      duyulan: passed
+  REPLACE  ...name in the work
+      metin  : aytoldi
+      duyulan: itoldi
+  REPLACE  ...his own in the
+      metin  : kutadgu
+      duyulan: qutad gu
+  REPLACE  ...moving part of the
+      metin  : kutadgu
+      duyulan: qutad gu
+  REPLACE  ...is the character of
+      metin  : odgurmish
+      duyulan: odgermish
+  REPLACE  ...of the state and
+      metin  : odgurmish
+      duyulan: odgermish
+  REPLACE  ...in other words yusuf
+      metin  : khass hajib
+      duyulan: qas haji
+  REPLACE  ...thought that nourished the
+      metin  : kutadgu
+      duyulan: qutad gu
+  REPLACE  ...of whoever holds it
+      metin  : glaucon
+      duyulan: the glaucons
+  REPLACE  ...without accountability would become
+      metin  : gyges
+      duyulan: jai gis
+  REPLACE  ...accountability the ring of
+      metin  : gyges
+      duyulan: jai gis
+  REPLACE  ...like the ring of
+      metin  : gyges
+      duyulan: jaiji s
+  REPLACE  ...voice at the building
+      metin  : residents
+      duyulan: residence
+  REPLACE  ...the world of yusuf
+      metin  : khass hajib
+      duyulan: qas hijib
+  REPLACE  ...need to ask yourself
+      metin  : today
+      duyulan: say
+  REPLACE  ...today s episode of
+      metin  : nöron felsefe
+      duyulan: neuron felsophae
+
+metinde olup DUYULMAYAN: 41 kelime | duyulup metinde OLMAYAN: 49
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: philosophy-2026-12-14.duyulan.txt
