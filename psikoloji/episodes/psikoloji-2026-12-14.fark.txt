@@ -1,0 +1,115 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-14.mp3
+
+beklenen 1442 kelime | duyulan 1446 kelime | eşleşme %97.0
+sayı ifadesi: metinde 177, duyulanda 142  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...şey kişisel zayıflık değil
+      metin  : belleğin
+      duyulan: belleyin
+  REPLACE  ...uğraşan alman araştırmacıydı herman
+      metin  : ebinghaus yetmişlerin
+      duyulan: ebbinghaus lerin
+  REPLACE  ...hızını rakamla göstermeye kalkmıyordu
+      metin  : ebinghaus
+      duyulan: ebbinghaus
+  REPLACE  ...da ısıyı ölçtüğü gibi
+      metin  : belleği
+      duyulan: belleyi
+  REPLACE  ...bu da ölçümü kirletir
+      metin  : ebinghaus
+      duyulan: ebbinghaus
+  REPLACE  ...hem dahiyane hem de
+      metin  : çılgıncaydı
+      duyulan: çılgınca idi
+  REPLACE  ...hecelerden liste hazırladı tıpkı
+      metin  : dax bok zef
+      duyulan: diksiz beyok zevk
+  REPLACE  ...listeleri kendi kendine ezberledi
+      metin  : deneğin
+      duyulan: deneyin
+  REPLACE  ...tekrar gerektiğini not etti
+      metin  : ebinghaus
+      duyulan: ebbinghaus
+  REPLACE  ...çünkü şeyi bilinçli olarak
+      metin  : hatırlayamasanız
+      duyulan: hatırlayamazsanız
+  INSERT   ...bu yorucu çalışmanın sonuçlarını
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...neredeyze yatay çizgiye dönüşüyor
+      metin  : ebinghaus
+      duyulan: ebbinghaus
+  DELETE   ...civarına inmişti saat sonra
+      metin  : dörde
+      duyulan: (YOK — atlanmış)
+  DELETE   ...sonra dörde gün sonra
+      metin  : dörde
+      duyulan: (YOK — atlanmış)
+  INSERT   ...bu makul şüphe ama
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...da yap mürer ve
+      metin  : yuri dros
+      duyulan: juridros
+  REPLACE  ...yuri dros adlı araştırmacı
+      metin  : ebinghaus
+      duyulan: ebbinghaus
+  REPLACE  ...ebinghaus un yöntemini olabildiğince
+      metin  : aslına
+      duyulan: aslında
+  REPLACE  ...fikriyle uyumlu işaret ama
+      metin  : ebinghaus
+      duyulan: ebbinghaus
+  REPLACE  ...önemli gözlem saklı duruyordu
+      metin  : ebinghaus
+      duyulan: ebbinghaus
+  REPLACE  ...unuttuğunu değil tekrarın nasıl
+      metin  : dağıtıldığının
+      duyulan: dağıtıldığını
+  REPLACE  ...unutmaya izin vermekten geçiyor
+      metin  : ebinghaus
+      duyulan: ebbinghaus
+  REPLACE  ...alanda tekrar tekrar gözlendi
+      metin  : nikolas
+      duyulan: ki da nikola
+  REPLACE  ...kendinize soru sormakla ilgili
+      metin  : henri
+      duyulan: da henry
+  REPLACE  ...ilgili henri rodiger ve
+      metin  : cefri karpiki nin
+      duyulan: jeffrey karpik in
+  REPLACE  ...çalıştı dakika sonra yapılan
+      metin  : testte
+      duyulan: teste
+  REPLACE  ...hafta mı ay mı
+      metin  : sepeda
+      duyulan: noctse peda
+  INSERT   ...mı sepeda ve ekibi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...bazı bilgiler öğretildi ilk
+      metin  : çalışma ile
+      duyulan: çalışmayla
+  REPLACE  ...zamanla gündelik araçlara dönüştü
+      metin  : yetmişlerde
+      duyulan: lerde
+  REPLACE  ...dönüştü yetmişlerde alman gazeteci
+      metin  : zebastian laytner
+      duyulan: sebastian leitner
+  REPLACE  ...da unutmanın kendisi üzerine
+      metin  : ebinghaus
+      duyulan: ebbinghaus
+  REPLACE  ...görebilirsiniz unutup sonra hatırlamak
+      metin  : belleğin
+      duyulan: belley in
+  REPLACE  ...belleğin en çok sevdiği
+      metin  : antrenman nöron
+      duyulan: antreman neuron
+
+metinde olup DUYULMAYAN: 40 kelime | duyulup metinde OLMAYAN: 45
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: psikoloji-2026-12-14.duyulan.txt
