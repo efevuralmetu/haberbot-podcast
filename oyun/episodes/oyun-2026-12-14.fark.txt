@@ -1,0 +1,133 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-14.mp3
+
+beklenen 1871 kelime | duyulan 1875 kelime | eşleşme %96.7
+sayı ifadesi: metinde 217, duyulanda 154  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...adı yoktu yılının sonbaharı
+      metin  : seattle ın
+      duyulan: seyahatlerin
+  REPLACE  ...seattle ın hemen güneyindeki
+      metin  : tukwila da
+      duyulan: tuk vilada
+  REPLACE  ...girişimlerle dolu şirketin başında
+      metin  : hiroşi yamauçi
+      duyulan: hiroshi yamauchi
+  REPLACE  ...eden kararlarını sorgulatmayan yönetici
+      metin  : yamauçi
+      duyulan: yamauchi
+  INSERT   ...oyun dalgasını yakından izliyor
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yaşandığına dair hikayeler dolaşıyor
+      metin  : yamauçi
+      duyulan: yamauchi
+  REPLACE  ...minoru arakawa arakawa massachusetts
+      metin  : teknoloji
+      duyulan: technology
+  INSERT   ...sonunda kabul ediyorlar ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ekranın altındaki gemiyi yönetiyor
+      metin  : yukarıdan
+      duyulan: yukardan
+  REPLACE  ...da üretiliyor ve gemiyle
+      metin  : pasifiği
+      duyulan: pasifiye
+  REPLACE  ...kutu günde kaç tane
+      metin  : sentlik
+      duyulan: centlik
+  REPLACE  ...geriye kalan yaklaşık makine
+      metin  : tukwila daki
+      duyulan: tuk viladaki
+  REPLACE  ...kabinlerin kasasını ekranını kontrol
+      metin  : kolunu
+      duyulan: koluna
+  REPLACE  ...makineyi diriltecek ruh lazım
+      metin  : yamauçi
+      duyulan: yamauchi
+  REPLACE  ...mühendisleri başka projelerle meşgul
+      metin  : yamauçi
+      duyulan: yamauchi
+  REPLACE  ...yönetmemiş genç çalışanına takılıyor
+      metin  : şigeru
+      duyulan: shigeru
+  INSERT   ...da endüstriyel tasarım okumuş
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...önce hikaye ve duygudur
+      metin  : yamauçi
+      duyulan: yamauchi
+  REPLACE  ...yani özgün adıyla olive
+      metin  : oyl u
+      duyulan: oylou
+  REPLACE  ...da gösterişsiz miyamoto önce
+      metin  : mister
+      duyulan: mr
+  REPLACE  ...üzerinden geçerek perçinleri söktüğü
+      metin  : sonunda
+      duyulan: dosonunda
+  REPLACE  ...nintendo nun dışarıdan çalıştığı
+      metin  : i kegami tsuşinki
+      duyulan: ikegami tsushinki
+  REPLACE  ...başından beri hedef belli
+      metin  : tukwila
+      duyulan: tukvila
+  INSERT   ...daki depoda bekleyen kabinler
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...ve kabin üstü görseller
+      metin  : tukwila
+      duyulan: took villa
+  INSERT   ...üzerine yeni çıkartmaları yapıştırıyor
+      metin  : (yok)
+      duyulan: keyki
+  REPLACE  ...gecikmiş şirket içinde aktarılan
+      metin  : hikayeye
+      duyulan: hikaye
+  REPLACE  ...sert konuşma yapıyor ekip
+      metin  : kahramanlarına
+      duyulan: kahramanlarını
+  INSERT   ...basına konuşmaktan kaçındı ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...don james in eşi
+      metin  : polly nin
+      duyulan: pauline in
+  INSERT   ...un dev stüdyolarından universal
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...davayı mahkemeye taşıyor ve
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...tesisatçılığa geçiriyor de kardeş
+      metin  : luici
+      duyulan: luigi
+  INSERT   ...luici yi veriyor ve
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...kendi oyunlarına kavuşuyor ve
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...super mario bros yani
+      metin  : süper
+      duyulan: super
+  REPLACE  ...kardeşler geliyor donkey kong
+      metin  : daki
+      duyulan: taki
+  REPLACE  ...ev sahibinin adını aldı
+      metin  : tukwila
+      duyulan: tukvila
+  REPLACE  ...uzun soluklu karakterinin oldular
+      metin  : nöron oyun da
+      duyulan: neuron oyunda
+
+metinde olup DUYULMAYAN: 39 kelime | duyulup metinde OLMAYAN: 47
+bölme/birleşme farkı (hata değil, elendi): 12
+
+duyulan metin: oyun-2026-12-14.duyulan.txt
