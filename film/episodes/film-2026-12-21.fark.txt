@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-21.mp3
+
+beklenen 2287 kelime | duyulan 2292 kelime | eşleşme %95.2
+sayı ifadesi: metinde 245, duyulanda 165  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...değil sam warner eserinin
+      metin  : prömiyerinden
+      duyulan: premierinden
+  INSERT   ...kablolara yeni icatlara bayılırdı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...inandı asıl zorluk harry
+      metin  : yi
+      duyulan: i
+  REPLACE  ...western electric ile birlikte
+      metin  : vitaphone
+      duyulan: vitafon
+  REPLACE  ...birlikte vitaphone şirketini kurdu
+      metin  : vitaphone
+      duyulan: vitafon
+  REPLACE  ...sesin filme değil ayrı
+      metin  : plağa
+      duyulan: plaga
+  INSERT   ...lk büyük deneme ağustos
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yöneten kurulun başkanı wil
+      metin  : hays
+      duyulan: heiss
+  REPLACE  ...al jolson dı jolson
+      metin  : yirmilerin amerika sında
+      duyulan: lerin amerikasında
+  REPLACE  ...litvanya da hazanın yani
+      metin  : sinagogda
+      duyulan: sinagokta
+  REPLACE  ...amerika ya göçmüş yıllarca
+      metin  : vodvil
+      duyulan: vaudeville
+  INSERT   ...devam ediyordu warner kardeşler
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...de hazırdı yazar samson
+      metin  : raphaelson
+      duyulan: raphalson
+  REPLACE  ...samson raphaelson üniversite yıllarında
+      metin  : i linoy
+      duyulan: illinois
+  REPLACE  ...i linoy de jolson
+      metin  : ı
+      duyulan: u
+  INSERT   ...çok etkilenmişti bu izlenimden
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...dininin geleneğini terk edip
+      metin  : caz
+      duyulan: jazz
+  REPLACE  ...olan oğlunun hikayesiydi bu
+      metin  : raphaelson
+      duyulan: raphalson
+  INSERT   ...tiyatro oyununa çevirdi oyun
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...the jazz singer yani
+      metin  : caz
+      duyulan: jazz
+  REPLACE  ...bağlanmıştı planda konuşma yoktu
+      metin  : caz
+      duyulan: jazz
+  REPLACE  ...ı da çeken alan
+      metin  : crosland
+      duyulan: crossland
+  INSERT   ...etti sesli film çekmek
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sessiz film çekmekten bambaşka
+      metin  : zanaatti
+      duyulan: zana attı
+  REPLACE  ...için çalan küçük müzik
+      metin  : gruplarıyla
+      duyulan: grupları ile
+  REPLACE  ...sandalye gıcırdatamıyordu ses doğrudan
+      metin  : plağa
+      duyulan: plaga
+  REPLACE  ...parça halinde kullanılmak zorundaydı
+      metin  : film jakie rabinoviç
+      duyulan: phil jackie rabinovich
+  REPLACE  ...jakie rabinoviç adında çocuğun
+      metin  : hikayesiyle
+      duyulan: hikayesi ile
+  REPLACE  ...süren aile geleneğini sürdürüp
+      metin  : sinagogda
+      duyulan: sinagokta
+  REPLACE  ...dua okumasını ister ama
+      metin  : jakie
+      duyulan: jackie
+  REPLACE  ...terk eder yıllar sonra
+      metin  : jakie
+      duyulan: jackie e
+  REPLACE  ...warner oland anneyi eugenie
+      metin  : besserer
+      duyulan: beserer
+  REPLACE  ...yardım eden dansçı mary
+      metin  : yi
+      duyulan: i
+  REPLACE  ...mary yi ize may
+      metin  : mcavoy
+      duyulan: mcevoy
+  REPLACE  ...konuşmaların büyük kısmı jolson
+      metin  : ın
+      duyulan: un
+  REPLACE  ...jolson ın doğaçlamasıydı eugenie
+      metin  : besserer
+      duyulan: becerer
+  REPLACE  ...broadway de büyük gösteride
+      metin  : başrolü
+      duyulan: başrolu
+  REPLACE  ...gösteride başrolü kapmıştır ama
+      metin  : prömiyer
+      duyulan: premier
+  REPLACE  ...günü ne yani yom
+      metin  : kipur
+      duyulan: kippur
+  REPLACE  ...babası ağır hastadır ve
+      metin  : sinagogda kol
+      duyulan: sinagokta col
+  ... ve 29 fark daha
+
+metinde olup DUYULMAYAN: 74 kelime | duyulup metinde OLMAYAN: 87
+bölme/birleşme farkı (hata değil, elendi): 19
+
+duyulan metin: film-2026-12-21.duyulan.txt

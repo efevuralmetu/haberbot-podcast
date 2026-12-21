@@ -1,0 +1,112 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-20.mp3
+
+beklenen 1257 kelime | duyulan 1252 kelime | eşleşme %95.5
+sayı ifadesi: metinde 260, duyulanda 140  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...birlikte göz atalım ajans
+      metin  : frans
+      duyulan: france
+  INSERT   ...arasındaydı polis görevlinin yaralandığını
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...değişiyor i çişleri bakanı
+      metin  : loran nünez
+      duyulan: lauren nunes
+  REPLACE  ...güney koer devlet başkanı
+      metin  : li ce
+      duyulan: lee chae hye
+  REPLACE  ...kuzey koer lideri kim
+      metin  : cong un ile de
+      duyulan: kong unede
+  REPLACE  ...konuşuluyor ukrayna devlet başkanı
+      metin  : volodimir
+      duyulan: volodymyr
+  REPLACE  ...saldırılar sürüyor rus saldırılarında
+      metin  : zaporijya
+      duyulan: zaporizya
+  REPLACE  ...patlayan bomba yüklü aracın
+      metin  : arkasındaki
+      duyulan: arasındaki
+  DELETE   ...sahip yeni modeli gpt
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yeni görüntü üretim modeli
+      metin  : nano banana
+      duyulan: nanobanana ü
+  REPLACE  ...ticaret komisyonu google ın
+      metin  : ceminay
+      duyulan: gemini
+  REPLACE  ...ceza olarak kayda geçti
+      metin  : anthropic de
+      duyulan: anthropik te
+  REPLACE  ...şirketin ceo su dario
+      metin  : amodey
+      duyulan: amode
+  REPLACE  ...kullanıcılara ulaşma imkanını kısıtlıyor
+      metin  : öte
+      duyulan: ünite te
+  REPLACE  ...yöneticisinin ticari sırları openai
+      metin  : a
+      duyulan: ya
+  REPLACE  ...kapattı new york borsasında
+      metin  : esenpi
+      duyulan: s p
+  INSERT   ...de yıllık tahvil faizi
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...ve konut kredisi faizleri
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...numaralı öncelik olduğunu vurgularken
+      metin  : kurulun
+      duyulan: bu yılın
+  INSERT   ...olduğunu vurgularken kurulun projeksiyonları
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...un görevden alınması çağrısını
+      metin  : yineledi
+      duyulan: yeniledi
+  DELETE   ...son işlem günü olan
+      metin  : cumayı puandan tamamladı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ana muhalefet cephesinde mutlak
+      metin  : butlan
+      duyulan: mutlan
+  REPLACE  ...kılıçdaroğlu yeniden göreve gelmişti
+      metin  : özel
+      duyulan: lezel
+  REPLACE  ...ta chp tüzel kişiliğinin
+      metin  : temyizden
+      duyulan: temizden
+  REPLACE  ...tüzel kişiliğinin temyizden vazgeçmesi
+      metin  : nedeniyle başvuruyu
+      duyulan: ile başvuruya
+  REPLACE  ...yıllık arttı yıllık enflasyon
+      metin  : ekimdeki
+      duyulan: hekimdeki
+  INSERT   ...son toplantısında politika faizini
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...sonraki faiz kararı ocak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...uygulanması yıl ertelendi ve
+      metin  : lisansüstü
+      duyulan: lisan süslü
+  REPLACE  ...salı günkü trump ile
+      metin  : ayzenkot
+      duyulan: eisenkot
+  REPLACE  ...i zmir de ize
+      metin  : sağanak
+      duyulan: sanak
+  REPLACE  ...seyredecek gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 37 kelime | duyulup metinde OLMAYAN: 42
+bölme/birleşme farkı (hata değil, elendi): 11
+
+duyulan metin: gundem-2026-12-20.duyulan.txt

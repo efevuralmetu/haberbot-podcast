@@ -1,0 +1,91 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-21.mp3
+
+beklenen 2885 kelime | duyulan 2876 kelime | eşleşme %99.3
+sayı ifadesi: metinde 240, duyulanda 196  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...midnight when a weary
+      metin  : traveller
+      duyulan: traveler
+  REPLACE  ...for a vacant room
+      metin  : at
+      duyulan: in
+  INSERT   ...room moves to room
+      metin  : (yok)
+      duyulan: dot
+  DELETE   ...guest in moves to
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...is now empty the
+      metin  : traveller
+      duyulan: traveler
+  REPLACE  ...the receptionist stays calm
+      metin  : everyone
+      duyulan: then
+  INSERT   ...the list never ends
+      metin  : (yok)
+      duyulan: what
+  REPLACE  ...cantor was born in
+      metin  : saint
+      duyulan: st
+  DELETE   ...hold a number beginning
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...beginning point the beginning
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...beginning point the beginning
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...a reason we use
+      metin  : fours
+      duyulan: (YOK — atlanmış)
+  DELETE   ...we use fours and
+      metin  : fives
+      duyulan: (YOK — atlanmış)
+  DELETE   ...being written the way
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  INSERT   ...way point running forever
+      metin  : (yok)
+      duyulan: that
+  DELETE   ...is actually equal to
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...everyone was so curious
+      metin  : kronecker
+      duyulan: cantor
+  REPLACE  ...building with no foundations
+      metin  : kronecker
+      duyulan: cantor
+  REPLACE  ...remembering that kronecker s
+      metin  : objection
+      duyulan: objections
+  REPLACE  ...burden cantor died in
+      metin  : in
+      duyulan: then
+  REPLACE  ...the rungs of the
+      metin  : ladder
+      duyulan: latter
+  REPLACE  ...ernst zermelo and abraham
+      metin  : fraenkel
+      duyulan: frankl
+  REPLACE  ...shaer the same skeleton
+      metin  : gödel
+      duyulan: hegel
+  DELETE   ...program wil eventually halt
+      metin  : he too
+      duyulan: (YOK — atlanmış)
+  DELETE   ...theories of computability and
+      metin  : complexity in
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 26 kelime | duyulup metinde OLMAYAN: 17
+bölme/birleşme farkı (hata değil, elendi): 0
+
+duyulan metin: science-2026-12-21.duyulan.txt

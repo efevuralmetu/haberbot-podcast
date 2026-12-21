@@ -1,0 +1,94 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-21.mp3
+
+beklenen 1772 kelime | duyulan 1770 kelime | eşleşme %96.6
+sayı ifadesi: metinde 200, duyulanda 152  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...ocak
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ın gilgit baltistan bölgesinde
+      metin  : karakurum
+      duyulan: karakorum
+  INSERT   ...yarışı vadinin kapısına dayandı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...teki çatışmanın ardından mir
+      metin  : safdar ali han
+      duyulan: saftar alihan
+  INSERT   ...lik kurumu yaşamayı sürdürdü
+      metin  : (yok)
+      duyulan: den
+  INSERT   ...a bağlanan hunza ancak
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...yürüttüğü uzun onarımdan sonra
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kuzeyde i ran kökenli
+      metin  : vahi
+      duyulan: vahiy
+  REPLACE  ...dillerine hatta hint avrupa
+      metin  : ailesinin
+      duyulan: dillerinin
+  REPLACE  ...anlamına gelmiyor vadinin yukarısına
+      metin  : gojal
+      duyulan: gocal
+  REPLACE  ...bölgeye çıktıkça buruşaskinin yerini
+      metin  : vahi
+      duyulan: vahiy
+  REPLACE  ...büyük ölçüde bu topluluk
+      metin  : ağının
+      duyulan: ağanın
+  REPLACE  ...yamaçları çıplak kaya ve
+      metin  : moloz
+      duyulan: molos
+  INSERT   ...zamanla kulaktan kulağa büyüdü
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...büyüdü amerikalı yayıncı jerome
+      metin  : rodale
+      duyulan: rodolé
+  REPLACE  ...yaşına kadar yaşıyordu bunun
+      metin  : sırrı
+      duyulan: sırrıda kayısı
+  DELETE   ...yaşıyordu bunun sırrı da
+      metin  : kayısıda
+      duyulan: (YOK — atlanmış)
+  INSERT   ...çıkan en önemli tanıklıklardan
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sıtma dizanteri bağırsak parazitleri
+      metin  : guatr
+      duyulan: guat
+  REPLACE  ...bu küçük vadiye çevrildi
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...in birlikte inşa ettiği
+      metin  : karakurum
+      duyulan: karakorum
+  INSERT   ...son sözü insanların değildir
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...durgun suyun kaldı göl
+      metin  : karakurum otoyolu nun
+      duyulan: karakorum otoyolunun
+  INSERT   ...toplamı kilometreyi bulan tüneller
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...jetleriyle dolaşıyor gölün kuzeyinde
+      metin  : passu nun
+      duyulan: pasun un
+  REPLACE  ...fidanlar da bunun parçası
+      metin  : nöron seyahat te
+      duyulan: neuron seyahatte
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 24 kelime | duyulup metinde OLMAYAN: 33
+bölme/birleşme farkı (hata değil, elendi): 21
+
+duyulan metin: seyahat-2026-12-21.duyulan.txt

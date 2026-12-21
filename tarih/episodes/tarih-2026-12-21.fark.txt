@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-21.mp3
+
+beklenen 3331 kelime | duyulan 3328 kelime | eşleşme %93.7
+sayı ifadesi: metinde 363, duyulanda 287  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...tek köprüye bağlandı eylül
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...içinde yüzlerce kilometer ilerleyerek
+      metin  : eylülde brüksel e
+      duyulan: eylül de bruxelles
+  REPLACE  ...belçika nın büyük limanı
+      metin  : anvers e
+      duyulan: anversa
+  REPLACE  ...yakıt bitmişti bu duraklama
+      metin  : müttefik
+      duyulan: müptefik
+  REPLACE  ...eski tartışmayı yeniden alevlendirdi
+      metin  : müttefik
+      duyulan: müptefik
+  REPLACE  ...ordu grubu nun komutanı
+      metin  : mareşal
+      duyulan: marechal
+  REPLACE  ...i aşması gerekiyordu bu
+      metin  : nehirlerin
+      duyulan: nehrlerin
+  REPLACE  ...tek tek kurtaracaktı güneyde
+      metin  : ayndhofen
+      duyulan: eindhoven
+  REPLACE  ...ndirme tümeni ne ortada
+      metin  : hrave
+      duyulan: hirave
+  DELETE   ...ve neymehen köprüleri amerikan
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...amerikan i kinci hava
+      metin  : i ndirme tümeni ne en
+      duyulan: indirme tümenine enen
+  REPLACE  ...na verildi eisenhower planı
+      metin  : eylülde brüksel
+      duyulan: eylül de bruxelles
+  DELETE   ...normandiya dan hırpalanarak çekilen
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kinci ss panzer kolordusu
+      metin  : vilhelm bitrih
+      duyulan: wilhelm bittrich
+  REPLACE  ...browning in planı montgomery
+      metin  : yle
+      duyulan: ile
+  REPLACE  ...i ngilteer nin hava
+      metin  : üslerinden
+      duyulan: üstlerinden
+  REPLACE  ...saatler başarılıydı güneyde tümen
+      metin  : ayndhofen in
+      duyulan: eindhoven ın
+  DELETE   ...komutan james gavin in
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...tümeni mas üzerindeki büyük
+      metin  : hrave
+      duyulan: hayway
+  REPLACE  ...önce neymehen in güneydoğusundaki
+      metin  : hrusbek
+      duyulan: hurusbek
+  REPLACE  ...bölgelerini şehrin batısındaki fundalıklara
+      metin  : volfheze
+      duyulan: wolfheze
+  REPLACE  ...ancak tugayını tuğgeneral gerald
+      metin  : lathbury
+      duyulan: latbury
+  REPLACE  ...ndeki alman ordu grubu
+      metin  : b nin
+      duyulan: bey inin
+  REPLACE  ...grubu b nin komutanı
+      metin  : mareşal valter
+      duyulan: maréchal walter
+  REPLACE  ...da arnhem in batısındaki
+      metin  : osterbek
+      duyulan: osterbeck
+  REPLACE  ...karşı hamleyi örgütlemeye başladı
+      metin  : bitrih
+      duyulan: bittrich
+  REPLACE  ...ama dönüş yolu kesildi
+      metin  : lathbury yle
+      duyulan: latbury ile
+  REPLACE  ...sokaklarında alman devriyelerinden kaçarken
+      metin  : lathbury
+      duyulan: latbury
+  REPLACE  ...in alman şehir komutanı
+      metin  : fridrih kusin
+      duyulan: friedrich kussin
+  REPLACE  ...öldürüldü savaşın ilk saatlerinde
+      metin  : taraf da
+      duyulan: tarafta
+  DELETE   ...izleyen alçak yoldan ilerleyen
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...i kinci paraşüt taburu
+      metin  : yarbay
+      duyulan: yerbay
+  REPLACE  ...diğeri alev silahıyla alman
+      metin  : mevziini
+      duyulan: mevzini
+  REPLACE  ...taburlar şehrin batısında aziz
+      metin  : elisabeth
+      duyulan: elizabeth
+  REPLACE  ...tamamen kapanmıştı kurtulanlar batıya
+      metin  : osterbek
+      duyulan: osterbeck
+  REPLACE  ...almaya başladı aynı gün
+      metin  : osterbek
+      duyulan: osterbeck
+  REPLACE  ...düştü bu uçaklardan pilotu
+      metin  : teğmen
+      duyulan: tayman
+  REPLACE  ...yüksek askeri nişanı olan
+      metin  : viktorya haçı yla
+      duyulan: victoria haçıyla
+  REPLACE  ...viktorya haçı yla onurlandırıldı
+      metin  : arnhem
+      duyulan: arhem
+  REPLACE  ...havan mermisiyle yaralandı komutayı
+      metin  : freddie gough
+      duyulan: freddy goff
+  ... ve 41 fark daha
+
+metinde olup DUYULMAYAN: 106 kelime | duyulup metinde OLMAYAN: 106
+bölme/birleşme farkı (hata değil, elendi): 61
+
+duyulan metin: tarih-2026-12-21.duyulan.txt

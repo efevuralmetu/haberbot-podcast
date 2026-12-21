@@ -1,0 +1,97 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-21.mp3
+
+beklenen 1798 kelime | duyulan 1794 kelime | eşleşme %96.0
+sayı ifadesi: metinde 207, duyulanda 152  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...için savaştığı köye sığınır
+      metin  : ama
+      duyulan: mafama
+  INSERT   ...yakup kadri bu hikayeyi
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...nil kıyısında doğar mart
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ama asıl ilgisi edebiyattır
+      metin  : i kinci meşrutiyedin
+      duyulan: da meşrutiyed in
+  REPLACE  ...ilanından hemen sonra kendilerine
+      metin  : fecr i ati
+      duyulan: fecriyati
+  REPLACE  ...i ati yani geleceğin
+      metin  : şafağı
+      duyulan: şafağa
+  REPLACE  ...görerek geçirir dağ havasında
+      metin  : sanatoryumların
+      duyulan: sanatoriumların
+  INSERT   ...bu kırık dönemin romanını
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...duygulu şair ruhlu genç
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...bozkırında belirlenmektedir yakup kadri
+      metin  : mücadele ye kalemiyle
+      duyulan: mücadeleye kalemi ile
+  INSERT   ...destekleyen yazılar yazar ve
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...dolaşır cumhuriyet kurulduktan sonra
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...tek adamın defterinde patlayacaktır
+      metin  : romanın
+      duyulan: romamın
+  INSERT   ...adı yaban dır ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kendini bulacağına inanır bulamaz
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...o şehirden gelmiş ne
+      metin  : idüğü
+      duyulan: idiği
+  REPLACE  ...bu öfkeyi yalnızca köylüye
+      metin  : yöneltmez romanın
+      duyulan: yönetmez romamın
+  REPLACE  ...bile tam olarak giremez
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...önyargılarını romana dökmekle suçlar
+      metin  : ötekiler
+      duyulan: yötekiler
+  REPLACE  ...belge i smail hüsnü
+      metin  : tökin
+      duyulan: tökün
+  INSERT   ...gelir yakup kadri nin
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...sesle ilan etmez ama
+      metin  : (yok)
+      duyulan: ün
+  INSERT   ...sonra kaleme aldığı ve
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...şey bildiğidir bu yalnızca
+      metin  : yirmilerin
+      duyulan: lerin
+  REPLACE  ...tartışmalarda yaşar yakup kadri
+      metin  : ellilerde
+      duyulan: lerde
+  INSERT   ...ödemiş adamın sesidir bu
+      metin  : (yok)
+      duyulan: do
+  INSERT   ...adamın sesidir bu aralık
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ülkede kim kime yabancı
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 24 kelime | duyulup metinde OLMAYAN: 33
+bölme/birleşme farkı (hata değil, elendi): 28
+
+duyulan metin: edebiyat-2026-12-21.duyulan.txt

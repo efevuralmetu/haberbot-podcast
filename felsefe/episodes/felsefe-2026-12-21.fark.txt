@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-21.mp3
+
+beklenen 2630 kelime | duyulan 2620 kelime | eşleşme %96.7
+sayı ifadesi: metinde 274, duyulanda 248  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...cevabının saniye geciktiğini sorusunun
+      metin  : anlattığımızla
+      duyulan: anlattığımızda
+  REPLACE  ...yazıyordu kadının adı simon
+      metin  : vey dı
+      duyulan: weydü
+  REPLACE  ...vey dı şairin adı
+      metin  : jo
+      duyulan: joe
+  REPLACE  ...perdeleri çekili odada sürdürüyordu
+      metin  : vey
+      duyulan: wey
+  REPLACE  ...için şey ödemeyiz ama
+      metin  : vey ın
+      duyulan: wey in
+  REPLACE  ...bizden başka şey ister
+      metin  : vey
+      duyulan: wey
+  REPLACE  ...burada ince ayrım var
+      metin  : vey ın
+      duyulan: veya nın
+  REPLACE  ...dikkat bu kadar değerli
+      metin  : hediyeyze
+      duyulan: hediye ize
+  INSERT   ...ve bu tesadüf değildir
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sonsuz kaydırma özelliğini geliştiren
+      metin  : aza
+      duyulan: azar
+  REPLACE  ...tekrar tekrar telefona götürür
+      metin  : kaliforniya
+      duyulan: california
+  INSERT   ...ne kadar tutabildiklerini ölçtü
+      metin  : (yok)
+      duyulan: teki
+  REPLACE  ...bu bölünmelerin yarısına yakını
+      metin  : dışarıdan
+      duyulan: dışardan
+  INSERT   ...demiyor dikkat damla damla
+      metin  : (yok)
+      duyulan: şer
+  INSERT   ...psikolojisinin kurucularından william james
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kadın düşünürü birbirine bağladı
+      metin  : jo
+      duyulan: joe
+  REPLACE  ...mektubu yazdığı yılında simon
+      metin  : vey
+      duyulan: wey
+  REPLACE  ...vey rahip için kısa
+      metin  : deneme kaleme
+      duyulan: denemek halemi
+  REPLACE  ...bakışta tuhaftı okul dersleri
+      metin  : vey
+      duyulan: wey
+  REPLACE  ...değer bu çabaların dikkat
+      metin  : yetisini
+      duyulan: yetisine
+  REPLACE  ...çabaların dikkat yetisini eğitmesiydi
+      metin  : vey
+      duyulan: wey
+  REPLACE  ...doğru olanı seçersiniz ama
+      metin  : vey
+      duyulan: wey
+  INSERT   ...murdoch aldı ve büyüttü
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...sovereignty of good yani
+      metin  : i yinin egemenliği nde
+      duyulan: e nin egemenliğinde
+  REPLACE  ...nde dikkat kavramını simon
+      metin  : vey dan
+      duyulan: weydan
+  REPLACE  ...bunu anlatmak için i
+      metin  : yinin egemenliği nde
+      duyulan: nin egemenliğinde
+  REPLACE  ...kurar kayınvalide düşünün murdoch
+      metin  : m der m
+      duyulan: me eder eme
+  INSERT   ...ve sabırla bakmakla gerçekleştiyze
+      metin  : (yok)
+      duyulan: er
+  REPLACE  ...da allah ın isimlerinden
+      metin  : er rakib dir
+      duyulan: el rakibdir
+  DELETE   ...cevap şudur allah a
+      metin  : o nu
+      duyulan: (YOK — atlanmış)
+  DELETE   ...gibi kulluk etmendir sen
+      metin  : o nu
+      duyulan: (YOK — atlanmış)
+  DELETE   ...göz tarafından yakalanabileceğini söyledi
+      metin  : i ki
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...sonra gazali büyük eseri
+      metin  : i hyau ulumi d
+      duyulan: ihya ulumit
+  REPLACE  ...ilgiliydi göer namazın ruhu
+      metin  : huzur ı
+      duyulan: huzuru
+  REPLACE  ...da yüzyılda buhara yakınlarındaki
+      metin  : gucdüvan
+      duyulan: gukduvan
+  REPLACE  ...gucdüvan da yaşamış abdülhalık
+      metin  : gucdüvani ye
+      duyulan: gukduvaniye
+  REPLACE  ...bakıyordu öteki dağılmak için
+      metin  : gucdüvani
+      duyulan: gucduvani
+  REPLACE  ...en çok seslenen ilkedir
+      metin  : halvet der
+      duyulan: halvetler
+  REPLACE  ...sorusuna neredeyze cevap veren
+      metin  : beyit
+      duyulan: beyt
+  REPLACE  ...söz william james in
+      metin  : buçuk
+      duyulan: yıl
+  ... ve 4 fark daha
+
+metinde olup DUYULMAYAN: 62 kelime | duyulup metinde OLMAYAN: 57
+bölme/birleşme farkı (hata değil, elendi): 16
+
+duyulan metin: felsefe-2026-12-21.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-21.mp3
+
+beklenen 3104 kelime | duyulan 3106 kelime | eşleşme %95.0
+sayı ifadesi: metinde 365, duyulanda 286  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...yine sömürge yönetiminde görevli
+      metin  : pol jieli ydi
+      duyulan: poljely iydi
+  REPLACE  ...i kar yıllar sonra
+      metin  : otuzların
+      duyulan: ların
+  REPLACE  ...şu i kar ile
+      metin  : jieli
+      duyulan: giyeli
+  REPLACE  ...semte salambo deniyordu bu
+      metin  : ad
+      duyulan: at
+  REPLACE  ...deniyordu bu ad doğrudan
+      metin  : güstav flober
+      duyulan: gustav flaubert
+  INSERT   ...doğrudan güstav flober in
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...in yayımlanan romanından geliyordu
+      metin  : flober
+      duyulan: flaubert
+  REPLACE  ...da o günden beri
+      metin  : tofet diye
+      duyulan: tofetti ye
+  REPLACE  ...bilmiyoruz i kar ve
+      metin  : jieli nin
+      duyulan: ceylin in
+  INSERT   ...ardından başka kazılar geldi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...zaman çizelgesi kurmaya çalıştı
+      metin  : kırklarda
+      duyulan: larda
+  REPLACE  ...çalıştı kırklarda fransız araştırmacı
+      metin  : piyer
+      duyulan: pierer
+  INSERT   ...i sa dan önce
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...etmişti bu aşağı yukarı
+      metin  : yüzyıllık
+      duyulan: yıllık
+  REPLACE  ...taşların kendisinde aramak gerekiyordu
+      metin  : tofedin
+      duyulan: tofet in
+  REPLACE  ...önce tanrının adı gelirdi
+      metin  : hanım a baal
+      duyulan: hanıma bağal
+  REPLACE  ...baal ın tanide ve
+      metin  : efendi ye baal hammon a
+      duyulan: efendiye bağal hammona
+  REPLACE  ...bu sözcük harften oluşuyordu
+      metin  : m l k
+      duyulan: me le ke
+  INSERT   ...sunulmuş kurbanlar olduğu düşünüldü
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...alman din bilimci otto
+      metin  : aysfelt
+      duyulan: eisfeld
+  REPLACE  ...bu okumayı tersine çevirdi
+      metin  : aysfelt
+      duyulan: eisfeld
+  REPLACE  ...çevirdi aysfelt e göer
+      metin  : mlk
+      duyulan: melikap
+  REPLACE  ...ama kartaca daki taşlarda
+      metin  : mlk
+      duyulan: melka
+  REPLACE  ...ifade eklenmişti bunlardan insanın
+      metin  : molkü
+      duyulan: molk u
+  REPLACE  ...tanınıyordu bugünkü cezayir de
+      metin  : n gaous
+      duyulan: negaus
+  REPLACE  ...benzer ifadenin bu kuzu
+      metin  : molkü
+      duyulan: molk u
+  REPLACE  ...bugün tanit işareti denen
+      metin  : simgeydi
+      duyulan: simgiydi
+  REPLACE  ...yılının yazında sicilya daki
+      metin  : siraküza nın
+      duyulan: siracüzan ın
+  REPLACE  ...daki siraküza nın hükümdarı
+      metin  : agatokles
+      duyulan: agatocles
+  REPLACE  ...bölümü düşmanın eline geçmişti
+      metin  : agatokles
+      duyulan: agatocles
+  REPLACE  ...şehir panik içinde komutan
+      metin  : hannon
+      duyulan: hennon
+  REPLACE  ...içinde komutan hannon ile
+      metin  : bomilkar
+      duyulan: bomilcar
+  REPLACE  ...bu ordu şehrin yakınında
+      metin  : agatokles le
+      duyulan: agatocles ile
+  REPLACE  ...yakınında agatokles le karşılaştı
+      metin  : hannon
+      duyulan: hennon
+  REPLACE  ...ve kartaca ordusu dağıldı
+      metin  : agatokles
+      duyulan: agatocles
+  REPLACE  ...esas olarak sicilyalı tarihçi
+      metin  : diodoros
+      duyulan: diodorus
+  REPLACE  ...diodoros un eserinden ulaşır
+      metin  : diodoros
+      duyulan: diodorus
+  REPLACE  ...tarih yazdı eserin kitabında
+      metin  : agatokles
+      duyulan: agatocles
+  REPLACE  ...çok alıntılanan tanıklık olacaktı
+      metin  : diodoros
+      duyulan: diodorus
+  REPLACE  ...suçluluk duygusu başka tanrıya
+      metin  : diodoros
+      duyulan: diodorus
+  ... ve 44 fark daha
+
+metinde olup DUYULMAYAN: 96 kelime | duyulup metinde OLMAYAN: 110
+bölme/birleşme farkı (hata değil, elendi): 33
+
+duyulan metin: arkeoloji-2026-12-21.duyulan.txt

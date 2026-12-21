@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-21.mp3
+
+beklenen 1841 kelime | duyulan 1852 kelime | eşleşme %95.4
+sayı ifadesi: metinde 328, duyulanda 219  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...
+      metin  : seksenlerde
+      duyulan: lerde
+  REPLACE  ...ya kimsenin inşa etmediği
+      metin  : gökdelen
+      duyulan: göktelen
+  REPLACE  ...etmediği gökdelen dikecekti yılında
+      metin  : i linoy
+      duyulan: illinois
+  INSERT   ...beynini uçtuğuna inandırmaya yetiyordu
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...herkesin evindeki bilgisayara taşımak
+      metin  : (yok)
+      duyulan: un
+  DELETE   ...gerçek oldu sublogic apple
+      metin  : ii
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...daha ilk gününden oyun
+      metin  : kültürüyle
+      duyulan: kültürü ile
+  INSERT   ...pazarına girmeye hazırlanıyordu ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...da ihtiyaç vardı microsoft
+      metin  : sublogic
+      duyulan: sublogik
+  INSERT   ...sürümünün haklarını aldı kasım
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yani microsoft uçuş simülatörü
+      metin  : sürümüyle
+      duyulan: sürümü ile
+  DELETE   ...çıktı bu sürüm apple
+      metin  : ii
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...los angeles çevresinde bölge
+      metin  : havaalanları ve seyrek
+      duyulan: hava alanları teyrek
+  REPLACE  ...kadar zorlama alışkanlığı kısa
+      metin  : sürede beklenmedik
+      duyulan: vermedik
+  INSERT   ...ürettik diyebilmekti compaq ın
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...eden uyumlu makineler piyasadaki
+      metin  : deyişle
+      duyulan: değişle
+  REPLACE  ...makine üreticilerinin temiz oda
+      metin  : yöntemiyle
+      duyulan: yöntemi ile
+  REPLACE  ...da zamanlama devreleri tık
+      metin  : farklıysa
+      duyulan: farklı ize
+  REPLACE  ...oyununun milyarlarca dolarlık sanayinin
+      metin  : standardını
+      duyulan: standartını
+  REPLACE  ...anılan ölçü aletine dönüşmüştü
+      metin  : nokta
+      duyulan: te
+  REPLACE  ...dönüşmüştü nokta sürümü geldi
+      metin  : nokta nokta
+      duyulan: de da
+  DELETE   ...kendisi de yolunu ayırdı
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  INSERT   ...bruce artwick organization geliştirdi
+      metin  : (yok)
+      duyulan: te
+  DELETE   ...artwick organization geliştirdi çıkan
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  INSERT   ...döneminden kesin biçimde koptu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...game studio kısaca aces
+      metin  : stüdyosu
+      duyulan: studiosu
+  INSERT   ...windows için hazırlanan sürüm
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...sürümü ve sürümleri geldi
+      metin  : wright
+      duyulan: zabrite
+  INSERT   ...uçuşunun yılına denk gelen
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...acı biçimde bulanıklaşacaktı eylül
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...büyük özenle yeniden üretmişti
+      metin  : (yok)
+      duyulan: pono
+  REPLACE  ...nun göl kıyısındaki küçük
+      metin  : meigs
+      duyulan: makes
+  REPLACE  ...denedi pek çoğu için
+      metin  : meigs
+      duyulan: makes
+  INSERT   ...ezbeer bildikleri yerdi mart
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...chicago belediye başkanı richard
+      metin  : daley
+      duyulan: daly
+  INSERT   ...yıkıldığını öğrenmek gibi duyguydu
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...topluluğuna ulaşmıştı ama ocak
+      metin  : (yok)
+      duyulan: da
+  DELETE   ...yıldır kesintisiz süren hikaye
+      metin  : birdenbier
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ellerde yaşadı lockheed martin
+      metin  : x
+      duyulan: ilk
+  DELETE   ...için kendi simülatörünü geliştirdi
+      metin  : i ngiliz dovetail games
+      duyulan: (YOK — atlanmış)
+  ... ve 17 fark daha
+
+metinde olup DUYULMAYAN: 46 kelime | duyulup metinde OLMAYAN: 60
+bölme/birleşme farkı (hata değil, elendi): 21
+
+duyulan metin: oyun-2026-12-21.duyulan.txt

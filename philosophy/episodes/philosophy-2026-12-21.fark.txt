@@ -1,0 +1,82 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-21.mp3
+
+beklenen 4110 kelime | duyulan 4103 kelime | eşleşme %99.2
+sayı ifadesi: metinde 125, duyulanda 107  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...offer a wel timed
+      metin  : mm hmm
+      duyulan: mmm
+  REPLACE  ...someone something when we
+      metin  : noticed
+      duyulan: notice
+  REPLACE  ...poet s name was
+      metin  : joë
+      duyulan: joey
+  REPLACE  ...their work with doubt
+      metin  : loren brichter
+      duyulan: lauren brikter
+  REPLACE  ...to be so addictive
+      metin  : aza
+      duyulan: ezra
+  REPLACE  ...wrote that letter to
+      metin  : joë
+      duyulan: joey
+  REPLACE  ...murdoch calls her m
+      metin  : m
+      duyulan: man
+  INSERT   ...a little old fashioned
+      metin  : (yok)
+      duyulan: but
+  REPLACE  ...names of god is
+      metin  : ar raqib
+      duyulan: araqib
+  REPLACE  ...heart of islamic sufism
+      metin  : muraqaba
+      duyulan: murakaba
+  REPLACE  ...those questions was about
+      metin  : ihsan
+      duyulan: iksan
+  REPLACE  ...of his own soul
+      metin  : muhasibi
+      duyulan: muasibi
+  REPLACE  ...his great work the
+      metin  : ihya
+      duyulan: ayah
+  REPLACE  ...attributed to abd al
+      metin  : khaliq ghijduwani
+      duyulan: khalik gijduwani
+  REPLACE  ...in the century in
+      metin  : ghijduvan
+      duyulan: gijduvan
+  REPLACE  ...bear the name of
+      metin  : baha al
+      duyulan: bahal
+  REPLACE  ...lost the principle is
+      metin  : nazar
+      duyulan: nizar
+  REPLACE  ...principle is nazar bar
+      metin  : qadam
+      duyulan: kedam
+  REPLACE  ...in order to scatter
+      metin  : ghijduwani
+      duyulan: gijdwani
+  REPLACE  ...most to or age
+      metin  : khalwat dar
+      duyulan: kalwat der
+  REPLACE  ...and the thought of
+      metin  : weil
+      duyulan: wael
+  REPLACE  ...mother in law as
+      metin  : weil s
+      duyulan: wiles
+  REPLACE  ...today s episode of
+      metin  : nöron felsefe
+      duyulan: neuron felsophae
+
+metinde olup DUYULMAYAN: 30 kelime | duyulup metinde OLMAYAN: 27
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: philosophy-2026-12-21.duyulan.txt

@@ -1,0 +1,40 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-21.mp3
+
+beklenen 1411 kelime | duyulan 1413 kelime | eşleşme %99.2
+sayı ifadesi: metinde 132, duyulanda 121  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...acı çekeni suçlamayı seçiyor
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...daha yapıyor şok daha
+      metin  : acı
+      duyulan: ağacı
+  INSERT   ...birlikte yürütüyordu ve sonuçları
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...değer kaybedebiliyordu sanki talih
+      metin  : kötüyze
+      duyulan: kötü ize
+  INSERT   ...şeyler eksik olmalıydı lerner
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ince ayrım yapmak gerekiyor
+      metin  : sebep
+      duyulan: sebeb
+  REPLACE  ...araştırmacılar özellikle alman psikolog
+      metin  : klaudya
+      duyulan: claudia
+  REPLACE  ...kurbanın neyi yanlış yaptığıyla
+      metin  : ilgiliyze
+      duyulan: ilgili ize
+  REPLACE  ...dünyanın da tek yoludur
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 7 kelime | duyulup metinde OLMAYAN: 11
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: psikoloji-2026-12-21.duyulan.txt

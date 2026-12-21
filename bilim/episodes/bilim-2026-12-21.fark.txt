@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-21.mp3
+
+beklenen 1888 kelime | duyulan 1902 kelime | eşleşme %97.0
+sayı ifadesi: metinde 324, duyulanda 249  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...olan odaya geçin numaradaki
+      metin  : (yok)
+      duyulan: deki deki
+  INSERT   ...matematikçi david hilbert in
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...düşünce deneyi sonradan fizikçi
+      metin  : corc gamov
+      duyulan: korçgamov
+  INSERT   ...oda numarasının katına geçsin
+      metin  : (yok)
+      duyulan: deki deki
+  INSERT   ...numarasının katına geçsin dörde
+      metin  : (yok)
+      duyulan: deki
+  INSERT   ...fark edenlerden galileo ydu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...tam karesi vardır her
+      metin  : kaer de
+      duyulan: karede
+  DELETE   ...karşılaştırma girişiminden vazgeçti yaklaşık
+      metin  : buçuk
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yaklaşık buçuk sonra georg
+      metin  : kantor
+      duyulan: cantor
+  REPLACE  ...matematikçi tam tersini yaptı
+      metin  : paradoksu
+      duyulan: paradoxu
+  REPLACE  ...otel kadar misafir alabiliyordu
+      metin  : kantor
+      duyulan: cantor
+  REPLACE  ...doğal sayılar gibi sayılabilir
+      metin  : kantor
+      duyulan: cantor
+  REPLACE  ...olan bütün sayıların yani
+      metin  : karekök
+      duyulan: kaer kök
+  REPLACE  ...hilbert in oteline sığar
+      metin  : kantor
+      duyulan: cantor
+  REPLACE  ...olduğunu göstermek oldu georg
+      metin  : kantor
+      duyulan: cantor te
+  REPLACE  ...georg kantor sankt petersburg
+      metin  : da
+      duyulan: ta
+  REPLACE  ...in en güçlü seslerinden
+      metin  : kantor
+      duyulan: cantor
+  REPLACE  ...un eski hocası leopold
+      metin  : kroneker
+      duyulan: kronecker
+  REPLACE  ...hocası leopold kroneker di
+      metin  : kantor
+      duyulan: cantor
+  REPLACE  ...yanı sıra pi gibi
+      metin  : karekök
+      duyulan: kaer kök
+  REPLACE  ...süren bütün sayıları kapsar
+      metin  : kantor
+      duyulan: cantor
+  INSERT   ...kapsar kantor ilk ispatını
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...sade olan ispatı ize
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...diye başlayan sayı var
+      metin  : (yok)
+      duyulan: i kincide
+  INSERT   ...sonsuza giden sayının aslında
+      metin  : (yok)
+      duyulan: ye
+  REPLACE  ...doğrusunun kesintisiz dokusu anlamında
+      metin  : kontinuum
+      duyulan: continuum
+  REPLACE  ...de sonuçlarının tuhaflığına şaşırıyordu
+      metin  : rihard dedekind e
+      duyulan: de rehard dedekin de
+  REPLACE  ...bu kadar meraklı değildi
+      metin  : kroneker
+      duyulan: kronecker
+  REPLACE  ...atfedilen ünlü sözü öğrencisi
+      metin  : haynrih veber
+      duyulan: heinrich weber
+  REPLACE  ...temelleri olmayan övmek gibiydi
+      metin  : kroneker
+      duyulan: kronecker
+  REPLACE  ...berlin e atanamamasının arkasında
+      metin  : kroneker
+      duyulan: kronecker
+  REPLACE  ...tarihçiler arasında hala tartışılıyor
+      metin  : kroneker
+      duyulan: kronecker
+  INSERT   ...ağırlaştırmış olabileceğini söylüyor kantor
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...son aylarında halle de
+      metin  : sanatoryumda
+      duyulan: sanatoriumda
+  INSERT   ...kadar temel görünüyordu ki
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...koydu cevabın ilk yarısı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yani aksiyomlar yazdılar ernst
+      metin  : tsermelo
+      duyulan: sermelo
+  DELETE   ...hipotezin kanıtlanabileceği anlamına gelmiyordu
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  INSERT   ...gelmiyordu i kinci yarı
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...edilebiliyordu cohen bu çalışmasıyla
+      metin  : (yok)
+      duyulan: da
+  ... ve 8 fark daha
+
+metinde olup DUYULMAYAN: 37 kelime | duyulup metinde OLMAYAN: 56
+bölme/birleşme farkı (hata değil, elendi): 7
+
+duyulan metin: bilim-2026-12-21.duyulan.txt

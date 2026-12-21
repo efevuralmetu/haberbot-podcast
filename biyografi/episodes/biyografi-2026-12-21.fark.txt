@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-21.mp3
+
+beklenen 2658 kelime | duyulan 2644 kelime | eşleşme %95.9
+sayı ifadesi: metinde 287, duyulanda 239  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...o semtindeki yöneticilerden i
+      metin  : bn
+      duyulan: bni
+  REPLACE  ...yöneticilerden i bn emir
+      metin  : hacib
+      duyulan: hacip
+  REPLACE  ...sonra kahier de i
+      metin  : bn
+      duyulan: bni
+  REPLACE  ...ve devlet katibi el
+      metin  : ömeri
+      duyulan: ömeriy
+  REPLACE  ...vermez bugün tarihçiler genellikle
+      metin  : i kinci ebubekir
+      duyulan: ebu bekir
+  REPLACE  ...bölgesine hükmediyordu senegal ve
+      metin  : nijer
+      duyulan: niger
+  REPLACE  ...yukarı kesimlerindeki bambuk ve
+      metin  : buer
+      duyulan: büer
+  REPLACE  ...oradan da avrupa nın
+      metin  : darphanelerine
+      duyulan: darpanelerine
+  REPLACE  ...yayıldı kervan mali nin
+      metin  : nijer
+      duyulan: niger
+  REPLACE  ...bu hükümdarın yanına küçük
+      metin  : maiyet
+      duyulan: mayet
+  REPLACE  ...olan ize yüklerdi i
+      metin  : bn
+      duyulan: bni
+  REPLACE  ...nüfuzu atlas okyanusu kıyısından
+      metin  : nijer
+      duyulan: niger
+  REPLACE  ...sınıftı ve o sırada
+      metin  : tahtta
+      duyulan: tahta
+  REPLACE  ...sultan en nasır muhammed
+      metin  : kalavun
+      duyulan: kalabun
+  REPLACE  ...anlaşılmak üzereydi mesele protokol
+      metin  : sorunuyla
+      duyulan: sorunu ile
+  INSERT   ...olarak görüyordu i bn
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...yanına oturttu konuştu kendisine
+      metin  : hil atler
+      duyulan: hilatlar
+  REPLACE  ...çarşılarında yaşandı musa ve
+      metin  : maiyeti
+      duyulan: maayeti
+  DELETE   ...kahier nin kendisiydi şeher
+      metin  : birdenbier
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...para vardı dinar ve
+      metin  : gümüş dirhem
+      duyulan: gümüştirhem
+  REPLACE  ...izler de bıraktı i
+      metin  : bn
+      duyulan: bni
+  REPLACE  ...bıraktı i bn emir
+      metin  : hacib
+      duyulan: hacip
+  REPLACE  ...kahireli tüccar siraceddin i
+      metin  : bnü l küveyk
+      duyulan: bn ül küveyt
+  REPLACE  ...kaynaklarda yer alır i
+      metin  : bnü l küveyk
+      duyulan: bn ül küveyt
+  REPLACE  ...hukukçu olan ebu i
+      metin  : shak
+      duyulan: şhak
+  REPLACE  ...i shak es sahili
+      metin  : ydi
+      duyulan: idi
+  REPLACE  ...yaptığı kazanımı da gördü
+      metin  : nijer
+      duyulan: niger
+  REPLACE  ...doğusundaki gao şehri yani
+      metin  : songay
+      duyulan: songai
+  REPLACE  ...yaptırdı aynı kronikleer göer
+      metin  : songay
+      duyulan: songai
+  REPLACE  ...mali den kaçacak ve
+      metin  : songay
+      duyulan: songai
+  REPLACE  ...ydu o sırada timbuktu
+      metin  : nijer
+      duyulan: niger
+  REPLACE  ...cingereber camii yani büyük
+      metin  : cami
+      duyulan: camii
+  REPLACE  ...inşaatı yılında başladı büyük
+      metin  : cami
+      duyulan: camii
+  REPLACE  ...bağlıdır bu da büyük
+      metin  : cami yi
+      duyulan: camii
+  INSERT   ...ettiğini vurgular i bn
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...kabul eder yerine oğlu
+      metin  : mağa
+      duyulan: ma a
+  INSERT   ...faslı gezgin i bn
+      metin  : (yok)
+      duyulan: i
+  INSERT   ...yazdıklarında görülür i bn
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...battuta mali ye geldiğinde
+      metin  : tahtta
+      duyulan: tahta
+  INSERT   ...süleyman vardı i bn
+      metin  : (yok)
+      duyulan: i
+  ... ve 7 fark daha
+
+metinde olup DUYULMAYAN: 55 kelime | duyulup metinde OLMAYAN: 57
+bölme/birleşme farkı (hata değil, elendi): 31
+
+duyulan metin: biyografi-2026-12-21.duyulan.txt
