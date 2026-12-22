@@ -1,0 +1,85 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-22.mp3
+
+beklenen 1813 kelime | duyulan 1803 kelime | eşleşme %97.0
+sayı ifadesi: metinde 211, duyulanda 173  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...tarn adams ve ağabeyi
+      metin  : zach
+      duyulan: zack
+  REPLACE  ...bilgisayarlarda küçük programlara dönüştürüyorlardı
+      metin  : zach
+      duyulan: zack
+  INSERT   ...tarn ize matematikte ilerledi
+      metin  : (yok)
+      duyulan: çiğki
+  REPLACE  ...doktorasını tamamladı ardından texas
+      metin  : eyenem üniversitesi nde
+      duyulan: a m üniversitesinde
+  REPLACE  ...of blood adında kabaca
+      metin  : armoğun
+      duyulan: armone
+  REPLACE  ...adında kabaca armoğun köleleri
+      metin  : kanın
+      duyulan: khan ın
+  REPLACE  ...armok kardeşlerin kendi uydurdukları
+      metin  : kan
+      duyulan: khan
+  REPLACE  ...kan tanrısıydı ve bu
+      metin  : ad
+      duyulan: at
+  REPLACE  ...da yaşamaya devam edecekti
+      metin  : kanın
+      duyulan: khan ın
+  INSERT   ...önünde sürekli engel oluşturuyordu
+      metin  : (yok)
+      duyulan: ki
+  INSERT   ...harcayan cüce kolonisi oyunu
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...oyun için bağışa güvenmesi
+      metin  : dışarıdan
+      duyulan: dışardan
+  DELETE   ...emir vermiyordunuz görev tanımlıyordunuz
+      metin  : şurayı kaz şu odaya yatak koy yap
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...insaniydi tarn bu kararın
+      metin  : zach
+      duyulan: zahk
+  REPLACE  ...bağlantılı olduğunu açıkça anlattı
+      metin  : zach
+      duyulan: zahk
+  REPLACE  ...yalnız kalmadı kanadalı yayıncı
+      metin  : kitfox
+      duyulan: kidfox
+  REPLACE  ...adlarıyla tanıdığı meph ve
+      metin  : mayday
+      duyulan: my day
+  INSERT   ...buçuk yıl sürdü aralık
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sonraki dönemde oyun dolar
+      metin  : sent
+      duyulan: cent
+  REPLACE  ...olan minecraft ın yaratıcısı
+      metin  : markus
+      duyulan: marcus
+  REPLACE  ...koloni oyunları da aynı
+      metin  : soyağacından
+      duyulan: soyagından
+  INSERT   ...çalışıyor kedi hala dökülen
+      metin  : (yok)
+      duyulan: aya
+  REPLACE  ...tam olarak bunu yaptı
+      metin  : nöron oyun da
+      duyulan: neuron oyunda
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 28 kelime | duyulup metinde OLMAYAN: 31
+bölme/birleşme farkı (hata değil, elendi): 16
+
+duyulan metin: oyun-2026-12-22.duyulan.txt

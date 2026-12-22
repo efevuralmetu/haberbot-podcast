@@ -1,0 +1,52 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-22.mp3
+
+beklenen 3050 kelime | duyulan 3047 kelime | eşleşme %99.6
+sayı ifadesi: metinde 104, duyulanda 88  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...this internal duplicate the
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...efference means the signal
+      metin  : travelling
+      duyulan: traveling
+  DELETE   ...between in the late
+      metin  : nineties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...london the neuroscientist sarah
+      metin  : jayne
+      duyulan: jane
+  DELETE   ...robot passed the movement
+      metin  : to
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...again from london sukhwinder
+      metin  : shergil
+      duyulan: shurgil
+  REPLACE  ...london sukhwinder shergil paul
+      metin  : bays
+      duyulan: baze
+  REPLACE  ...feel their own force
+      metin  : as
+      duyulan: is
+  REPLACE  ...side though they feel
+      metin  : at
+      duyulan: it
+  DELETE   ...tickling from the late
+      metin  : eighties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...judith ford and daniel
+      metin  : mathalon
+      duyulan: mathelon
+  REPLACE  ...the self tickling and
+      metin  : force
+      duyulan: forced
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 13 kelime | duyulup metinde OLMAYAN: 11
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: science-2026-12-22.duyulan.txt

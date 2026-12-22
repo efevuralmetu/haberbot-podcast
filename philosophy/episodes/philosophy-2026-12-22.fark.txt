@@ -1,0 +1,64 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-22.mp3
+
+beklenen 3148 kelime | duyulan 3147 kelime | eşleşme %99.3
+sayı ifadesi: metinde 93, duyulanda 81  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...his whole life in
+      metin  : königsberg
+      duyulan: konigsberg
+  REPLACE  ...short title a philosophical
+      metin  : enquiry
+      duyulan: inquiry
+  REPLACE  ...named after thunder surah
+      metin  : ar ra d
+      duyulan: arad
+  REPLACE  ...names such as al
+      metin  : qahhar
+      duyulan: kahar
+  REPLACE  ...rahman the merciful al
+      metin  : latif
+      duyulan: atif
+  REPLACE  ...in the century al
+      metin  : qushayri
+      duyulan: qushari
+  REPLACE  ...in it he describes
+      metin  : qabd
+      duyulan: qabad
+  REPLACE  ...above them higher states
+      metin  : hayba
+      duyulan: haiba
+  REPLACE  ...higher states hayba and
+      metin  : uns hayba
+      duyulan: unz haiba
+  REPLACE  ...aer nothing at al
+      metin  : uns
+      duyulan: unz
+  REPLACE  ...must balance each other
+      metin  : awe
+      duyulan: al
+  REPLACE  ...to an excessive familiarity
+      metin  : bu noktada
+      duyulan: bhu naqtada
+  REPLACE  ...turkish might render as
+      metin  : huşu
+      duyulan: hushu
+  REPLACE  ...of wonder by features
+      metin  : a
+      duyulan: the
+  REPLACE  ...smal self recal al
+      metin  : qushayri
+      duyulan: qusayri
+  REPLACE  ...which the sufis named
+      metin  : haybah
+      duyulan: hiba
+  REPLACE  ...today s episode of
+      metin  : nöron felsefe
+      duyulan: neuron felsiphae
+
+metinde olup DUYULMAYAN: 22 kelime | duyulup metinde OLMAYAN: 20
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: philosophy-2026-12-22.duyulan.txt

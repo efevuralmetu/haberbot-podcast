@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-22.mp3
+
+beklenen 1858 kelime | duyulan 1851 kelime | eşleşme %89.6
+sayı ifadesi: metinde 293, duyulanda 204  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kışında paris in
+      metin  : şatle
+      duyulan: chatelet
+  REPLACE  ...yalnızca meyhane ışığı yanıyor
+      metin  : sen jak caddesi ndeki sen benua lö beturne
+      duyulan: saint jacques caddesindeki saint benoit le béturne
+  REPLACE  ...lö beturne yani aziz
+      metin  : benediktus kilisesi nin
+      duyulan: benedictus kilisesinin
+  REPLACE  ...kadın var gencin adı
+      metin  : fransua
+      duyulan: françois
+  REPLACE  ...asıl adı büyük olasılıkla
+      metin  : fransua dö monkorbiye ydi jan dark
+      duyulan: françois de montkorbie idi de jeanne d arc
+  REPLACE  ...ydi jan dark ın
+      metin  : ruan
+      duyulan: rouen
+  REPLACE  ...erken kaybetti annesi aziz
+      metin  : benediktus kilisesi nin
+      duyulan: benedictus kilisesinin
+  REPLACE  ...benediktus kilisesi nin papazı
+      metin  : giyom dö viyon
+      duyulan: guillaume de vionne
+  REPLACE  ...büyüttü okuttu soyadını verdi
+      metin  : fransua
+      duyulan: françois
+  REPLACE  ...da bu adla tanıyacaktı
+      metin  : fransua viyon viyon un
+      duyulan: françois vionne vionne ın
+  REPLACE  ...neredeyze tek yol okumaktı
+      metin  : viyon
+      duyulan: vionne
+  INSERT   ...paris üniversitesi ne yazıldı
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...ne yazıldı lisans derecesini
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...tutuklamalarla üniversite aylarca kapandı
+      metin  : viyon un
+      duyulan: vionne ın
+  INSERT   ...arkadaşlıklar arasında geçti ve
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...geliyoruz mahkeme kayıtlarına göer
+      metin  : filip
+      duyulan: philip
+  REPLACE  ...adında rahip yanında arkadaşıyla
+      metin  : viyon
+      duyulan: vion
+  REPLACE  ...cübbesinin hançer çıkardı ve
+      metin  : viyon
+      duyulan: vion
+  REPLACE  ...yardı kan içinde kalan
+      metin  : viyon
+      duyulan: vion
+  REPLACE  ...rahibi kasığından yaraladı arkadaşı
+      metin  : jan lö mardi
+      duyulan: john lomardi
+  REPLACE  ...rahibin hançerini elinden aldı
+      metin  : viyon
+      duyulan: vion
+  REPLACE  ...sermuaz gün sonra otel
+      metin  : diyö
+      duyulan: dio
+  REPLACE  ...olan adam şehirde kalamazdı
+      metin  : viyon
+      duyulan: vion
+  INSERT   ...kaçaklık uzun sürmedi ocak
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...meşru müdafaa kabul edilmişti
+      metin  : viyon
+      duyulan: vion
+  REPLACE  ...şansı kendi eliyle harcadı
+      metin  : noeli nde
+      duyulan: noeline de
+  REPLACE  ...navarra koleji nin yani
+      metin  : kolej dö navar
+      duyulan: collège de navarer
+  REPLACE  ...ın duvarının dibinde buluştu
+      metin  : viyon
+      duyulan: vion
+  REPLACE  ...buluştu viyon un yanında
+      metin  : gi
+      duyulan: g
+  REPLACE  ...un yanında gi tabari
+      metin  : kolen dö kayö pöti jan
+      duyulan: colen de cailleux poti can
+  REPLACE  ...bilinen hırsız ve dom
+      metin  : nikola
+      duyulan: nicola
+  REPLACE  ...vardı merdivenle duvardan atladılar
+      metin  : navarra
+      duyulan: navarer
+  REPLACE  ...fark edildi aynı günlerde
+      metin  : viyon
+      duyulan: vion
+  REPLACE  ...ilk büyük şiirini bitirdi
+      metin  : lö le
+      duyulan: l olle
+  REPLACE  ...kalbini kıran sevgili yüzünden
+      metin  : anje e
+      duyulan: ange ye
+  REPLACE  ...gibi durduğu da görülür
+      metin  : viyon
+      duyulan: vion
+  REPLACE  ...etti bundan sonraki yıllar
+      metin  : viyon
+      duyulan: vion
+  INSERT   ...ve en sisli dönemidir
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sisli dönemidir suç ortağı
+      metin  : gi
+      duyulan: gay
+  REPLACE  ...adları tek tek verdi
+      metin  : viyon
+      duyulan: vion
+  ... ve 69 fark daha
+
+metinde olup DUYULMAYAN: 150 kelime | duyulup metinde OLMAYAN: 156
+bölme/birleşme farkı (hata değil, elendi): 27
+
+duyulan metin: edebiyat-2026-12-22.duyulan.txt

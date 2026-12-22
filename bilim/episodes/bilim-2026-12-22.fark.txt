@@ -1,0 +1,115 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-22.mp3
+
+beklenen 2003 kelime | duyulan 2013 kelime | eşleşme %97.4
+sayı ifadesi: metinde 206, duyulanda 182  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...alman fizikçi ve hekim
+      metin  : herman fon helmholts
+      duyulan: hermann von helmholtz
+  INSERT   ...biçimde sağlam teoriye dönüştü
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...teoriye dönüştü alman biyologlar
+      metin  : erih fon holst
+      duyulan: erich von host
+  REPLACE  ...fon holst ile horst
+      metin  : mittelştet
+      duyulan: mittelstedt
+  REPLACE  ...kasa hareket emri gönderdiğinde
+      metin  : o
+      duyulan: toho
+  REPLACE  ...saklıyor bunu giden mektubun
+      metin  : nüshasını
+      duyulan: nüşasını
+  REPLACE  ...tutmaya benzetebilirsiniz bu iç
+      metin  : nüshaya
+      duyulan: nüşaya
+  REPLACE  ...bunların her beyne tam
+      metin  : şiddetiyle
+      duyulan: şiddeti ile
+  INSERT   ...olgunun ilk sistematik deneyi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...oxford da yapıldı lawrence
+      metin  : weiskrantz
+      duyulan: weiss krantz
+  REPLACE  ...tabanına küçük düzenekle dokundular
+      metin  : düzeneği
+      duyulan: düzeni
+  REPLACE  ...düzenekle dokundular düzeneği bazen
+      metin  : deneyci
+      duyulan: deneyici
+  REPLACE  ...üzerine koyuyor ama hareketi
+      metin  : deneyci
+      duyulan: deneyici
+  REPLACE  ...araya makine koymak gerekecekti
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...college da nörobilimci sarah
+      metin  : jayne blakemoer
+      duyulan: jane blackmoer
+  REPLACE  ...daniel wolpert ve chris
+      metin  : frith le
+      duyulan: friedle
+  REPLACE  ...çok dışarıdan geliyormuş gibi
+      metin  : ele
+      duyulan: eli
+  INSERT   ...çarpıcı biçimde gösteren deney
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yine londra dan geldi
+      metin  : sukhwinder
+      duyulan: sukvinder
+  REPLACE  ...geldi sukhwinder shergil paul
+      metin  : bays
+      duyulan: beiss
+  REPLACE  ...shergil paul bays chris
+      metin  : frith
+      duyulan: fritt
+  REPLACE  ...değer baskıya dönüşmüştü üstelik
+      metin  : taraf da
+      duyulan: tarafta
+  REPLACE  ...psikiyatrist ve nörobilimci chris
+      metin  : frith seksenlerin
+      duyulan: freed lerin
+  REPLACE  ...yönetildiğini kendisine yaptırıldığını hisseder
+      metin  : frith
+      duyulan: freed
+  INSERT   ...şaşırtıcı biçimde gıdıklanmadan geçiyordu
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...biçimde gıdıklanmadan geçiyordu yılında
+      metin  : blakemoer frith
+      duyulan: black amoer freed
+  REPLACE  ...judith ford ve daniel
+      metin  : mathalon
+      duyulan: matalon
+  INSERT   ...özel sinir hücresi kullanıyor
+      metin  : (yok)
+      duyulan: kp da
+  REPLACE  ...cambridge üniversitesi nden james
+      metin  : poulet
+      duyulan: poulat
+  REPLACE  ...nden james poulet ve
+      metin  : bertold hedvig
+      duyulan: berthold hedwig
+  REPLACE  ...kopyasının böceğin bedeninde tek
+      metin  : nörona
+      duyulan: neurona
+  REPLACE  ...zorunda olduğu en eski
+      metin  : sorunlardan
+      duyulan: sorumlardan
+  REPLACE  ...olmanın en sessiz kanıtlarından
+      metin  : nöron
+      duyulan: neuron
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: yeni hikayede yeniden buluşmak üzeer
+
+metinde olup DUYULMAYAN: 38 kelime | duyulup metinde OLMAYAN: 50
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: bilim-2026-12-22.duyulan.txt

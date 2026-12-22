@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-22.mp3
+
+beklenen 1853 kelime | duyulan 1866 kelime | eşleşme %94.4
+sayı ifadesi: metinde 186, duyulanda 130  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...fransa nın atlantik kıyısındaki
+      metin  : sen nazer
+      duyulan: saint nazaier
+  REPLACE  ...ve fotoğrafçı vardır lotar
+      metin  : günter buhhaym
+      duyulan: günther buhay
+  INSERT   ...saldırıları bu denizaltı u
+      metin  : (yok)
+      duyulan: dır
+  REPLACE  ...denizaltı u komutanı da
+      metin  : haynrih leman vilenbrok buhhaym
+      duyulan: heinrich lehmann wilhelm brock buhaym
+  INSERT   ...yıl boyunca içinde taşıdı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...içinde taşıdı yayımladığı das
+      metin  : bot
+      duyulan: boot
+  REPLACE  ...teki bavaria film yani
+      metin  : bavyera
+      duyulan: baviera
+  REPLACE  ...tarafından alındı ve ilk
+      metin  : akla
+      duyulan: hakla
+  REPLACE  ...adları ortaya atıldı john
+      metin  : sturges
+      duyulan: sturgess
+  REPLACE  ...robert redford ardından don
+      metin  : siegel
+      duyulan: ziegal
+  REPLACE  ...hesaplandı hiçbiri suya indirilemedi
+      metin  : buhhaym
+      duyulan: buhaym
+  REPLACE  ...de işin içine girdi
+      metin  : romanını
+      duyulan: romamını
+  REPLACE  ...ve hiç sona ermedi
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...sona ermedi yetmişlerin sonunda
+      metin  : bavyera
+      duyulan: baviera
+  REPLACE  ...başına geçen yapımcı günter
+      metin  : rorbah
+      duyulan: rohrbach
+  REPLACE  ...çok televizyon işleriyle tanınan
+      metin  : volfgang peterzen di
+      duyulan: wolfgang peterzend i
+  REPLACE  ...tartışma yaratan televizyon filmi
+      metin  : di konsekvents
+      duyulan: de consequence
+  REPLACE  ...çapta yapımı hiç yönetmemişti
+      metin  : peterzen
+      duyulan: peterzend
+  REPLACE  ...peterzen senaryoyu kendisi yazdı
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...seslerini denizcilik ayrıntılarını ve
+      metin  : buhhaym ın
+      duyulan: bu haymın
+  REPLACE  ...filmde mürettebatın yalnızca rütbesiyle
+      metin  : kaloy
+      duyulan: kalloy
+  REPLACE  ...kaloy diye seslendiği adama
+      metin  : yürgen
+      duyulan: jürgen
+  REPLACE  ...başka şey düşünmeyen subay
+      metin  : buhhaym ın
+      duyulan: bu haymın
+  REPLACE  ...kendi gölgesi olan muhabir
+      metin  : teğmen verner
+      duyulan: tayman werner
+  REPLACE  ...olarak bilinen genç herbert
+      metin  : grönemayer
+      duyulan: grönemeyer
+  REPLACE  ...baş mühendis rolünde klaus
+      metin  : venneman
+      duyulan: veneman
+  REPLACE  ...vardiya subayı rolünde martin
+      metin  : zemmelrogge
+      duyulan: zemel rogge
+  REPLACE  ...mürettebatın hayalet diye andığı
+      metin  : yohan
+      duyulan: johan
+  REPLACE  ...diye andığı yohan rolünde
+      metin  : ervin
+      duyulan: erwin
+  REPLACE  ...kalmamış değildi kil yakınlarındaki
+      metin  : labö
+      duyulan: labo
+  REPLACE  ...getireceklerdi münih in güneyindeki
+      metin  : gayzelgastayg da bavyera
+      duyulan: geiselgastank ta baviera
+  DELETE   ...bavyera stüdyolarının platosunda tip
+      metin  : vii
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kim taşıyacaktı görüntü yönetmeni
+      metin  : yost vakano
+      duyulan: jost wakano
+  REPLACE  ...bu dar koridorlara sığmazdı
+      metin  : vakano
+      duyulan: wakano
+  REPLACE  ...yuvarlak geçitlerden atlayarak geçiyordu
+      metin  : vakano
+      duyulan: wakano
+  REPLACE  ...kalır kamera omuz hizasında
+      metin  : mürettebatın
+      duyulan: mürettabatın
+  REPLACE  ...mürettebatın arasında sıkışıp kalır
+      metin  : peterzen in
+      duyulan: peter z nin
+  REPLACE  ...tam da buydu izleyiciyi
+      metin  : mürettebatın
+      duyulan: mürettabatın
+  REPLACE  ...gibi patlaması klaus doldinger
+      metin  : in
+      duyulan: ın
+  REPLACE  ...kavga eder şarkı söyler
+      metin  : verner
+      duyulan: werner
+  ... ve 35 fark daha
+
+metinde olup DUYULMAYAN: 85 kelime | duyulup metinde OLMAYAN: 98
+bölme/birleşme farkı (hata değil, elendi): 7
+
+duyulan metin: film-2026-12-22.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-22.mp3
+
+beklenen 2269 kelime | duyulan 2280 kelime | eşleşme %94.4
+sayı ifadesi: metinde 261, duyulanda 196  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...yükselen kireçtaşı kütlenin yamacında
+      metin  : (yok)
+      duyulan: kaç
+  INSERT   ...çan sesleri hiç susmuyor
+      metin  : (yok)
+      duyulan: el
+  REPLACE  ...pazar yerleri boşalmış mağaradakiler
+      metin  : kayaya
+      duyulan: kaya
+  INSERT   ...hem yolcu demek göte
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...gemi limana yanaştı üzerinde
+      metin  : fidyeyle
+      duyulan: fidye ile
+  REPLACE  ...yanaştı üzerinde fidyeyle kurtarılmış
+      metin  : hristiyan
+      duyulan: hıristiyan
+  REPLACE  ...ressam da mahsur kalmıştı
+      metin  : antoni
+      duyulan: antony
+  REPLACE  ...mahsur kalmıştı antoni van
+      metin  : dayk
+      duyulan: dyke
+  INSERT   ...ölmüştü geleneksel ölüm tarihi
+      metin  : (yok)
+      duyulan: dır
+  INSERT   ...kazı başladı ve temmuz
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...sevindi ama kilize temkinliydi
+      metin  : başpiskopos
+      duyulan: başbiskopos
+  REPLACE  ...veba durmadı kırılma noktası
+      metin  : şubatında vinçenzo bonelli
+      duyulan: şubat ında vincenzo bonnelli
+  REPLACE  ...adında sabuncunun anlattıklarıyla geldi
+      metin  : bonelli
+      duyulan: bonnelli
+  REPLACE  ...olduğunu kemikleri şehirde tören
+      metin  : alayıyla
+      duyulan: alayı ile
+  REPLACE  ...vebanın biteceğini bildirmiş de
+      metin  : bonelli
+      duyulan: bonnelli
+  REPLACE  ...de yakında öleceğini söylemiş
+      metin  : bonelli
+      duyulan: bonnelli
+  REPLACE  ...ölüm kuşkuları silip süpürdü
+      metin  : kurul
+      duyulan: kuru
+  INSERT   ...olduğunu kabul etti haziran
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...balkonlarıyla aynı hizaya gelir
+      metin  : (yok)
+      duyulan: do
+  REPLACE  ...arabasının indiği caddenin adı
+      metin  : kassaro
+      duyulan: cassaro
+  REPLACE  ...adı kassaro dur bu
+      metin  : ad
+      duyulan: at
+  REPLACE  ...dur bu ad arapça
+      metin  : kasr
+      duyulan: cassra
+  INSERT   ...bugünkü ruhunu veren dönem
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...şehri almasıyla başladı araplar
+      metin  : balerm
+      duyulan: balern
+  INSERT   ...bağdatlı coğrafyacı i bn
+      metin  : (yok)
+      duyulan: i
+  INSERT   ...bn havkal palermo da
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...bahçeleri şeker kamışı pamuk
+      metin  : yeraltından
+      duyulan: yer
+  REPLACE  ...robert giskar ve kardeşi
+      metin  : rojer
+      duyulan: roger de
+  REPLACE  ...rumca ve arapça yazıldı
+      metin  : rojer
+      duyulan: roger
+  REPLACE  ...yazıldı rojer ın oğlu
+      metin  : i kinci rojer
+      duyulan: roger da
+  REPLACE  ...ev sahipliği yapıyordu kral
+      metin  : sebte
+      duyulan: septe
+  INSERT   ...yıllar süren çalışmanın sonunda
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...çalışmanın sonunda tamamlanan eseer
+      metin  : rojer
+      duyulan: roger
+  REPLACE  ...rojer ın kitabı denir
+      metin  : hristiyan
+      duyulan: hıristiyan
+  REPLACE  ...norman sarayı nın içindeki
+      metin  : kappella
+      duyulan: capella
+  INSERT   ...şapeli ne girmek gerekir
+      metin  : (yok)
+      duyulan: ta
+  REPLACE  ...şapeli nin sokak ötesinde
+      metin  : i kinci rojer
+      duyulan: roger
+  REPLACE  ...rojer ın antakyalı amirali
+      metin  : yorgi nin
+      duyulan: jorgin in
+  REPLACE  ...kilisesi diyelim i çinde
+      metin  : i kinci rojer
+      duyulan: roger
+  REPLACE  ...gibi giydirilmiştir kuzeyden gelmiş
+      metin  : şövalye
+      duyulan: şövalya
+  ... ve 31 fark daha
+
+metinde olup DUYULMAYAN: 70 kelime | duyulup metinde OLMAYAN: 83
+bölme/birleşme farkı (hata değil, elendi): 34
+
+duyulan metin: seyahat-2026-12-22.duyulan.txt

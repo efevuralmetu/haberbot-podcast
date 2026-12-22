@@ -1,0 +1,118 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-22.mp3
+
+beklenen 2012 kelime | duyulan 2014 kelime | eşleşme %96.9
+sayı ifadesi: metinde 206, duyulanda 185  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...anda gösteren tek duygu
+      metin  : gece yarısı pencerenin önündesiniz
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...alnınızı cama dayamış sonraki
+      metin  : şimşeği
+      duyulan: şimşeyi
+  REPLACE  ...çarptığı sahillerde saatlerce oturur
+      metin  : yanardağ
+      duyulan: yanardağı
+  REPLACE  ...karşılaştırınca anlarız bahar sabahı
+      metin  : çiy
+      duyulan: çiğ
+  REPLACE  ...güzel bizi rahatlatır ve
+      metin  : dünyayla
+      duyulan: dünya ile
+  REPLACE  ...sarsan güçtür romalı şair
+      metin  : lukretius
+      duyulan: lucretius
+  REPLACE  ...izlemek insana tatlı gelir
+      metin  : lukretius
+      duyulan: lucretius
+  REPLACE  ...beladan uzak olduğunu görmesidir
+      metin  : lukretius
+      duyulan: lucretius
+  INSERT   ...yılında edmund burke henüz
+      metin  : (yok)
+      duyulan: li
+  REPLACE  ...bedenimizde ne oluyor burke
+      metin  : e
+      duyulan: ye
+  REPLACE  ...dal sisin içinde seçilemeyen
+      metin  : siluet
+      duyulan: silüet
+  REPLACE  ...aydınlatılmış dev kilize burke
+      metin  : e
+      duyulan: ye
+  REPLACE  ...bu donup kalmadır burke
+      metin  : ün
+      duyulan: yün
+  INSERT   ...ürperti sunuyordu yıl sonra
+      metin  : (yok)
+      duyulan: da
+  DELETE   ...söyler buraya kadar burke
+      metin  : e
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...elinizden alamaz fiziksel olarak
+      metin  : ezilebilir
+      duyulan: ezilir
+  REPLACE  ...ahlak sahibi varlık olarak
+      metin  : ezilemez
+      duyulan: ezilmez
+  REPLACE  ...adını taşıyan suer vardır
+      metin  : ra d
+      duyulan: raat
+  REPLACE  ...de bu kümede düşünülmüştür
+      metin  : kahhar
+      duyulan: kahar
+  REPLACE  ...izi incelemiştir yüzyılda yaşayan
+      metin  : kuşeyri nin
+      duyulan: kuşehir in
+  REPLACE  ...çakıyor gök gürlüyor burke
+      metin  : e
+      duyulan: ye
+  REPLACE  ...dünyanın öbür ucundaki kasırganın
+      metin  : yanardağ
+      duyulan: yanardağı
+  REPLACE  ...tarifine reklama tartışmaya bırakıyor
+      metin  : burke ün
+      duyulan: burkey in
+  INSERT   ...sorabilme güçlerini fark ettiler
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...kuzey amerika da ize
+      metin  : yakın
+      duyulan: e yakındı
+  REPLACE  ...soruyu ciddiye almaya başladı
+      metin  : kaliforniya
+      duyulan: california
+  REPLACE  ...başladı kaliforniya üniversitesi nden
+      metin  : dacher
+      duyulan: dutcher
+  REPLACE  ...dacher keltner ve jonathan
+      metin  : haidt
+      duyulan: hayd te
+  INSERT   ...bizi nasıl değiştirdiğine baktı
+      metin  : (yok)
+      duyulan: key de
+  REPLACE  ...buna küçük benlik dediler
+      metin  : kuşeyri nin
+      duyulan: kuşehir in
+  REPLACE  ...gecesi sahilde yazın ani
+      metin  : sağanakta
+      duyulan: sağnakta
+  REPLACE  ...pencerenin önünde durun ve
+      metin  : şimşeği
+      duyulan: şimşeyi
+  REPLACE  ...ürpertiyi bastırmaya çalışmayın burke
+      metin  : ün
+      duyulan: yün
+  REPLACE  ...çalışmayın burke ün hoş
+      metin  : dehşet dediği
+      duyulan: dehşetlediği
+  REPLACE  ...görebiliyor ve hayran kalabiliyoruz
+      metin  : nöron felsefe de
+      duyulan: neuron felsefede
+
+metinde olup DUYULMAYAN: 41 kelime | duyulup metinde OLMAYAN: 41
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: felsefe-2026-12-22.duyulan.txt

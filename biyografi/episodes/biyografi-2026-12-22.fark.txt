@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-22.mp3
+
+beklenen 2791 kelime | duyulan 2803 kelime | eşleşme %96.3
+sayı ifadesi: metinde 397, duyulanda 259  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...nın soho semtinde günde
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...a gönderdi orada william
+      metin  : hardcastle
+      duyulan: hart castle
+  REPLACE  ...ikisinden de dönmedi et
+      metin  : yemeyi
+      duyulan: yemeği
+  INSERT   ...gömülmüş genç olarak hatırlar
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...yolları boyunca batıya yürüyen
+      metin  : kolera
+      duyulan: cholera
+  REPLACE  ...sağlıklı kalkan akşam ölebilirdi
+      metin  : hardcastle
+      duyulan: de hartcastle
+  REPLACE  ...sonra kaleme alacaktı madenciler
+      metin  : yeraltında
+      duyulan: yer
+  REPLACE  ...demekti bu inanç tamamen
+      metin  : boş da
+      duyulan: boşta
+  INSERT   ...hekim yardımcısı olarak çalıştı
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...derslerine girdi hastanede çalıştı
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...ve eczacılık yeterliliklerini aldı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...üniversitesi nden tıp doktoru
+      metin  : unvanını
+      duyulan: ünvanını
+  INSERT   ...ameliyat masalarının başına götürecekti
+      metin  : (yok)
+      duyulan: nın
+  REPLACE  ...duymadan ameliyat edildi haber
+      metin  : atlantiği
+      duyulan: atlantı yı
+  REPLACE  ...edildi haber atlantiği haftada
+      metin  : aştı
+      duyulan: açtı
+  INSERT   ...aşama aşama tarif etti
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...aynı yılın kasım ayında
+      metin  : edinburgh
+      duyulan: ebenbury
+  INSERT   ...aynı zamanda daha tehlikeliydi
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...inceledi vardığı sonuç sorunun
+      metin  : maddede
+      duyulan: madde
+  REPLACE  ...sorunun maddede değil uygulamada
+      metin  : olduğuydu
+      duyulan: olduydu
+  DELETE   ...mendile döküp hastanın bastırıldığında
+      metin  : doz
+      duyulan: (YOK — atlanmış)
+  INSERT   ...yüksek kapı açıldı nisan
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...ama rüzgar çoktan dönmüştü
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...aklı hep başka yerdeydi
+      metin  : kolera
+      duyulan: de cholera
+  REPLACE  ...ikna edici değildi eğer
+      metin  : kolera
+      duyulan: cholera
+  INSERT   ...içtiği suya karışıyor olmalıydı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...communication of cholera yani
+      metin  : koleranın
+      duyulan: choleranın
+  REPLACE  ...snow ize beklemeye başladı
+      metin  : kolera
+      duyulan: cholera
+  REPLACE  ...kez hazır olacaktı yazında
+      metin  : kolera
+      duyulan: cholera
+  INSERT   ...gün içinde ölü sayısı
+      metin  : (yok)
+      duyulan: ü
+  REPLACE  ...ne başvurdu ve mahalledeki
+      metin  : kolera
+      duyulan: cholera
+  REPLACE  ...merkezindeydi ama işçilerin hiçbiri
+      metin  : koleradan
+      duyulan: choleradan
+  REPLACE  ...kuzeyindeki yeşil ve havadar
+      metin  : hampstead
+      duyulan: hempstead
+  REPLACE  ...yaşayan yaşlı dul kadın
+      metin  : susannah
+      duyulan: susanna
+  REPLACE  ...dul kadın susannah eley
+      metin  : kolera
+      duyulan: cholera
+  REPLACE  ...a döndükten sonra öldü
+      metin  : hampstead
+      duyulan: hempstead
+  REPLACE  ...akşamı snow mahalleden sorumlu
+      metin  : st
+      duyulan: seat
+  INSERT   ...aldı ertesi gün eylül
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...küçük siyah çizgi koydu
+      metin  : ölen
+      duyulan: ölülen
+  INSERT   ...çizginin içindeydi harita aralık
+      metin  : (yok)
+      duyulan: te
+  ... ve 32 fark daha
+
+metinde olup DUYULMAYAN: 52 kelime | duyulup metinde OLMAYAN: 75
+bölme/birleşme farkı (hata değil, elendi): 27
+
+duyulan metin: biyografi-2026-12-22.duyulan.txt

@@ -1,0 +1,109 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-21.mp3
+
+beklenen 1248 kelime | duyulan 1240 kelime | eşleşme %95.1
+sayı ifadesi: metinde 206, duyulanda 108  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...gece yarısından sonra oyla
+      metin  : meclis
+      duyulan: meclisten
+  REPLACE  ...yok abd dışişleri bakanı
+      metin  : marko
+      duyulan: marco
+  REPLACE  ...gecikmeden büyük ihtimalle abu
+      metin  : dabi
+      duyulan: dhabi
+  REPLACE  ...savunurken cumhuriyetçi temsilci thomas
+      metin  : massie
+      duyulan: massey
+  REPLACE  ...de devlet başkanı ferdinand
+      metin  : markos
+      duyulan: marcos
+  REPLACE  ...başkanı ferdinand markos jr
+      metin  : azil
+      duyulan: aziz
+  REPLACE  ...nin yerine eski senatör
+      metin  : visente
+      duyulan: vicente
+  REPLACE  ...barisan nasional yani ulusal
+      metin  : cephe ittifakı
+      duyulan: cp i ttifakı
+  REPLACE  ...arama çalışmaları gününe girdi
+      metin  : bölgedeki
+      duyulan: ülkedeki
+  REPLACE  ...kurtarma ekiplerinin işini zorlaştırıyor
+      metin  : abd
+      duyulan: ibd
+  REPLACE  ...gelişimi için ne ölçüde
+      metin  : kullanıma
+      duyulan: kullanımı
+  REPLACE  ...bu şirketlerin kendi müşterilerinin
+      metin  : müşterilerini de
+      duyulan: müşterilerinde
+  DELETE   ...daha kolay anlamasını amaçlıyor
+      metin  : küresel piyasalar noel tatili nedeniyle kısalan haftaya giriyor abd borsaları cuma günü kapalı olacak
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...bu ay politika faizini
+      metin  : baz
+      duyulan: bas
+  INSERT   ...artırımıydı fed in projeksiyonları
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...piyasalar ocak toplantısında yeni
+      metin  : baz
+      duyulan: bas
+  REPLACE  ...gram yaklaşık lira seviyesinde
+      metin  : bist
+      duyulan: bst
+  INSERT   ...kurulu toplantısında politika faizini
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...yıl sonu enflasyon tahminini
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...merkezi yönetim bütçe kanunu
+      metin  : teklifi ni ret
+      duyulan: teklifini red
+  DELETE   ...düzenlemeler ve savunma alanında
+      metin  : f
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...karar kesinleşti ve mahkeme
+      metin  : kararıyla
+      duyulan: kararı ile
+  REPLACE  ...görevini sürdürüyor parti sözcüsü
+      metin  : müslim
+      duyulan: müslüm
+  REPLACE  ...le de görüşmesi bekleniyor
+      metin  : öte yandan
+      duyulan: eteyandan
+  INSERT   ...özgür özel temmuz ayında
+      metin  : (yok)
+      duyulan: ı
+  REPLACE  ...için artırdı buna göer
+      metin  : eft
+      duyulan: ef
+  INSERT   ...havale ücretlerindeki artış ocak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...beklenen gelişmesi olabilir piyasalarda
+      metin  : anthropic
+      duyulan: antropik
+  REPLACE  ...de yakından takip ediliyor
+      metin  : chp
+      duyulan: dhp
+  REPLACE  ...öğleden sonra kıyı kesimlerde
+      metin  : sağanak
+      duyulan: sağnak
+  REPLACE  ...bekleniyor gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+  REPLACE  ...sizin için nöron değerlendirdi
+      metin  : bilgiyle
+      duyulan: bilgi ile
+
+metinde olup DUYULMAYAN: 45 kelime | duyulup metinde OLMAYAN: 35
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: gundem-2026-12-21.duyulan.txt

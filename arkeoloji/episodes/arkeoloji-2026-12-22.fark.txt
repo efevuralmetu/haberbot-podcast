@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-22.mp3
+
+beklenen 2563 kelime | duyulan 2549 kelime | eşleşme %96.6
+sayı ifadesi: metinde 283, duyulanda 232  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...biçiminde dar ve alçak
+      metin  : taraça
+      duyulan: taraca
+  INSERT   ...vir yani lepena girdabı
+      metin  : (yok)
+      duyulan: lı
+  REPLACE  ...çizilen haritalarla değişti yugoslavya
+      metin  : ile
+      duyulan: yla
+  DELETE   ...elektriğe çevirmek için ortak
+      metin  : dev
+      duyulan: (YOK — atlanmış)
+  INSERT   ...önce adım adım tarandı
+      metin  : (yok)
+      duyulan: ta
+  REPLACE  ...varlıklarını koruma kurumundan obren
+      metin  : blagoyeviç
+      duyulan: blagojević
+  REPLACE  ...blagoyeviç lepena girdabının karşısındaki
+      metin  : taraçada
+      duyulan: taracada
+  REPLACE  ...genç arkeolog olan dragoslav
+      metin  : sreyoviç
+      duyulan: srejović
+  INSERT   ...olan dragoslav sreyoviç ti
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...biçimdeydi hepsi neher dönüktü
+      metin  : sreyoviç
+      duyulan: srejović
+  REPLACE  ...ahşap iskeletin varlığını gösteriyor
+      metin  : sreyoviç
+      duyulan: strayovic
+  REPLACE  ...dönük peki neden yamuk
+      metin  : sreyoviç
+      duyulan: strayovic
+  REPLACE  ...karşısında nehrin öbür yakasında
+      metin  : treskavats
+      duyulan: treskavat
+  REPLACE  ...adlı tepe yükselir tepenin
+      metin  : silueti
+      duyulan: silüeti
+  REPLACE  ...kesik ve eğimli andırır
+      metin  : sreyoviç
+      duyulan: strayovic
+  REPLACE  ...biçimini toprağa kopyalamışlardı nehir
+      metin  : taraça
+      duyulan: taraca
+  REPLACE  ...düşünceyi büsbütün göz ardı
+      metin  : etmek de
+      duyulan: etmekte
+  REPLACE  ...ağırlıklı beslenen insanların kemikleri
+      metin  : radyokarbon
+      duyulan: radiyokarbon
+  REPLACE  ...gören hesaplara göer bu
+      metin  : taraça
+      duyulan: taraca
+  REPLACE  ...aşağı kıvrık içeridekileer bakıyor
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...içeridekileer bakıyor altmışların ortasında
+      metin  : sreyoviç
+      duyulan: srejović
+  REPLACE  ...en ünlülerinden sırpça adıyla
+      metin  : prarodityelka
+      duyulan: praroditi elka
+  REPLACE  ...bilmiyoruz peki bu kimdi
+      metin  : sreyoviç
+      duyulan: srejović
+  REPLACE  ...özellikle sırp arkeolog duşan
+      metin  : boriç
+      duyulan: boric
+  INSERT   ...durduğu da yorumları besliyor
+      metin  : (yok)
+      duyulan: çoğu
+  REPLACE  ...için hiç beklenmeyen şeydi
+      metin  : sreyoviç
+      duyulan: srejović
+  INSERT   ...yükselmeye hazırlanıyordu baraj inşaatı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...bu işlemi mısır da
+      metin  : asvan
+      duyulan: asfan
+  INSERT   ...düz göle çevirmişti baraj
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...kırılgan tabanlara zarar verdi
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...merkezi açıldı bugün ziyaretçiler
+      metin  : yukarıdan
+      duyulan: yukardan
+  REPLACE  ...yıllarda yerleşimin en derin
+      metin  : katmanları ile
+      duyulan: katmanlarıyla
+  REPLACE  ...ın ilk çiftçi kültürlerinden
+      metin  : starçevo
+      duyulan: starchevo
+  REPLACE  ...dünyanın birbirine değdiği yıllarda
+      metin  : doruğa
+      duyulan: dorua
+  REPLACE  ...biçimde savunanlardan yine duşan
+      metin  : boriç
+      duyulan: boric
+  REPLACE  ...özgün kimyasal imza bırakır
+      metin  : stronsiyum
+      duyulan: strontium
+  REPLACE  ...büyüdüğü yerin jeolojisini yansıtır
+      metin  : boriç
+      duyulan: boric
+  INSERT   ...amerikalı arkeolog douglas price
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...eski dna çalışmalarından geldi
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...süren karışmaya işaret etti
+      metin  : (yok)
+      duyulan: de
+  ... ve 7 fark daha
+
+metinde olup DUYULMAYAN: 40 kelime | duyulup metinde OLMAYAN: 49
+bölme/birleşme farkı (hata değil, elendi): 27
+
+duyulan metin: arkeoloji-2026-12-22.duyulan.txt

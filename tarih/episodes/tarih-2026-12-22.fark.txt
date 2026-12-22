@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-22.mp3
+
+beklenen 3141 kelime | duyulan 3178 kelime | eşleşme %94.5
+sayı ifadesi: metinde 411, duyulanda 277  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...yılının sonbaharında kamakura yakınlarındaki
+      metin  : tatsunokuçi
+      duyulan: tatsunokuchi
+  REPLACE  ...idam alanına yabancı getirildi
+      metin  : hiçbiri
+      duyulan: hiç
+  REPLACE  ...elçileriydiler başlarında da du
+      metin  : şicong
+      duyulan: shijong
+  INSERT   ...yıl geriye gitmek gerekiyor
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...koer den gelen heyet
+      metin  : kyuşu
+      duyulan: kyushu
+  REPLACE  ...gelen heyet kyuşu adasındaki
+      metin  : dazaifu
+      duyulan: dazhaifu
+  REPLACE  ...adasındaki dazaifu ya ulaştı
+      metin  : dazaifu
+      duyulan: dazhaifu
+  REPLACE  ...boyun eğmişti ve japonya
+      metin  : ile
+      duyulan: yla
+  INSERT   ...göndermemiş olmasına şaşırdığını yazıyor
+      metin  : (yok)
+      duyulan: i ki
+  REPLACE  ...değil doğudaki kamakura da
+      metin  : şogunluk
+      duyulan: shogunluk
+  REPLACE  ...şogunluk denen askeri yönetimdeydi
+      metin  : şogunluğun
+      duyulan: shogunluğun
+  REPLACE  ...yönetimdeydi şogunluğun dizginleri ize
+      metin  : naip
+      duyulan: naib
+  REPLACE  ...ize naip unvanını taşıyan
+      metin  : hoco
+      duyulan: hojo
+  REPLACE  ...elindeydi mektup geldiği yıl
+      metin  : naipliğe
+      duyulan: naibliğe
+  REPLACE  ...geldiği yıl naipliğe getirilen
+      metin  : hoco
+      duyulan: hojo
+  INSERT   ...boş geri gönderildi ardından
+      metin  : (yok)
+      duyulan: da de de
+  REPLACE  ...geldi bunlardan çinli bilgin
+      metin  : cao lyangbi nin
+      duyulan: zhao liangbin in
+  REPLACE  ...başında olduğu heyet aylarca
+      metin  : dazaifu
+      duyulan: dazhaifu
+  REPLACE  ...şey değildi i şte
+      metin  : tatsunokuçi deki
+      duyulan: tatsun okucu daki
+  REPLACE  ...bu çatışmanın perdesinde geldi
+      metin  : du şicong
+      duyulan: duxy kong
+  REPLACE  ...koer nin güney kıyısındaki
+      metin  : happo
+      duyulan: hapho
+  INSERT   ...de bunlara eklenince sayı
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...yaklaşıyordu orduyu moğol komutan
+      metin  : hindu
+      duyulan: hindü
+  REPLACE  ...ordusunun başında kim bang
+      metin  : gyong
+      duyulan: yong
+  REPLACE  ...ilk durağı koer ile
+      metin  : kyuşu
+      duyulan: kıyışı
+  REPLACE  ...koer ile kyuşu arasındaki
+      metin  : tsuşima
+      duyulan: tsushima
+  REPLACE  ...so sukekuni elindeki düzine
+      metin  : atlıyla
+      duyulan: atlı ile
+  REPLACE  ...japon kayıtlarına göer yaklaşık
+      metin  : atlıyla
+      duyulan: atlı ile
+  REPLACE  ...bu adaları geçtikten sonra
+      metin  : kyuşu
+      duyulan: kyushu
+  REPLACE  ...ucundan karaya çıkmaya başladı
+      metin  : kyuşu
+      duyulan: kyushu
+  REPLACE  ...başladı kyuşu nun yanından
+      metin  : şoguna
+      duyulan: shogun a
+  REPLACE  ...yaptırdığı resimli tomardan biliyoruz
+      metin  : kyuşu
+      duyulan: kyushu
+  REPLACE  ...bu eserin japonca adı
+      metin  : moko şuray
+      duyulan: mokoshurai
+  REPLACE  ...boyu süren çarpışmalarda japonlar
+      metin  : körfez
+      duyulan: körfes
+  REPLACE  ...kayıtlarında bu oku atanın
+      metin  : kyuşu
+      duyulan: kyushu
+  REPLACE  ...kyuşu nun güçlü ailelerinden
+      metin  : şoni lerin
+      duyulan: shonilerin
+  REPLACE  ...hakozaki deki savaş tanrısı
+      metin  : haçiman
+      duyulan: haciman
+  REPLACE  ...geçen tartışma aktarılır kim
+      metin  : bang gyong
+      duyulan: bangyong
+  REPLACE  ...bile göremediler gün önce
+      metin  : kıyıyı
+      duyulan: kıyı
+  REPLACE  ...haklıydılar başı kesilen du
+      metin  : şicong
+      duyulan: shikong
+  ... ve 75 fark daha
+
+metinde olup DUYULMAYAN: 104 kelime | duyulup metinde OLMAYAN: 133
+bölme/birleşme farkı (hata değil, elendi): 34
+
+duyulan metin: tarih-2026-12-22.duyulan.txt
