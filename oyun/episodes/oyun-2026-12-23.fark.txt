@@ -1,0 +1,91 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-23.mp3
+
+beklenen 1464 kelime | duyulan 1461 kelime | eşleşme %96.7
+sayı ifadesi: metinde 180, duyulanda 145  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...eski konsolu bulmak ağustos
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...oyununa rastladılar stüdyonun adı
+      metin  : studio ydu
+      duyulan: stüdyoydu
+  REPLACE  ...adı studio ydu oyunun
+      metin  : adıysa
+      duyulan: adı ize
+  REPLACE  ...daki gamescom fuarında yani
+      metin  : köln
+      duyulan: köl
+  REPLACE  ...kısa koridorun başında buluyor
+      metin  : banliyö
+      duyulan: banlıyor
+  REPLACE  ...beliriyor ve ekran kararıyor
+      metin  : p t yi
+      duyulan: pti
+  REPLACE  ...ayıran şey korkuyu nasıl
+      metin  : kurduğuydu
+      duyulan: kurduydu
+  REPLACE  ...kez daha yürümek yetiyordu
+      metin  : bazılarıysa
+      duyulan: bazıları ize
+  REPLACE  ...düştü hideo kojima ve
+      metin  : giyermo
+      duyulan: guillermo
+  REPLACE  ...patlamaya dönüştü sahte stüdyo
+      metin  : studio
+      duyulan: stüdyo
+  REPLACE  ...de oyun adı değil
+      metin  : kısaltmaydı
+      duyulan: kısaltma idi
+  REPLACE  ...ve meksikalı sinema yönetmeni
+      metin  : giyermo
+      duyulan: guillermo
+  REPLACE  ...dönüp bakıldığında ipuçları ortadaydı
+      metin  : p t
+      duyulan: ptt
+  INSERT   ...da bitmedi yıllar sonra
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ama sonraki aylarda kojima
+      metin  : ile
+      duyulan: yla
+  INSERT   ...art arda gelmeye başladı
+      metin  : (yok)
+      duyulan: ki ki in
+  INSERT   ...malzemelerinden silinmeye başladı nisan
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...daha ileri gitti nisan
+      metin  : (yok)
+      duyulan: in
+  INSERT   ...bunların en çok konuşulanlarından
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...olarak yayımlanan yeniden yapımdı
+      metin  : ancak bu çalışmalar da çoğu zaman uzun yaşamadı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yaşatmaya çalışıyordu i ki
+      metin  : taraf da
+      duyulan: tarafta
+  INSERT   ...yıllarda bağımsız stüdyolardan çıkan
+      metin  : (yok)
+      duyulan: pek çok korku oyunlarında yöntemde
+  REPLACE  ...yine norman reedus vardı
+      metin  : giyermo
+      duyulan: guillermo
+  REPLACE  ...rafa kalkar p t
+      metin  : ize
+      duyulan: i se
+  REPLACE  ...yeniden yapımlarla ve en
+      metin  : çok da
+      duyulan: çokta
+  REPLACE  ...dönüp baktığınızda göremeseniz bile
+      metin  : nöron oyun da
+      duyulan: neuron oyunda
+
+metinde olup DUYULMAYAN: 34 kelime | duyulup metinde OLMAYAN: 36
+bölme/birleşme farkı (hata değil, elendi): 9
+
+duyulan metin: oyun-2026-12-23.duyulan.txt

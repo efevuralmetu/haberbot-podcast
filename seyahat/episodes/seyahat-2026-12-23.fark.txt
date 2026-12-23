@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-23.mp3
+
+beklenen 2014 kelime | duyulan 2030 kelime | eşleşme %94.1
+sayı ifadesi: metinde 252, duyulanda 186  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: nın
+  REPLACE  ...kendine ait kuralları vardı
+      metin  : manş
+      duyulan: manç
+  DELETE   ...çalı çitleri arasından kıvrılan
+      metin  : toprak yollar
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...toprak yollar burası sark
+      metin  : yüzölçümü kilometrekareyi
+      duyulan: ölçümü kilometer kareyi
+  REPLACE  ...sıralarda sark ıssızdı zamanlar
+      metin  : orada
+      duyulan: da
+  INSERT   ...isteyenler için biçilmiş kaftandı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...her an yerleşebileceği ada
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...köklü ailelerinden reisi olan
+      metin  : elye dö karteret
+      duyulan: elie de carteret
+  REPLACE  ...yerleşme fikrini ortaya attı
+      metin  : altmışların
+      duyulan: ların
+  INSERT   ...ilk yerleşimcileri getirdi ağustos
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ağustos kraliçe elizabeth de
+      metin  : carterede
+      duyulan: carteret e
+  REPLACE  ...tımar olarak bağışladı karşılığında
+      metin  : dö karteret
+      duyulan: de carteret
+  REPLACE  ...dö karteret şey istendi
+      metin  : taca
+      duyulan: taça
+  REPLACE  ...düzeni bu şarttan doğdu
+      metin  : dö karteret
+      duyulan: de carteret
+  REPLACE  ...dö karteret adayı parçaya
+      metin  : böldü
+      duyulan: alırdı
+  REPLACE  ...olan bu evin sınırlarının
+      metin  : küçük
+      duyulan: büyük
+  INSERT   ...olmasıdır sark ın haritası
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...planının izlerini hala taşır
+      metin  : dö karteret
+      duyulan: de carteret
+  REPLACE  ...karteret ve sonra gelenler
+      metin  : senyör
+      duyulan: senior
+  REPLACE  ...sonra gelenler senyör yani
+      metin  : senyör unvanını
+      duyulan: senior ünvanını
+  REPLACE  ...bu evin sahipleri ize
+      metin  : senyörün
+      duyulan: senior ın
+  REPLACE  ...bu meclisin adı chief
+      metin  : pleas tir
+      duyulan: place dir
+  REPLACE  ...sahiplerinin meclisi olarak kaldı
+      metin  : senyörün
+      duyulan: senior ın
+  REPLACE  ...ve bazıları bugünden bakınca
+      metin  : neredeyze
+      duyulan: nerede ize
+  REPLACE  ...hakkı uzun süer yalnızca
+      metin  : senyöer
+      duyulan: senior e
+  REPLACE  ...gerekçesi adadaki av köpeklerinin
+      metin  : çoğalıp senyörün
+      duyulan: çoğu alıp senior ın
+  REPLACE  ...el değiştirdiğinde satış bedelinin
+      metin  : senyöer
+      duyulan: te senior e
+  REPLACE  ...bedelinin senyöer ödenirdi toprak
+      metin  : senyörün
+      duyulan: ürün
+  REPLACE  ...modern dünyanın eşitlik anlayışıyla
+      metin  : er
+      duyulan: her
+  REPLACE  ...mayın gibi toprağın bekledi
+      metin  : jersey
+      duyulan: cersey
+  REPLACE  ...ada bu sesi kaybetmemek
+      metin  : için
+      duyulan: ve
+  INSERT   ...çalışmaları yürütür sark normancası
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kayalıkta yaşamaya devam etti
+      metin  : senyörler
+      duyulan: seniörler
+  REPLACE  ...de devrimler savaşlar sanayi
+      metin  : çağı
+      duyulan: çağa
+  REPLACE  ...tuhaf kendine yeten dengesini
+      metin  : korudu
+      duyulan: tuttu
+  REPLACE  ...feribot guernsey adasından okunuşuyla
+      metin  : görnzi
+      duyulan: guernsey
+  REPLACE  ...yanında sıra sıra tahta
+      metin  : oturakları
+      duyulan: otorakları
+  REPLACE  ...tahta oturakları olan açık
+      metin  : römork
+      duyulan: romork
+  REPLACE  ...yukarı çeker adalılar bu
+      metin  : römorka şakayla
+      duyulan: romorka şaka ile
+  REPLACE  ...kızartma rafı der çünkü
+      metin  : oturaklar
+      duyulan: otoraklar
+  ... ve 50 fark daha
+
+metinde olup DUYULMAYAN: 100 kelime | duyulup metinde OLMAYAN: 115
+bölme/birleşme farkı (hata değil, elendi): 8
+
+duyulan metin: seyahat-2026-12-23.duyulan.txt

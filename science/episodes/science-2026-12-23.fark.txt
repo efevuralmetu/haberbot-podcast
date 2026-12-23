@@ -1,0 +1,97 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-23.mp3
+
+beklenen 3088 kelime | duyulan 3090 kelime | eşleşme %99.0
+sayı ifadesi: metinde 162, duyulanda 126  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...something an experiment could
+      metin  : test
+      duyulan: exist
+  REPLACE  ...with a german phrase
+      metin  : spukhafte fernwirkung
+      duyulan: spükhaufte fürnwerkung
+  REPLACE  ...in northern ireland john
+      metin  : stewart
+      duyulan: stuart
+  REPLACE  ...a colleague named reinhold
+      metin  : bertlmann
+      duyulan: bertelman
+  REPLACE  ...bertlmann and every day
+      metin  : bertlmann
+      duyulan: bertelman
+  REPLACE  ...in john clauser michael
+      metin  : horne
+      duyulan: horn
+  REPLACE  ...clauser michael horne abner
+      metin  : shimony
+      duyulan: shimoni
+  DELETE   ...as high as roughly
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...california berkeley in stuart
+      metin  : freedman
+      duyulan: friedman
+  REPLACE  ...the locality loophole in
+      metin  : freedman
+      duyulan: friedman
+  REPLACE  ...orsay near paris alain
+      metin  : aspect
+      duyulan: espect
+  REPLACE  ...represent al the photons
+      metin  : that
+      duyulan: but
+  REPLACE  ...in the netherlands ronald
+      metin  : hanson
+      duyulan: hansen
+  INSERT   ...electrons inside diamond crystals
+      metin  : (yok)
+      duyulan: did
+  DELETE   ...crystals in laboratories roughly
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...random number generators that
+      metin  : pick
+      duyulan: picked
+  INSERT   ...light from distant quasars
+      metin  : (yok)
+      duyulan: these
+  DELETE   ...light had set out
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...years ago the rest
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...of relativity remains standing
+      metin  : natuer
+      duyulan: pictuer
+  INSERT   ...the moment of measurement
+      metin  : (yok)
+      duyulan: thal
+  REPLACE  ...to alain aspect john
+      metin  : clauser
+      duyulan: clouser
+  REPLACE  ...quantum cryptography in artur
+      metin  : ekert
+      duyulan: eckert
+  REPLACE  ...after the ancient thinker
+      metin  : mozi
+      duyulan: mosey
+  DELETE   ...across a distance of
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  INSERT   ...to a distant particle
+      metin  : (yok)
+      duyulan: d
+  DELETE   ...events thanks to entanglement
+      metin  : none
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 26 kelime | duyulup metinde OLMAYAN: 24
+bölme/birleşme farkı (hata değil, elendi): 4
+
+duyulan metin: science-2026-12-23.duyulan.txt

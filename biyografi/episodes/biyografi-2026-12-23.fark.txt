@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-23.mp3
+
+beklenen 2522 kelime | duyulan 2534 kelime | eşleşme %92.9
+sayı ifadesi: metinde 366, duyulanda 241  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...haziran
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ilk çocuğu doğar adı
+      metin  : jan
+      duyulan: jean
+  REPLACE  ...doğar adı jan anri
+      metin  : dünan dır
+      duyulan: dunandır
+  REPLACE  ...herkes anri diyecektir babası
+      metin  : jan jak dünan
+      duyulan: jean jacques dunand
+  REPLACE  ...alır ve kimsesiz çocukların
+      metin  : bakımıyla
+      duyulan: ile
+  REPLACE  ...kitabı cenever o günlerde
+      metin  : kalvinizmin
+      duyulan: kalbinizmin
+  REPLACE  ...ciğerlerine çeker okulda parlak
+      metin  : öğrenci
+      duyulan: renci
+  REPLACE  ...ve şehrin köklü okulu
+      metin  : kalvin koleji nden
+      duyulan: kalbin kolejinden
+  INSERT   ...ve yoksulların evlerinde bulur
+      metin  : (yok)
+      duyulan: do
+  REPLACE  ...geçirir arkadaşlarıyla perşembe günleri
+      metin  : toplanıp i ncil
+      duyulan: incil
+  INSERT   ...bu küçük topluluk büyür
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...şehirdeki kolunun kurucuları arasında
+      metin  : dünan
+      duyulan: dünam
+  INSERT   ...hararetli savunucularından olacaktır daha
+      metin  : (yok)
+      duyulan: li
+  REPLACE  ...olacaktır daha yaşlarındayken dağınık
+      metin  : iyi niyetleri
+      duyulan: devletleri
+  REPLACE  ...ailesinin oğludur ve para
+      metin  : kazanmak da
+      duyulan: kazanmakta
+  INSERT   ...cenever bankasında çıraklık yapar
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...olan cezayir e gönderir
+      metin  : cenevreli
+      duyulan: cenever li
+  REPLACE  ...şirketi vardır ve genç
+      metin  : anri
+      duyulan: andri
+  REPLACE  ...işini kolaylaştırmak için fransız
+      metin  : vatandaşlığına
+      duyulan: arkadaşlığına
+  REPLACE  ...amaçla imparatoru öven hatta
+      metin  : şarlman ın
+      duyulan: şarmanın
+  REPLACE  ...mirasçısı olarak gösteren kitap
+      metin  : kaleme
+      duyulan: kalemi
+  REPLACE  ...yaşanır yanda avusturya imparatoru
+      metin  : frants yozef
+      duyulan: frans yosef
+  REPLACE  ...çekilmiştir ve zafer fransa
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...benzeyen hiçbir şey yoktur
+      metin  : ölü
+      duyulan: ötçülü
+  REPLACE  ...ölü ve yaralıların sayısı
+      metin  : bulur
+      duyulan: i
+  REPLACE  ...kimi yalnızca yudum su
+      metin  : bulamadığı
+      duyulan: alındığı
+  REPLACE  ...su bulamadığı için ölür
+      metin  : anri dünan
+      duyulan: henri dunant
+  REPLACE  ...kilometer gerisindeki küçük kasaba
+      metin  : kastilyone delle stivyeer
+      duyulan: castiglione de l estivieer
+  REPLACE  ...kasabanın en büyük kilisesi
+      metin  : kyeza maccoer
+      duyulan: chiesa dor
+  DELETE   ...söylemeye başlar ve bu
+      metin  : söz
+      duyulan: (YOK — atlanmış)
+  DELETE   ...günler geçer dünan yorgunluktan
+      metin  : bitap
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...hakları yoktur gözünün önünden
+      metin  : kastilyone
+      duyulan: castiglione
+  REPLACE  ...ince kitap basılır ön
+      metin  : suvnir dö
+      duyulan: souvenir de
+  REPLACE  ...hatırası i lk baskı
+      metin  : nüshadır
+      duyulan: nüşadır
+  REPLACE  ...dünan kamerayı çevirir ve
+      metin  : okuru kastilyone
+      duyulan: okur u castiglione
+  REPLACE  ...alan uluslararası ilke üzerinde
+      metin  : anlaşmalıdır
+      duyulan: olmalıdır
+  REPLACE  ...cenever nin saygın hukukçularından
+      metin  : güstav muanye dir
+      duyulan: gustav muanyedir
+  REPLACE  ...sosyal sorunlarla ilgilenen kuruluşu
+      metin  : sosyete jönevuaz
+      duyulan: societe genevoz
+  DELETE   ...etkilenir ve bunun yalnızca
+      metin  : hayal
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...pratik adamdır idealleri yasaya
+      metin  : yönetmeliğe tüzüğe
+      duyulan: yönetmeliye tüzüye
+  ... ve 83 fark daha
+
+metinde olup DUYULMAYAN: 137 kelime | duyulup metinde OLMAYAN: 150
+bölme/birleşme farkı (hata değil, elendi): 22
+
+duyulan metin: biyografi-2026-12-23.duyulan.txt

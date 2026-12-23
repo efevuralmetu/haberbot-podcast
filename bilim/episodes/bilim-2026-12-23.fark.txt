@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-23.mp3
+
+beklenen 2080 kelime | duyulan 2094 kelime | eşleşme %94.7
+sayı ifadesi: metinde 271, duyulanda 197  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...hale getirdi ve evren
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...ünlü bilim insanı albert
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...genç meslektaşı vardı boris
+      metin  : podolski
+      duyulan: podolsky
+  REPLACE  ...soru basit merak değildi
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...ölçüm anında olasılıklardan gerçekleşiyordu
+      metin  : nils bor
+      duyulan: niels bohr
+  REPLACE  ...yapısı olarak kabul ediyordu
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...galaksinin öbür ucunda olabilir
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...etkilemiş olurdu bu da
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...gazetesine anlatmış gazete de
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...kuramına saldırdığını manşete taşımıştı
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...hatta kısa süer sonra
+      metin  : ervin şrödinger
+      duyulan: erwin schrödinger
+  REPLACE  ...ve kolay kolay kaybolmayacaktı
+      metin  : bor
+      duyulan: bohr
+  REPLACE  ...yıl aynı başlıkla geldi
+      metin  : bor
+      duyulan: bohr
+  REPLACE  ...soruların anlamlı olduğunu belirliyordu
+      metin  : şrödinger
+      duyulan: schrödinger
+  REPLACE  ...fizikten ayıran asıl özelliğiydi
+      metin  : aynştayn
+      duyulan: einstein
+  INSERT   ...ikna olmadı yıllar sonra
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yönünü almanca ifadeyle anlattı
+      metin  : şpukhafte fernvirkung
+      duyulan: spuch hafte fernwirkung
+  REPLACE  ...da vardı huzursuzluk da
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...noktayı açık söylemek gerekir
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...söylemek gerekir aynştayn ile
+      metin  : bor
+      duyulan: born
+  REPLACE  ...zevk meselesi gibi görünüyordu
+      metin  : aynştayn
+      duyulan: einstein te
+  REPLACE  ...kentinden gelen fizikçiydi john
+      metin  : stewart
+      duyulan: stuart
+  REPLACE  ...kuramsal sorunlarıyla uğraşıyordu kuantum
+      metin  : mekaniğinin
+      duyulan: mekani nin
+  INSERT   ...temelleri ize yan tutkusuydu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...örneklerden başlayalım bel in
+      metin  : raynhold bertlman
+      duyulan: reinhold bertelman
+  REPLACE  ...adında meslektaşı vardı ve
+      metin  : bertlman
+      duyulan: bertelman
+  REPLACE  ...tanesine bakarak bilginizi güncellediniz
+      metin  : aynştayn
+      duyulan: einstein
+  DELETE   ...habersiz deneyci dolanık parçacıkları
+      metin  : ölçüyor
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...şey işte bu sınırdır
+      metin  : kuantum mekaniği
+      duyulan: quantum mekaniyi
+  INSERT   ...aşılacağını öngörüyordu yıl sonra
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...sonra john clauser michael
+      metin  : horne
+      duyulan: horn
+  REPLACE  ...verdiği en büyük değer
+      metin  : kuantum mekaniği
+      duyulan: quantum mekaniyi
+  INSERT   ...kuantum mekaniği ize yaklaşık
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...kadar çıkabileceğini söyler böylece
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...söyler böylece aynştayn ile
+      metin  : bor
+      duyulan: bohr
+  INSERT   ...sessiz rekabet sayıya bağlandı
+      metin  : (yok)
+      duyulan: kiki
+  REPLACE  ...sayıya bağlandı geçmeyen sonuç
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...ciddi deneme berkeley deki
+      metin  : kaliforniya
+      duyulan: california
+  INSERT   ...kaliforniya üniversitesi nde geldi
+      metin  : (yok)
+      duyulan: de
+  ... ve 48 fark daha
+
+metinde olup DUYULMAYAN: 87 kelime | duyulup metinde OLMAYAN: 102
+bölme/birleşme farkı (hata değil, elendi): 10
+
+duyulan metin: bilim-2026-12-23.duyulan.txt

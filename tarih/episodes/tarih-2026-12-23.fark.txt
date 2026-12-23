@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-23.mp3
+
+beklenen 3091 kelime | duyulan 3079 kelime | eşleşme %95.4
+sayı ifadesi: metinde 348, duyulanda 269  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...ve geri çekildiler ardından
+      metin  : taraf da
+      duyulan: tarafta
+  REPLACE  ...sviçer sınırına kadar yaklaşık
+      metin  : kilometer
+      duyulan: km
+  INSERT   ...keskin nişancının kurşunu hazırdı
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...başında aralık ta papa
+      metin  : benedikt
+      duyulan: benedik
+  REPLACE  ...bütün anlatılarda adı geçen
+      metin  : ştille naht tı
+      duyulan: stille nahtı
+  INSERT   ...ilahi yaklaşık asır önce
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...nın oberndorf köyünde rahip
+      metin  : yozef mor un
+      duyulan: josef morun
+  REPLACE  ...un sözleri ve öğretmen
+      metin  : frants ksaver
+      duyulan: franz casaver
+  REPLACE  ...kaldı bazı yerlerde siperlerden
+      metin  : bağırışmalar
+      duyulan: bağrışmalar
+  REPLACE  ...olabilirdi keskin nişancı için
+      metin  : hedef de
+      duyulan: hedefte
+  REPLACE  ...berlin operasının ünlü tenoru
+      metin  : valter kirhof
+      duyulan: walter kirhoff
+  REPLACE  ...subay olarak cephede bulunan
+      metin  : kirhof
+      duyulan: kirhoff
+  REPLACE  ...daha ağır basacaktı aralık
+      metin  : sabahı sis
+      duyulan: ıssis
+  REPLACE  ...çekinmeden siperlerden çıktı gün
+      metin  : ağardığında
+      duyulan: ağırdığında
+  REPLACE  ...halinde durmuş el sıkışıyor
+      metin  : konuşmaya
+      duyulan: çalışmaya
+  REPLACE  ...karşılığında puro sucuk bisküvi
+      metin  : şnaps
+      duyulan: şnapps
+  DELETE   ...düğmeler kesilip hatıra olarak
+      metin  : verildi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...frank richards adında er
+      metin  : frölengyen
+      duyulan: frohlingen
+  REPLACE  ...o fransız birasıyla sarhoş
+      metin  : olamazdı
+      duyulan: yazdı
+  REPLACE  ...bairnsfather da o gün
+      metin  : pluhstert
+      duyulan: plustert
+  INSERT   ...en canlı yaşandığı yerlerden
+      metin  : (yok)
+      duyulan: iyiydi
+  REPLACE  ...öne eğmiş arkasındaki makas
+      metin  : düşman
+      duyulan: orman
+  DELETE   ...anlattı williamson daha sonra
+      metin  : yazar
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...dağlıları alayının taburunun papazı
+      metin  : j esslemont
+      duyulan: cey eslemont
+  REPLACE  ...adams bu anı ortak
+      metin  : cenaze
+      duyulan: taze
+  REPLACE  ...çevirecekti o fotoğraflarda gri
+      metin  : paltolu
+      duyulan: paltoğlu
+  REPLACE  ...tarlanın yerinde top çıkardı
+      metin  : noel ateşkesi
+      duyulan: noella teşkesi
+  DELETE   ...bugün insanların aklına gelen
+      metin  : ilk
+      duyulan: (YOK — atlanmış)
+  DELETE   ...doğrulayan fazla bağımsız tanıklık
+      metin  : var
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...top koşturmacasıydı bu tanıklıklardan
+      metin  : saksonya dan
+      duyulan: saxonyadan
+  REPLACE  ...saksonya dan gelen piyade
+      metin  : alayı nda teğmen
+      duyulan: alayında teymen
+  REPLACE  ...nda teğmen olan kurt
+      metin  : tsemiş
+      duyulan: semiş
+  REPLACE  ...kurt tsemiş e ait
+      metin  : tsemiş
+      duyulan: te semiş
+  REPLACE  ...canlı oyunun başladığı yazıyor
+      metin  : tsemiş
+      duyulan: semiş
+  REPLACE  ...belgeler arasında başka tanık
+      metin  : cheshier alayı ndan
+      duyulan: çeşşer alayından
+  REPLACE  ...sonra ileri yaşında verdiği
+      metin  : röportajda vulverhem
+      duyulan: körtajda wolverham
+  REPLACE  ...herkes topu tekmelemek için
+      metin  : koşuşturmuş
+      duyulan: durmuş
+  REPLACE  ...dışına çıkmıştı başka anlatı
+      metin  : frölengyen den
+      duyulan: fro lengenden
+  REPLACE  ...anlatı frölengyen den saksonyalı
+      metin  : alay dan teğmen
+      duyulan: alaydan teymen
+  INSERT   ...bu hikayedeki skoru ocak
+      metin  : (yok)
+      duyulan: te
+  ... ve 36 fark daha
+
+metinde olup DUYULMAYAN: 101 kelime | duyulup metinde OLMAYAN: 85
+bölme/birleşme farkı (hata değil, elendi): 29
+
+duyulan metin: tarih-2026-12-23.duyulan.txt

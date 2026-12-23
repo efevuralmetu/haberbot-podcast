@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-23.mp3
+
+beklenen 2468 kelime | duyulan 2472 kelime | eşleşme %97.2
+sayı ifadesi: metinde 257, duyulanda 217  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...getirenlerden thomas edison dur
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...dur uzun ömürlü akkor
+      metin  : ampulü
+      duyulan: ampulu
+  REPLACE  ...kökleri çok eskidir aristoteles
+      metin  : nikomakhos
+      duyulan: nikomakos
+  REPLACE  ...ize ne düşünür ne
+      metin  : eyler
+      duyulan: eğler
+  REPLACE  ...ortak tek dünyası olduğunu
+      metin  : uyuyanınsa
+      duyulan: uyanınsa
+  INSERT   ...de vardı i bn
+      metin  : (yok)
+      duyulan: i
+  INSERT   ...olarak anılır i bn
+      metin  : (yok)
+      duyulan: i
+  INSERT   ...bunu laboratuvarda da biliyoruz
+      metin  : (yok)
+      duyulan: ün
+  INSERT   ...uyumadan kalmaya karar verdi
+      metin  : (yok)
+      duyulan: kiki
+  REPLACE  ...götürmek için kardeşi görevlendirir
+      metin  : hipnos
+      duyulan: hypnos
+  REPLACE  ...thanatos yani ölüm hesiodos
+      metin  : da
+      duyulan: ta
+  REPLACE  ...anar eski yunan da
+      metin  : uyku ile
+      duyulan: uykuyla
+  REPLACE  ...geri gönderir bu ayette
+      metin  : uyku ile
+      duyulan: uykuyla
+  REPLACE  ...uyku ile ölüm aynı
+      metin  : fiille
+      duyulan: fiili
+  REPLACE  ...gündelik hayatın içine yerleştirmiştir
+      metin  : hz
+      duyulan: hertz
+  REPLACE  ...yüzyıllar sonra alman filozof
+      metin  : artur şopenhauer
+      duyulan: arthur schopenhauer
+  REPLACE  ...düşmana soğuğa teslim olmak
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...olması bundandır shakespeaer in
+      metin  : macbeth
+      duyulan: mekbet
+  REPLACE  ...inde kralı uykusunda öldüren
+      metin  : macbeth
+      duyulan: mekbet
+  REPLACE  ...duyduğunu söyler artık uyumayacaksın
+      metin  : macbeth
+      duyulan: mekbet
+  REPLACE  ...kaygının dağınık ipliklerini yeniden
+      metin  : ören
+      duyulan: öğren
+  REPLACE  ...besleyici yemeği olarak anılır
+      metin  : macbeth
+      duyulan: mekbet
+  REPLACE  ...provadan da kaçınmaya başlar
+      metin  : hz
+      duyulan: het
+  INSERT   ...uykuyla yarışan dünya kurduk
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...başlamıştı amerikalı tarihçi roger
+      metin  : ekirch
+      duyulan: ekerch
+  REPLACE  ...çevirdi gündüze çevrilen her
+      metin  : saat de
+      duyulan: saatte
+  REPLACE  ...tüketim saati olabilecek zaman
+      metin  : demekti
+      duyulan: demektir
+  INSERT   ...ve düşünür jonathan crary
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...yankısını bulmak zor değil
+      metin  : (yok)
+      duyulan: ki de
+  REPLACE  ...koer doğumlu alman filozof
+      metin  : biyung çul
+      duyulan: byung chul
+  REPLACE  ...yapılmadığı saattir han ın
+      metin  : deyişiyle
+      duyulan: değişiğiyle
+  REPLACE  ...peki o halde uyku
+      metin  : crary
+      duyulan: claier
+  REPLACE  ...daha uyanık tutar viyanalı
+      metin  : psikiyatr
+      duyulan: psikiyatrı
+  REPLACE  ...için şaşırtıcı yol önerdi
+      metin  : paradoksal
+      duyulan: paradoxal
+  REPLACE  ...başlamaz uyku kendiliğinden gelirdi
+      metin  : frankl ın
+      duyulan: franklin
+  REPLACE  ...başında gelir fransız filozof
+      metin  : emanuel
+      duyulan: emmanuel
+  REPLACE  ...fransız filozof emanuel levinas
+      metin  : da varoluştan varolana
+      duyulan: ta var oluçtan var olana
+  INSERT   ...bile benzer sonuca varması
+      metin  : (yok)
+      duyulan: ki te
+  REPLACE  ...üniversitesi nden danimarkalı sinirbilimci
+      metin  : mayken nedergor
+      duyulan: maiken nadergor
+  REPLACE  ...akış gün boyu atıkları
+      metin  : alzhaymır
+      duyulan: alzheimer
+  ... ve 4 fark daha
+
+metinde olup DUYULMAYAN: 45 kelime | duyulup metinde OLMAYAN: 56
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: felsefe-2026-12-23.duyulan.txt

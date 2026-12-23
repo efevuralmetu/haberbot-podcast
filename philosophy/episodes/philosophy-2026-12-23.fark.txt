@@ -1,0 +1,46 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-23.mp3
+
+beklenen 3803 kelime | duyulan 3803 kelime | eşleşme %99.6
+sayı ifadesi: metinde 128, duyulanda 107  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...in the verse of
+      metin  : surah az zumar
+      duyulan: sura as zummar
+  REPLACE  ...the american historian roger
+      metin  : ekirch
+      duyulan: eckrich
+  INSERT   ...forward a striking thesis
+      metin  : (yok)
+      duyulan: that
+  REPLACE  ...striking detail the white
+      metin  : crowned
+      duyulan: crown
+  REPLACE  ...his book existence and
+      metin  : existents
+      duyulan: existence
+  REPLACE  ...heart of islamic thought
+      metin  : tawakkul
+      duyulan: tawakkal
+  REPLACE  ...or trust in god
+      metin  : tawakkul
+      duyulan: tawakkal
+  REPLACE  ...most concrete form of
+      metin  : tawakkul
+      duyulan: tawakkal
+  REPLACE  ...what the verse in
+      metin  : surah az
+      duyulan: sura as
+  REPLACE  ...in the danish neuroscientist
+      metin  : maiken
+      duyulan: mike n
+  REPLACE  ...during sleep what we
+      metin  : learned
+      duyulan: learn
+
+metinde olup DUYULMAYAN: 13 kelime | duyulup metinde OLMAYAN: 15
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: philosophy-2026-12-23.duyulan.txt

@@ -1,0 +1,91 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-23.mp3
+
+beklenen 1394 kelime | duyulan 1404 kelime | eşleşme %97.5
+sayı ifadesi: metinde 164, duyulanda 133  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...ihtimalle gülüp ne sporu
+      metin  : vaktim
+      duyulan: vaktin
+  REPLACE  ...üniversitesi nden psikolog alia
+      metin  : crum
+      duyulan: krum
+  INSERT   ...bu cevabı merak ettiler
+      metin  : (yok)
+      duyulan: ki de
+  INSERT   ...büyük tansiyon ortalamada yaklaşık
+      metin  : (yok)
+      duyulan: im
+  REPLACE  ...sınırlarını da bilmek lazım
+      metin  : örneklem
+      duyulan: örtneklem
+  REPLACE  ...başlangıç noktası inanç değişikliğiydi
+      metin  : crum
+      duyulan: kram
+  INSERT   ...taşımak istedi yıl sonra
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...bedeni göer hazırlıyor büyük
+      metin  : öğün
+      duyulan: övün
+  INSERT   ...var colorado college da
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...araştırmacılar buna yarı şaka
+      metin  : plasebo
+      duyulan: placebo
+  REPLACE  ...broşür verdiğinde mi değişir
+      metin  : crum
+      duyulan: kramp
+  REPLACE  ...tarafına yöneldi ekibinden octavia
+      metin  : zahrt
+      duyulan: zart
+  INSERT   ...octavia zahrt ile birlikte
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yıl içinde kimlerin hayatını
+      metin  : kaybettiğiyle
+      duyulan: kaybettiği ile
+  INSERT   ...daha aktif görenleer kıyasla
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...belki daha az doyuyor
+      metin  : crum
+      duyulan: kırım
+  REPLACE  ...sade ve tarif edici
+      metin  : ad
+      duyulan: at
+  REPLACE  ...gün sağlığı vurgulayan kısıtlayıcı
+      metin  : ad gün de
+      duyulan: at günde
+  REPLACE  ...ve keyfi öne çıkaran
+      metin  : iştah açıcı ad
+      duyulan: işte haçıcı at
+  REPLACE  ...mahrum kaldığınızla değil neyi
+      metin  : tadacağınızla
+      duyulan: tadacağınızda
+  REPLACE  ...işe yarayanı stresle ilgili
+      metin  : crum
+      duyulan: kırım
+  INSERT   ...ilgili crum ve meslektaşları
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...eyvah çöküyorum diye okumakla
+      metin  : bedenim
+      duyulan: bedenin
+  REPLACE  ...sihirli değnek değil mercek
+      metin  : merceği
+      duyulan: merçeği
+  REPLACE  ...çok daha dikkatli dinleyici
+      metin  : nöron
+      duyulan: neuron
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 22 kelime | duyulup metinde OLMAYAN: 33
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: psikoloji-2026-12-23.duyulan.txt

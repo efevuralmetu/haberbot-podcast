@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-23.mp3
+
+beklenen 1797 kelime | duyulan 1809 kelime | eşleşme %93.3
+sayı ifadesi: metinde 236, duyulanda 175  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: ta
+  REPLACE  ...da köy gezici sinemacı
+      metin  : frankenştayn ı
+      duyulan: frankenstein i
+  INSERT   ...konuşan filminin açılışı film
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...film çekildi adı el
+      metin  : espiritu
+      duyulan: espíritu
+  REPLACE  ...el espiritu de la
+      metin  : kolmena
+      duyulan: colmena
+  REPLACE  ...de la kolmena yani
+      metin  : arı
+      duyulan: ağrı
+  REPLACE  ...elias kereheta gençliğinde real
+      metin  : sosyedad
+      duyulan: sosyadat
+  REPLACE  ...bırakıp sinemaya geçmiş adamdı
+      metin  : altmışlarda
+      duyulan: larda
+  REPLACE  ...ciddi adresi haline geldi
+      metin  : karlos
+      duyulan: carlos
+  REPLACE  ...uygun kılıfı bulmakta ustaydı
+      metin  : viktor
+      duyulan: victor
+  INSERT   ...genç adamdı kereheta nın
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...iyi iş yapıyordu ve
+      metin  : frankenştayn
+      duyulan: frankenstein
+  REPLACE  ...erize eleştirmen ve yazar
+      metin  : anhel
+      duyulan: angel
+  REPLACE  ...var ana ve ablası
+      metin  : isabel
+      duyulan: i zabel
+  REPLACE  ...filmin adı belçikalı yazar
+      metin  : moris
+      duyulan: maurice
+  REPLACE  ...moris meterlink geliyor meterlink
+      metin  : la vi dez
+      duyulan: de l avidez
+  REPLACE  ...hayatını yaşamadan yaşayan topluluk
+      metin  : erize
+      duyulan: eris e
+  REPLACE  ...yaşayan topluluk erize bu
+      metin  : imgeyi
+      duyulan: imgayı
+  INSERT   ...açıkça şeye bağlamaz ama
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yaşar sanat yönetmeni adolfo
+      metin  : kofinyo
+      duyulan: coffinio
+  REPLACE  ...imzası oldu çekimler için
+      metin  : erize
+      duyulan: eris e
+  REPLACE  ...sonunda segovia iline bağlı
+      metin  : oyuelos
+      duyulan: oyueloz
+  REPLACE  ...halkı figüran oldu salonda
+      metin  : frankenştayn ı
+      duyulan: frankenstein i
+  REPLACE  ...için seçilen çocuk ana
+      metin  : torrent
+      duyulan: torent
+  REPLACE  ...kırpılmadan bakan gözleri vardı
+      metin  : erize
+      duyulan: eris e
+  REPLACE  ...ekranda gördüğümüz ana gerçekten
+      metin  : ana dır isabel
+      duyulan: anadır i zabel
+  REPLACE  ...dır isabel de i
+      metin  : sabel teyeria nın
+      duyulan: zabel teyriyan ın
+  REPLACE  ...filmi tuhaf eşiğe taşıdı
+      metin  : kurmaca ile
+      duyulan: kurmacayla
+  REPLACE  ...salondaki gösterimdir perdede james
+      metin  : whale in
+      duyulan: whelan
+  REPLACE  ...james whale in tarihli
+      metin  : frankenştayn
+      duyulan: frankenstein
+  REPLACE  ...kızı da suya atar
+      metin  : erize
+      duyulan: eris e
+  REPLACE  ...değil seyircileer çevirdi çocuklar
+      metin  : frankenştayn
+      duyulan: frankenstein
+  REPLACE  ...ıssız ovanın ortasındaki taş
+      metin  : ağılı
+      duyulan: ağlı
+  REPLACE  ...gidip beklemeye başlar gün
+      metin  : ağılda
+      duyulan: ağlıda
+  REPLACE  ...kim olduğunu söylemez ama
+      metin  : kastilya da
+      duyulan: ta kastilyada
+  REPLACE  ...yürüyordu görüntü yönetmeni luis
+      metin  : kuadrado
+      duyulan: cuadrado
+  REPLACE  ...en saygın ışık ustalarından
+      metin  : arı
+      duyulan: ağrı
+  REPLACE  ...zorlaştı kamerayı kullanan teo
+      metin  : eskamiya
+      duyulan: escamilla
+  REPLACE  ...teo eskamiya ile asistanlar
+      metin  : gözü
+      duyulan: göze
+  REPLACE  ...ile asistanlar gözü oldular
+      metin  : kuadrado
+      duyulan: cuadrado
+  ... ve 31 fark daha
+
+metinde olup DUYULMAYAN: 76 kelime | duyulup metinde OLMAYAN: 97
+bölme/birleşme farkı (hata değil, elendi): 22
+
+duyulan metin: film-2026-12-23.duyulan.txt

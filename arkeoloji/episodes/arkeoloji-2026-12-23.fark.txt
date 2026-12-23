@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-23.mp3
+
+beklenen 2987 kelime | duyulan 2952 kelime | eşleşme %95.8
+sayı ifadesi: metinde 375, duyulanda 264  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...kemiklerine kadar neyin biçimlendirdiğini
+      metin  : (yok)
+      duyulan: doğundokuz
+  REPLACE  ...kıyısında portsmouth limanının önünde
+      metin  : wight
+      duyulan: white
+  REPLACE  ...boğazı kıyıdaki kalenin surlarında
+      metin  : maiyetiyle
+      duyulan: mayiyeti ile
+  REPLACE  ...gülü yılında portsmouth ta
+      metin  : kızağa
+      duyulan: kızağı
+  INSERT   ...ve topçudan oluşuyor yani
+      metin  : (yok)
+      duyulan: ü
+  REPLACE  ...esiyor sabah saatlerinde fransızlar
+      metin  : kürekli kadırgalarıyla
+      duyulan: küreklik hadırgalarıyla
+  INSERT   ...çıkış bulamıyor kurtulanların sayısı
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...noktada boğuluyor sir george
+      metin  : carew
+      duyulan: kerrue
+  REPLACE  ...seyrediyor dönemin anlatımlarına göer
+      metin  : carew
+      duyulan: kerrue
+  REPLACE  ...kaydettiği aile anlatısına göer
+      metin  : carew
+      duyulan: kerrue
+  REPLACE  ...venedikli kurtarma ustası üstlendi
+      metin  : batığın
+      duyulan: batı nın
+  INSERT   ...yarı yarıya yeniden bulundu
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...öncülerinden john ve charles
+      metin  : deane
+      duyulan: dean
+  REPLACE  ...olduğunu açıkça gösteriyordu ancak
+      metin  : deane
+      duyulan: dean
+  REPLACE  ...yüzyıldan fazla zaman geçti
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...altmışların ortasında sahneye alexander
+      metin  : mckee
+      duyulan: mackey
+  REPLACE  ...mckee adında adam çıkıyor
+      metin  : mckee
+      duyulan: mackey
+  INSERT   ...için dalış ekibi topluyor
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...görünür halde durmuyor çamurun
+      metin  : mckee
+      duyulan: mackey
+  REPLACE  ...gömülüyor eski deniz haritalarını
+      metin  : deane
+      duyulan: dine
+  REPLACE  ...gazete haberlerini tarıyor sonunda
+      metin  : deane lerin
+      duyulan: dinelerin
+  INSERT   ...konumunu gösteren işaret buluyor
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ekip amerika daki massachusetts
+      metin  : teknoloji
+      duyulan: technology
+  REPLACE  ...enstitüsü nden harold edgerton
+      metin  : ın
+      duyulan: un
+  REPLACE  ...gemi olabilir aynı yıl
+      metin  : mckee
+      duyulan: mackey
+  INSERT   ...neredeyze imkansız dönüm noktası
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ayında ekipteki dalgıçlardan percy
+      metin  : ruddle
+      duyulan: ruddel ruddel
+  REPLACE  ...amatör ekibin imkanlarını çoktan
+      metin  : aştığı
+      duyulan: açtığı
+  INSERT   ...imkanlarını çoktan aştığı anlaşılıyor
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yöneticisi ize margaret rule
+      metin  : mckee
+      duyulan: mekkeye
+  INSERT   ...görülmemiş seferberlik ile arasında
+      metin  : (yok)
+      duyulan: ü
+  REPLACE  ...suda çoğu zaman el
+      metin  : yordamıyla
+      duyulan: yordamı ile
+  INSERT   ...çıkan buluntuların sayısı sonunda
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...aşçının kazanları gemi marangozunun
+      metin  : kamarasının
+      duyulan: kamerasının
+  REPLACE  ...boyunu aşan yaylar yüzyılda
+      metin  : deane lerin
+      duyulan: dinelerin
+  INSERT   ...gövdeyi de denizden çıkaracaklar
+      metin  : (yok)
+      duyulan: don
+  REPLACE  ...içinden ve dışından çelik
+      metin  : cıvatalar
+      duyulan: civatalar
+  REPLACE  ...çamurdan santim santim ayırıyor
+      metin  : ardından gövde su çerçeveye asılı olarak yan
+      duyulan: hidrolik krikoları bu
+  REPLACE  ...galce kökene dayanan bu
+      metin  : ad
+      duyulan: at
+  DELETE   ...büyük kaldırıcı anlamına geliyor
+      metin  : sabah saatlerinde dev vinç ve
+      duyulan: (YOK — atlanmış)
+  ... ve 39 fark daha
+
+metinde olup DUYULMAYAN: 118 kelime | duyulup metinde OLMAYAN: 85
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: arkeoloji-2026-12-23.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: history-2026-12-23.mp3
+
+beklenen 4630 kelime | duyulan 4655 kelime | eşleşme %98.5
+sayı ifadesi: metinde 205, duyulanda 172  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...came the sound of
+      metin  : stille nacht
+      duyulan: stil a knock
+  REPLACE  ...the carriages the mothers
+      metin  : fiancées
+      duyulan: fiancés
+  INSERT   ...then the journey home
+      metin  : (yok)
+      duyulan: fear
+  REPLACE  ...of trenches running some
+      metin  : kilometres
+      duyulan: kilometers
+  REPLACE  ...trenches lay a few
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...as close as even
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...the clatter of their
+      metin  : mess tins
+      duyulan: mestins
+  REPLACE  ...december the pope benedict
+      metin  : the
+      duyulan: xv
+  REPLACE  ...daughter of king george
+      metin  : the and
+      duyulan: v then
+  REPLACE  ...homes to the front
+      metin  : woollen
+      duyulan: woolen
+  REPLACE  ...almost every account was
+      metin  : stille
+      duyulan: stil a
+  REPLACE  ...by the priest joseph
+      metin  : mohr
+      duyulan: mooer
+  REPLACE  ...by the schoolteacher franz
+      metin  : xaver
+      duyulan: daver
+  REPLACE  ...the same carol together
+      metin  : adeste fideles
+      duyulan: a desta fidelis
+  REPLACE  ...most of the roughly
+      metin  : kilometres
+      duyulan: kilometers
+  REPLACE  ...private of the royal
+      metin  : welch
+      duyulan: welsh
+  REPLACE  ...near the town of
+      metin  : frelinghien
+      duyulan: frelingian
+  REPLACE  ...line that day near
+      metin  : ploegsteert
+      duyulan: plugsteert
+  REPLACE  ...kneeling the ground the
+      metin  : german
+      duyulan: germans
+  REPLACE  ...side by side near
+      metin  : fleurbaix
+      duyulan: fleur bay
+  REPLACE  ...side near fleurbaix j
+      metin  : esslemont
+      duyulan: esselmont
+  REPLACE  ...accounts belongs to kurt
+      metin  : zehmisch
+      duyulan: zemes
+  DELETE   ...a lieutenant in the
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...saxony in the diary
+      metin  : zehmisch
+      duyulan: zemes
+  REPLACE  ...lively game soon got
+      metin  : under way zehmisch
+      duyulan: underway zemes
+  REPLACE  ...had lived through near
+      metin  : wulverghem
+      duyulan: wolvergem
+  REPLACE  ...another account comes from
+      metin  : frelinghien
+      duyulan: frelingian
+  DELETE   ...niemann of the saxon
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  DELETE   ...and the germans won
+      metin  : to
+      duyulan: (YOK — atlanmış)
+  DELETE   ...fits of laughter the
+      metin  : to
+      duyulan: (YOK — atlanmış)
+  DELETE   ...the british that ended
+      metin  : to
+      duyulan: (YOK — atlanmış)
+  INSERT   ...bound bundle of straw
+      metin  : (yok)
+      duyulan: some accounts mention sandbags being used in place of a bal what mattered was not what was being kicked
+  REPLACE  ...footbal had become the
+      metin  : favourite
+      duyulan: favorite
+  REPLACE  ...different as the news
+      metin  : travelled
+      duyulan: traveled
+  REPLACE  ...grew general horace smith
+      metin  : dorrien
+      duyulan: dorian
+  REPLACE  ...or deliberately missing at
+      metin  : frelinghien
+      duyulan: verlingen
+  REPLACE  ...stockwel of the royal
+      metin  : welch
+      duyulan: welsh
+  REPLACE  ...along the line captain
+      metin  : iain
+      duyulan: ian
+  REPLACE  ...scots guards was court
+      metin  : martialled
+      duyulan: martialed
+  REPLACE  ...the british parliament murdoch
+      metin  : mckenzie
+      duyulan: mackenzie
+  ... ve 6 fark daha
+
+metinde olup DUYULMAYAN: 50 kelime | duyulup metinde OLMAYAN: 67
+bölme/birleşme farkı (hata değil, elendi): 7
+
+duyulan metin: history-2026-12-23.duyulan.txt

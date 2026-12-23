@@ -1,0 +1,109 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-22.mp3
+
+beklenen 1264 kelime | duyulan 1266 kelime | eşleşme %94.0
+sayı ifadesi: metinde 173, duyulanda 108  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...hayatını kaybetti kişi enkazdan
+      metin  : sağ
+      duyulan: sağa
+  REPLACE  ...i srail başbakanı gadi
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...üstünde i ran var
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...da konuşulacak başlıklar arasında
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...söyledi ukrayna devlet başkanı
+      metin  : volodimir zelenski
+      duyulan: volodymyr zelensky
+  REPLACE  ...yılbaşı tatilinin ardından abu
+      metin  : dabi
+      duyulan: dhabi
+  INSERT   ...esir takası beklediğini açıkladı
+      metin  : (yok)
+      duyulan: en
+  INSERT   ...nin başkanı avrupa nın
+      metin  : (yok)
+      duyulan: a
+  REPLACE  ...güney koer devlet başkanı
+      metin  : li ce myong
+      duyulan: lee chae d myeong
+  REPLACE  ...kuzey koer lideri kim
+      metin  : cong
+      duyulan: kong
+  REPLACE  ...libya ulusal ordusu nun
+      metin  : başkomutanlığına
+      duyulan: başkomutanlığını
+  REPLACE  ...şirketin hisseleri bu hafta
+      metin  : itibarıyla
+      duyulan: itibariyle
+  INSERT   ...gelen teknoloji endeksi nasdaq
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...dahil oluyor anthropic ayrıca
+      metin  : claude
+      duyulan: cloud
+  REPLACE  ...kullanılmasını engelleyeceğini duyurdu apple
+      metin  : ile
+      duyulan: ve
+  REPLACE  ...işe alım yoluyla openai
+      metin  : a
+      duyulan: ya
+  REPLACE  ...reddederek karşı dava açtı
+      metin  : öte
+      duyulan: ete
+  REPLACE  ...bildiriliyor apple da kullanıcılarına
+      metin  : ay o es nokta
+      duyulan: ios
+  REPLACE  ...jones endeksi artışla puana
+      metin  : esenpi
+      duyulan: s p
+  INSERT   ...nin yıllık tahvil faizi
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...ç piyasada sabah saatlerinde
+      metin  : dolar lira euro lira
+      duyulan: eur
+  INSERT   ...son toplantısında politika faizini
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...gerekçesiyle esasa girmeden reddetti
+      metin  : dörde
+      duyulan: e
+  REPLACE  ...adliye mahkemesi mayıs ayında
+      metin  : kurultayın iptaline
+      duyulan: kurultay ın iptalini
+  REPLACE  ...özel ve yakın milletvekilleri
+      metin  : chp den
+      duyulan: skb
+  INSERT   ...hafta yasalaşması düzenlemenin ocak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...meclis başkanı numan kurtulmuş
+      metin  : üniversitelerarası kurul un
+      duyulan: üniversiteler arası kurulu nun
+  REPLACE  ...teknoloji bakanı mehmet fatih
+      metin  : kacır
+      duyulan: kacir
+  REPLACE  ...genel kuruluna katılacak savunma
+      metin  : sanayiinde
+      duyulan: sanayi nde
+  REPLACE  ...takip edilecek başlıkların başında
+      metin  : ayzenkot
+      duyulan: eisenkot
+  REPLACE  ...mesajlar geliyor trump ın
+      metin  : konger den
+      duyulan: kongreden
+  REPLACE  ...yürürlükte gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 40 kelime | duyulup metinde OLMAYAN: 43
+bölme/birleşme farkı (hata değil, elendi): 21
+
+duyulan metin: gundem-2026-12-22.duyulan.txt
