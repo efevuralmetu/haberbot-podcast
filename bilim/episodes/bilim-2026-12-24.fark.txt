@@ -1,0 +1,133 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-24.mp3
+
+beklenen 1724 kelime | duyulan 1728 kelime | eşleşme %96.3
+sayı ifadesi: metinde 154, duyulanda 142  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...geçerken şeyden kaçınması gerekir
+      metin  : soğurulmaktan
+      duyulan: soğrulmaktan
+  REPLACE  ...gerekir soğurulmaktan ve saçılmaktan
+      metin  : soğurulma
+      duyulan: soğrulma
+  REPLACE  ...omurgalıların kanı kırmızıdır çünkü
+      metin  : alyuvarların
+      duyulan: alüvarların
+  REPLACE  ...alyuvarların içi hemoglobinle doludur
+      metin  : hemoglobin
+      duyulan: hemoglobini
+  REPLACE  ...saydam olursa olsun damarlarında
+      metin  : alyuvar
+      duyulan: alüvar
+  REPLACE  ...zıplaması ötmesi avlanması için
+      metin  : alyuvarlara
+      duyulan: alüvarlara
+  REPLACE  ...geçiren biyolog jesse delia
+      metin  : ydı
+      duyulan: idi
+  REPLACE  ...ve görme uzmanı sönke
+      metin  : johnsen
+      duyulan: johnson
+  REPLACE  ...johnsen ile görüntüleme mühendisi
+      metin  : junjie
+      duyulan: junci
+  INSERT   ...da vardı çalışmaları aralık
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...altındaki kurbağalar saydamlıklarını kaybediyordu
+      metin  : alyuvarlar
+      duyulan: alüvarlar
+  REPLACE  ...ilk duyuşta tuhaf gelir
+      metin  : ışıkla
+      duyulan: işıkla
+  REPLACE  ...ısınır isınan madde azıcık
+      metin  : genleşir
+      duyulan: yenleşir
+  REPLACE  ...haline döner bu minik
+      metin  : genleşme
+      duyulan: yenleşme
+  REPLACE  ...bu sesi yakalar ve
+      metin  : sesin
+      duyulan: sesi
+  REPLACE  ...dokuda en yüksek sesi
+      metin  : alyuvarlar
+      duyulan: alüvarlar
+  REPLACE  ...adeta dinleyerek haritasını çıkarabilir
+      metin  : junjie
+      duyulan: junji
+  REPLACE  ...tekrarlandı sonuç çarpıcıydı dinlenen
+      metin  : kurbağalarda
+      duyulan: kurbağlarda
+  REPLACE  ...çarpıcıydı dinlenen kurbağalarda dolaşımdaki
+      metin  : alyuvar
+      duyulan: alüvar
+  REPLACE  ...sıvısından ibaretti peki eksik
+      metin  : alyuvarlar
+      duyulan: alüvarlar
+  REPLACE  ...yoğunlaşmıştı kurbağa uykuya dalarken
+      metin  : alyuvarlarının
+      duyulan: alüvarlarının
+  REPLACE  ...olmasında incelik daha var
+      metin  : cam
+      duyulan: cem
+  REPLACE  ...çevrilidir guanin balığın pullarına
+      metin  : gümüşi
+      duyulan: gümüşü
+  REPLACE  ...uyandığında ve hareket ettiğinde
+      metin  : alyuvarlar
+      duyulan: alüvarlar
+  REPLACE  ...daha önce bu kurbağaları
+      metin  : anestezi
+      duyulan: anestesi
+  REPLACE  ...gölgesini yumuşattığını göstermişti kurbağanın
+      metin  : siluetini
+      duyulan: silüetini
+  REPLACE  ...kamuflajın son halkasıdır i
+      metin  : çerideki
+      duyulan: çeridedeki
+  REPLACE  ...kurbağası ize her gün
+      metin  : alyuvarlarının
+      duyulan: alüvarlarının
+  REPLACE  ...her gün alyuvarlarının yaklaşık
+      metin  : karaciğerinde
+      duyulan: unu kara ciğerinde
+  REPLACE  ...olduğu henüz bilinmiyor science
+      metin  : taki
+      duyulan: daki
+  REPLACE  ...yapıya sahip belki de
+      metin  : alyuvarların
+      duyulan: alüvarların
+  REPLACE  ...örneğin bazı memelilerde dalak
+      metin  : alyuvar
+      duyulan: alüvar
+  REPLACE  ...dalışlar sırasında dalaktan salınan
+      metin  : alyuvarlar
+      duyulan: alüvarlar
+  REPLACE  ...dolaşımda bu kadar az
+      metin  : alyuvar
+      duyulan: alüvar
+  REPLACE  ...oksijenin kısmını derileri yoluyla
+      metin  : da alabilir
+      duyulan: dağılabilir
+  REPLACE  ...yoluyla da alabilir ama
+      metin  : alyuvarların
+      duyulan: alüvarların u
+  DELETE   ...önünde duruyordu cam kurbağaları
+      metin  : yılı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...gün içinde nasıl değiştiğini
+      metin  : alyuvarların karaciğeer
+      duyulan: alüvarların karaciyeer
+  REPLACE  ...kanı ne ölçüde gizlediklerini
+      metin  : karşılaştırmak da
+      duyulan: karşılaştırmakta
+  REPLACE  ...nasıl oluyor da hiç
+      metin  : pıhtılaşmıyor nöron
+      duyulan: bıhtılaşmıyor neuron
+
+metinde olup DUYULMAYAN: 43 kelime | duyulup metinde OLMAYAN: 44
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: bilim-2026-12-24.duyulan.txt

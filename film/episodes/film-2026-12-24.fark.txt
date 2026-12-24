@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-24.mp3
+
+beklenen 1869 kelime | duyulan 1872 kelime | eşleşme %94.6
+sayı ifadesi: metinde 219, duyulanda 168  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...merdiven yerinde yoktur bu
+      metin  : kabusu
+      duyulan: kağbusu
+  REPLACE  ...aynı anda doğdu çocuktu
+      metin  : hiroşi teşigahara
+      duyulan: hiroshi teishigahara yür
+  REPLACE  ...öteki çiçek düzenleme okuluydu
+      metin  : hiroşi
+      duyulan: hiroshi
+  REPLACE  ...hiroşi nin babası sofu
+      metin  : teşigahara
+      duyulan: teishigahara
+  REPLACE  ...değildi taşla demirle kuru
+      metin  : dalla
+      duyulan: dallar
+  REPLACE  ...basını süer sonra çiçeklerin
+      metin  : pikasso
+      duyulan: picasso
+  REPLACE  ...çiçeklerin pikasso su diyecekti
+      metin  : hiroşi
+      duyulan: hiroshi
+  REPLACE  ...ve şairlerin araya geldiği
+      metin  : avangart
+      duyulan: avant garde
+  REPLACE  ...i şte bu çevrelerde
+      metin  : teşigahara
+      duyulan: teshigahara
+  REPLACE  ...da doğmuş ama çocukluğunu
+      metin  : mançurya
+      duyulan: manchuria
+  REPLACE  ...da yolunu kaybeden insanlardı
+      metin  : teşigahara
+      duyulan: teshigahara
+  REPLACE  ...new york ta porto
+      metin  : rikolu
+      duyulan: ricolo
+  REPLACE  ...ta porto rikolu boksör
+      metin  : hose
+      duyulan: jose
+  INSERT   ...dokulara bedenin ayrıntısına bakıyordu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...nin televizyon oyunundan uyarlanan
+      metin  : otoşiana
+      duyulan: otoshiana
+  REPLACE  ...kadın özgün adıyla suna
+      metin  : no
+      duyulan: nohonna
+  INSERT   ...adıyla suna no roman
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...öğretmenlik yapan adam niki
+      metin  : cunpei
+      duyulan: junpei
+  REPLACE  ...artık kendisi kavanozun dibindedir
+      metin  : abe
+      duyulan: a b
+  REPLACE  ...sinemaya aktarmak istedi senaryoyu
+      metin  : abe
+      duyulan: a b
+  REPLACE  ...için ekip pasifik kıyısındaki
+      metin  : şizuoka
+      duyulan: shizuoka
+  REPLACE  ...sonsuz kum erkek rolünde
+      metin  : eici
+      duyulan: eiji
+  REPLACE  ...vardı okada yıl önce
+      metin  : alen rene nin hiroşima
+      duyulan: allen rennen in hiroshima
+  REPLACE  ...oyuncudan olmuştu kadını ize
+      metin  : kyoko kişida
+      duyulan: kiyoko kishida
+  REPLACE  ...ize kyoko kişida canlandırdı
+      metin  : kişida
+      duyulan: kishida
+  REPLACE  ...sakinliğine filmin görüntü yönetmeni
+      metin  : hiroşi segava ydı
+      duyulan: hiroshi segawa idi
+  REPLACE  ...şeylerin başında kamerası gelir
+      metin  : segava
+      duyulan: segawa
+  REPLACE  ...de çölün haritası gibidir
+      metin  : ve
+      duyulan: veten
+  REPLACE  ...okşar hem de gömer
+      metin  : segava
+      duyulan: segawa
+  REPLACE  ...keser orada beliren köylülerin
+      metin  : siluetleri
+      duyulan: silüetleri
+  REPLACE  ...kurdu takemitsu teşigahara ve
+      metin  : abe yle
+      duyulan: a b ile
+  REPLACE  ...ve abe yle aynı
+      metin  : avangart
+      duyulan: avantgarde
+  REPLACE  ...bütün bunların silindiği yerdir
+      metin  : abe nin
+      duyulan: ağabeyin
+  REPLACE  ...tayınını kestirtir susuzluk yeniden
+      metin  : küreğe
+      duyulan: küreye
+  REPLACE  ...bakışını değiştirir artık yalnızca
+      metin  : tutsak
+      duyulan: tuzak
+  REPLACE  ...kapanır ortadan kaybolan niki
+      metin  : cunpei
+      duyulan: jumpei
+  INSERT   ...kum kabul etmiştir film
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...saygın sinema dergisi kinema
+      metin  : cunpo
+      duyulan: jumpo
+  REPLACE  ...ödülü sovyet yönetmen grigori
+      metin  : kozintsev
+      duyulan: kozinsev
+  REPLACE  ...paylaştı o yıl palmiye
+      metin  : jak dömi
+      duyulan: jack domi
+  ... ve 24 fark daha
+
+metinde olup DUYULMAYAN: 73 kelime | duyulup metinde OLMAYAN: 85
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: film-2026-12-24.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-24.mp3
+
+beklenen 2243 kelime | duyulan 2258 kelime | eşleşme %95.3
+sayı ifadesi: metinde 242, duyulanda 203  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...kahvesi kültürü ve geleneği
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...var yüzyılın başında orel
+      metin  : ştayn
+      duyulan: stein
+  REPLACE  ...kitapçık buldu adı irk
+      metin  : bitig di
+      duyulan: bitik ti
+  REPLACE  ...fal kitabı danimarkalı dilbilimci
+      metin  : vilhelm tomsen
+      duyulan: wilhelm thomsen
+  INSERT   ...vilhelm tomsen bu kitabı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...fincandaki kuş da irk
+      metin  : bitig deki
+      duyulan: bitik teki
+  REPLACE  ...eserde yunanca adıyla peri
+      metin  : hermeneyas
+      duyulan: hermeneas
+  INSERT   ...sayfalar henüz yazılmamıştır aristoteles
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...yazılmamıştır aristoteles sonra gelen
+      metin  : stoacılar
+      duyulan: stoğacılar
+  REPLACE  ...sonraki halkaları da okuyabilirdi
+      metin  : stoacı hrisippos
+      duyulan: stoğacı hricippos
+  REPLACE  ...yazıya döktü milattan önce
+      metin  : sezar
+      duyulan: te caesar
+  REPLACE  ...o karışık yılda de
+      metin  : divinatione
+      duyulan: divinecione
+  REPLACE  ...eserini tamamladı kitapta kardeşi
+      metin  : kuintus
+      duyulan: quintus
+  REPLACE  ...varsa olay değişebilir mi
+      metin  : kelamcılar
+      duyulan: keçamcılar
+  REPLACE  ...eserinde peygamberliği tür bilgi
+      metin  : kuramıyla
+      duyulan: kuramı ile
+  INSERT   ...yüzyıllar sonra i bn
+      metin  : (yok)
+      duyulan: i
+  INSERT   ...başka dille yeniden sordu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yeniden sordu fransız matematikçi
+      metin  : piyer
+      duyulan: pierer
+  REPLACE  ...fransız matematikçi piyer simon
+      metin  : laplas
+      duyulan: laplace
+  REPLACE  ...piyer simon laplas ese
+      metin  : filozofik sür le
+      duyulan: filosofique sur la
+  REPLACE  ...da güçlü zeka düşünelim
+      metin  : laplas
+      duyulan: laplace
+  REPLACE  ...kuşaklar bu hayali zekaya
+      metin  : laplas
+      duyulan: laplace
+  REPLACE  ...şeytanı adını verdi bu
+      metin  : stoacıların
+      duyulan: stoğacıların
+  REPLACE  ...kaos kuramı oldu meteorolog
+      metin  : edward
+      duyulan: edvard
+  INSERT   ...gökyüzü ortaya çıkardığını gördü
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...da kelebeğin kanat çırpması
+      metin  : teksas
+      duyulan: texas
+  REPLACE  ...belirlenimci olsa bile sonsuz
+      metin  : kesinlikte
+      duyulan: kesinlikle
+  REPLACE  ...ki gün gerçekten bilebildik
+      metin  : laplas
+      duyulan: laplace
+  REPLACE  ...kral priamos un kızı
+      metin  : kassandra
+      duyulan: cassandra
+  REPLACE  ...kehanet yeteneğini armağan etmişti
+      metin  : kassandra tanrının
+      duyulan: cassandra tanrı nın
+  REPLACE  ...almadı ama lanet ekledi
+      metin  : kassandra
+      duyulan: cassandra
+  REPLACE  ...görecek ama kimse inanmayacaktı
+      metin  : kassandra
+      duyulan: cassandra
+  REPLACE  ...kehanetin kendisinden çok yalnızlıktır
+      metin  : akhalar
+      duyulan: akalar
+  REPLACE  ...tahta atı bırakıp çekildiğinde
+      metin  : kassandra
+      duyulan: cassandra
+  REPLACE  ...aynı şeyi görmüyordu yunan
+      metin  : tragedyası
+      duyulan: trajediası
+  REPLACE  ...başka köşesini daha gösterir
+      metin  : sofokles
+      duyulan: sophocles
+  REPLACE  ...gösterir sofokles in kral
+      metin  : oidipus
+      duyulan: oedipus
+  REPLACE  ...in kral oidipus unda
+      metin  : delfi
+      duyulan: delphi
+  REPLACE  ...oidipus unda delfi kahini
+      metin  : oidipus a
+      duyulan: oedipusa
+  REPLACE  ...öldürüp annesiyle evleneceğini söyler
+      metin  : oidipus
+      duyulan: oedipus
+  ... ve 28 fark daha
+
+metinde olup DUYULMAYAN: 76 kelime | duyulup metinde OLMAYAN: 89
+bölme/birleşme farkı (hata değil, elendi): 15
+
+duyulan metin: felsefe-2026-12-24.duyulan.txt

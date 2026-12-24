@@ -1,0 +1,22 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-24.mp3
+
+beklenen 2711 kelime | duyulan 2712 kelime | eşleşme %99.8
+sayı ifadesi: metinde 57, duyulanda 45  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...the team also included
+      metin  : sönke johnsen
+      duyulan: sunkei johnson
+  REPLACE  ...together and how that
+      metin  : brake
+      duyulan: break
+  REPLACE  ...today s episode of
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 4 kelime | duyulup metinde OLMAYAN: 4
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: science-2026-12-24.duyulan.txt

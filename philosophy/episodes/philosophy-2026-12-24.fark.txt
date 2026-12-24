@@ -1,0 +1,91 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-24.mp3
+
+beklenen 3469 kelime | duyulan 3485 kelime | eşleşme %98.9
+sayı ifadesi: metinde 117, duyulanda 100  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...century coffeehouses soon opened
+      metin  : bans
+      duyulan: bands
+  REPLACE  ...bans weer imposed and
+      metin  : bans
+      duyulan: bands
+  INSERT   ...uncertainty wears us down
+      metin  : (yok)
+      duyulan: the student waiting for exam results
+  REPLACE  ...was called the irk
+      metin  : bitig
+      duyulan: bittig
+  REPLACE  ...fortune the danish linguist
+      metin  : vilhelm thomsen
+      duyulan: wilhelm thompson
+  REPLACE  ...falcon in the irk
+      metin  : bitig
+      duyulan: bittig
+  REPLACE  ...known in greek as
+      metin  : peri hermeneias
+      duyulan: perihermonias
+  REPLACE  ...he completed his work
+      metin  : de
+      duyulan: to
+  REPLACE  ...he takes a sharply
+      metin  : sceptical
+      duyulan: skeptical
+  INSERT   ...perceive certain particular events
+      metin  : (yok)
+      duyulan: dot
+  REPLACE  ...the flight of his
+      metin  : judgement
+      duyulan: judgment
+  INSERT   ...the stage and asked
+      metin  : (yok)
+      duyulan: then science took the stage and asked
+  REPLACE  ...experiment in his work
+      metin  : essai
+      duyulan: essay
+  REPLACE  ...work essai philosophique sur
+      metin  : les probabilités
+      duyulan: lait probabilites
+  DELETE   ...available since the early
+      metin  : nineties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...his colleague rocio garcia
+      metin  : retamero
+      duyulan: redomero
+  REPLACE  ...veil the arabic word
+      metin  : ghayb
+      duyulan: ghaib
+  REPLACE  ...a voice from the
+      metin  : ghayb
+      duyulan: gaib
+  REPLACE  ...the ghayb and to
+      metin  : vanish is
+      duyulan: vanishes
+  REPLACE  ...vanish is to become
+      metin  : ghayb
+      duyulan: gaib
+  DELETE   ...verse of the quran
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today the idea of
+      metin  : tevekkul
+      duyulan: tavekul
+  REPLACE  ...same ground properly understood
+      metin  : tevekkul
+      duyulan: tavekul
+  INSERT   ...do according to arendt
+      metin  : (yok)
+      duyulan: humanity found a remedy for each
+  REPLACE  ...the dice of the
+      metin  : irk bitig
+      duyulan: erke bittig
+  REPLACE  ...today s episode of
+      metin  : nöron felsefe
+      duyulan: neuron phelsophy
+
+metinde olup DUYULMAYAN: 28 kelime | duyulup metinde OLMAYAN: 44
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: philosophy-2026-12-24.duyulan.txt

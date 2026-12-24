@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-24.mp3
+
+beklenen 2554 kelime | duyulan 2571 kelime | eşleşme %95.5
+sayı ifadesi: metinde 292, duyulanda 206  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...divitlerden mürekkep damlar yaşlı
+      metin  : katipler
+      duyulan: kaatipler
+  INSERT   ...halife diye tanıyacaktır mustafa
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...tutan hazineden çıkan her
+      metin  : akçeyi
+      duyulan: akçayı
+  REPLACE  ...her akçeyi defteer geçiren
+      metin  : katipler
+      duyulan: kaatipler
+  REPLACE  ...erzurum a valisi abaza
+      metin  : mehmed
+      duyulan: mehmet
+  INSERT   ...daha büyük sınav gelir
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...büyük sınav gelir hafız
+      metin  : ahmed
+      duyulan: ahmet
+  INSERT   ...gösterebilecek amcasını da kaybeder
+      metin  : (yok)
+      duyulan: doğun
+  INSERT   ...ize kitaplarının başında bırakmaz
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...hemedan seferi gelir ardından
+      metin  : bağdadın
+      duyulan: da bağdad ın
+  INSERT   ...üzeer konakladığı şehirde aralanacaktır
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...defteer not alır burada
+      metin  : halebin
+      duyulan: halep in
+  REPLACE  ...en büyük eserinin ilk
+      metin  : adımı
+      duyulan: adıma
+  INSERT   ...yararlanarak halep hacca gider
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...halife olarak anılacaktır avrupalı
+      metin  : şarkiyatçılar
+      duyulan: şarkıyatçılar
+  INSERT   ...son sefer daha vardır
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...sefer daha vardır sultan
+      metin  : murad
+      duyulan: iv murat
+  REPLACE  ...ordunun başına geçer ve
+      metin  : revan a
+      duyulan: rebana
+  REPLACE  ...tanınmış alimlerinden tefsir hadis
+      metin  : fıkıh
+      duyulan: fıkı
+  REPLACE  ...gözlemine göer devrin medreselerinde
+      metin  : akli
+      duyulan: aklı
+  REPLACE  ...devirde pahalı şeydir her
+      metin  : nüsha
+      duyulan: nüşa
+  INSERT   ...sınır beklenmedik mirasla kalkacaktır
+      metin  : (yok)
+      duyulan: lı
+  REPLACE  ...her alışını her yeni
+      metin  : nüshayı
+      duyulan: nüşayı
+  REPLACE  ...çıkacak eserin adı keşfü
+      metin  : z zünun dur
+      duyulan: zünundur
+  DELETE   ...rehberi kitaplar kitabıdır keşfü
+      metin  : z
+      duyulan: (YOK — atlanmış)
+  INSERT   ...katip çelebi bu yolla
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...kadar hazırlanmış en kapsamlı
+      metin  : bibliyografyadır
+      duyulan: bibliografyadır
+  REPLACE  ...kucaklar bugün araştırmacı kayıp
+      metin  : ortaçağ
+      duyulan: ortaçağı
+  REPLACE  ...gördüğü pek çok yazmanın
+      metin  : nüshası
+      duyulan: nüşası
+  REPLACE  ...çelebi tarihçidir aynı zamanda
+      metin  : takvimü t
+      duyulan: feslek vimut
+  INSERT   ...ize kendi yaşadığı dönemin
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...en tehlikeli sorulara yöneltecektir
+      metin  : keşfü z zünun un
+      duyulan: keşf i zünunun
+  INSERT   ...sakin hayatına huzursuzluk katacaktır
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...coğrafya eserine girişir adını
+      metin  : cihannüma
+      duyulan: cihannüme
+  REPLACE  ...ama bilen bulur şeyh
+      metin  : mehmed
+      duyulan: mehmet
+  REPLACE  ...i hlasi adıyla anılan
+      metin  : hristiyanlıktan
+      duyulan: hıristiyanlıktan
+  REPLACE  ...çalıştıkları eser flaman haritacı
+      metin  : merkator
+      duyulan: mercator
+  REPLACE  ...kısa ama yoğun eser
+      metin  : kaleme
+      duyulan: kalemi
+  REPLACE  ...yoğun eser kaleme alır
+      metin  : tuhfetü l
+      duyulan: tuhvet ül
+  REPLACE  ...son kısımlarında tersane düzeninin
+      metin  : gemi
+      duyulan: yemi
+  ... ve 16 fark daha
+
+metinde olup DUYULMAYAN: 59 kelime | duyulup metinde OLMAYAN: 71
+bölme/birleşme farkı (hata değil, elendi): 31
+
+duyulan metin: biyografi-2026-12-24.duyulan.txt

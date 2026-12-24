@@ -1,0 +1,121 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-23.mp3
+
+beklenen 1475 kelime | duyulan 1488 kelime | eşleşme %95.6
+sayı ifadesi: metinde 258, duyulanda 135  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...in yeni başbakanı gadi
+      metin  : ayzenkot
+      duyulan: aizenkot
+  INSERT   ...a lago daki ilk
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...şimdilik zayıflattı trump ile
+      metin  : ayzenkot
+      duyulan: aizenkot
+  DELETE   ...görüşme florida da yaklaşık
+      metin  : buçuk
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yaklaşık buçuk saat sürdü
+      metin  : ayzenkot
+      duyulan: aizenkot
+  INSERT   ...ve bu liderin ilk
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...karşı karşıya olduğunu söylerken
+      metin  : ayzenkot
+      duyulan: aizenkot
+  REPLACE  ...silah edinmesini engelleme kararlılığını
+      metin  : yineledi
+      duyulan: yeneledi
+  REPLACE  ...merkezinde ukrayna devlet başkanı
+      metin  : volodimir
+      duyulan: volodymyr
+  REPLACE  ...istiyor ancak kremlin sözcüsü
+      metin  : dmitri
+      duyulan: dimitri
+  REPLACE  ...emirlikleri nin başkenti abu
+      metin  : dabi
+      duyulan: dhabi
+  REPLACE  ...büyük esir takasını tamamladı
+      metin  : öte
+      duyulan: vt
+  REPLACE  ...da başkent belgrad yakınlarındaki
+      metin  : bariç te
+      duyulan: barış ta
+  REPLACE  ...yakınlarındaki bariç te bulunan
+      metin  : prva iskra
+      duyulan: prava i skra
+  INSERT   ...ihracatını sıkılaştıran yasa paketini
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...denetime tabi gruba girerken
+      metin  : hiki
+      duyulan: hickey
+  REPLACE  ...de çip üreticilerini izleyen
+      metin  : endeks
+      duyulan: endex
+  REPLACE  ...yükseliş serisi sona erdi
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...kapandı dikkat çekici olan
+      metin  : esenpi
+      duyulan: s p deki
+  INSERT   ...çekici olan esenpi sektörden
+      metin  : (yok)
+      duyulan: unun
+  INSERT   ...da yatırımcıların dikkatini çekti
+      metin  : (yok)
+      duyulan: saltın
+  REPLACE  ...da gün satıcılı geçti
+      metin  : bist
+      duyulan: bisteyüz
+  INSERT   ...belirlendiğini açıkladı bu rakam
+      metin  : (yok)
+      duyulan: daki
+  INSERT   ...net ücrete göer yaklaşık
+      metin  : (yok)
+      duyulan: luk
+  INSERT   ...buluyor yeni ücret ocak
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...son toplantısında politika faizini
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...nin kurultayına ilişkin mutlak
+      metin  : butlan
+      duyulan: mutlan
+  REPLACE  ...yakın milletvekilleri temmuz ayında
+      metin  : chp den
+      duyulan: ssp denen
+  REPLACE  ...bu ay chp nin
+      metin  : temyiz
+      duyulan: temiz
+  INSERT   ...olacağını söyledi ve seçimlerin
+      metin  : (yok)
+      duyulan: in
+  INSERT   ...casusluk davası bugün saat
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...genel kurul çalışmalarına ocak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...için henüz takvim belirlenmedi
+      metin  : spor
+      duyulan: sport
+  REPLACE  ...ve özellikle sabah saatlerinde
+      metin  : sağanak
+      duyulan: sanak
+  REPLACE  ...zmir de ize aralıklı
+      metin  : sağanak
+      duyulan: sağnak
+  INSERT   ...kalın yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 26 kelime | duyulup metinde OLMAYAN: 44
+bölme/birleşme farkı (hata değil, elendi): 18
+
+duyulan metin: gundem-2026-12-23.duyulan.txt

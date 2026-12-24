@@ -1,0 +1,94 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-24.mp3
+
+beklenen 1896 kelime | duyulan 1902 kelime | eşleşme %96.9
+sayı ifadesi: metinde 169, duyulanda 150  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...anlatılara göer ilk yerleşim
+      metin  : abveyr
+      duyulan: abbeyr
+  REPLACE  ...kavuşturan şey bambaşka yolculuktu
+      metin  : hac
+      duyulan: haç
+  REPLACE  ...hacılara öğrencileer şingetili anlamında
+      metin  : şankiti
+      duyulan: şanketi
+  REPLACE  ...içinde sıkıca arada tutulur
+      metin  : şingeti nin
+      duyulan: şingetin
+  REPLACE  ...olduğu biliniyor en bilinenlerinden
+      metin  : habott
+      duyulan: habot
+  REPLACE  ...sayfalarda neler var elbette
+      metin  : kuran nüshaları
+      duyulan: kur an nüsaları
+  REPLACE  ...yanlarında kitap taşıdılar bazen
+      metin  : nüshayı
+      duyulan: nüşayı
+  REPLACE  ...deliklerden içeri dökülmüştür ve
+      metin  : tabii
+      duyulan: tabi
+  REPLACE  ...kopyalama ve çalışmaları başlattı
+      metin  : şingeti
+      duyulan: shingeti
+  INSERT   ...ve velata ile birlikte
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...götürmek belki koruyacaktır ama
+      metin  : şingeti
+      duyulan: shingeti
+  REPLACE  ...okuyabilen insanlar ortadan kalkabilir
+      metin  : şingeti
+      duyulan: shingeti
+  REPLACE  ...kurduğu kırılgan ilişkiye uzanır
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...uzanır doksanların sonu ile
+      metin  : binlerin
+      duyulan: lerin
+  REPLACE  ...sonu ile binlerin başında
+      metin  : şingeti
+      duyulan: shingeti
+  REPLACE  ...dakar rallisi nin araçları
+      metin  : adrar ın
+      duyulan: adra nın
+  REPLACE  ...isteyenler bölgeye akın etti
+      metin  : şingeti
+      duyulan: shingeti
+  INSERT   ...sonra bu dönem kapandı
+      metin  : (yok)
+      duyulan: kiki nin
+  REPLACE  ...kapandı aralık ayında güneyde
+      metin  : aleg
+      duyulan: alek
+  REPLACE  ...başka iş aramaya başladı
+      metin  : şingeti
+      duyulan: shingeti
+  REPLACE  ...yanından insanları kendine çekti
+      metin  : şingeti
+      duyulan: shingeti
+  REPLACE  ...kuzeye yola çıkar kimisi
+      metin  : şingeti
+      duyulan: shingeti
+  REPLACE  ...sanat başlar çay demlikten
+      metin  : bardağa
+      duyulan: bardağı
+  REPLACE  ...çay demlikten bardağa bardaktan
+      metin  : bardağa
+      duyulan: bardağı
+  INSERT   ...sonraki kuşağın dönüp bakması
+      metin  : (yok)
+      duyulan: kip pi de
+  REPLACE  ...gibi okunacağı günü bekliyor
+      metin  : nöron seyahat de
+      duyulan: neuron seyahatte
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 28 kelime | duyulup metinde OLMAYAN: 36
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: seyahat-2026-12-24.duyulan.txt

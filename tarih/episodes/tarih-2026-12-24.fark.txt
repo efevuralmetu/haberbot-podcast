@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-24.mp3
+
+beklenen 2952 kelime | duyulan 2960 kelime | eşleşme %95.3
+sayı ifadesi: metinde 324, duyulanda 248  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...görmediği silah metrelerce kalınlıktaki
+      metin  : çeliği
+      duyulan: çeliyi
+  REPLACE  ...bakan kireçtaşından tepe yükselir
+      metin  : otuzların
+      duyulan: ların
+  REPLACE  ...yarıldı amaç anvers limanını
+      metin  : liyej
+      duyulan: liege
+  INSERT   ...hiçbir piyadenin tırmanamayacağı hendek
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...tırmanamayacağı hendek başlayan inşaat
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kazamatların kuzeye hollanda nın
+      metin  : mastriht
+      duyulan: mastrich
+  REPLACE  ...kanalı üzerindeki köprüleri ve
+      metin  : mastriht
+      duyulan: mastrich
+  REPLACE  ...hollanda toprakları burada almanya
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...zorundaydı kanalın üzerindeki köprü
+      metin  : feldvezelt
+      duyulan: feldweßelt
+  REPLACE  ...da gözetliyordu eben emael
+      metin  : liyej
+      duyulan: liege
+  REPLACE  ...bunun epey altındaydı komutanı
+      metin  : jan jotran dı
+      duyulan: can cotrandı
+  INSERT   ...savaş alanına dönüşeceğini düşünmemişti
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...dönüşeceğini düşünmemişti belçika fransa
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...kalelerin en sağlamı albert
+      metin  : kanalı
+      duyulan: canalı
+  REPLACE  ...kurucusu sayılan komutan kurt
+      metin  : ştudent
+      duyulan: schludent
+  REPLACE  ...fikir vardı almanya da
+      metin  : yirmilerden
+      duyulan: lerden
+  REPLACE  ...bu birikimi biliyordu ve
+      metin  : ştudent
+      duyulan: schludent
+  REPLACE  ...kalenin çatısına inebilir miydi
+      metin  : ştudent
+      duyulan: schludent
+  REPLACE  ...ve teçhizatını taşıyabiliyordu planörler
+      metin  : yunkers
+      duyulan: junkers
+  REPLACE  ...mızrak gibi delebiliyordu granit
+      metin  : nin
+      duyulan: birliğinin
+  REPLACE  ...için kurulan birliğin başına
+      metin  : valter koh
+      duyulan: walter koch
+  REPLACE  ...valter koh getirildi adıyla
+      metin  : koh
+      duyulan: koch
+  REPLACE  ...adı verildi çelik grubu
+      metin  : feldvezelt
+      duyulan: feldwezelt
+  REPLACE  ...kalenin kendisi ize gruba
+      metin  : granide
+      duyulan: granit e
+  REPLACE  ...ize gruba granide düşmüştü
+      metin  : granidin
+      duyulan: granit in
+  INSERT   ...düşmüştü granidin komutanı henüz
+      metin  : (yok)
+      duyulan: li
+  REPLACE  ...yaşlarının ortasındaki istihkam subayı
+      metin  : üsteğmen
+      duyulan: üsteymen
+  REPLACE  ...istihkam subayı üsteğmen rudolf
+      metin  : vitsih di
+      duyulan: witzihti
+  REPLACE  ...neredeyze saplantılı gizlilikle yürütüldü
+      metin  : hildeshaym
+      duyulan: hildeşahim
+  REPLACE  ...yürütüldü hildeshaym daki hava
+      metin  : üssüne
+      duyulan: üstüne
+  REPLACE  ...hedefin önünde ne yapacağını
+      metin  : ezbeer bilecek
+      duyulan: ezberebilecek
+  REPLACE  ...getirildi hangi kubbeye hangi
+      metin  : imla konacak
+      duyulan: imlak olacak
+  INSERT   ...defalarca prova edildi almanlar
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...almanlar çekoslovakya dan aldıkları
+      metin  : südetler
+      duyulan: sütetler
+  REPLACE  ...ertesi sabah başlayacaktı askerler
+      metin  : köln deki
+      duyulan: köldeki
+  INSERT   ...uçaklar pistlerde sıraya dizildi
+      metin  : (yok)
+      duyulan: don
+  REPLACE  ...sabahı gün ağarmadan önce
+      metin  : köln deki
+      duyulan: köldeki
+  REPLACE  ...önce köln deki havaalanlarından
+      metin  : yunkers
+      duyulan: junkers
+  REPLACE  ...halatın ucunda planör sallanıyordu
+      metin  : granidin
+      duyulan: granit in
+  REPLACE  ...daha havalanır havalanmaz sarsıldı
+      metin  : vitsih in
+      duyulan: witzihin
+  ... ve 53 fark daha
+
+metinde olup DUYULMAYAN: 99 kelime | duyulup metinde OLMAYAN: 106
+bölme/birleşme farkı (hata değil, elendi): 23
+
+duyulan metin: tarih-2026-12-24.duyulan.txt

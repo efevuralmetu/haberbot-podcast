@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-24.mp3
+
+beklenen 1981 kelime | duyulan 1991 kelime | eşleşme %93.7
+sayı ifadesi: metinde 301, duyulanda 198  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...matbaasında kalın enseli sakallı
+      metin  : otuzlarının
+      duyulan: larının
+  REPLACE  ...editörlük yapmış hikaye ile
+      metin  : sıradan
+      duyulan: aradan
+  REPLACE  ...hikaye ile sıradan roman
+      metin  : yayımlamış
+      duyulan: yayımladı
+  INSERT   ...rivayete göer sayfalardan yaklaşık
+      metin  : (yok)
+      duyulan: nun
+  REPLACE  ...gabriel harrison ın çektiği
+      metin  : dagerreyotipten
+      duyulan: dageryotipten
+  REPLACE  ...kalabalıklar taşıdığını söylüyor basılan
+      metin  : nüsha
+      duyulan: nüşa
+  INSERT   ...söylüyor basılan nüsha sayısı
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...hemen ardından satışa çıkıyor
+      metin  : whitman
+      duyulan: wittmann
+  REPLACE  ...ahlaksızlıkla suçluyor hatta yazarın
+      metin  : hristiyanların
+      duyulan: hıristiyanların
+  REPLACE  ...günahı bildiğini ima ediyor
+      metin  : whitman
+      duyulan: wittmann
+  REPLACE  ...olarak en az yazı
+      metin  : kaleme
+      duyulan: kalemi
+  REPLACE  ...ve o yıllarda çok
+      metin  : rağbet
+      duyulan: rabet
+  REPLACE  ...yayıncıları üstlenmiş durumda ve
+      metin  : whitman
+      duyulan: wittmann
+  REPLACE  ...düşünmek gerekiyor gazetecilikten gelen
+      metin  : whitman
+      duyulan: wittmann
+  INSERT   ...emerson a göndermiş temmuz
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...bilgelik ürünü sayıyor ve
+      metin  : whitman
+      duyulan: wittmann
+  REPLACE  ...kariyerin başlangıcında sizi selamlıyorum
+      metin  : whitman
+      duyulan: wittmann
+  INSERT   ...dönüşmüş baskısında şiir sayısı
+      metin  : (yok)
+      duyulan: ye
+  REPLACE  ...baskısında şiir sayısı çıkıyor
+      metin  : whitman
+      duyulan: wittmann
+  REPLACE  ...boston un büyük parkında
+      metin  : whitman
+      duyulan: wittmann
+  REPLACE  ...şiirleri çıkarmasını rica ediyor
+      metin  : whitman
+      duyulan: wittmann
+  REPLACE  ...organizma gibi kimsenin beklemediği
+      metin  : yerdeyze
+      duyulan: yerde ize
+  REPLACE  ...new york un gazetelerinde
+      metin  : fredericksburg muharebesi nde
+      duyulan: frederiksburg muharebesinde
+  REPLACE  ...yaralanan askerlerin listeleri yayımlanıyor
+      metin  : whitman
+      duyulan: wittmann
+  REPLACE  ...new york alayında subay
+      metin  : whitman
+      duyulan: wittmann
+  REPLACE  ...yanağında ve hafif ama
+      metin  : whitman
+      duyulan: wittmann
+  REPLACE  ...kiliseler resmi yaralılarla dolu
+      metin  : whitman
+      duyulan: wittmann
+  REPLACE  ...kağıdı ve pullarla doldurup
+      metin  : koğuşları
+      duyulan: kovuşları
+  INSERT   ...hesabına göer savaş boyunca
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...kaydediyor bu yılların şiirleri
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...marşları yaşlı hemşier gibi
+      metin  : koğuşta
+      duyulan: kovuşta
+  INSERT   ...tutuyor kitap baskıdayken nisan
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...nisan başkan lincoln öldürülüyor
+      metin  : whitman
+      duyulan: wittman
+  REPLACE  ...lincoln öldürülüyor whitman lincoln
+      metin  : ü
+      duyulan: u
+  REPLACE  ...katılıyor aynı yılın başında
+      metin  : whitman
+      duyulan: wittman
+  REPLACE  ...işlerinden sorumlu federal kurum
+      metin  : whitman
+      duyulan: wittman
+  REPLACE  ...baskıdan kalma çimen yaprakları
+      metin  : nüshası
+      duyulan: nüşası
+  REPLACE  ...sonra rivayete göer harlan
+      metin  : whitman
+      duyulan: wittman
+  REPLACE  ...çekmecede o notlarla dolu
+      metin  : nüshayı
+      duyulan: nüşayı
+  REPLACE  ...dizeler dehşete düşürüyor haziran
+      metin  : whitman
+      duyulan: te wittman
+  ... ve 53 fark daha
+
+metinde olup DUYULMAYAN: 89 kelime | duyulup metinde OLMAYAN: 109
+bölme/birleşme farkı (hata değil, elendi): 16
+
+duyulan metin: edebiyat-2026-12-24.duyulan.txt

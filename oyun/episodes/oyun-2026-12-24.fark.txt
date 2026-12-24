@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-24.mp3
+
+beklenen 1514 kelime | duyulan 1518 kelime | eşleşme %96.7
+sayı ifadesi: metinde 168, duyulanda 122  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...sıkıcı oyun vardı bu
+      metin  : valve
+      duyulan: valvey
+  REPLACE  ...karar verdiler stüdyonun adı
+      metin  : valve
+      duyulan: valvey
+  INSERT   ...valve dı ve ağustos
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ortaya çıkmıştı bu program
+      metin  : id
+      duyulan: it
+  REPLACE  ...bu program id softwaer
+      metin  : in
+      duyulan: ın te
+  DELETE   ...en çok emek isteyen
+      metin  : alan
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yaradı microsoft tan ayrılıp
+      metin  : id
+      duyulan: it
+  REPLACE  ...tan ayrılıp id softwaer
+      metin  : e
+      duyulan: a
+  REPLACE  ...abrash ın aracılığıyla valve
+      metin  : id
+      duyulan: it
+  REPLACE  ...quake motorunun lisansını aldı
+      metin  : id in
+      duyulan: nokta ed nin
+  REPLACE  ...ki ayrı ad verildi
+      metin  : goldsrc
+      duyulan: goltk njarf
+  REPLACE  ...yayıncı ilgilenmiyordu oyun sektörü
+      metin  : deneyimsiz
+      duyulan: deneimsiz
+  DELETE   ...macera oyunlarıyla tanınan sierra
+      metin  : line
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...tanınan sierra line valve
+      metin  : la
+      duyulan: ile
+  DELETE   ...stephen king in sis
+      metin  : adlı
+      duyulan: (YOK — atlanmış)
+  INSERT   ...bugün hala serinin simgesidir
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...daki büyük oyun fuarı
+      metin  : eüçte
+      duyulan: de
+  REPLACE  ...valve ın içinde kimsenin
+      metin  : yüksek
+      duyulan: gerçek
+  REPLACE  ...mekanlar görkemliydi ama oyun
+      metin  : eğlenceli
+      duyulan: önceli
+  REPLACE  ...kasası da bunu istiyordu
+      metin  : newel
+      duyulan: noel
+  DELETE   ...ın borsada hesap vereceği
+      metin  : ortakları
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yapılanmanın merkezinde şirket içinde
+      metin  : cabal
+      duyulan: çabal
+  DELETE   ...kadar dramatik seçilmesi ekibin
+      metin  : mizah
+      duyulan: (YOK — atlanmış)
+  DELETE   ...yatırdı sonra işe yarayan
+      metin  : en iyi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ne öğrendi sonrakinde nasıl
+      metin  : kullanacak
+      duyulan: yapacak
+  REPLACE  ...isimlerden de bilimkurgu yazarı
+      metin  : marc
+      duyulan: mark
+  REPLACE  ...omzunun arkasında olmayacaktı oyuncunun
+      metin  : kaybolduğu
+      duyulan: olduğu
+  INSERT   ...bütün bunlar zaman alıyordu
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...çıkmayan projeler arasına katılacağı
+      metin  : yorumları
+      duyulan: yolları
+  REPLACE  ...yapılmaya başlandı yayıncı sierra
+      metin  : ile
+      duyulan: yla
+  INSERT   ...karşılayıp karşılamayacağını kimse bilmiyordu
+      metin  : (yok)
+      duyulan: don
+  INSERT   ...karşılamayacağını kimse bilmiyordu kasım
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kez açanları alışılmadık başlangıç
+      metin  : bekliyordu
+      duyulan: yapıyordu
+  REPLACE  ...sakin anons sesi tesisin
+      metin  : günlük
+      duyulan: yaylık
+  REPLACE  ...gösteriliyordu ve oyuncu o
+      metin  : dünyanın
+      duyulan: yanının
+  REPLACE  ...bilim insanının yaratık tarafından
+      metin  : sürüklendiğini
+      duyulan: ilgilendiğini
+  REPLACE  ...tarafından sürüklendiğini görebiliyordu asansörün
+      metin  : halatı
+      duyulan: halaatı
+  DELETE   ...demetine itilmesiyle başlayan zincirleme
+      metin  : çöküş
+      duyulan: (YOK — atlanmış)
+  DELETE   ...saklandığı yerden çıkarıyor ve
+      metin  : geri
+      duyulan: (YOK — atlanmış)
+  ... ve 8 fark daha
+
+metinde olup DUYULMAYAN: 44 kelime | duyulup metinde OLMAYAN: 47
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: oyun-2026-12-24.duyulan.txt

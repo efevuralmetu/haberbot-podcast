@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-24.mp3
+
+beklenen 2611 kelime | duyulan 2623 kelime | eşleşme %95.4
+sayı ifadesi: metinde 362, duyulanda 304  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...hasta insan mı eylül
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...açılmış geniş mağaradayız yerel
+      metin  : manggaray
+      duyulan: mangaray
+  REPLACE  ...kazı yapılması yeni değil
+      metin  : ellilerde
+      duyulan: lerde
+  REPLACE  ...yeni değil ellilerde ve
+      metin  : altmışlarda
+      duyulan: larda
+  REPLACE  ...altmışlarda hollandalı misyoner rahip
+      metin  : teodor ferhuven
+      duyulan: theodor verhoeven
+  REPLACE  ...yapmış ardından endonezyalı arkeolog
+      metin  : radiyen sucono yetmişlerin
+      duyulan: radien sukono lerin
+  REPLACE  ...radiyen sucono yetmişlerin sonundan
+      metin  : seksenlerin
+      duyulan: lerin
+  INSERT   ...kadar kazıları sürdürmüştü ama
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...derinliğe ulaştığında yerel işçi
+      metin  : benyamin tarus
+      duyulan: benjamin taurus
+  REPLACE  ...skelet endonezya nın başkenti
+      metin  : cakarta
+      duyulan: jakarta
+  REPLACE  ...peter brown üstlendi brown
+      metin  : un
+      duyulan: ın
+  REPLACE  ...boy metreyi geçiyordu kafatası
+      metin  : greyfurt
+      duyulan: greyford
+  REPLACE  ...kafatasının dikiş yerleri kapanmıştı
+      metin  : leğen
+      duyulan: leyen
+  REPLACE  ...veriyordu bu şempanzenin beyin
+      metin  : hacmiyle
+      duyulan: hacmi ile
+  DELETE   ...verdi liang bua kısaca
+      metin  : lbbir
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...geçmeden daha akılda kalıcı
+      metin  : ad
+      duyulan: at
+  INSERT   ...ad buldu hobbit ekim
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...en saygın bilim dergilerinden
+      metin  : makaleyle
+      duyulan: makale ile
+  REPLACE  ...nin doğusunda uzanan yaklaşık
+      metin  : kilometer
+      duyulan: km
+  DELETE   ...tepedeki avcısıydı mağaradan boyu
+      metin  : buçuk
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...hala adanın ormanlarında yaşıyor
+      metin  : biyologlar
+      duyulan: biologlar
+  REPLACE  ...endonezya nın içinden geldi
+      metin  : teuku
+      duyulan: tehuku
+  REPLACE  ...endonezya daki duayeni sayılıyordu
+      metin  : jacob
+      duyulan: jakob
+  DELETE   ...ortada yeni tür yoktu
+      metin  : lbbir
+      duyulan: (YOK — atlanmış)
+  INSERT   ...çok küçük kaldığı durum
+      metin  : (yok)
+      duyulan: c
+  INSERT   ...ait olabileceğini savunuyordu kasım
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kısa süer sonra kemikler
+      metin  : cakarta
+      duyulan: jakarta
+  REPLACE  ...endonezyalı ekibin kıdemli üyelerinden
+      metin  : sucono
+      duyulan: sukono
+  INSERT   ...olarak yansıdı kemikler şubat
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ciddi hasar tespit etti
+      metin  : lbbirin
+      duyulan: in
+  INSERT   ...durdu ve ekip ancak
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...sonraki yıllarda alternatifler çoğaldı
+      metin  : (yok)
+      duyulan: kiki de
+  INSERT   ...bilinen kalıtsal rahatsızlığı önerdi
+      metin  : (yok)
+      duyulan: kiki de
+  REPLACE  ...rahatsızlığı önerdi avustralyalı grup
+      metin  : iyot
+      duyulan: iot
+  INSERT   ...tür kretenizmi ileri sürdü
+      metin  : (yok)
+      duyulan: kiki te
+  REPLACE  ...sürdü ize başka ekip
+      metin  : lbbirde
+      duyulan: de
+  DELETE   ...hepsinin ortak varsayımı vardı
+      metin  : lbbir
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ait kemikler ortaya çıktı
+      metin  : jacob
+      duyulan: jagsob
+  REPLACE  ...çene de bunlardan ve
+      metin  : lbbirinki
+      duyulan: inki
+  REPLACE  ...dean falk ve ekibi
+      metin  : lbbirin
+      duyulan: in
+  ... ve 37 fark daha
+
+metinde olup DUYULMAYAN: 69 kelime | duyulup metinde OLMAYAN: 91
+bölme/birleşme farkı (hata değil, elendi): 26
+
+duyulan metin: arkeoloji-2026-12-24.duyulan.txt

@@ -1,0 +1,58 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-24.mp3
+
+beklenen 1344 kelime | duyulan 1347 kelime | eşleşme %98.6
+sayı ifadesi: metinde 173, duyulanda 143  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...grup insan dakika parkta
+      metin  : grup da
+      duyulan: grupta
+  INSERT   ...testinde parktakilerin puanı yaklaşık
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kökü epey eskiye uzanır
+      metin  : doksanlarda
+      duyulan: larda
+  INSERT   ...stephen kaplan oldu çift
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yılında mimar ve çever
+      metin  : psikoloğu
+      duyulan: psikologu
+  REPLACE  ...çok konuşulacak çalışma yayımladı
+      metin  : pennsylvania
+      duyulan: pensilvanya
+  REPLACE  ...çalışma yayımladı pennsylvania da
+      metin  : banliyö
+      duyulan: banlio
+  INSERT   ...gören hastalar hastaneden ortalama
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...deney gerekiyordu o deney
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...geldi michigan üniversitesi nden
+      metin  : marc
+      duyulan: mark
+  REPLACE  ...nden marc berman john
+      metin  : jonides
+      duyulan: johnides
+  INSERT   ...bizi tekrar pencereye getiriyor
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kate lee ve ekibi
+      metin  : ölçeği
+      duyulan: ölçeyi
+  INSERT   ...o öğleden sonra saat
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...zorunda kalmayacağı yer veriyorsunuz
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 10 kelime | duyulup metinde OLMAYAN: 15
+bölme/birleşme farkı (hata değil, elendi): 4
+
+duyulan metin: psikoloji-2026-12-24.duyulan.txt
