@@ -1,0 +1,106 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-24.mp3
+
+beklenen 1282 kelime | duyulan 1284 kelime | eşleşme %95.4
+sayı ifadesi: metinde 209, duyulanda 111  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...ilkinin bu akşam saat
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...nın büyükelçilik personelinin bulunduğu
+      metin  : da
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...saldırılarına karşılık olarak hayber
+      metin  : pahtunhva
+      duyulan: pahdunva
+  REPLACE  ...chip security act yani
+      metin  : çip
+      duyulan: chip
+  REPLACE  ...model yarışı hız kesmiyor
+      metin  : anthropic
+      duyulan: antropik
+  DELETE   ...olduğunu açıkladığı claude opus
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  DELETE   ...nokta ve claude sonnet
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  DELETE   ...aralık ta tanıttı sonnet
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...satış dalgası dikkat çekti
+      metin  : anthropic
+      duyulan: antropik
+  REPLACE  ...taşıdı new york borsasında
+      metin  : esenpi
+      duyulan: s p
+  INSERT   ...civarında işlem görürken gram
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...komisyonu nun toplantısının ardından
+      metin  : (yok)
+      duyulan: i şıkhan
+  INSERT   ...olarak açıkladı bu rakam
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...liralık ücrete göer yaklaşık
+      metin  : (yok)
+      duyulan: luk
+  INSERT   ...sağlanan asgari ücret desteğinin
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...son toplantısında politika faizini
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ederek bütçe maratonunu tamamladı
+      metin  : bütçeyle
+      duyulan: bütçe ile
+  REPLACE  ...hesap teklifi de ayrı
+      metin  : oylamayla
+      duyulan: oylama ile
+  REPLACE  ...halk partisi ndeki mutlak
+      metin  : butlan
+      duyulan: bütlan
+  REPLACE  ...olağan kurultayı nı mutlak
+      metin  : butlan gerekçesiyle
+      duyulan: bütlan gerekçesi ile
+  REPLACE  ...eylül ayında karara yönelik
+      metin  : temyiz
+      duyulan: temiz
+  REPLACE  ...özgür özel ize chp
+      metin  : den
+      duyulan: de
+  REPLACE  ...kurdu özel e katılan
+      metin  : milletvekilleriyle
+      duyulan: milletvekilleri ile
+  REPLACE  ...meclis teki sandalye sayısı
+      metin  : dörde
+      duyulan: e
+  REPLACE  ...yeni ara karar çıktı
+      metin  : basına
+      duyulan: biasına
+  INSERT   ...hükmedildi ve duruşma mart
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...ankara da enerji ve
+      metin  : tabii
+      duyulan: tabi
+  REPLACE  ...programlar bulunuyor van ın
+      metin  : muradiye
+      duyulan: muradiyye
+  REPLACE  ...enflasyon verisi yakından izlenecek
+      metin  : chp
+      duyulan: ktp
+  REPLACE  ...kıyı kesimlerde yer yer
+      metin  : sağanak
+      duyulan: sanak
+  REPLACE  ...yer sağanak geçişleri görülebilecek
+      metin  : meteoroloji
+      duyulan: metetoroloji
+
+metinde olup DUYULMAYAN: 24 kelime | duyulup metinde OLMAYAN: 34
+bölme/birleşme farkı (hata değil, elendi): 20
+
+duyulan metin: gundem-2026-12-24.duyulan.txt

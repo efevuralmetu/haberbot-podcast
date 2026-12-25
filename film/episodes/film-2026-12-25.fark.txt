@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-25.mp3
+
+beklenen 1793 kelime | duyulan 1782 kelime | eşleşme %95.4
+sayı ifadesi: metinde 222, duyulanda 157  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...haziran
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yönetmen mektup yazıyor adı
+      metin  : patrisyo
+      duyulan: patricio
+  REPLACE  ...imkansız hale gelmiş i
+      metin  : thalat
+      duyulan: talat
+  REPLACE  ...doğmuş oluyor sonradan la
+      metin  : bataya
+      duyulan: batalla
+  REPLACE  ...sonradan la bataya de
+      metin  : çile
+      duyulan: chile
+  REPLACE  ...ın yanında görüntü yönetmeni
+      metin  : horhe
+      duyulan: jorge
+  REPLACE  ...federico elton ve yardımcı
+      metin  : hose
+      duyulan: jose
+  REPLACE  ...hose pino vardı kendilerine
+      metin  : ad da
+      duyulan: atla
+  REPLACE  ...gereksiz çekim kaçırılan olay
+      metin  : demekti
+      duyulan: demektir
+  INSERT   ...müdahalesi yok seçimden halk
+      metin  : (yok)
+      duyulan: e
+  DELETE   ...merkezinde tanklar belirdi ordunun
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...mevzilendi bu ayaklanma tarihe
+      metin  : tanketaso
+      duyulan: tanque tasso
+  REPLACE  ...alınır ve santiago daki
+      metin  : estadyo nasyonal
+      duyulan: estadio nacional
+  REPLACE  ...çıkarıldı ve gemiyle i
+      metin  : svece
+      duyulan: sveç e
+  REPLACE  ...küba da buluştu burada
+      metin  : i nstituto kubano
+      duyulan: instituto cubano
+  REPLACE  ...kubano del arte e
+      metin  : i ndustriya sinematografikos
+      duyulan: industria cinematograficos
+  REPLACE  ...başında şilili kurgucu pedro
+      metin  : çaskel
+      duyulan: chascal
+  REPLACE  ...kurgucu pedro çaskel vardı
+      metin  : kubalı
+      duyulan: cubalı
+  REPLACE  ...çaskel vardı kubalı yönetmen
+      metin  : hulyo garsiya
+      duyulan: julio garcia
+  REPLACE  ...anlama geldiğine karar vermek
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...vermek demekti guzman ve
+      metin  : çaskel
+      duyulan: chascal
+  REPLACE  ...yılı aşkın süer bu
+      metin  : malzemeyle
+      duyulan: malzeme ile
+  INSERT   ...ayaklanması adını taşıyordu ve
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...i kinci kısım darbe
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...halk i ktidarı ize
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...dağıtımını örgütleyen fiyat ve
+      metin  : iaşe
+      duyulan: iyaşe
+  REPLACE  ...filmin bütün görüntülerini çeken
+      metin  : horhe
+      duyulan: jorge
+  INSERT   ...şili de kalmıştı kasım
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...carmen bueno ile birlikte
+      metin  : pinoçet
+      duyulan: pinochet
+  REPLACE  ...in kendi ölümünü kaydeden
+      metin  : kamerası ile
+      duyulan: kamerasıyla
+  REPLACE  ...eleştirmenler tarafsız olmadığını halk
+      metin  : nin
+      duyulan: birliğinin
+  REPLACE  ...ülkesi uzun süer göremedi
+      metin  : pinoçet
+      duyulan: pinochet
+  INSERT   ...ele dolaşan kasetlerle izlenebildi
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...süer yer bulamadı guzman
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...konu alan belgesel çekti
+      metin  : çile
+      duyulan: chile
+  REPLACE  ...belgesel çekti çile la
+      metin  : memorya
+      duyulan: memoria
+  REPLACE  ...kadınları aynı kadrajda buluşturduğu
+      metin  : nostalhiya de
+      duyulan: nostalhiade
+  REPLACE  ...buluşturduğu nostalhiya de la
+      metin  : lus
+      duyulan: luz
+  INSERT   ...çıkış noktası hep aynıdır
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kamera ve paris gelen
+      metin  : koli filmle
+      duyulan: kolifilimle
+  ... ve 2 fark daha
+
+metinde olup DUYULMAYAN: 46 kelime | duyulup metinde OLMAYAN: 49
+bölme/birleşme farkı (hata değil, elendi): 23
+
+duyulan metin: film-2026-12-25.duyulan.txt

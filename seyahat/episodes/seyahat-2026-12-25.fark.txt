@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-25.mp3
+
+beklenen 1980 kelime | duyulan 1981 kelime | eşleşme %94.8
+sayı ifadesi: metinde 284, duyulanda 190  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...dedi ve ışık söküldü
+      metin  : kavşakta
+      duyulan: kavşak da
+  REPLACE  ...kocaman fallus resimleri var
+      metin  : bhutan
+      duyulan: butan
+  REPLACE  ...yeşile çalan durgunlukla kıvrılır
+      metin  : bhutanlılar
+      duyulan: butanlılar
+  REPLACE  ...gibi davranır hızlı olana
+      metin  : po çu
+      duyulan: pocho
+  REPLACE  ...nehir derler sakin olana
+      metin  : mo çu
+      duyulan: mocho
+  REPLACE  ...dev yapı durur punaka
+      metin  : zong
+      duyulan: zonk
+  REPLACE  ...zong yani punaka kalesi
+      metin  : zong
+      duyulan: zonk
+  REPLACE  ...arasında tibet gelip bugünkü
+      metin  : bhutan ı
+      duyulan: butanı
+  REPLACE  ...toplayan din adamı şabdrung
+      metin  : ngavang
+      duyulan: ingavang
+  INSERT   ...coğrafya kesinlikle akıllıca seçilmiş
+      metin  : (yok)
+      duyulan: i ki
+  REPLACE  ...ad tesadüf değil punaka
+      metin  : bhutan ın
+      duyulan: butanın
+  REPLACE  ...göç etmesi punaka nın
+      metin  : bhutan
+      duyulan: butan
+  REPLACE  ...ize yabancılar giremez şabdrung
+      metin  : ngavang
+      duyulan: engavang
+  REPLACE  ...giremez şabdrung ngavang namgyel
+      metin  : ın
+      duyulan: in
+  REPLACE  ...adım atabilir bu duvarlar
+      metin  : bhutan
+      duyulan: butan
+  INSERT   ...önemli anlarına tanıklık etti
+      metin  : (yok)
+      duyulan: doğum
+  INSERT   ...anlarına tanıklık etti aralık
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ülkenin ilk kralı ugyen
+      metin  : vangçuk
+      duyulan: wangchuk
+  REPLACE  ...ve bugün de süren
+      metin  : vangçuk
+      duyulan: wangchuk
+  INSERT   ...avluda başladı hükümet merkezi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ve ekim inde kral
+      metin  : jigme keser
+      duyulan: cigme kesar
+  REPLACE  ...kral jigme keser namgyel
+      metin  : vangçuk jetsun
+      duyulan: wangchuk cetsun
+  REPLACE  ...namgyel vangçuk jetsun pema
+      metin  : ile
+      duyulan: yla
+  INSERT   ...yüzyıllar içinde defalarca yandı
+      metin  : (yok)
+      duyulan: deki
+  INSERT   ...moloz yığınları tutar ekim
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...tutar ekim bu göllerden
+      metin  : lugge
+      duyulan: lüge
+  INSERT   ...bölümüne zarar verdi vadide
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...bu tuhaf geleneğin sahibi
+      metin  : bhutanlıların
+      duyulan: bu tanrıların
+  REPLACE  ...kutsal deli diye andığı
+      metin  : drukpa künle dir
+      duyulan: durukpa künledir
+  REPLACE  ...olarak benimsedi rivayete göer
+      metin  : drukpa
+      duyulan: durukpa
+  REPLACE  ...rivayete göer drukpa künle
+      metin  : punaka ile
+      duyulan: punakayla
+  REPLACE  ...olduğu yeer gömmüştür kuzeni
+      metin  : ngavang çogyal
+      duyulan: gavancogel
+  INSERT   ...kuzeni ngavang çogyal de
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...sahibi olamayan çiftler gelir
+      metin  : bhutan ın
+      duyulan: butağının
+  REPLACE  ...diz çöker rahip kutsal
+      metin  : deli ye
+      duyulan: deliğe
+  REPLACE  ...belki da utandırıcıdır ama
+      metin  : bhutanlı
+      duyulan: butanlı
+  REPLACE  ...resimlerin önünden geçer kutsal
+      metin  : deli nin
+      duyulan: deliğinin
+  REPLACE  ...kutsal deli nin mirası
+      metin  : bhutan ın
+      duyulan: butanın
+  REPLACE  ...ülkenin başkentine indirir timpu
+      metin  : bhutan ın
+      duyulan: butanın
+  REPLACE  ...başkenttir hikaye şöyle anlatılır
+      metin  : doksanların
+      duyulan: ların
+  ... ve 35 fark daha
+
+metinde olup DUYULMAYAN: 77 kelime | duyulup metinde OLMAYAN: 89
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: seyahat-2026-12-25.duyulan.txt

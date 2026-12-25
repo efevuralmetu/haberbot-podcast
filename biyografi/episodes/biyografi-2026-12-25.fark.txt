@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-25.mp3
+
+beklenen 2981 kelime | duyulan 3005 kelime | eşleşme %95.0
+sayı ifadesi: metinde 463, duyulanda 291  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...yok yılının ağustosunda utah
+      metin  : ın
+      duyulan: nın
+  REPLACE  ...taylor farnsworth koydular ailesi
+      metin  : mormon
+      duyulan: mormont
+  REPLACE  ...koydular ailesi mormon çiftçilerdendi
+      metin  : toprağı
+      duyulan: toprağa
+  REPLACE  ...verecekti küçük philo nun
+      metin  : makineleer
+      duyulan: makineleri
+  INSERT   ...ama asıl dönüm noktası
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...bu dergileri bulduğunda kendi
+      metin  : deyişiyle
+      duyulan: değişiyle
+  INSERT   ...ek dersler vermeye başlamıştı
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...vermeye başlamıştı başlarında gün
+      metin  : philo
+      duyulan: filo
+  REPLACE  ...çocuk hevesi olmadığını anlamıştı
+      metin  : philo
+      duyulan: filo
+  REPLACE  ...yıllar kolay geçmedi aile
+      metin  : utah taki provo ya
+      duyulan: yutataki provoya
+  REPLACE  ...taki provo ya döndü
+      metin  : philo
+      duyulan: filo
+  INSERT   ...ve laboratuvarları kullandı ama
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...öldü henüz yaşında olan
+      metin  : philo
+      duyulan: filo
+  INSERT   ...koyacak birileriydi o birileri
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...george everson ve leslie
+      metin  : gorrel
+      duyulan: gorel
+  REPLACE  ...yardımcı ararken genç farnsworth
+      metin  : ü
+      duyulan: u
+  REPLACE  ...aldılar akşam sohbet koyulaşınca
+      metin  : philo
+      duyulan: filo
+  REPLACE  ...asıl tutkusunu anlattı everson
+      metin  : ın
+      duyulan: un
+  INSERT   ...çok azdı aynı yıl
+      metin  : (yok)
+      duyulan: nın
+  REPLACE  ...azdı aynı yıl mayısında
+      metin  : philo
+      duyulan: filo
+  REPLACE  ...çalışan gençti everson ve
+      metin  : gorrel
+      duyulan: gorel
+  REPLACE  ...olduğunu biliyordu sonunda san
+      metin  : fransisko
+      duyulan: francisco
+  REPLACE  ...yatırımcılar dolar ayırdı ve
+      metin  : philo
+      duyulan: filo
+  REPLACE  ...laboratuvar sağladı adres san
+      metin  : fransisko
+      duyulan: francisco
+  REPLACE  ...adres san fransisko da
+      metin  : telegraph
+      duyulan: telegraf
+  REPLACE  ...depo binasıydı ama farnsworth
+      metin  : ün
+      duyulan: ın
+  REPLACE  ...işi yapmamış olmasına rağmen
+      metin  : philo
+      duyulan: filo
+  REPLACE  ...kimse daha önce yapmamıştı
+      metin  : philo
+      duyulan: filo
+  REPLACE  ...nun icadının kalbi image
+      metin  : dissector
+      duyulan: dissektor
+  REPLACE  ...tüpün ucunda ışığa duyarlı
+      metin  : maddeyle
+      duyulan: madde ile
+  INSERT   ...yapılıyordu patent başvurusu ocak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...odadaki görüntü olduğunun kanıtıydı
+      metin  : philo
+      duyulan: pillow
+  REPLACE  ...o kadar sakin değildi
+      metin  : gorrel e
+      duyulan: gorelle
+  REPLACE  ...kullanılmadan iletilmiş ilk görüntüydü
+      metin  : philo
+      duyulan: pillow
+  REPLACE  ...zaman dolar göreceklerini sordu
+      metin  : philo
+      duyulan: pillow
+  INSERT   ...ve işareti ekrana yansıttı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yapılan gösteriden sonra san
+      metin  : fransisko
+      duyulan: francisco
+  REPLACE  ...netleşti dumanı tüten sigara
+      metin  : pem
+      duyulan: pam
+  REPLACE  ...sonra hareketli film kareleri
+      metin  : pem
+      duyulan: pam
+  REPLACE  ...kareleri pem yıllar sonra
+      metin  : philo nun
+      duyulan: pillow un
+  ... ve 88 fark daha
+
+metinde olup DUYULMAYAN: 116 kelime | duyulup metinde OLMAYAN: 145
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: biyografi-2026-12-25.duyulan.txt

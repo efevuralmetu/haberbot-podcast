@@ -1,0 +1,118 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-25.mp3
+
+beklenen 2212 kelime | duyulan 2229 kelime | eşleşme %98.0
+sayı ifadesi: metinde 279, duyulanda 238  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...bulaştığı yüzyıldan beri biliniyordu
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...biliniyordu rus veteriner mstislav
+      metin  : novinski
+      duyulan: novinsky
+  REPLACE  ...başında alman hekim anton
+      metin  : ştiker
+      duyulan: stiker
+  REPLACE  ...bu tümöer bugün hala
+      metin  : ştiker
+      duyulan: stiker
+  INSERT   ...virüs arandı bulunamadı cevap
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...öbür köpeğin dokusundaki küçük
+      metin  : sıyrıklara
+      duyulan: sıyırıklara
+  REPLACE  ...bölünmeye devam ediyordu başka
+      metin  : deyişle
+      duyulan: değişle
+  INSERT   ...klon ne kadar yaşlıydı
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...yıllarda dünyanın yanından toplanan
+      metin  : (yok)
+      duyulan: ü
+  REPLACE  ...buluşuyor bu kanser yazının
+      metin  : icadıyla
+      duyulan: icadı ile
+  REPLACE  ...kalma stratejisi aslında ılımlı
+      metin  : asalağınki
+      duyulan: asalaanki
+  REPLACE  ...daha karanlık hikaye başladı
+      metin  : tazmanya
+      duyulan: tasmania
+  REPLACE  ...olarak yaşamayan hayvan var
+      metin  : tazmanya
+      duyulan: tasmania
+  INSERT   ...yara izleri görmek olağandır
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...çevresel zehir kimyasal ama
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ama tazmanyalı araştırmacılar anne
+      metin  : maree pearse
+      duyulan: maer pierce
+  REPLACE  ...hayvanların doğasına kazınmış davranıştı
+      metin  : ısırmak
+      duyulan: isırmak
+  INSERT   ...nereden geldiği de araştırıldı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...de araştırıldı elizabeth murchison
+      metin  : ın
+      duyulan: un
+  REPLACE  ...aldığı çalışma tümörün kökeninin
+      metin  : şvan
+      duyulan: şivan
+  REPLACE  ...şvan hücreleri olduğunu gösterdi
+      metin  : şvan
+      duyulan: şivan
+  REPLACE  ...çok genç klondu muhtemelen
+      metin  : doksanlardan
+      duyulan: lardan
+  INSERT   ...çöktü bazı yerlerde kayıp
+      metin  : (yok)
+      duyulan: ı
+  INSERT   ...olarak canavar nüfusunun yaklaşık
+      metin  : (yok)
+      duyulan: inin
+  INSERT   ...ediliyor uluslararası doğa koruma
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...nesli tehlikede olan hayvanlar
+      metin  : listesine
+      duyulan: listesini
+  INSERT   ...döneceğiz hikaye burada bitmedi
+      metin  : (yok)
+      duyulan: ki te
+  REPLACE  ...erkek canavardan türemişti hücrelerinde
+      metin  : y
+      duyulan: yay
+  REPLACE  ...uzanan sığ kumluklarda yaşayan
+      metin  : mya
+      duyulan: muya
+  INSERT   ...boyunca dalga dalga ilerliyordu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kısmı okyanusları aşmış kuzey
+      metin  : yarımküer deki
+      duyulan: yarım küredeki
+  REPLACE  ...sergiler bağışıklık hücreleri sürekli
+      metin  : devriye
+      duyulan: devreye
+  REPLACE  ...aşmanın yollarını bulmuş hücrelerdir
+      metin  : tazmanya
+      duyulan: azmanya
+  INSERT   ...genomunda hızlı değişimler saptandı
+      metin  : (yok)
+      duyulan: kiki da
+  REPLACE  ...köpeğin kanseri olarak sürüyor
+      metin  : nöron bilim de
+      duyulan: neuron bilimde
+
+metinde olup DUYULMAYAN: 26 kelime | duyulup metinde OLMAYAN: 41
+bölme/birleşme farkı (hata değil, elendi): 7
+
+duyulan metin: bilim-2026-12-25.duyulan.txt

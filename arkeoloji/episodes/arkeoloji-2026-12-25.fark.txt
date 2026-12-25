@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-25.mp3
+
+beklenen 2834 kelime | duyulan 2873 kelime | eşleşme %95.3
+sayı ifadesi: metinde 412, duyulanda 302  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...çok başka biçimde okudu
+      metin  : (yok)
+      duyulan: müzik
+  REPLACE  ...biçimde okudu yazında kuzey
+      metin  : irağın
+      duyulan: irak ın
+  REPLACE  ...amerikalı arkeolog büyük zap
+      metin  : irmağı na
+      duyulan: ırmağına
+  REPLACE  ...zagros sıradağlarının kolu olan
+      metin  : bradost dağları nın
+      duyulan: brados dağlarının
+  REPLACE  ...kadar genişti arkeologun adı
+      metin  : ralf
+      duyulan: ralph
+  REPLACE  ...arkeologun adı ralf solekki
+      metin  : ydi
+      duyulan: idi
+  DELETE   ...ydi brooklyn de doğmuş
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...gittiğini fark etti en
+      metin  : üstte
+      duyulan: üste
+  REPLACE  ...kullandığı anlamına geliyordu solekki
+      metin  : şanidar a
+      duyulan: şanidara den
+  INSERT   ...solekki şanidar a sonra
+      metin  : (yok)
+      duyulan: te de
+  INSERT   ...sonra ve son olarak
+      metin  : (yok)
+      duyulan: ta
+  INSERT   ...korumuş hem de ezmişti
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...yığınlarının ezilmiş yetişkin buldu
+      metin  : (yok)
+      duyulan: ta
+  REPLACE  ...ize avuç topraktan çıkan
+      metin  : mikroskobik
+      duyulan: mikroskopik
+  INSERT   ...bilinen adamla başlar şanidar
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yerindeydi ekip kendi aralarında
+      metin  : nandy
+      duyulan: nandi
+  INSERT   ...çıktı şanidar öldüğünde yaklaşık
+      metin  : (yok)
+      duyulan: lı
+  INSERT   ...kullandığına işaret ediyor olabilir
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...işaret ediyor olabilir antropologlar
+      metin  : erik
+      duyulan: eric
+  REPLACE  ...antropologlar erik trinkaus ile
+      metin  : sebastyen vilot
+      duyulan: sebastian willott
+  REPLACE  ...yalnız bırakılmamıştı trinkaus ile
+      metin  : vilot nin
+      duyulan: willott ın
+  INSERT   ...hafta daha yaşadığını gösteriyordu
+      metin  : (yok)
+      duyulan: grubun da
+  INSERT   ...bırakabilirdi kesin olan şanidar
+      metin  : (yok)
+      duyulan: ün
+  INSERT   ...haftalarda da yanındaydı şanidar
+      metin  : (yok)
+      duyulan: in
+  INSERT   ...için soruldu o iskelet
+      metin  : (yok)
+      duyulan: taki
+  INSERT   ...kazı mevsiminde ortaya çıktı
+      metin  : (yok)
+      duyulan: ta
+  REPLACE  ...görünen şey yaptı şanidar
+      metin  : dördün
+      duyulan: ün
+  REPLACE  ...paris e polen uzmanı
+      metin  : arlet lörua guran
+      duyulan: arlette leroy gourand
+  REPLACE  ...lörua guran a gönderildi
+      metin  : lörua guran mikroskobunun
+      duyulan: leroy gourand mikroskopunun
+  REPLACE  ...taşınmış polenler vardı şanidar
+      metin  : dördün
+      duyulan: ün
+  REPLACE  ...bazı kümeler çiçeğin polen
+      metin  : keseciğinin
+      duyulan: keseceğinin
+  REPLACE  ...türü olan efedra vardı
+      metin  : lörua guran
+      duyulan: loroa gurán
+  REPLACE  ...karşıladı ayrıca listedeki bitkilerin
+      metin  : birçoğunun
+      duyulan: çoğunun
+  INSERT   ...dileğiydi solekki bu fikri
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...verdiği kitabında geniş okur
+      metin  : kitlesine
+      duyulan: kitlesini
+  REPLACE  ...geniş okur kitlesine anlattı
+      metin  : lörua guran da
+      duyulan: loroa guranda
+  INSERT   ...lörua guran da analizini
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...olup olmadığını da sorguladı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kazı notlarında da şanidar
+      metin  : dördün
+      duyulan: ün
+  REPLACE  ...kış hazırlığının kalıntısı olabilirdi
+      metin  : lörua guran ın
+      duyulan: luruagura nın
+  ... ve 44 fark daha
+
+metinde olup DUYULMAYAN: 76 kelime | duyulup metinde OLMAYAN: 118
+bölme/birleşme farkı (hata değil, elendi): 24
+
+duyulan metin: arkeoloji-2026-12-25.duyulan.txt

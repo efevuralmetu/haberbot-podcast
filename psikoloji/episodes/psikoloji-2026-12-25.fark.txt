@@ -1,0 +1,61 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-25.mp3
+
+beklenen 1448 kelime | duyulan 1453 kelime | eşleşme %98.3
+sayı ifadesi: metinde 165, duyulanda 152  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...chicago üniversitesi nden psikolog
+      metin  : kristofır şi
+      duyulan: christopher shi
+  INSERT   ...kristofır şi ve ekibinin
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...yürümeyi tercih edenler yalnızca
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...değişti uzak masaya yürüyenler
+      metin  : (yok)
+      duyulan: a
+  REPLACE  ...söylüyor çikolatalar eşit derecede
+      metin  : çekiciyze
+      duyulan: çekici ize
+  DELETE   ...ama artık bahane var
+      metin  : öbür
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...çikolata o gerekçeyi sağladı
+      metin  : şi
+      duyulan: shi
+  REPLACE  ...kalkıyoruz bu ilk bakışta
+      metin  : laboratuvara
+      duyulan: laboratuara
+  INSERT   ...daha çarpıcı çalışma da
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...yalnız kaldıkları dakikada erkeklerin
+      metin  : (yok)
+      duyulan: si
+  INSERT   ...kaldıkları dakikada erkeklerin kadınların
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...söylüyor boşluk birçoğumuz için
+      metin  : nötr
+      duyulan: nö tür
+  INSERT   ...seçilmiş küçük iş olabilir
+      metin  : (yok)
+      duyulan: notta
+  REPLACE  ...değersizlik hissi uyandırıyor ama
+      metin  : şi
+      duyulan: şii
+  REPLACE  ...aslında hiç gerekmeyen koşuşturma
+      metin  : kristofır şi nin
+      duyulan: christopher sheen in
+  REPLACE  ...yürüyüşü kaçıştan yolculuğa dönüştürür
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 12 kelime | duyulup metinde OLMAYAN: 20
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: psikoloji-2026-12-25.duyulan.txt

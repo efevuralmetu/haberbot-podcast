@@ -1,0 +1,133 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: history-2026-12-25.mp3
+
+beklenen 4189 kelime | duyulan 4183 kelime | eşleşme %99.0
+sayı ifadesi: metinde 211, duyulanda 140  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...say the same word
+      metin  : ciciri
+      duyulan: cituary
+  DELETE   ...him down in the
+      metin  : sixties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...most famous member frederick
+      metin  : the
+      duyulan: ii
+  REPLACE  ...son of king henry
+      metin  : the
+      duyulan: iii
+  REPLACE  ...the end pope urban
+      metin  : the
+      duyulan: iv
+  REPLACE  ...brother of king louis
+      metin  : the
+      duyulan: ix
+  REPLACE  ...same as taking it
+      metin  : frederick
+      duyulan: pope
+  REPLACE  ...of the hohenstaufen line
+      metin  : conradin
+      duyulan: conradine
+  REPLACE  ...he was defeated at
+      metin  : tagliacozzo
+      duyulan: taglia codso
+  REPLACE  ...the french and the
+      metin  : provençals
+      duyulan: provinçals
+  REPLACE  ...the byzantine emperor michael
+      metin  : the
+      duyulan: viii
+  REPLACE  ...was looking for support
+      metin  : in
+      duyulan: during
+  REPLACE  ...in another frenchman martin
+      metin  : the
+      duyulan: iv
+  REPLACE  ...his time king peter
+      metin  : the
+      duyulan: iii
+  REPLACE  ...aragon peter s wife
+      metin  : constance
+      duyulan: constans
+  REPLACE  ...court was john of
+      metin  : procida
+      duyulan: presida
+  REPLACE  ...in later centuries john
+      metin  : travelled
+      duyulan: traveled
+  REPLACE  ...mood rested tense ground
+      metin  : charles
+      duyulan: people
+  REPLACE  ...a french sergeant named
+      metin  : drouet
+      duyulan: drew a
+  REPLACE  ...violence in which the
+      metin  : anger a
+      duyulan: angara
+  REPLACE  ...cosmopolitan port city genoese
+      metin  : pisans
+      duyulan: pisanes
+  REPLACE  ...chickpea chichiri that soft
+      metin  : ch
+      duyulan: che
+  REPLACE  ...out as something like
+      metin  : shishiri
+      duyulan: chichiri
+  REPLACE  ...something like shishiri or
+      metin  : sisiri
+      duyulan: siciri
+  REPLACE  ...was the frenchman martin
+      metin  : the
+      duyulan: iv
+  DELETE   ...the elected with charles
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  DELETE   ...comparatively better under charles
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  DELETE   ...taxes gathered from charles
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...women named dina and
+      metin  : clarenza
+      duyulan: clerenza
+  DELETE   ...siege dragged and charles
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...august he landed at
+      metin  : trapani
+      duyulan: trepani
+  REPLACE  ...relief to constantinople michael
+      metin  : the
+      duyulan: viii
+  REPLACE  ...s admiral roger of
+      metin  : lauria
+      duyulan: loria
+  REPLACE  ...death did not end
+      metin  : it
+      duyulan: at
+  REPLACE  ...s lifetime pope martin
+      metin  : the
+      duyulan: iv
+  REPLACE  ...a reality king philip
+      metin  : the
+      duyulan: iii
+  REPLACE  ...anagni in king james
+      metin  : the
+      duyulan: ii
+  REPLACE  ...the peace signed at
+      metin  : caltabellotta
+      duyulan: caltabellata
+  REPLACE  ...by an entirely different
+      metin  : route
+      duyulan: rote
+  REPLACE  ...today s episode of
+      metin  : nöron tarih
+      duyulan: neurontaer
+
+metinde olup DUYULMAYAN: 42 kelime | duyulup metinde OLMAYAN: 37
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: history-2026-12-25.duyulan.txt

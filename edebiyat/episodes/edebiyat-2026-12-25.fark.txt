@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-25.mp3
+
+beklenen 1634 kelime | duyulan 1623 kelime | eşleşme %94.7
+sayı ifadesi: metinde 161, duyulanda 137  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...sürüler önde atlılar yanda
+      metin  : kadınlar
+      duyulan: kızınlar
+  REPLACE  ...kışın kozan ve çevresinin
+      metin  : ovalarında
+      duyulan: obalarında
+  REPLACE  ...gerçek adının veli olduğu
+      metin  : babasının
+      duyulan: obasının
+  REPLACE  ...deyişler vardır öte yanda
+      metin  : kahramanlık
+      duyulan: zamanlık
+  DELETE   ...at kılıç mızrak dağ
+      metin  : yol
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...toroslar ın derinliklerine pek
+      metin  : uzanamıyordu
+      duyulan: düşünüyordu
+  DELETE   ...kalma özgürlüktü dadaloğlu nun
+      metin  : şiiri
+      duyulan: (YOK — atlanmış)
+  INSERT   ...doğrusu çadırının eteğini çalacaktı
+      metin  : (yok)
+      duyulan: lı
+  REPLACE  ...yıllarda uzunyayla da yeni
+      metin  : komşular
+      duyulan: kurular
+  REPLACE  ...rus baskısıyla sürülen binlerce
+      metin  : çerkes
+      duyulan: çerkez
+  REPLACE  ...köy kuruyordu i ki
+      metin  : taraf da
+      duyulan: tarafta
+  REPLACE  ...acısını taşıyor öteki elinden
+      metin  : gitmekte
+      duyulan: çekti
+  REPLACE  ...elinden gitmekte olan yurdu
+      metin  : savunuyordu
+      duyulan: savunuyor
+  INSERT   ...sokulması gerektiğinin yeni kanıtıydı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yani o zamanki adıyla
+      metin  : gavur
+      duyulan: gabur
+  REPLACE  ...gönderilecekti bu kuvvetin adı
+      metin  : fırka
+      duyulan: fırkayı
+  REPLACE  ...kuvvetin adı fırka i
+      metin  : islahiye ydi
+      duyulan: slahiye idi
+  REPLACE  ...kalemidir fırka nın amacı
+      metin  : başlıkta
+      duyulan: da
+  REPLACE  ...sürülecek nüfus sayılacaktı bugün
+      metin  : gaziantebe
+      duyulan: gaziantep e
+  REPLACE  ...bugün gaziantebe bağlı i
+      metin  : slahiye
+      duyulan: srahiye
+  REPLACE  ...değildi hayvanların yazın serin
+      metin  : otlağa
+      duyulan: otlığa
+  INSERT   ...mızrak ucunu anlatır ve
+      metin  : (yok)
+      duyulan: ödülü
+  REPLACE  ...dağların yolunu bu yaylaların
+      metin  : çimenini
+      duyulan: yolunu
+  DELETE   ...bizzat ne yaptığını kesin
+      metin  : olarak
+      duyulan: (YOK — atlanmış)
+  DELETE   ...nın ardından avşarlar için
+      metin  : yeni
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...obalar kozan ve çevresinin
+      metin  : ovalarında
+      duyulan: obalarında
+  DELETE   ...obalar hastalıkla kırıldı hayvanlar
+      metin  : telef
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...kayseri nin pınarbaşı ve
+      metin  : sarız
+      duyulan: sarıs
+  REPLACE  ...de aslında bu kaybın
+      metin  : içinden
+      duyulan: yerden
+  REPLACE  ...söyledi sözleri kağıda değil
+      metin  : belleğe
+      duyulan: belleye
+  REPLACE  ...kaydedildi avşar obalarında kuşaktan
+      metin  : kuşağa
+      duyulan: kuşağı
+  DELETE   ...bazı şiirlerin gerçekten mı
+      metin  : ait
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...bu sözleri derlemeye başladı
+      metin  : fuad
+      duyulan: fuat
+  DELETE   ...farklı biçimlerde sahiplendi kimisi
+      metin  : boy
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...karşıt görüşlerin ağzında aynı
+      metin  : coşkuyla
+      duyulan: okuyla
+  REPLACE  ...iskanı yayla yolunun kapanması
+      metin  : dağla
+      duyulan: bağla
+  REPLACE  ...güneyden gelen kervanları görmez
+      metin  : toroslar ın geçitlerinden
+      duyulan: torosların evlerinden
+  REPLACE  ...kasabalar kalabalık yollar asfalt
+      metin  : fırka
+      duyulan: fırkayı
+  REPLACE  ...yollar asfalt fırka i
+      metin  : islahiye
+      duyulan: slahiye
+  INSERT   ...hafızası kağıda geçmeden önce
+      metin  : (yok)
+      duyulan: yıl
+  ... ve 2 fark daha
+
+metinde olup DUYULMAYAN: 44 kelime | duyulup metinde OLMAYAN: 39
+bölme/birleşme farkı (hata değil, elendi): 27
+
+duyulan metin: edebiyat-2026-12-25.duyulan.txt

@@ -1,0 +1,70 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-25.mp3
+
+beklenen 3349 kelime | duyulan 3354 kelime | eşleşme %99.2
+sayı ifadesi: metinde 139, duyulanda 114  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...in the russian veterinarian
+      metin  : mstislav
+      duyulan: mestislav
+  REPLACE  ...the tasmanian researchers anne
+      metin  : maree pearse
+      duyulan: marie peirce
+  DELETE   ...few years befoer the
+      metin  : nineties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the devils so vulnerable
+      metin  : dogs
+      duyulan: devils
+  REPLACE  ...soft shel clam called
+      metin  : mya arenaria
+      duyulan: maya orinaria
+  REPLACE  ...kind of leukemia the
+      metin  : outbreaks
+      duyulan: outbreak
+  REPLACE  ...of living things earth
+      metin  : develop
+      duyulan: developed
+  REPLACE  ...none of those cancers
+      metin  : outlive
+      duyulan: outlived
+  REPLACE  ...display them the surface
+      metin  : immune
+      duyulan: human
+  REPLACE  ...they aer no longer
+      metin  : read
+      duyulan: red
+  REPLACE  ...young in some devils
+      metin  : tumours
+      duyulan: tumors
+  REPLACE  ...early reproduction meanwhile conservation
+      metin  : programmes
+      duyulan: programs
+  REPLACE  ...the tumor have been
+      metin  : trialled
+      duyulan: trialed
+  REPLACE  ...not the cancer cel
+      metin  : known
+      duyulan: some
+  INSERT   ...of the immune system
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...this question how do
+      metin  : tumours
+      duyulan: tumors
+  REPLACE  ...ago aer stil dividing
+      metin  : civilisations
+      duyulan: cells
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+  INSERT   ...in a new story
+      metin  : (yok)
+      duyulan: bye bye
+
+metinde olup DUYULMAYAN: 20 kelime | duyulup metinde OLMAYAN: 22
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: science-2026-12-25.duyulan.txt

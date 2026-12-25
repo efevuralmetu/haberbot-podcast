@@ -1,0 +1,52 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-25.mp3
+
+beklenen 3518 kelime | duyulan 3524 kelime | eşleşme %99.5
+sayı ifadesi: metinde 128, duyulanda 101  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...the research he gathered
+      metin  : (yok)
+      duyulan: this
+  INSERT   ...wil make you better
+      metin  : (yok)
+      duyulan: then
+  REPLACE  ...community the principle of
+      metin  : live
+      duyulan: lev
+  INSERT   ...true retreat lies within
+      metin  : (yok)
+      duyulan: dead
+  REPLACE  ...the year is the
+      metin  : nizamiyya
+      duyulan: nizamiya
+  REPLACE  ...to or question is
+      metin  : uzla
+      duyulan: uzzlah
+  REPLACE  ...teaching again at the
+      metin  : nizamiyya
+      duyulan: nizamiyah
+  REPLACE  ...the principles attributed to
+      metin  : abdulkhaliq ghijduwani
+      duyulan: abdul kalik gujwani
+  REPLACE  ...the naqshbandi path is
+      metin  : khalwat dar anjuman
+      duyulan: kalwat daran juman
+  REPLACE  ...that explains the night
+      metin  : scene
+      duyulan: seen
+  INSERT   ...to them from outside
+      metin  : (yok)
+      duyulan: that
+  REPLACE  ...belongs to no they
+      metin  : promize
+      duyulan: promized
+  REPLACE  ...themselves the state that
+      metin  : ghijduvani
+      duyulan: gijdovani
+
+metinde olup DUYULMAYAN: 12 kelime | duyulup metinde OLMAYAN: 17
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: philosophy-2026-12-25.duyulan.txt

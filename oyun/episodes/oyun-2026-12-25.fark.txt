@@ -1,0 +1,127 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-25.mp3
+
+beklenen 1704 kelime | duyulan 1705 kelime | eşleşme %96.2
+sayı ifadesi: metinde 172, duyulanda 149  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...daha çok atari salonlarındaki
+      metin  : jetonlu
+      duyulan: cetonlu
+  REPLACE  ...adı japonya da rockman
+      metin  : di
+      duyulan: dı
+  REPLACE  ...ve rol yani rock
+      metin  : and
+      duyulan: n
+  REPLACE  ...iyi kalpli bilim insanı
+      metin  : doktor
+      duyulan: dr
+  REPLACE  ...diye robotlar üretmiştir rakibi
+      metin  : doktor wily
+      duyulan: dr willy
+  REPLACE  ...topa dönüşür oyunun asıl
+      metin  : yeniliği
+      duyulan: yenili
+  REPLACE  ...oyuncu karşısındaki patronu yani
+      metin  : cut man guts man ice man bomb man fier man
+      duyulan: cutman godman iceman bombman fireman
+  INSERT   ...bulmaca sunuluyordu rockman aralık
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...anlatılana göer şirket rockman
+      metin  : in
+      duyulan: ın
+  REPLACE  ...önceliği oydu ama kesin
+      metin  : yasak da
+      duyulan: yasakta
+  REPLACE  ...ize masalarına dönüp rockman
+      metin  : in
+      duyulan: ın
+  REPLACE  ...i lk değişiklik puan
+      metin  : sistemiydi
+      duyulan: sistemi idi
+  REPLACE  ...yenildiğinde ekranda ızgara beliriyor
+      metin  : ızgaranın
+      duyulan: izgaranın
+  INSERT   ...bulunuyordu ekip bu sayıyı
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...fikirleri gönderilmesini istedi yarışmaya
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...de istiyordu ses tarafında
+      metin  : takaşi tateişi
+      duyulan: takashi tateishi
+  REPLACE  ...müzik yazmak ustalık isterdi
+      metin  : tateişi
+      duyulan: tateishi
+  REPLACE  ...çıkmayan parçalar yazdı özellikle
+      metin  : doktor wily
+      duyulan: dr willy
+  REPLACE  ...tamamlandı rockman japonya da
+      metin  : doktor wily
+      duyulan: dr willy
+  INSERT   ...gizemi alt başlığıyla aralık
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...oyun dünya genelinde yaklaşık
+      metin  : nokta
+      duyulan: (YOK — atlanmış)
+  INSERT   ...satıyordu oyuncular mega man
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ışınlardan kaçarken nefesinizi tutuyordunuz
+      metin  : heat
+      duyulan: heyat
+  REPLACE  ...oyuncunun gözdesi oldu ayrıca
+      metin  : doktor
+      duyulan: dr
+  INSERT   ...ki yaklaşık yıl sonra
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yıl sonra japonya da
+      metin  : air man i
+      duyulan: aynı
+  INSERT   ...örneğiydi bu mega man
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...ekranı ve en sonda
+      metin  : doktor wily
+      duyulan: dr willy
+  INSERT   ...geldi capcom mega man
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...yeşil ışık yaktı ve
+      metin  : nes
+      duyulan: nenes
+  INSERT   ...oyun geldi mega man
+      metin  : (yok)
+      duyulan: den
+  INSERT   ...mega man mega man
+      metin  : (yok)
+      duyulan: ya
+  INSERT   ...yeni oyun mega man
+      metin  : (yok)
+      duyulan: nin
+  INSERT   ...göstergesi capcom un kendisinin
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...dönemi olan mega man
+      metin  : (yok)
+      duyulan: nin
+  INSERT   ...gelmişti bugün mega man
+      metin  : (yok)
+      duyulan: ye
+  REPLACE  ...hafızasına kalıcı olarak işlendi
+      metin  : nöron oyun da
+      duyulan: neuron oyunda
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 42 kelime | duyulup metinde OLMAYAN: 50
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: oyun-2026-12-25.duyulan.txt

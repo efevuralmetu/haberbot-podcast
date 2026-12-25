@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-25.mp3
+
+beklenen 2836 kelime | duyulan 2846 kelime | eşleşme %93.8
+sayı ifadesi: metinde 360, duyulanda 238  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...dağıtan bizans imparatoru vardı
+      metin  : (yok)
+      duyulan: lı
+  REPLACE  ...kurmuştu ardından tahta alman
+      metin  : hohenştaufen
+      duyulan: hohenstaufen
+  REPLACE  ...hanedanın en ünlü üyesi
+      metin  : i kinci fridrih
+      duyulan: fridri
+  REPLACE  ...tutan imparator roma yı
+      metin  : yandan kıskaca alıyordu fridrih
+      duyulan: andan kıskacalıyordu fridri de
+  REPLACE  ...kararlı uzattı fransa kralı
+      metin  : lui
+      duyulan: louis
+  REPLACE  ...lui nin küçük kardeşi
+      metin  : anju kontu şarl a şarl
+      duyulan: anjou conte charla char
+  REPLACE  ...oğlu manfred hüküm sürüyordu
+      metin  : şarl
+      duyulan: char nın
+  INSERT   ...ve hafta sonra şubat
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...i ki yıl sonra
+      metin  : hohenştaufen
+      duyulan: hohenstaufen
+  REPLACE  ...tacı geri almaya çalıştı
+      metin  : talyakotso
+      duyulan: de talia cotso
+  REPLACE  ...derin şaşkınlık yarattı böylece
+      metin  : şarl
+      duyulan: char
+  REPLACE  ...şarl güney i talya
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...zafer adaya istikrar getirmedi
+      metin  : şarl
+      duyulan: char
+  REPLACE  ...mülkleri yeni gelenleer dağıtıldı
+      metin  : şarl
+      duyulan: char
+  REPLACE  ...kadar parayla ne yapılıyordu
+      metin  : şarl
+      duyulan: char
+  INSERT   ...i talya da değildi
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...palaiologos haçlıların elinde yarım
+      metin  : (yok)
+      duyulan: yıl
+  REPLACE  ...imparatoru ize destek arıyordu
+      metin  : şarl
+      duyulan: char de
+  REPLACE  ...katolik kiliselerinin birleşmesi umuduyla
+      metin  : şarl
+      duyulan: char
+  INSERT   ...umudu ustalıkla besledi ama
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...aynı yıl orvieto da
+      metin  : şarl
+      duyulan: char
+  REPLACE  ...pedro pedro nun karısı
+      metin  : konstanza
+      duyulan: constanza
+  REPLACE  ...kızıydı yani aragon sarayı
+      metin  : hohenştaufen
+      duyulan: hohenstaufen
+  REPLACE  ...hekimi ve devlet adamı
+      metin  : procidalı
+      duyulan: projidalı
+  REPLACE  ...diplomatik temaslar gerçekten vardı
+      metin  : mihail
+      duyulan: mihaili
+  REPLACE  ...süslü küçük kilize vardı
+      metin  : santo spirito
+      duyulan: santos spiritu
+  REPLACE  ...kutsal ruh kilisesi paskalya
+      metin  : pazartesisi
+      duyulan: pazartesi
+  REPLACE  ...havası gergin zemine kurulmuştu
+      metin  : şarl
+      duyulan: charles
+  REPLACE  ...akşam grup fransız da
+      metin  : şenliğe
+      duyulan: şenli ye
+  REPLACE  ...mesafeyle karşıladı olayı aktaran
+      metin  : kaynakların
+      duyulan: çocukların
+  REPLACE  ...aktaran kaynakların özü şöyledir
+      metin  : druve
+      duyulan: drew
+  REPLACE  ...içinde kilisenin önündeki fransızların
+      metin  : hiçbiri
+      duyulan: ilk
+  REPLACE  ...kapılarda bekleyenler aynı haberi
+      metin  : taşıdı
+      duyulan: yaptı
+  REPLACE  ...ve kocanın öfkesiydi hiçbir
+      metin  : komplocu
+      duyulan: çocuğu
+  REPLACE  ...sokaklarında yaşananlar şehrin yıllardır
+      metin  : biriktirdiği
+      duyulan: ettirdiği
+  REPLACE  ...değildi fransız rahipler ve
+      metin  : keşişler
+      duyulan: işler
+  DELETE   ...tamamen silinmişti bu kargaşanın
+      metin  : içinde
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...söylenir kelimenin içindeki o
+      metin  : yumuşak çe
+      duyulan: yumuşakça
+  DELETE   ...ya da sisiri gibi
+      metin  : şeye
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...sınavı olayın en çok
+      metin  : bilinen
+      duyulan: belgelen
+  ... ve 70 fark daha
+
+metinde olup DUYULMAYAN: 126 kelime | duyulup metinde OLMAYAN: 135
+bölme/birleşme farkı (hata değil, elendi): 29
+
+duyulan metin: tarih-2026-12-25.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-25.mp3
+
+beklenen 2274 kelime | duyulan 2265 kelime | eşleşme %94.2
+sayı ifadesi: metinde 244, duyulanda 205  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...isim yok yıl önce
+      metin  : gazzali
+      duyulan: gazali
+  REPLACE  ...olmadığın değil yalnızlığını kimin
+      metin  : seçtiği
+      duyulan: seçtiğini
+  REPLACE  ...devletleri nin başhekimi vivek
+      metin  : murthy
+      duyulan: murty
+  REPLACE  ...murthy yılında yayımladığı resmi
+      metin  : uyarıyla
+      duyulan: uyarı ile
+  INSERT   ...söyledi dünya sağlık örgütü
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...olduğunu açıkladı i ngilteer
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...açıkladı i ngilteer japonya
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yalnızca içgüdüyle yaşamaz konuşur
+      metin  : iyiyi
+      duyulan: iyi
+  REPLACE  ...tedavi değil insan olmaktan
+      metin  : şekilde
+      duyulan: önde
+  INSERT   ...çıkmaktır ama aristoteles yaklaşık
+      metin  : (yok)
+      duyulan: yıl
+  REPLACE  ...sokaklarında yaşayan başka düşünür
+      metin  : stoacı
+      duyulan: stoğacı
+  REPLACE  ...başka düşünür stoacı filozof
+      metin  : seneka
+      duyulan: seneca
+  REPLACE  ...seneka madalyonun öbür gösterdi
+      metin  : seneka
+      duyulan: seneca
+  REPLACE  ...genç yazdığı ve bugün
+      metin  : lukilius
+      duyulan: lucilius
+  REPLACE  ...coşkuyla izleyen seyirci kitlesi
+      metin  : seneka
+      duyulan: seneca
+  DELETE   ...eve döndüğünde kendini daha
+      metin  : hırslı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...gibi sürükler burada durup
+      metin  : seneka
+      duyulan: seneca
+  REPLACE  ...yanına al diyor yani
+      metin  : seneka
+      duyulan: seneca
+  REPLACE  ...panzehiridir daha da önemlisi
+      metin  : seneka
+      duyulan: seneca
+  REPLACE  ...biliyordu başka mektubunda ruhundaki
+      metin  : sıkıntıdan
+      duyulan: kutudan
+  REPLACE  ...çıkıp türlü huzur bulamayan
+      metin  : lukilius
+      duyulan: lucilius
+  REPLACE  ...iyi gelmemesine neden şaşırıyorsun
+      metin  : seneka
+      duyulan: seneca
+  REPLACE  ...eden şeyi bavulunda taşıyorsa
+      metin  : dağ
+      duyulan: daha
+  INSERT   ...da kurtaramaz aynı fikri
+      metin  : (yok)
+      duyulan: yıl
+  REPLACE  ...kez imparator dile getirdi
+      metin  : markus
+      duyulan: marcus
+  INSERT   ...dağlarda inziva yerleri aradığını
+      metin  : (yok)
+      duyulan: not
+  REPLACE  ...en sıkıntısız yer kendi
+      metin  : zihnidir
+      duyulan: zihniyidir
+  REPLACE  ...antik dünyanın başka okulu
+      metin  : epikürosçular
+      duyulan: epikrosçular
+  REPLACE  ...kalabalıktan gerçekten uzaklaşmayı seçmişti
+      metin  : epikuros
+      duyulan: epikros
+  REPLACE  ...ıssız değildi dostlarla doluydu
+      metin  : epikuros
+      duyulan: epikros
+  REPLACE  ...dışında var olamayacağını söylüyor
+      metin  : seneka
+      duyulan: seneca
+  REPLACE  ...olamayacağını söylüyor seneka kalabalığın
+      metin  : insanı
+      duyulan: insanını
+  REPLACE  ...seçilmiş dostların insanı iyileştirdiğini
+      metin  : markus
+      duyulan: marcus
+  REPLACE  ...asıl inzivanın içeride olduğunu
+      metin  : epikuros
+      duyulan: epikros
+  REPLACE  ...dostlarla dolu hayatı öneriyor
+      metin  : hiçbiri
+      duyulan: hiç
+  REPLACE  ...de bu soruya en
+      metin  : sistemli
+      duyulan: temli
+  REPLACE  ...alim oturuyor ebu hamid
+      metin  : gazzali
+      duyulan: gazali
+  REPLACE  ...yayılmış dışarıdan bakıldığında insanın
+      metin  : ulaşabileceği
+      duyulan: yapabileceği
+  REPLACE  ...ulaşabileceği şöhretin zirvesinde ama
+      metin  : gazzali
+      duyulan: gazali
+  DELETE   ...bedenine yansımış dili tutulmuş
+      metin  : ders veremez olmuş
+      duyulan: (YOK — atlanmış)
+  ... ve 55 fark daha
+
+metinde olup DUYULMAYAN: 109 kelime | duyulup metinde OLMAYAN: 96
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: felsefe-2026-12-25.duyulan.txt
