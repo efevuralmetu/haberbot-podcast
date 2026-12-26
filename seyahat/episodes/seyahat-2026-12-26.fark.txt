@@ -1,0 +1,127 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-26.mp3
+
+beklenen 1741 kelime | duyulan 1763 kelime | eşleşme %95.1
+sayı ifadesi: metinde 186, duyulanda 141  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yaşıyordu sabahın erken saatinde
+      metin  : ayvalığın
+      duyulan: ayvalık ın
+  REPLACE  ...eşiği aynı özenle temizler
+      metin  : ayvalığın
+      duyulan: ayvalık ın
+  REPLACE  ...karşılaşmadığı ama birbirinin izini
+      metin  : yıldır
+      duyulan: yüzyıldır
+  REPLACE  ...yani ayva ağaçları türkçe
+      metin  : ad
+      duyulan: at
+  INSERT   ...başlar anlatılan hikayeye göer
+      metin  : (yok)
+      duyulan: teki
+  REPLACE  ...geniş ayrıcalıklar tanıyan ferman
+      metin  : çıkarttırır
+      duyulan: çıkartır
+  INSERT   ...matbaası olan yer olur
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ilk büyük kırılma gelir
+      metin  : mora da
+      duyulan: de morada
+  REPLACE  ...yapılır zeytinlikler yeniden işlenir
+      metin  : ayvalığın
+      duyulan: ayvalık ın
+  REPLACE  ...kıyıyı yeniden altüst eder
+      metin  : ayvalığın
+      duyulan: ayvalık ın
+  INSERT   ...taşır alibey adası adını
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...civarda ilk direnişi örgütleyen
+      metin  : kuva yi
+      duyulan: kuvae
+  REPLACE  ...alır sonbaharında savaş biterken
+      metin  : ayvalığın
+      duyulan: ayvalık ın
+  REPLACE  ...ayvalık doğumlu yazar i
+      metin  : lias venezis tir
+      duyulan: lyas venezistir
+  INSERT   ...esir numarasıdır ardından ocak
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yaklaşık müslüman yer değiştirir
+      metin  : ayvalığın
+      duyulan: ayvalık ın
+  REPLACE  ...gelen müslüman aileler de
+      metin  : ayvalığa
+      duyulan: ayvalık a
+  REPLACE  ...baktığında terk ettiği adanın
+      metin  : siluetini
+      duyulan: silüetini
+  REPLACE  ...nın eteklerine kadar uzanan
+      metin  : gümüşi
+      duyulan: gümüşü
+  REPLACE  ...şehrin takvimi zeytinin takvimidir
+      metin  : mübadeleyle
+      duyulan: mübadele ile
+  REPLACE  ...kuyuların küplerin nasıl temizleneceğini
+      metin  : girit
+      duyulan: giritten
+  REPLACE  ...yerlerinden birinden gelmiştir böylece
+      metin  : ayvalığın
+      duyulan: ayvalık ın
+  REPLACE  ...bilinen yapı eskiden ayos
+      metin  : yoannis
+      duyulan: yohannes
+  REPLACE  ...ayos yoannis yani aziz
+      metin  : yuhanna
+      duyulan: yohanna
+  REPLACE  ...çınarlı cami ize ayos
+      metin  : yeoryos
+      duyulan: yorios
+  INSERT   ...terk edilmişlik yıkılmaktan kurtarır
+      metin  : (yok)
+      duyulan: ki
+  INSERT   ...hatırlatan anıtlara dönüşmüş durumda
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...ve bu zincirin halkaları
+      metin  : mübadeleyle
+      duyulan: mübadele ile
+  REPLACE  ...yemeğidir radika şevketibostan ebegümeci
+      metin  : arapsaçı
+      duyulan: arapsacı
+  REPLACE  ...pek dinlememiştir cundalı giritli
+      metin  : büyükanneyle
+      duyulan: büyüken ne ile
+  REPLACE  ...büyükanneyle hanya daki rum
+      metin  : büyükanne
+      duyulan: büyüken ne
+  INSERT   ...ortak hafızanın taş tanığıdır
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...katmanları yan yana durur
+      metin  : girit
+      duyulan: girid
+  REPLACE  ...yolculuğu merakla bazıları sessiz
+      metin  : hac
+      duyulan: haç
+  REPLACE  ...bazen gözyaşıyla çoğu zaman
+      metin  : kahveyle
+      duyulan: kahve ile
+  REPLACE  ...mutfakta birlikte pişirilen ot
+      metin  : yemeğiyle
+      duyulan: yemeği ile
+  REPLACE  ...hala aynı şeyi görüyor
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 34 kelime | duyulup metinde OLMAYAN: 55
+bölme/birleşme farkı (hata değil, elendi): 26
+
+duyulan metin: seyahat-2026-12-26.duyulan.txt

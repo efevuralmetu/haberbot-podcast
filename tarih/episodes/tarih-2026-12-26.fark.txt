@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-26.mp3
+
+beklenen 2645 kelime | duyulan 2668 kelime | eşleşme %95.2
+sayı ifadesi: metinde 285, duyulanda 211  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...giriyor omzunda taşıdığı şey
+      metin  : hristiyan
+      duyulan: hıristiyan
+  INSERT   ...bu kalıntılar yıl önce
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...ve kanlı yoldan gelinmişti
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...kadıköy e kadar gelmişti
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...pers topraklarının kalbine sürdü
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...farklı düşünüyordu bugün çoğunlukla
+      metin  : miafizit
+      duyulan: miafizid
+  REPLACE  ...değişim yaşanıyordu arap yarımadası
+      metin  : hz
+      duyulan: hazretleri
+  INSERT   ...ve dini çatı birleşmişti
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...komşuydu sınırı korumak için
+      metin  : gassani
+      duyulan: ghassani
+  REPLACE  ...çölün kapısı aralık kalmıştı
+      metin  : sonları ile
+      duyulan: sonlarıyla
+  REPLACE  ...ye girdi başlarında amr
+      metin  : ibn
+      duyulan: i bni
+  REPLACE  ...ibn el as yezid
+      metin  : ibn
+      duyulan: i bni
+  REPLACE  ...ibn ebi süfyan şurahbil
+      metin  : ibn
+      duyulan: i bni
+  REPLACE  ...hasene ve ebu ubeyde
+      metin  : ibn
+      duyulan: i bni
+  REPLACE  ...komutan daha geldi halid
+      metin  : ibn
+      duyulan: i bni
+  REPLACE  ...anlatılır yazında filistin de
+      metin  : ecnadeyn de
+      duyulan: ecmade yinde
+  REPLACE  ...pella şehri yakınlarında arapların
+      metin  : fahl
+      duyulan: fah
+  INSERT   ...yerde yenilgi daha geldi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...sorumlusu sakellarios unvanını taşıyan
+      metin  : teodoros
+      duyulan: theodoros
+  REPLACE  ...vardı gassani kralı cebele
+      metin  : ibn
+      duyulan: ibne
+  REPLACE  ...aradaydı bu ordunun büyüklüğü
+      metin  : yermüğün
+      duyulan: yermüy ün
+  INSERT   ...tartışmalı sorularından arap tarihçiler
+      metin  : (yok)
+      duyulan: den
+  INSERT   ...tarihçiler söz eder bazıları
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...üstündü ve bunu karşı
+      metin  : taraf da
+      duyulan: tarafta
+  REPLACE  ...güneyindeki cabiye ye eski
+      metin  : gassani
+      duyulan: gasani
+  REPLACE  ...golan topraklarının birleştiği yerde
+      metin  : şeria
+      duyulan: şeriya
+  REPLACE  ...bizans ordusu güneye ilerleyip
+      metin  : yermüğe
+      duyulan: yermü ye
+  REPLACE  ...genel komutan ebu ubeyde
+      metin  : ydi
+      duyulan: idi
+  REPLACE  ...meydanındaki asıl yönetimi halid
+      metin  : ibn
+      duyulan: i bn i
+  REPLACE  ...nin aktardığına göer birlikleri
+      metin  : arapçada kürdus
+      duyulan: arapça da kürdüs
+  REPLACE  ...yaklaşık kişilik ila küçük
+      metin  : bölüğe
+      duyulan: bölüye
+  REPLACE  ...karısının kızının bakması gerekirdi
+      metin  : yermüğün
+      duyulan: yermü n
+  REPLACE  ...bizans ın ağır süvarisi
+      metin  : katafrakt
+      duyulan: katafrak
+  REPLACE  ...ve muaviye nin annesi
+      metin  : hind
+      duyulan: hint
+  REPLACE  ...halid in komutanlarından dırar
+      metin  : ibn
+      duyulan: i bni
+  REPLACE  ...ın ermeni birlikleri ve
+      metin  : hristiyan
+      duyulan: hıristiyan
+  REPLACE  ...bakalım batı tarafında arkalarında
+      metin  : rukkad
+      duyulan: rukkat
+  REPLACE  ...arkalarında rukkad vadisi uzanıyordu
+      metin  : rukkad yermüğe
+      duyulan: rukkat yermüye
+  REPLACE  ...uçurumlarla çevrili vadi bu
+      metin  : vadiyi
+      duyulan: vadiye
+  REPLACE  ...yoluydu günün gecesinde halid
+      metin  : dırar ibn
+      duyulan: drar i bni
+  ... ve 28 fark daha
+
+metinde olup DUYULMAYAN: 65 kelime | duyulup metinde OLMAYAN: 97
+bölme/birleşme farkı (hata değil, elendi): 28
+
+duyulan metin: tarih-2026-12-26.duyulan.txt

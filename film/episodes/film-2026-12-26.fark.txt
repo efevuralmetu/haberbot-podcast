@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-26.mp3
+
+beklenen 1989 kelime | duyulan 1974 kelime | eşleşme %94.8
+sayı ifadesi: metinde 207, duyulanda 168  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kalkmamıştır adam william fox
+      metin  : tur
+      duyulan: dur
+  REPLACE  ...zlediği film alman yönetmen
+      metin  : fridrih vilhelm
+      duyulan: friedrich wilhelm
+  REPLACE  ...vilhelm murnau nun der
+      metin  : letste man
+      duyulan: letzteman
+  REPLACE  ...den tanıdığı mimar rohus
+      metin  : glize
+      duyulan: gliese
+  REPLACE  ...amerikalı usta verdi charles
+      metin  : rosher
+      duyulan: rocher
+  REPLACE  ...charles rosher ile karl
+      metin  : struss
+      duyulan: strauss
+  REPLACE  ...için mayer alman yazar
+      metin  : herman zudermann
+      duyulan: hermann zuderman
+  REPLACE  ...öyküsüne uzandı öykünün adı
+      metin  : di rayze
+      duyulan: deraize
+  REPLACE  ...adı di rayze nah
+      metin  : tilzit
+      duyulan: tilsit
+  REPLACE  ...humans yani gün doğarken
+      metin  : i ki i nsanın
+      duyulan: insanın
+  REPLACE  ...güne kadar daha çok
+      metin  : kovboy
+      duyulan: cowboy
+  REPLACE  ...topuzla toplanmış neredeyze hiç
+      metin  : makyajsız
+      duyulan: makyaysız
+  REPLACE  ...şehirli kadın ın kayıkta
+      metin  : boğulsa ya
+      duyulan: bolsa yağ
+  REPLACE  ...dönüşecek o boş tepelerde
+      metin  : glize
+      duyulan: gleaze
+  REPLACE  ...fox filmlerinde de kullanıldı
+      metin  : glize nin
+      duyulan: gleazen in
+  REPLACE  ...boyunca geçerliydi filmde adı
+      metin  : jeneriğe
+      duyulan: jenery e
+  REPLACE  ...şimdi amerikan parasıyla sınırsız
+      metin  : ölçeğe
+      duyulan: ölçeye
+  REPLACE  ...içinden geçiyormuş duygusu veriyordu
+      metin  : rosher
+      duyulan: rocher
+  REPLACE  ...duygusu veriyordu rosher ile
+      metin  : struss
+      duyulan: struß
+  REPLACE  ...birbirine karışan sokaklara dönüşür
+      metin  : struss
+      duyulan: struß
+  REPLACE  ...önüne taktığı yumuşatıcı filtreler
+      metin  : gaynor ın
+      duyulan: gainor un
+  REPLACE  ...kafası komik sahneye dönüşür
+      metin  : lunaparkta
+      duyulan: dunapark ta
+  REPLACE  ...alkışlar bütün bu sahnelerde
+      metin  : glize nin
+      duyulan: gilizenin
+  INSERT   ...tek şeye hizmet eder
+      metin  : (yok)
+      duyulan: i ki
+  REPLACE  ...için önceden bağladığı sazlarla
+      metin  : kıyıya
+      duyulan: kıyaya
+  INSERT   ...dağılır gün doğarken eylül
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...un sesli film sistemi
+      metin  : movietone
+      duyulan: movitone
+  REPLACE  ...film sistemi movietone ile
+      metin  : senkronize
+      duyulan: sinkronize
+  REPLACE  ...diyalog yoktu ama hugo
+      metin  : rizenfeld
+      duyulan: risenfeld
+  REPLACE  ...the jazz singer yani
+      metin  : caz
+      duyulan: jazz
+  REPLACE  ...başladığı anda vizyona girmişti
+      metin  : glize
+      duyulan: glishe
+  INSERT   ...hak ettiği yeri buldu
+      metin  : (yok)
+      duyulan: don
+  INSERT   ...ettiği yeri buldu mayıs
+      metin  : (yok)
+      duyulan: da
+  DELETE   ...bu ödül gün doğarken
+      metin  : e
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ödül daha aldı charles
+      metin  : rosher
+      duyulan: rocher
+  REPLACE  ...charles rosher ile karl
+      metin  : struss
+      duyulan: strauss
+  REPLACE  ...oyuncusu olarak geçti rohus
+      metin  : glize
+      duyulan: gliese
+  REPLACE  ...hollywood dan uzaklaşıp güney
+      metin  : pasifiğe
+      duyulan: pasifi ye
+  INSERT   ...orada tabu yu çekti
+      metin  : (yok)
+      duyulan: don
+  REPLACE  ...tabu yu çekti mart
+      metin  : tabu nun
+      duyulan: de tabunun
+  ... ve 14 fark daha
+
+metinde olup DUYULMAYAN: 61 kelime | duyulup metinde OLMAYAN: 68
+bölme/birleşme farkı (hata değil, elendi): 26
+
+duyulan metin: film-2026-12-26.duyulan.txt

@@ -1,0 +1,109 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-26.mp3
+
+beklenen 2173 kelime | duyulan 2169 kelime | eşleşme %97.0
+sayı ifadesi: metinde 205, duyulanda 172  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...bakıyor sonra arkadaşının sıralamasına
+      metin  : i ki
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...senin içinde hangisi çalışıyor
+      metin  : milattan önce
+      duyulan: m ö lü
+  REPLACE  ...önce yıllarda yunanistan ın
+      metin  : boiotia
+      duyulan: boyotya
+  REPLACE  ...kendi deyişiyle rüşvet yiyen
+      metin  : beyler e
+      duyulan: beyleer
+  REPLACE  ...daha önceki eseri tanrıların
+      metin  : doğuşu nda eris
+      duyulan: doğuşunda eristen
+  REPLACE  ...yalnızca tanrıların zoruyla katlanır
+      metin  : ötekiniyze gece nin
+      duyulan: ötekini ize gecenin
+  REPLACE  ...sürmek hesiodos un kardeşine
+      metin  : öğüdü
+      duyulan: övdü
+  REPLACE  ...sormaz ama sonra sorulacaktır
+      metin  : jan jak
+      duyulan: te john jack
+  INSERT   ...uzaklaştırır yıl kadar sonra
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...daki koşular atina daki
+      metin  : tragedya şenlikleri
+      duyulan: trajed yaşanlıkları
+  REPLACE  ...batı dillerindeki kelimenin atası
+      metin  : kompeteer
+      duyulan: competeer
+  INSERT   ...aramak birlikte çabalamak demektir
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...zaman örtüşmez yapı seni
+      metin  : kıyasıya
+      duyulan: kıyasaya
+  REPLACE  ...buhari nin aktardığı hadiste
+      metin  : hz
+      duyulan: hazreti
+  REPLACE  ...yüzyılın sonunda yaşamış olan
+      metin  : gazzali
+      duyulan: gazali
+  REPLACE  ...dir büyük eseri i
+      metin  : hyau ulumi d din in
+      duyulan: hya ulu middi nin
+  REPLACE  ...neredeyze hekim titizliğiyle çıkarır
+      metin  : gazzali
+      duyulan: gazali
+  REPLACE  ...fazilet olduğunda ize övülmüştür
+      metin  : gazzali
+      duyulan: gazali
+  REPLACE  ...kinci yol daha kolaydır
+      metin  : gazzali nin
+      duyulan: gazalinin
+  REPLACE  ...tarafta olduğunu nasıl anlar
+      metin  : gazzali nin
+      duyulan: gazalinin
+  REPLACE  ...değil komşunun ekinini yakmaktadır
+      metin  : gazzali nin
+      duyulan: gazalinin
+  REPLACE  ...bu yapmacık gelir ama
+      metin  : gazzali ye
+      duyulan: gazaliye
+  REPLACE  ...yeteneklerini uyandırdığı için değerlidir
+      metin  : gazzali
+      duyulan: gazali
+  REPLACE  ...minnettardır çünkü harekete geçirmiştir
+      metin  : öteki
+      duyulan: ökteki
+  INSERT   ...sosyal psikolog leon festinger
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kadar önemli olduğunu gösterdi
+      metin  : barselona olimpiyatları nın
+      duyulan: barcelona olimpiyatlarının
+  REPLACE  ...göründüğünü buldular açıklama basitti
+      metin  : gümüşçü
+      duyulan: gümüşcü
+  INSERT   ...bu tür sıralama sistemini
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...rekabet işbirliğini öldürüyordu yapı
+      metin  : gazzali
+      duyulan: gazali
+  REPLACE  ...kimsenin tarlasından şey eksiltmez
+      metin  : gazzali
+      duyulan: gazali
+  REPLACE  ...doymazlığı dışarıdaki insanlardan içerideki
+      metin  : imgeye
+      duyulan: ingeye
+  REPLACE  ...seçtiğinde gerçekten büyümüş olur
+      metin  : nöron felsefe de
+      duyulan: neuron felsefede
+
+metinde olup DUYULMAYAN: 49 kelime | duyulup metinde OLMAYAN: 44
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: felsefe-2026-12-26.duyulan.txt

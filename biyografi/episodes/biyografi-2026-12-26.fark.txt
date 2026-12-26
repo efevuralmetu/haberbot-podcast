@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-26.mp3
+
+beklenen 3154 kelime | duyulan 3169 kelime | eşleşme %90.7
+sayı ifadesi: metinde 514, duyulanda 341  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...mayıs akşamı viyana daki
+      metin  : kerntnertor tiyatrosu nda
+      duyulan: kertner thor tiyatrosunda
+  REPLACE  ...büyük alkışını göremedi çünkü
+      metin  : ludvig fan betoven
+      duyulan: ludwig van beethoven
+  REPLACE  ...notasını bile duymamıştı bonn
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...girer saray şapelinin tenoru
+      metin  : yohan fan betoven
+      duyulan: johann van beethoven
+  REPLACE  ...kalan genç müzisyen tobias
+      metin  : fayfer
+      duyulan: pfeiffer
+  REPLACE  ...bu sahne romandan alınmadı
+      metin  : betoven
+      duyulan: beethoven
+  REPLACE  ...kalmıştır o çocuğun adı
+      metin  : ludvig
+      duyulan: ludwig
+  REPLACE  ...çocuğun adı ludvig dir
+      metin  : ludvig fan betoven
+      duyulan: ludwig van beethoven
+  INSERT   ...ludvig fan betoven aralık
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...geldi adını köln prens
+      metin  : başpiskoposu nun
+      duyulan: başbiskoposunun
+  REPLACE  ...olan dedesinden almıştı dede
+      metin  : ludvig
+      duyulan: ludwig
+  REPLACE  ...giderek daha çok sığınan
+      metin  : baba ile
+      duyulan: babayla
+  REPLACE  ...ardından dizi acı vardır
+      metin  : yohan
+      duyulan: johann
+  REPLACE  ...o mucize çocuk gibi
+      metin  : ludvig
+      duyulan: ludwig
+  INSERT   ...ailenin kaderini değiştirebilirdi mart
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yaşında olduğu yazıyordu oysa
+      metin  : ludvig
+      duyulan: ludwig
+  REPLACE  ...kadar iz bıraktı ki
+      metin  : betoven
+      duyulan: beethoven
+  REPLACE  ...dersleri mucize çocuk yaratmadı
+      metin  : ludvig
+      duyulan: ludwig
+  REPLACE  ...i gerçekten yetiştiren saray
+      metin  : orgcusu kristiyan gotlop nefe
+      duyulan: orcusu christian gottlob neffe
+  REPLACE  ...kristiyan gotlop nefe oldu
+      metin  : nefe bah ın
+      duyulan: neffe bahın
+  INSERT   ...ve orgda yardımcısı yaptı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yardımcısı yaptı henüz yaşındayken
+      metin  : ludvig
+      duyulan: ludwig
+  REPLACE  ...in ilk eseri basıldı
+      metin  : marş
+      duyulan: mars
+  REPLACE  ...üzerine çeşitlemeler ertesi yıl
+      metin  : nefe
+      duyulan: neffe
+  REPLACE  ...ertesi yıl nefe hamburg
+      metin  : da
+      duyulan: ta
+  REPLACE  ...mozart olacağını yazdı baharında
+      metin  : ludvig
+      duyulan: ludwig
+  REPLACE  ...ludvig bu vaadin peşinden
+      metin  : viyana
+      duyulan: vienna
+  REPLACE  ...şu maria magdalena temmuz
+      metin  : veremden
+      duyulan: de werem den
+  REPLACE  ...magdalena temmuz veremden öldü
+      metin  : ludvig
+      duyulan: ludwig
+  REPLACE  ...ölümü babanın çöküşünü hızlandırdı
+      metin  : yohan
+      duyulan: johan
+  INSERT   ...oğlu kurtarmak zorunda kaldı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kurtarmak zorunda kaldı yaşındaki
+      metin  : ludvig
+      duyulan: ludwig
+  REPLACE  ...kaspar karl ile nikolaus
+      metin  : yohan
+      duyulan: johan
+  REPLACE  ...geçimi omuzlarındaydı saray orkestrasında
+      metin  : viyola
+      duyulan: viola
+  REPLACE  ...ışık da vardı kibar
+      metin  : broyning
+      duyulan: breuning
+  REPLACE  ...ve genç kont ferdinand
+      metin  : fon valdştayn
+      duyulan: von waldstein
+  INSERT   ...inanan ilk soylu oldu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...dönüşten dönen ünlü besteci
+      metin  : yozef haydın bonn da ludvig
+      duyulan: josef haydn bond a ludwig
+  REPLACE  ...almayı kabul etti kasım
+      metin  : betoven bonn
+      duyulan: de beethoven bond
+  REPLACE  ...betoven bonn dan ayrıldı
+      metin  : valdştayn
+      duyulan: waldstein
+  ... ve 182 fark daha
+
+metinde olup DUYULMAYAN: 257 kelime | duyulup metinde OLMAYAN: 276
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: biyografi-2026-12-26.duyulan.txt

@@ -1,0 +1,124 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-26.mp3
+
+beklenen 1971 kelime | duyulan 1972 kelime | eşleşme %97.4
+sayı ifadesi: metinde 197, duyulanda 166  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...saniyede kez nasıl ateşliyor
+      metin  : yirmilerin
+      duyulan: lerin
+  INSERT   ...civarında küçük canlılardır dünyada
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...mavi ya da siyah
+      metin  : kanat
+      duyulan: kanaat
+  REPLACE  ...böceğin karnının ucundan duyulabilir
+      metin  : pıt
+      duyulan: hıt
+  REPLACE  ...ama böceğin deposundaki karışım
+      metin  : eczanedekinden
+      duyulan: ecranedekinden
+  REPLACE  ...peroksit kendiliğinden çok yavaş
+      metin  : bozunur
+      duyulan: bozulur
+  REPLACE  ...yakıcı ve tahriş edici
+      metin  : molekülleer
+      duyulan: molekülleri
+  REPLACE  ...yıllarca inceleyen kişi cornel
+      metin  : üniversitesi nden böcekbilimci tomas ayzner
+      duyulan: üniversitesinden böcek bilimci thomas eisner
+  REPLACE  ...böcekbilimci tomas ayzner dir
+      metin  : ayzner
+      duyulan: eisner
+  INSERT   ...dir ayzner ve ekibi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...sıvının dereceye ulaştığını gösterdi
+      metin  : ayzner
+      duyulan: eisner
+  REPLACE  ...karnının ucunu tam o
+      metin  : bacağa
+      duyulan: bacağı
+  REPLACE  ...keskin sıcak bulut ama
+      metin  : ayzner
+      duyulan: da eisner
+  REPLACE  ...fotoğrafçılığın öncülerinden mühendis harold
+      metin  : edgerton
+      duyulan: edgegerton
+  REPLACE  ...birbirine kaynamasıydı ekip bu
+      metin  : düzeneği
+      duyulan: düzeneyi
+  REPLACE  ...böylece saniyede onlarca kez
+      metin  : yinelenen
+      duyulan: yenilenen
+  INSERT   ...yıl boyunca tam yanıtlanamadı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ulusal laboratuvarı ndan fizikçi
+      metin  : wah keat
+      duyulan: vahged
+  REPLACE  ...açmanın yolunu buldu argonne
+      metin  : daki
+      duyulan: deki
+  DELETE   ...şiddetli patlama halinde boşalırdı
+      metin  : bu
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yakalanmak demektir benzokinonlar böcek
+      metin  : eklembacaklıların
+      duyulan: eklenbacaklıların
+  REPLACE  ...sıcaklık ize etkiyi katlar
+      metin  : ayzner
+      duyulan: eisner
+  REPLACE  ...adım daha ileri gider
+      metin  : ayzner
+      duyulan: eisner
+  INSERT   ...tablo tamamlanır gibi görünüyordu
+      metin  : (yok)
+      duyulan: i ki
+  REPLACE  ...karakurbağaları yani kalın derili
+      metin  : siğilli
+      duyulan: sihirli
+  REPLACE  ...kobe üniversitesi nden ekolojistler
+      metin  : şinci sugiura
+      duyulan: shinji tsujura
+  INSERT   ...sugiura ve takuya sato
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...böceği kusuyordu yutulan böceklerin
+      metin  : (yok)
+      duyulan: ü
+  REPLACE  ...kurbağanın içinde geçirdiği süer
+      metin  : dakikayla
+      duyulan: dakika ile
+  DELETE   ...değişti yani bazı böcekler
+      metin  : buçuk
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...güncel bilimsel uzlaşıyla örtüşmez
+      metin  : biyologlar
+      duyulan: biologlar
+  REPLACE  ...dış iskeleti yani kitin
+      metin  : zırh
+      duyulan: zıh
+  REPLACE  ...hidrokinon ve peroksit biriktiren
+      metin  : böcekte
+      duyulan: böcek de
+  REPLACE  ...ilkel kabul edilen türü
+      metin  : ayzner
+      duyulan: eisner
+  REPLACE  ...tartışmasız biçimde böceğin karnıdır
+      metin  : i ki
+      duyulan: yıla
+  REPLACE  ...aynı küçük bedende nasıl
+      metin  : iş
+      duyulan: işbirliği
+  REPLACE  ...nasıl iş yapabildiğini gösteriyor
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 38 kelime | duyulup metinde OLMAYAN: 44
+bölme/birleşme farkı (hata değil, elendi): 7
+
+duyulan metin: bilim-2026-12-26.duyulan.txt

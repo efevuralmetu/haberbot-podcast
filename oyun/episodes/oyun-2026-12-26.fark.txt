@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-26.mp3
+
+beklenen 1530 kelime | duyulan 1538 kelime | eşleşme %91.4
+sayı ifadesi: metinde 201, duyulanda 134  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...dünyada master system
+      metin  : doksanların
+      duyulan: ların
+  DELETE   ...yeniden doğdu street fighter
+      metin  : ii
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...evrenini nasıl kurduğunun hikayesi
+      metin  : seksenlerin
+      duyulan: lerin
+  INSERT   ...talep eksikliği değildi brezilya
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...nintendo nun bitlik makinesinin
+      metin  : yerli
+      duyulan: yeni
+  REPLACE  ...fiyatların aydan aya katlandığı
+      metin  : hiperenflasyonun içindeydi
+      duyulan: hiper enflasyonun yerindeydi
+  INSERT   ...bambaşka fiyat bu ortamda
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...fiyat bu ortamda daniel
+      metin  : dazcal
+      duyulan: daskal
+  REPLACE  ...daniel dazcal adında girişimci
+      metin  : tectoy
+      duyulan: tek toy
+  DELETE   ...lazer tabancalarının brezilya lisansını
+      metin  : aldı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...beklenenden çok daha fazla
+      metin  : tectoy
+      duyulan: tek toy
+  REPLACE  ...yutmuş sega nın master
+      metin  : system i
+      duyulan: sistemi
+  REPLACE  ...üzerinde mantıklı görünmüyordu ama
+      metin  : tectoy
+      duyulan: tek toy
+  DELETE   ...amazon ormanının ortasındaki manaus
+      metin  : şehri
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yasal duvarı aşmanın kapısıydı
+      metin  : tectoy
+      duyulan: tek toy
+  REPLACE  ...aşmanın kapısıydı tectoy master
+      metin  : system i
+      duyulan: sistemi
+  INSERT   ...system brezilya raflarına eylül
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yani nintendo nun ülkede
+      metin  : resmi
+      duyulan: yeni
+  INSERT   ...yoktu o boşluk ancak
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...dolacaktı bu yıllık açıklık
+      metin  : tectoy
+      duyulan: tek toy
+  INSERT   ...master system resmiydi ardından
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yeni hükümet ithalat duvarlarını
+      metin  : gevşetmeye
+      duyulan: üretmeye
+  REPLACE  ...ama o zamana kadar
+      metin  : tectoy
+      duyulan: tek toy
+  REPLACE  ...yalnızca konsol satmak değildi
+      metin  : tectoy
+      duyulan: tek toy
+  REPLACE  ...brezilya için oyun yapacaktı
+      metin  : tectoy
+      duyulan: tek toy
+  DELETE   ...japonya da tasarlanmış kahramanı
+      metin  : oynayabilir
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...sevilen çizgi roman karakterleri
+      metin  : maurisyo
+      duyulan: mauricio
+  REPLACE  ...de souza nın yarattığı
+      metin  : turma da monika
+      duyulan: turmada monica
+  REPLACE  ...turma da monika yani
+      metin  : monika
+      duyulan: monica
+  REPLACE  ...monika yani monika ve
+      metin  : arkadaşları idi
+      duyulan: arkadaşlarıydı
+  REPLACE  ...her erkek çocuğa savuran
+      metin  : monika
+      duyulan: monica
+  REPLACE  ...çocukların elinden düşmeyen karakter
+      metin  : tectoy monika
+      duyulan: tek toy monica
+  REPLACE  ...de bütçe vardı çözüm
+      metin  : akıllıcaydı
+      duyulan: akıllıca idi
+  REPLACE  ...serisini geliştiren japon stüdyosu
+      metin  : westone
+      duyulan: weston
+  REPLACE  ...stüdyosu westone ile anlaşıldı
+      metin  : westone
+      duyulan: von stone
+  REPLACE  ...anlaşıldı westone un master
+      metin  : system de
+      duyulan: sistemde
+  DELETE   ...ve kılıçla dolaşan sarışın
+      metin  : çocuk
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...sarışın çocuk kahramanın yerine
+      metin  : monika
+      duyulan: monica
+  REPLACE  ...sansaun ya dönüştü böylece
+      metin  : monika
+      duyulan: de monica
+  REPLACE  ...dönüştü böylece monika nu
+      metin  : kastelu du dragaun
+      duyulan: castelludo dragaon
+  ... ve 47 fark daha
+
+metinde olup DUYULMAYAN: 101 kelime | duyulup metinde OLMAYAN: 110
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: oyun-2026-12-26.duyulan.txt

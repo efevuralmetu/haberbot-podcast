@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-26.mp3
+
+beklenen 1863 kelime | duyulan 1866 kelime | eşleşme %90.1
+sayı ifadesi: metinde 225, duyulanda 145  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...sandığı kasanın içinden çıktı
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...borsası nın sütunlu salonunda
+      metin  : bağırışların
+      duyulan: bağrışların
+  REPLACE  ...eder bu adamın adı
+      metin  : jül vern
+      duyulan: jules verne
+  REPLACE  ...tanıyan neredeyze kimse yoktur
+      metin  : vern
+      duyulan: verne
+  REPLACE  ...kimse yoktur vern şubat
+      metin  : nant ta
+      duyulan: de nantes e
+  REPLACE  ...ta doğdu liman şehriydi
+      metin  : nant luar nehrinin
+      duyulan: nantes loier nehri nin
+  REPLACE  ...gelen mallar boşaltılıyordu babası
+      metin  : piyer vern
+      duyulan: pierer verne
+  REPLACE  ...yolu izleyeceğinden emindi genç
+      metin  : jül
+      duyulan: jules
+  REPLACE  ...librettolar kaleme aldı süer
+      metin  : teatr
+      duyulan: tiyatro
+  INSERT   ...sıkıntısı sık sık geçiyordu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kızı olan dul kadınla
+      metin  : dö viyan
+      duyulan: honorin de vian
+  REPLACE  ...zorunluluğunu da beraberinde getirdi
+      metin  : vern
+      duyulan: verne
+  REPLACE  ...fransa büyük dönüşüm yaşıyordu
+      metin  : napolyon
+      duyulan: napoleon
+  REPLACE  ...kıtaları birbirine bağlamaya hazırlanıyordu
+      metin  : vern
+      duyulan: verne
+  REPLACE  ...takma adıyla tanınan fotoğrafçı
+      metin  : feliks turnaşon
+      duyulan: felix tournachon
+  REPLACE  ...uçan makinelerin geleceğine inanıyordu
+      metin  : vern
+      duyulan: verne
+  INSERT   ...balonla yukarıdan geçen yolculuk
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yolculuk bu el yazmasını
+      metin  : piyer jül etzel
+      duyulan: pierer jules edsel
+  REPLACE  ...jül etzel e götürdü
+      metin  : etzel
+      duyulan: edsel
+  REPLACE  ...değildi cumhuriyetçi görüşleri yüzünden
+      metin  : napolyon
+      duyulan: napoleon
+  REPLACE  ...sonra sürgüne gitmiş yıllarını
+      metin  : brüksel
+      duyulan: bruxelles
+  REPLACE  ...yıllarını brüksel de geçirmiş
+      metin  : viktor ügo
+      duyulan: victor hugo
+  REPLACE  ...hem eğlendirecek yayın dizisi
+      metin  : vern
+      duyulan: verne
+  REPLACE  ...öfkelenen yazarın ateşe attığı
+      metin  : in
+      duyulan: onorinin
+  REPLACE  ...süslenmiş efsanedir kesin olan
+      metin  : etzel
+      duyulan: edsel
+  REPLACE  ...metinde şey gördüğü ve
+      metin  : vern
+      duyulan: verne
+  REPLACE  ...den önemli değişiklikler istediğidir
+      metin  : vern
+      duyulan: verne
+  REPLACE  ...vern istenenleri yaptı kitap
+      metin  : senk sömen an balon
+      duyulan: saint somène en ballon
+  REPLACE  ...sömen an balon yani
+      metin  : balonla
+      duyulan: ballonla
+  INSERT   ...yani balonla hafta adıyla
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...en verimli ortaklıklardan başlangıcıydı
+      metin  : etzel vern
+      duyulan: edsel verne
+  REPLACE  ...yıllara yayılan sözleşmeler imzaladı
+      metin  : vern
+      duyulan: verne
+  REPLACE  ...etmeyi üstleniyordu yıl sonra
+      metin  : etzel magazen
+      duyulan: edsel magasin
+  REPLACE  ...sonra etzel magazen dedükasyon
+      metin  : e dö
+      duyulan: edo
+  REPLACE  ...dergisi ni çıkarmaya başladı
+      metin  : vern
+      duyulan: verne
+  REPLACE  ...bilinmeyen yan yolu vardır
+      metin  : balonla hafta nın
+      duyulan: ballonla haftanın
+  REPLACE  ...hafta nın başarısı tazeyken
+      metin  : vern etzel
+      duyulan: verne edsel
+  REPLACE  ...götürmüştü bu metinde ne
+      metin  : balon
+      duyulan: ballon
+  REPLACE  ...açıcı değildi romanın adı
+      metin  : pari o vantyem siyekl
+      duyulan: paris ovantienne sieckli
+  ... ve 76 fark daha
+
+metinde olup DUYULMAYAN: 159 kelime | duyulup metinde OLMAYAN: 164
+bölme/birleşme farkı (hata değil, elendi): 15
+
+duyulan metin: edebiyat-2026-12-26.duyulan.txt

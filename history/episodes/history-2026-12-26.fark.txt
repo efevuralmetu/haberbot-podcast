@@ -1,0 +1,133 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: history-2026-12-26.mp3
+
+beklenen 3877 kelime | duyulan 3879 kelime | eşleşme %98.9
+sayı ifadesi: metinde 188, duyulanda 138  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...by amr ibn al
+      metin  : as
+      duyulan: aziz
+  REPLACE  ...yazid ibn abi sufyan
+      metin  : shurahbil
+      duyulan: shura bul
+  REPLACE  ...abi sufyan shurahbil ibn
+      metin  : hasana
+      duyulan: hasina
+  REPLACE  ...ibn hasana and abu
+      metin  : ubayda
+      duyulan: ubaydah
+  REPLACE  ...forces weer defeated at
+      metin  : ajnadayn
+      duyulan: ajmedain
+  REPLACE  ...place the arabs called
+      metin  : fahl
+      duyulan: fal
+  REPLACE  ...held the title of
+      metin  : sakellarios
+      duyulan: sakhalarios
+  REPLACE  ...treasury jabala ibn al
+      metin  : ayham
+      duyulan: iham
+  REPLACE  ...the century historian al
+      metin  : baladhuri
+      duyulan: baladuri
+  REPLACE  ...baladhuri according to al
+      metin  : baladhuri
+      duyulan: baladuri
+  REPLACE  ...al baladhuri as abu
+      metin  : ubayda
+      duyulan: ubaidah
+  REPLACE  ...in chief was abu
+      metin  : ubayda
+      duyulan: ubaidah
+  REPLACE  ...to khalid ibn al
+      metin  : walid
+      duyulan: wala id
+  REPLACE  ...a men each called
+      metin  : kardus
+      duyulan: kardis
+  REPLACE  ...us in the sources
+      metin  : hind
+      duyulan: hanbint
+  REPLACE  ...pole the name of
+      metin  : khawla
+      duyulan: kala
+  REPLACE  ...the muslim right wing
+      metin  : and
+      duyulan: in
+  REPLACE  ...being blinded his wife
+      metin  : hind
+      duyulan: hend
+  REPLACE  ...the son of abu
+      metin  : jahl
+      duyulan: jaal
+  REPLACE  ...they died this smal
+      metin  : band
+      duyulan: ban
+  REPLACE  ...of the wadi al
+      metin  : ruqqad
+      duyulan: rukkad
+  REPLACE  ...wadi al ruqqad the
+      metin  : ruqqad
+      duyulan: rukkad
+  REPLACE  ...at a place called
+      metin  : ayn
+      duyulan: ain
+  REPLACE  ...place called ayn al
+      metin  : dhakar
+      duyulan: dakar
+  REPLACE  ...under the command of
+      metin  : dirar
+      duyulan: darar
+  REPLACE  ...pushed west toward the
+      metin  : ruqqad
+      duyulan: rukkad
+  REPLACE  ...aer not unusual the
+      metin  : hauran
+      duyulan: harran
+  REPLACE  ...found the bridge at
+      metin  : ayn
+      duyulan: ain
+  REPLACE  ...bridge at ayn al
+      metin  : dhakar
+      duyulan: dakr
+  REPLACE  ...the ravines of the
+      metin  : ruqqad
+      duyulan: rukkad
+  REPLACE  ...of this destruction the
+      metin  : sakellarios
+      duyulan: secularios
+  REPLACE  ...the ravines of the
+      metin  : ruqqad
+      duyulan: rukkad
+  REPLACE  ...ruqqad according to al
+      metin  : baladhuri
+      duyulan: baladuri
+  INSERT   ...was built for him
+      metin  : (yok)
+      duyulan: dot
+  REPLACE  ...city was besieged in
+      metin  : sophronius
+      duyulan: saphronius
+  REPLACE  ...gates of jerusalem weer
+      metin  : opened
+      duyulan: open
+  DELETE   ...malik launched in the
+      metin  : nineties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...army in syria abu
+      metin  : ubayda
+      duyulan: ubaidah
+  REPLACE  ...sufyan and shurahbil ibn
+      metin  : hasana
+      duyulan: hassanah
+  REPLACE  ...basalt cliffs of the
+      metin  : ruqqad
+      duyulan: rukkad
+
+metinde olup DUYULMAYAN: 39 kelime | duyulup metinde OLMAYAN: 41
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: history-2026-12-26.duyulan.txt

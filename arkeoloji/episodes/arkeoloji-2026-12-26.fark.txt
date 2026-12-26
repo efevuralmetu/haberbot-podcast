@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-26.mp3
+
+beklenen 2611 kelime | duyulan 2637 kelime | eşleşme %95.1
+sayı ifadesi: metinde 403, duyulanda 293  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kemiklerden dna okundu ve
+      metin  : y
+      duyulan: yay
+  REPLACE  ...ve kuzey dünyasının en
+      metin  : işlek
+      duyulan: iştek
+  REPLACE  ...geçiyordu gölün ortasında bugün
+      metin  : byörkö
+      duyulan: björkö
+  REPLACE  ...bilerek seçilmişti kıyıdan uzak
+      metin  : adadaydı
+      duyulan: adaydı
+  REPLACE  ...da gümüş geliyordu volga
+      metin  : ile dinyeper
+      duyulan: yla dinyaper
+  REPLACE  ...din adamı ansgar dolaylarında
+      metin  : hristiyanlığı
+      duyulan: hıristiyanlığı
+  REPLACE  ...kale anlamına gelen adla
+      metin  : borg
+      duyulan: bork
+  INSERT   ...zoologdu böcekler üzerine çalışıyordu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...toprak tabakaları kasabanın kendisiydi
+      metin  : stolpe
+      duyulan: tolpe
+  REPLACE  ...kenara bıraktı ve hayatının
+      metin  : sonraki
+      duyulan: sonrakı
+  REPLACE  ...fazlasını bu adaya verdi
+      metin  : stolpe
+      duyulan: tolpe den e
+  INSERT   ...ana kazı dönemi boyunca
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...sayıydı daha da önemlisi
+      metin  : stolpe
+      duyulan: tolpe
+  INSERT   ...stolpe nin çalışma yöntemiydi
+      metin  : (yok)
+      duyulan: doğundokuzuncu
+  REPLACE  ...amaçlayan tür hazine avcılığıydı
+      metin  : stolpe
+      duyulan: tolpe
+  REPLACE  ...adası nın baş harflerinden
+      metin  : bj
+      duyulan: bia yı
+  REPLACE  ...koydu bu kayıtlar sayesinde
+      metin  : stolpe
+      duyulan: tolpe
+  REPLACE  ...hem de tartışmanın merkezi
+      metin  : olacak
+      duyulan: olarak de
+  REPLACE  ...açılmış içi ahşapla kaplanarak
+      metin  : yeraltında
+      duyulan: yer
+  REPLACE  ...nerede duruyorlarsa orada kalmıştı
+      metin  : da
+      duyulan: kadar
+  REPLACE  ...verdiğini herkese gösteren törendi
+      metin  : bj
+      duyulan: bc i
+  INSERT   ...nin kazısından yıl sonra
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kazısından yıl sonra ressam
+      metin  : evald
+      duyulan: ewald
+  REPLACE  ...kendisi yatıyordu çevresindeki eşyalar
+      metin  : nın
+      duyulan: kanın
+  REPLACE  ...silahların sadece kısmı bulunur
+      metin  : bj
+      duyulan: bhc de
+  REPLACE  ...dünyasıyla ve bugünkü ukrayna
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...bulunmuştu bu mezar sahibinin
+      metin  : yı
+      duyulan: kayı
+  REPLACE  ...ya da o dünyayla
+      metin  : bağı
+      duyulan: bağ
+  REPLACE  ...bilinen tahta oyunu bugün
+      metin  : hnefatafl
+      duyulan: henefataf
+  REPLACE  ...oyunudur bu oyun tahtasının
+      metin  : bj
+      duyulan: deki
+  REPLACE  ...araştırmacılar önemsedi oyun takımları
+      metin  : da
+      duyulan: kada
+  REPLACE  ...görülen noktada kim gömüldüyze
+      metin  : nın
+      duyulan: kanın
+  REPLACE  ...dokuma aletleri kadın mezarı
+      metin  : demekti bj
+      duyulan: demektir b c de
+  REPLACE  ...bekledi sessizliğin ilk çatlağı
+      metin  : yetmişlerde
+      duyulan: lerde
+  REPLACE  ...osteolog yani kemik bilimci
+      metin  : bj
+      duyulan: b a deki
+  REPLACE  ...olarak biliniyordu asıl kırılma
+      metin  : onların
+      duyulan: ların
+  REPLACE  ...üniversitesi nden osteolog anna
+      metin  : şelström
+      duyulan: schellström
+  REPLACE  ...mezarlarındaki iskeletleri yeniden incelerken
+      metin  : bj
+      duyulan: b a in
+  REPLACE  ...yer vardır en güvenilirlerinden
+      metin  : leğen
+      duyulan: leyen
+  ... ve 35 fark daha
+
+metinde olup DUYULMAYAN: 83 kelime | duyulup metinde OLMAYAN: 113
+bölme/birleşme farkı (hata değil, elendi): 19
+
+duyulan metin: arkeoloji-2026-12-26.duyulan.txt

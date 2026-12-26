@@ -1,0 +1,61 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-26.mp3
+
+beklenen 1374 kelime | duyulan 1379 kelime | eşleşme %98.5
+sayı ifadesi: metinde 134, duyulanda 120  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...yaparsın diye sordu ancak
+      metin  : (yok)
+      duyulan: si
+  REPLACE  ...şehrinde gerçek insanlara soruldu
+      metin  : psikolog
+      duyulan: pesikolog
+  REPLACE  ...insanlara soruldu psikolog ashley
+      metin  : whillans
+      duyulan: willans
+  REPLACE  ...deneyi kurdu çalışan yetişkin
+      metin  : ardışık
+      duyulan: artışık
+  REPLACE  ...gergin zamanın ne kadar
+      metin  : sıkıştırdığı
+      duyulan: sıkıştırdı
+  INSERT   ...ne kadar sıkıştırdığı sonuç
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kastedilen lüks değil gündelik
+      metin  : angaryaydı
+      duyulan: angarya idi
+  INSERT   ...ne yapacaklarını sordular yalnızca
+      metin  : (yok)
+      duyulan: si
+  REPLACE  ...nasıl mümkün olur burada
+      metin  : whillans
+      duyulan: willans
+  INSERT   ...ın sonraki çalışmalarından ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...başka işle daha fazla
+      metin  : mesaiyle
+      duyulan: mesa ile
+  REPLACE  ...gerçekten değerli kılan şey
+      metin  : whillans
+      duyulan: willans
+  REPLACE  ...akşam eve geldiğinizde bulaşık
+      metin  : yığınıyla
+      duyulan: yığını ile
+  REPLACE  ...suçlu hissetmez o yarım
+      metin  : saat de
+      duyulan: saatte
+  REPLACE  ...bu sorunun cevabının bazen
+      metin  : raftaki
+      duyulan: haftaki
+  REPLACE  ...süer içimizi ısıtabileceğini gösterdi
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 13 kelime | duyulup metinde OLMAYAN: 19
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: psikoloji-2026-12-26.duyulan.txt

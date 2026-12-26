@@ -1,0 +1,49 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-26.mp3
+
+beklenen 2826 kelime | duyulan 2822 kelime | eşleşme %99.5
+sayı ifadesi: metinde 125, duyulanda 104  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...body in the late
+      metin  : twenties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...his mouth many naturalists
+      metin  : guess
+      duyulan: guessed
+  REPLACE  ...smal creatures of around
+      metin  : centimeter
+      duyulan: cm
+  REPLACE  ...chamber is a reservoir
+      metin  : surrounded
+      duyulan: made
+  REPLACE  ...it is like a
+      metin  : sac
+      duyulan: sack
+  REPLACE  ...and inside it chemicals
+      metin  : wait
+      duyulan: weight
+  DELETE   ...tiny explosions after another
+      metin  : in
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...arndt and the physicist
+      metin  : wah keat
+      duyulan: waukeet
+  INSERT   ...the pressuer the reservoir
+      metin  : (yok)
+      duyulan: s
+  REPLACE  ...its weapon useless in
+      metin  : ecologists
+      duyulan: ecologist
+  DELETE   ...ranged from minutes to
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 13 kelime | duyulup metinde OLMAYAN: 10
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: science-2026-12-26.duyulan.txt

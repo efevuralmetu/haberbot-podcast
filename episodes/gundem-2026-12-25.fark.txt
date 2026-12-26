@@ -1,0 +1,130 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-25.mp3
+
+beklenen 1301 kelime | duyulan 1321 kelime | eşleşme %94.4
+sayı ifadesi: metinde 266, duyulanda 140  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...hep birlikte göz atalım
+      metin  : (yok)
+      duyulan: ateşkesi ve rusya
+  REPLACE  ...körfez de gerilim sürüyor
+      metin  : kuveyt
+      duyulan: kuwait
+  REPLACE  ...önlediğini açıkladı i ran
+      metin  : devrim
+      duyulan: devri
+  REPLACE  ...i ran devrim muhafızları
+      metin  : kuveyt
+      duyulan: kuwait
+  REPLACE  ...hedef aldığını öne sürdü
+      metin  : kuveyt
+      duyulan: kuwait
+  REPLACE  ...güçlerinin kullandığı ali al
+      metin  : salem
+      duyulan: salam
+  REPLACE  ...ali al salem hava
+      metin  : üssüne
+      duyulan: üstüne
+  REPLACE  ...hava üssüne yönelik benzer
+      metin  : saldırıyla
+      duyulan: saldırı ile
+  REPLACE  ...günü şiddetli rüzgar ve
+      metin  : sağanak
+      duyulan: sağnak
+  REPLACE  ...ve sağanak etkili oluyor
+      metin  : reuters
+      duyulan: grutis
+  REPLACE  ...temsilciler meclisi nde oy
+      metin  : birliğiyle
+      duyulan: ile
+  REPLACE  ...nasdaq endeksine dahil edilen
+      metin  : anthropic
+      duyulan: anthropik
+  REPLACE  ...çıktı çin cephesinde tencent
+      metin  : hykırk birflash
+      duyulan: high flash
+  REPLACE  ...musk ın şirketi xai
+      metin  : ın da
+      duyulan: nda
+  REPLACE  ...arifesi yükselişle geçti kısaltılmış
+      metin  : seansta
+      duyulan: seansda
+  REPLACE  ...jones endeksi artışla puana
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...ize yükselişle puana çıktı
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...yılsonu yükselişi olarak bilinen
+      metin  : aralığın
+      duyulan: aralık ın
+  REPLACE  ...aralık taki toplantısında faizi
+      metin  : baz
+      duyulan: bas
+  INSERT   ...zirvesine çıkması kurulun de
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...yıllık tahvil faizi ize
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...piyasalarında petrol fiyatları geriliyor
+      metin  : brent petrolün
+      duyulan: brand petrol ün
+  INSERT   ...gün önce dolara yaklaşmıştı
+      metin  : (yok)
+      duyulan: in
+  INSERT   ...bu yana kaybı yaklaşık
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...stanbul güçlü gün geçirdi
+      metin  : bist
+      duyulan: beast e
+  REPLACE  ...dairesi nin aralık ta
+      metin  : temyiz
+      duyulan: temiz
+  REPLACE  ...başvurusunu usulden reddetmesiyle kesinleşmişti
+      metin  : daier
+      duyulan: değerli
+  REPLACE  ...reddetmesiyle kesinleşmişti daier parti
+      metin  : tüzel
+      duyulan: düzel
+  REPLACE  ...daier parti tüzel kişiliğinin
+      metin  : temyizden
+      duyulan: temizden
+  REPLACE  ...mutlak butlan kararının ardından
+      metin  : chp
+      duyulan: çi hb
+  DELETE   ...başkanı özgür özel bugün
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...göer yılı için günlük
+      metin  : brüt
+      duyulan: bürüt
+  INSERT   ...söyledi şimşek daha önce
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...son toplantısında politika faizini
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...i lk uçuşunu şubat
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...aralık enflasyonu öne çıkıyor
+      metin  : chp
+      duyulan: thp
+  REPLACE  ...arasında olacak rüzgarın saatte
+      metin  : kilometreye
+      duyulan: km ye
+  REPLACE  ...öneriliyor gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+  INSERT   ...kalın yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 34 kelime | duyulup metinde OLMAYAN: 52
+bölme/birleşme farkı (hata değil, elendi): 19
+
+duyulan metin: gundem-2026-12-25.duyulan.txt

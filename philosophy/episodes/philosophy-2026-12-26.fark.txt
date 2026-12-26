@@ -1,0 +1,70 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-26.mp3
+
+beklenen 3399 kelime | duyulan 3404 kelime | eşleşme %99.3
+sayı ifadesi: metinde 140, duyulanda 125  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...you today in the
+      metin  : hundreds
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...in the village of
+      metin  : ascra
+      duyulan: askra
+  REPLACE  ...his brother comes from
+      metin  : perses
+      duyulan: purses
+  REPLACE  ...the same material in
+      metin  : königsberg
+      duyulan: konigsberg
+  REPLACE  ...called a contest an
+      metin  : agon
+      duyulan: aghan
+  REPLACE  ...and orators weer al
+      metin  : agons
+      duyulan: aghans
+  REPLACE  ...al agons but the
+      metin  : agon
+      duyulan: aghan
+  REPLACE  ...competition in western languages
+      metin  : competeer
+      duyulan: competir
+  REPLACE  ...neither the farmer in
+      metin  : ascra
+      duyulan: escrow
+  REPLACE  ...nor the professor in
+      metin  : königsberg
+      duyulan: konigsberg
+  REPLACE  ...professor in königsberg in
+      metin  : surah
+      duyulan: sura
+  REPLACE  ...good deeds and in
+      metin  : surah
+      duyulan: sura
+  REPLACE  ...and in surah al
+      metin  : mutaffifin
+      duyulan: muthafifin
+  REPLACE  ...the arabic root for
+      metin  : nafis
+      duyulan: nafes
+  REPLACE  ...them this is envy
+      metin  : hasad
+      duyulan: hassad
+  INSERT   ...a single prize of
+      metin  : (yok)
+      duyulan: a world of of a single prize of
+  REPLACE  ...many years recalled paper
+      metin  : kant s
+      duyulan: canse
+  REPLACE  ...like hesiod s good
+      metin  : eris
+      duyulan: heiress
+  REPLACE  ...when they choose to
+      metin  : plough
+      duyulan: plow
+
+metinde olup DUYULMAYAN: 19 kelime | duyulup metinde OLMAYAN: 25
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: philosophy-2026-12-26.duyulan.txt
