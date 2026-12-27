@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-27.mp3
+
+beklenen 2695 kelime | duyulan 2699 kelime | eşleşme %94.4
+sayı ifadesi: metinde 320, duyulanda 256  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...uçak sesine alışmış yaşında
+      metin  : lutheran
+      duyulan: lüteran
+  REPLACE  ...alışmış yaşında lutheran papazı
+      metin  : ditrih bonhöfer
+      duyulan: dietrich bonhoeffer
+  REPLACE  ...alan yakın eniştesi hans
+      metin  : fon dohnanyi
+      duyulan: von donanyi
+  REPLACE  ...hans fon dohnanyi ye
+      metin  : askeri
+      duyulan: taskeri
+  REPLACE  ...ye askeri istihbarattan hans
+      metin  : oster e
+      duyulan: osteer
+  REPLACE  ...ve en yakın arkadaşı
+      metin  : eberhart
+      duyulan: eberhard
+  REPLACE  ...başlık durur aptallık üzerine
+      metin  : bonhöfer
+      duyulan: bonhoeffer
+  REPLACE  ...sözlerin yazıldığı ortamı düşünün
+      metin  : bonhöfer
+      duyulan: bonhoeffer
+  REPLACE  ...şimdi başka dille konuşuyordu
+      metin  : bonhöfer
+      duyulan: bonhoeffer
+  REPLACE  ...şte tezin kalbi burada
+      metin  : bonhöfer
+      duyulan: bonhoeffer
+  REPLACE  ...değil insani kusur olduğunu
+      metin  : söyler
+      duyulan: söylüyor
+  INSERT   ...koşulların başında güç gelir
+      metin  : (yok)
+      duyulan: güç gelir
+  REPLACE  ...adeta enfekte eder bu
+      metin  : bonhöfer
+      duyulan: bonhoeffer
+  REPLACE  ...sözler ezberlenmiş cümleler dökülür
+      metin  : bonhöfer
+      duyulan: bonhoeffer
+  REPLACE  ...in benzetmesiyle bu insan
+      metin  : büyünün
+      duyulan: büyüğünün
+  INSERT   ...bile olmadan araca dönüşmüştür
+      metin  : (yok)
+      duyulan: ve
+  REPLACE  ...sonra içerideki özgürleşme başlayabilir
+      metin  : bonhöfer
+      duyulan: bonhoeffer
+  REPLACE  ...kendisi veren olgunluğa kavuşmasıdır
+      metin  : bonhöfer
+      duyulan: bonhoeffer
+  INSERT   ...yalnızca ay sonra nisan
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...çatı arasında saklanarak kurtulmuştu
+      metin  : bonhöfer
+      duyulan: bonhoeffer
+  INSERT   ...kurtulmuştu bonhöfer ize nisan
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...bitmesine aydan az kala
+      metin  : flossenbürg
+      duyulan: flossenburg
+  REPLACE  ...bundan sorumlu tutabilir miyiz
+      metin  : bonhöfer
+      duyulan: bonhoeffer
+  INSERT   ...değildi tam yıl önce
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...tam yıl önce königsberg
+      metin  : de
+      duyulan: te
+  REPLACE  ...gelişir örnekler ifadesine yakın
+      metin  : benzetmeyle
+      duyulan: benzetme ile
+  REPLACE  ...uygulayan memur yönetmeliğin ruhunu
+      metin  : çiğneyebilir
+      duyulan: çiğneyabilir
+  INSERT   ...noktada durmaz yıl sonra
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...öteki ize insanın kendi
+      metin  : tembelliğiyle
+      duyulan: tembelliği ile
+  REPLACE  ...ize ahlaki yük taşır
+      metin  : bonhöfer
+      duyulan: bonhoeffer
+  REPLACE  ...ayrımı en keskin biçimde
+      metin  : bonhöfer
+      duyulan: bonhoeffer
+  INSERT   ...viyana da konuşmacı yaptı
+      metin  : (yok)
+      duyulan: don
+  INSERT   ...da konuşmacı yaptı mart
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...konuşmacı yaptı mart avusturya
+      metin  : verkbunt u
+      duyulan: werckbuntu
+  REPLACE  ...tasarımcılar ve mimarlar birliğinin
+      metin  : davetiyle
+      duyulan: daveti ile
+  INSERT   ...tam yıl sonra mart
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...ye göç etti ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...etti ve orada büyük
+      metin  : romanı
+      duyulan: roman ın
+  INSERT   ...ileri bambaşka tona geçelim
+      metin  : (yok)
+      duyulan: da i talya da
+  REPLACE  ...i talyan ekonomi tarihçisi
+      metin  : karlo
+      duyulan: carlo
+  ... ve 54 fark daha
+
+metinde olup DUYULMAYAN: 106 kelime | duyulup metinde OLMAYAN: 118
+bölme/birleşme farkı (hata değil, elendi): 24
+
+duyulan metin: felsefe-2026-12-27.duyulan.txt

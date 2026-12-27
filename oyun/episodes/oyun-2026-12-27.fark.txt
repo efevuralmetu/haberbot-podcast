@@ -1,0 +1,127 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-27.mp3
+
+beklenen 1938 kelime | duyulan 1942 kelime | eşleşme %97.6
+sayı ifadesi: metinde 228, duyulanda 187  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...bostonlu gencin dolar isteyip
+      metin  : (yok)
+      duyulan: ini
+  REPLACE  ...birleştiren tek oyun vardı
+      metin  : super
+      duyulan: te süper
+  REPLACE  ...sıradan fantastik dünyada değil
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...dünyada değil doksanların amerikan
+      metin  : banliyösünü
+      duyulan: banyosunu
+  REPLACE  ...da ürkütücüydü hayranlarının toplandığı
+      metin  : starmen
+      duyulan: starman
+  REPLACE  ...çıkan şeye cadılar bayramı
+      metin  : hack i
+      duyulan: haki
+  REPLACE  ...rol yapma oyunlarının kalıplarını
+      metin  : tersyüz
+      duyulan: ters
+  REPLACE  ...vermek için değil oyun
+      metin  : mekaniği
+      duyulan: mekani
+  INSERT   ...sonuna kadar takip ederdi
+      metin  : (yok)
+      duyulan: kiki
+  INSERT   ...daha geniş topluluğa başvuracaktı
+      metin  : (yok)
+      duyulan: kiki
+  REPLACE  ...en büyük katkıyı sanatçı
+      metin  : temmie
+      duyulan: tommy
+  DELETE   ...elinden çıktı geliştirme yaklaşık
+      metin  : buçuk
+      duyulan: (YOK — atlanmış)
+  INSERT   ...yıl sürdü ve eylül
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...için yayımlandı adı undertale
+      metin  : di
+      duyulan: idi
+  REPLACE  ...undertale di oyunun hikayesi
+      metin  : efsaneyle
+      duyulan: efsane ile
+  REPLACE  ...yerin hapsetmiştir yıllar sonra
+      metin  : ebott dağı na
+      duyulan: abbott dağına
+  REPLACE  ...ardından keçiye benzeyen anne
+      metin  : şefkatiyle
+      duyulan: şefkati ile
+  REPLACE  ...dönüşür oyunun gücü bu
+      metin  : mekaniği
+      duyulan: mekaniyi
+  REPLACE  ...boylu iskelettir bu undertale
+      metin  : in
+      duyulan: inin
+  REPLACE  ...insanı alphys gösteri robotu
+      metin  : mettaton
+      duyulan: metaton
+  INSERT   ...yağdırdı oyun inceleme sitelerinde
+      metin  : (yok)
+      duyulan: ın
+  DELETE   ...en iyi oyunu oylamasında
+      metin  : hayranlar
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...seçeni de unutmayacaktı undertale
+      metin  : in
+      duyulan: nin
+  REPLACE  ...öldürülecek kimse kalmadığında savaş
+      metin  : ekranı
+      duyulan: ekrana
+  REPLACE  ...çok daha eski varlık
+      metin  : chara
+      duyulan: çara
+  REPLACE  ...oyuna devam etmek için
+      metin  : chara ya
+      duyulan: çaraya
+  REPLACE  ...ruhunuzu i şte undertale
+      metin  : in
+      duyulan: nin
+  REPLACE  ...gerçek barışçıl sonun ardından
+      metin  : flowey
+      duyulan: filovey
+  INSERT   ...gösterdi oyun bilgisayarlardan sonra
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...ve playstation vita ya
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...ya nintendo switch e
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...a taşındı toby fox
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...anlatan yeni projesi deltarune
+      metin  : un
+      duyulan: nın
+  INSERT   ...hayatını yaşamaya devam etti
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...oyunu super smash bros
+      metin  : ultimate a
+      duyulan: ultimata
+  REPLACE  ...sans kostümüyle birlikte bu
+      metin  : müzik de
+      duyulan: müzikte
+  REPLACE  ...bu yaratık kimdi undertale
+      metin  : in
+      duyulan: nin
+  REPLACE  ...öldürürseniz oyun bunu unutmayacak
+      metin  : nöron oyun da
+      duyulan: neuron oyunda
+
+metinde olup DUYULMAYAN: 36 kelime | duyulup metinde OLMAYAN: 41
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: oyun-2026-12-27.duyulan.txt

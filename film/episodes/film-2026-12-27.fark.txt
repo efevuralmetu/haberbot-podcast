@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-27.mp3
+
+beklenen 2095 kelime | duyulan 2099 kelime | eşleşme %91.5
+sayı ifadesi: metinde 238, duyulanda 188  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...belgesel istediler o da
+      metin  : hiroşima
+      duyulan: hiroshima
+  REPLACE  ...işi bırakmaya hazırlanıyordu adı
+      metin  : alen rene ydi
+      duyulan: alain rené idi
+  REPLACE  ...ve bu belgesellerin her
+      metin  : şekilde
+      duyulan: belgeselde
+  REPLACE  ...unuttuğunu nerede saklar van
+      metin  : gog
+      duyulan: gogh
+  INSERT   ...almıştı hepsinin üstünde de
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...de çektiği fransızca adıyla
+      metin  : nüi e bruyar
+      duyulan: nuit et brouillard
+  REPLACE  ...sarsıcı belgesellerden sayılıyordu yapımcı
+      metin  : anatol
+      duyulan: anatole
+  REPLACE  ...bombasını da anlatabilirdi japonya
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...yapım kurulacak japon stüdyosu
+      metin  : daiei
+      duyulan: daie yi
+  REPLACE  ...işin içinde olacaktı konu
+      metin  : hiroşima ydı
+      duyulan: hiroshima idi
+  REPLACE  ...hideo sekigawa nın yapımı
+      metin  : hiroşima
+      duyulan: hiroshima
+  REPLACE  ...akla ilk gelen isim
+      metin  : franswaz
+      duyulan: françois
+  REPLACE  ...la iş yürümedi simon
+      metin  : dö bovuar
+      duyulan: de beauvoir
+  REPLACE  ...da geçti sonunda telefon
+      metin  : margerit düras ya
+      duyulan: margaret durassia
+  REPLACE  ...margerit düras ya gitti
+      metin  : düras
+      duyulan: durass
+  INSERT   ...saygıyla izleniyordu en yenisi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...neredeyze sessizlikle anlatan romandı
+      metin  : rene
+      duyulan: rené
+  REPLACE  ...rene bu romanı okumuş
+      metin  : düras nın
+      duyulan: durass ın
+  REPLACE  ...göstermeyecek etrafında dolanarak insanın
+      metin  : kavrayamayışını
+      duyulan: kavrayamayışına
+  REPLACE  ...buluşmalarında uzun uzun konuştular
+      metin  : rene düras dan
+      duyulan: rené durass tan
+  REPLACE  ...teknik kaygıları kendisi çözecekti
+      metin  : düras nın
+      duyulan: durass ın
+  REPLACE  ...çözecekti düras nın görevi
+      metin  : hiroşima
+      duyulan: hiroshima
+  REPLACE  ...kadın japon erkek kadın
+      metin  : hiroşima
+      duyulan: hiroshima
+  REPLACE  ...diğeri tek kadının yarası
+      metin  : düras
+      duyulan: durass
+  REPLACE  ...senaryoyu yaklaşık haftada yazdı
+      metin  : rene
+      duyulan: rené
+  REPLACE  ...hayatı ayrıntılarıyla kağıda geçti
+      metin  : rene
+      duyulan: rené
+  REPLACE  ...var olduğunu bilmek istiyordu
+      metin  : düras
+      duyulan: durass
+  REPLACE  ...oldu ve bu hikaye
+      metin  : hiroşima
+      duyulan: hiroshima
+  REPLACE  ...değil orta fransa da
+      metin  : luar
+      duyulan: loier
+  REPLACE  ...kıyısındaki küçük şehirde geçiyordu
+      metin  : növer
+      duyulan: nevers
+  REPLACE  ...şehirde geçiyordu növer de
+      metin  : hiroşima
+      duyulan: hiroshima
+  REPLACE  ...sevgilim fransızca özgün adıyla
+      metin  : hiroşima mon amur
+      duyulan: hiroshima mont amor
+  REPLACE  ...ama kesin sesle kadına
+      metin  : hiroşima
+      duyulan: hiroshima
+  REPLACE  ...hayır hiçbir şey görmedin
+      metin  : rene
+      duyulan: rena
+  REPLACE  ...in yönetmeninin kendi geçmişine
+      metin  : yönelttiği
+      duyulan: yönettiği
+  REPLACE  ...da çekimler yazının sonunda
+      metin  : hiroşima
+      duyulan: hiroshima
+  REPLACE  ...görüntü yönetmeni michio takahashi
+      metin  : ydi
+      duyulan: idi
+  REPLACE  ...ydi kadın rolü için
+      metin  : rene
+      duyulan: rena
+  REPLACE  ...tanınmayan tiyatro oyuncusunu seçmişti
+      metin  : emanüel
+      duyulan: emmanuel
+  REPLACE  ...ulaşmaya çalışan riva ize
+      metin  : hiroşima
+      duyulan: hiroshima
+  ... ve 62 fark daha
+
+metinde olup DUYULMAYAN: 153 kelime | duyulup metinde OLMAYAN: 154
+bölme/birleşme farkı (hata değil, elendi): 16
+
+duyulan metin: film-2026-12-27.duyulan.txt

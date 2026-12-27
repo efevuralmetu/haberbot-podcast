@@ -1,0 +1,79 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-26.mp3
+
+beklenen 1130 kelime | duyulan 1137 kelime | eşleşme %96.3
+sayı ifadesi: metinde 205, duyulanda 106  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...büyük olasılıkla rus yapımı
+      metin  : kh
+      duyulan: k
+  REPLACE  ...yeniden alevlendirdi finlandiya cumhurbaşkanı
+      metin  : aleksander stub
+      duyulan: alexander stup
+  REPLACE  ...de yakından izleniyor rusya
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...ancak ukrayna devlet başkanı
+      metin  : volodimir
+      duyulan: volodymyr
+  REPLACE  ...ize ateşkesin ocak tan
+      metin  : sonraya
+      duyulan: sonra
+  REPLACE  ...ardından serbest bırakılması çağrısını
+      metin  : yineledi
+      duyulan: yeniledi
+  REPLACE  ...limanına düzenlediği hava saldırısında
+      metin  : husilerin
+      duyulan: hussilerin
+  REPLACE  ...daha düşük maliyetli yeni
+      metin  : ceminay
+      duyulan: gemini
+  REPLACE  ...kısaltılmış seansı yükselişle kapattı
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...ize artışla puana ulaştı
+      metin  : esenpi
+      duyulan: s p
+  INSERT   ...kurulu toplantısında politika faizini
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...verilen asgari ücret desteğinin
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...mutlak butlan kararına yönelik
+      metin  : temyiz
+      duyulan: temiz
+  REPLACE  ...daier parti tüzel kişiliğinin
+      metin  : temyizden
+      duyulan: temizden
+  REPLACE  ...feragat etmesini gerekçe göstererek
+      metin  : ret
+      duyulan: red
+  INSERT   ...özel kendisine destek veren
+      metin  : (yok)
+      duyulan: ı
+  REPLACE  ...kendisine destek veren aşkın
+      metin  : milletvekiliyle
+      duyulan: milletvekili ile
+  REPLACE  ...veren aşkın milletvekiliyle birlikte
+      metin  : chp den
+      duyulan: şahitiyet
+  REPLACE  ...getirerek erken seçim çağrısını
+      metin  : yineledi
+      duyulan: yeneledi
+  REPLACE  ...ilişkin düzenlemeler içeren torba
+      metin  : kanun
+      duyulan: kanunu
+  REPLACE  ...olacak gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+  INSERT   ...kalın yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 20 kelime | duyulup metinde OLMAYAN: 28
+bölme/birleşme farkı (hata değil, elendi): 12
+
+duyulan metin: gundem-2026-12-26.duyulan.txt

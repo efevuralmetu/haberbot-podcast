@@ -1,0 +1,121 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-27.mp3
+
+beklenen 2353 kelime | duyulan 2368 kelime | eşleşme %96.1
+sayı ifadesi: metinde 197, duyulanda 174  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...güney i talya da
+      metin  : pulya
+      duyulan: puglia
+  REPLACE  ...çift katmanlıdır aradaki boşluk
+      metin  : moloz
+      duyulan: molos
+  REPLACE  ...arazi yüzyılın sonlarından beri
+      metin  : konversano
+      duyulan: conversano
+  REPLACE  ...beri konversano kontlarının yani
+      metin  : akuaviva
+      duyulan: aquaviva
+  REPLACE  ...ailenin yüzyıldaki temsilcisi can
+      metin  : cirolamo akuaviva
+      duyulan: girolamo aquaviva
+  REPLACE  ...yönetimiyle ün salmış soylu
+      metin  : kont
+      duyulan: cont
+  REPLACE  ...kayda geçirilecek kasaba kalmayacaktı
+      metin  : kont
+      duyulan: cont
+  REPLACE  ...sürerken topraktan çıkan bol
+      metin  : kireçtaşını
+      duyulan: kireş taşını
+  REPLACE  ...sürdü sonunda yerleşimin sakinleri
+      metin  : akuaviva
+      duyulan: akuavi ve
+  INSERT   ...sonuç verdi ve mayıs
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...oldu harç aynı yıl
+      metin  : françesko
+      duyulan: francesco
+  REPLACE  ...büyük olanı yamaca yayılmış
+      metin  : ryone monti
+      duyulan: rione monte
+  REPLACE  ...dizilmiştir karşı yamaçtaki aya
+      metin  : pikkola
+      duyulan: piccola
+  REPLACE  ...büyüdükçe yanına yeni külah
+      metin  : eklenir
+      duyulan: heklenir
+  REPLACE  ...orada uyurdu damın ahşap
+      metin  : kirişleer
+      duyulan: girişleer
+  REPLACE  ...eşyalarıyla döşenmiş küçük müzedir
+      metin  : öteki
+      duyulan: ötteki
+  REPLACE  ...nin en üst noktasındaki
+      metin  : santantonyo kilisesi dir
+      duyulan: sant antonio kilisesidir
+  REPLACE  ...kilisesi dir yüzyılın başında
+      metin  : yirmilerde
+      duyulan: lerde
+  INSERT   ...ustalarla birlikte paylaşıldığı gerekçesiyle
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...oyulmuş kimisi yüzlerce yıllık
+      metin  : pulya
+      duyulan: puglia
+  REPLACE  ...acı biber ve bol
+      metin  : zeytinyağıyla
+      duyulan: zeytinyağı ile
+  REPLACE  ...buluşturulur kimileri üzerine parça
+      metin  : ançüez
+      duyulan: ançuez
+  REPLACE  ...özgüdür komşu kasaba martina
+      metin  : franka
+      duyulan: franca
+  REPLACE  ...ve hafif tütsülenmiş kurutulmuş
+      metin  : etiyle
+      duyulan: eti ile
+  REPLACE  ...tütsülenmiş kurutulmuş etiyle tanınır
+      metin  : çisternino ve
+      duyulan: çisterninova
+  REPLACE  ...taştan ev yap ağaçtan
+      metin  : yağı
+      duyulan: yağ
+  INSERT   ...çekti ama asıl kırılma
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...restoran rehberlik işleri kurabildi
+      metin  : pulya
+      duyulan: puglia
+  INSERT   ...kalbinden vuran tehdit eklendi
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...kuruduğu fark edildi sorumlusu
+      metin  : ksilella fastidyoza
+      duyulan: casilella fastidioza
+  REPLACE  ...olmadığını savundu i ki
+      metin  : taraf da
+      duyulan: tarafta
+  REPLACE  ...koruması geldi ama bugün
+      metin  : trulloları
+      duyulan: trullaları
+  REPLACE  ...çizen kadın kapı önünde
+      metin  : orekkyette
+      duyulan: o rekkiyette
+  REPLACE  ...kapı önünde orekkyette yoğuran
+      metin  : büyükanne
+      duyulan: büyükenle
+  REPLACE  ...kimse kesin olarak bilmiyor
+      metin  : nöron seyahat te
+      duyulan: neuron seyahatte
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 40 kelime | duyulup metinde OLMAYAN: 49
+bölme/birleşme farkı (hata değil, elendi): 31
+
+duyulan metin: seyahat-2026-12-27.duyulan.txt

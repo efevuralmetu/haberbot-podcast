@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-27.mp3
+
+beklenen 1831 kelime | duyulan 1836 kelime | eşleşme %93.2
+sayı ifadesi: metinde 264, duyulanda 180  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...silinip yerine numara verildi
+      metin  : c nokta
+      duyulan: (YOK — atlanmış)
+  INSERT   ...hiç okumadığına yemin edecekti
+      metin  : (yok)
+      duyulan: dawn
+  REPLACE  ...londra da kar yağıyor
+      metin  : st
+      duyulan: city
+  REPLACE  ...adam geri çevriliyor adam
+      metin  : queensberry markisi
+      duyulan: cumminsberry marky si
+  REPLACE  ...john sholto douglas wilde
+      metin  : ın
+      duyulan: in
+  REPLACE  ...ın ailesi ve arkadaşlarının
+      metin  : deyişiyle bosie
+      duyulan: değişiyle bossie
+  REPLACE  ...deyişiyle bosie nin babası
+      metin  : marki
+      duyulan: marky
+  DELETE   ...yanlış hecelenmiş kelimeyle wilde
+      metin  : ı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...suçlayan not karalamış wilde
+      metin  : ın
+      duyulan: nın
+  REPLACE  ...görmezden gelebilir ya da
+      metin  : markiyi
+      duyulan: marky
+  REPLACE  ...olayın sönmesini beklemeye çağırıyor
+      metin  : bosie
+      duyulan: bossie
+  REPLACE  ...hesaplaşmak istiyor ve wilde
+      metin  : ı
+      duyulan: yi
+  INSERT   ...tam merkezine oturacak nisan
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...mahkemesi nde duruşma başlıyor
+      metin  : markinin
+      duyulan: marky nin
+  REPLACE  ...ın dublin deki trinity
+      metin  : koleji nden
+      duyulan: college inden
+  REPLACE  ...arkadaşı i lk gün
+      metin  : wilde
+      duyulan: wil
+  REPLACE  ...kürsüsünde hala kendinden emin
+      metin  : romanı
+      duyulan: romamı
+  REPLACE  ...çok daha fazlası var
+      metin  : markinin
+      duyulan: marky nin
+  REPLACE  ...andan sonra olaylar hızlanıyor
+      metin  : marki
+      duyulan: marky
+  INSERT   ...kaldığı otelde tutuklanıyor suçlama
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...yeniden görülüyor ve mayıs
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...en ağır cezayı veriyor
+      metin  : (yok)
+      duyulan: i ki
+  REPLACE  ...yıl ağır çalışmalı hapis
+      metin  : viktorya
+      duyulan: victoria
+  REPLACE  ...önce newgate e oradan
+      metin  : pentonville
+      duyulan: pantonville
+  REPLACE  ...hapishanesi ne götürülüyor wandsworth
+      metin  : te
+      duyulan: de
+  REPLACE  ...satılıyor eşi constance oğlu
+      metin  : cyril
+      duyulan: ziril
+  REPLACE  ...constance oğlu cyril ve
+      metin  : vyvyan la
+      duyulan: vivianla
+  INSERT   ...artık numaradan ibaret kasım
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...wilde londra nın batısındaki
+      metin  : reading
+      duyulan: raiding
+  DELETE   ...yalnızca bu kodu var
+      metin  : c nokta
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...i lk aylar en
+      metin  : ağırı
+      duyulan: ağrı
+  REPLACE  ...constance i talya dan
+      metin  : reading
+      duyulan: raiding
+  INSERT   ...görüşmeleri bu olacak temmuz
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...şey olur hapishanede kraliyet
+      metin  : atlı muhafızları ndan
+      duyulan: adlı muhafızlarından
+  REPLACE  ...yaşındaki asker charles thomas
+      metin  : wooldridge
+      duyulan: woldridge
+  REPLACE  ...görmüştü aynı ay isaacson
+      metin  : ın
+      duyulan: un
+  INSERT   ...gönderemeyecek kağıtlar hapishanede kalacak
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...tek mektup yazar muhatabı
+      metin  : bosie
+      duyulan: bossier
+  REPLACE  ...mektup hesaplaşmayla başlıyor wilde
+      metin  : bosie yle
+      duyulan: bossier ile
+  REPLACE  ...yazıyor suçlamalarının büyük kısmı
+      metin  : bosie ye
+      duyulan: bossier e
+  ... ve 48 fark daha
+
+metinde olup DUYULMAYAN: 97 kelime | duyulup metinde OLMAYAN: 106
+bölme/birleşme farkı (hata değil, elendi): 15
+
+duyulan metin: edebiyat-2026-12-27.duyulan.txt

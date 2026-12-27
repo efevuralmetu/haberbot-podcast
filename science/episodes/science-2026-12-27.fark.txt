@@ -1,0 +1,49 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-27.mp3
+
+beklenen 2854 kelime | duyulan 2847 kelime | eşleşme %99.3
+sayı ifadesi: metinde 113, duyulanda 96  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...yet famous the early
+      metin  : forties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...surely you er joking
+      metin  : mister
+      duyulan: mr
+  REPLACE  ...such as a compressed
+      metin  : air line
+      duyulan: airline feynman
+  DELETE   ...never agree from the
+      metin  : eighties
+      duyulan: (YOK — atlanmış)
+  DELETE   ...which in the early
+      metin  : thousands
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...team led by leif
+      metin  : ristroph
+      duyulan: ristroff
+  DELETE   ...reverse rotation of feynman
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...concern for garden sprinklers
+      metin  : ristroph
+      duyulan: ristroff
+  REPLACE  ...engineering systems that carry
+      metin  : and direct
+      duyulan: indirect
+  REPLACE  ...how science moves forward
+      metin  : mach
+      duyulan: make
+  DELETE   ...it experimentally in the
+      metin  : forties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 15 kelime | duyulup metinde OLMAYAN: 9
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: science-2026-12-27.duyulan.txt

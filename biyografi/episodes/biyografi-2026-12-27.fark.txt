@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-27.mp3
+
+beklenen 3256 kelime | duyulan 3279 kelime | eşleşme %90.9
+sayı ifadesi: metinde 441, duyulanda 276  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kendi bedeniyle öğrendi varşova
+      metin  : seksenlerin
+      duyulan: lerin
+  REPLACE  ...öğrencisini kaldırır kızın adı
+      metin  : marya sklodovska
+      duyulan: mariya sklodowska
+  REPLACE  ...rus çarlarının adlarını sorar
+      metin  : maria
+      duyulan: mariya
+  REPLACE  ...sayar müfettiş memnun ayrılır
+      metin  : maria
+      duyulan: mariya
+  REPLACE  ...biyografide aktaracaktı bu sahne
+      metin  : maria
+      duyulan: mariya
+  REPLACE  ...herkesi geride bırakan kız
+      metin  : maria
+      duyulan: mariya
+  INSERT   ...bırakan kız maria kasım
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ölçü aleti dururdu küçük
+      metin  : maria
+      duyulan: mariya
+  REPLACE  ...bulaştırmamak için öpmekten kaçınıyordu
+      metin  : önce
+      duyulan: üyence
+  REPLACE  ...öpmekten kaçınıyordu önce ablası
+      metin  : zofya tifüsten
+      duyulan: zofia da tifüs
+  INSERT   ...i ki yıl sonra
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...verem yüzünden hayatını kaybetti
+      metin  : maria
+      duyulan: mariya
+  REPLACE  ...ama bu ölümden sonra
+      metin  : maria
+      duyulan: mariya
+  REPLACE  ...pansiyoner alarak geçinmeye başladı
+      metin  : maria
+      duyulan: mariya te
+  REPLACE  ...kapı vardı rus yönetimindeki
+      metin  : varşova
+      duyulan: varshova
+  REPLACE  ...ya da sürgün bekliyordu
+      metin  : maria
+      duyulan: mariya
+  REPLACE  ...abla bu dersleer katıldılar
+      metin  : maria
+      duyulan: mariya
+  REPLACE  ...teydi çünkü paris teki
+      metin  : sorbon
+      duyulan: sorbonne
+  INSERT   ...sıra maria ya gelecekti
+      metin  : (yok)
+      duyulan: nın
+  REPLACE  ...maria varşova nın yaklaşık
+      metin  : kilometer
+      duyulan: km
+  REPLACE  ...nın yaklaşık kilometer kuzeyindeki
+      metin  : şçuki
+      duyulan: şçüçükü
+  REPLACE  ...tehlikesi her zaman vardı
+      metin  : şçuki
+      duyulan: şçüçükü
+  REPLACE  ...istedi ama aile parasız
+      metin  : mürebbiyeyle
+      duyulan: mürebbiye ile
+  REPLACE  ...göer yaşlılığında varşova da
+      metin  : radyum
+      duyulan: radium
+  REPLACE  ...radyum enstitüsü nün önündeki
+      metin  : marya sklodovska
+      duyulan: maria sklodowska
+  INSERT   ...heykelinin karşısında sessizce otururdu
+      metin  : (yok)
+      duyulan: da
+  DELETE   ...varşova ya döndü kuzeni
+      metin  : yuzef
+      duyulan: (YOK — atlanmış)
+  INSERT   ...kardeşini yanına çağırdı kasım
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...en ucuz vagonda geçecekti
+      metin  : yanına
+      duyulan: paris te sorbonne a
+  REPLACE  ...garanti değildi paris te
+      metin  : sorbon
+      duyulan: sorbonne
+  REPLACE  ...kadın adını fransızca biçimiyle
+      metin  : mari
+      duyulan: maria
+  REPLACE  ...üst üste giydiği anlatılır
+      metin  : yemeği
+      duyulan: bu
+  INSERT   ...keresinde açlıktan bayıldı ama
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...matematik lisansını ikincilikle aldı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...tanıdığı laboratuvar yeri arayan
+      metin  : mari yi piyer küri
+      duyulan: maria pierer curie
+  REPLACE  ...adında bilim insanıyla tanıştırdı
+      metin  : piyer
+      duyulan: pierer
+  REPLACE  ...üzerine önemli çalışmalar yapmıştı
+      metin  : ağabeyi jak
+      duyulan: a b jack
+  REPLACE  ...ödül peşinde koşan değildi
+      metin  : piyer mari
+      duyulan: pierer marie
+  REPLACE  ...adanmış ortak rüyayı önerdi
+      metin  : mari
+      duyulan: marie
+  REPLACE  ...sonunda kabul etti temmuz
+      metin  : so belediyesinde
+      duyulan: te saubelediyesinde
+  ... ve 190 fark daha
+
+metinde olup DUYULMAYAN: 258 kelime | duyulup metinde OLMAYAN: 285
+bölme/birleşme farkı (hata değil, elendi): 18
+
+duyulan metin: biyografi-2026-12-27.duyulan.txt

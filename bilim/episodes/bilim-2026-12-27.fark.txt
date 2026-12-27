@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-27.mp3
+
+beklenen 1894 kelime | duyulan 1908 kelime | eşleşme %95.2
+sayı ifadesi: metinde 203, duyulanda 172  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...bahçe
+      metin  : fıskiyesi
+      duyulan: fıskıyesi
+  REPLACE  ...kendine döner peki aynı
+      metin  : fıskiye
+      duyulan: fıskıya
+  INSERT   ...fizikçilerin cevabı ize ancak
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ize ancak bulabildi bahçe
+      metin  : fıskiyesi
+      duyulan: fıskıyesi
+  REPLACE  ...bükük uçlardan fışkırır ve
+      metin  : fıskiye fır fır
+      duyulan: fıskıya fırfır
+  REPLACE  ...sağlam kuralı şimdi aynı
+      metin  : fıskiyeyi
+      duyulan: fıskıyayı
+  REPLACE  ...yukarı emilsin soru basit
+      metin  : fıskiye
+      duyulan: fıskıya
+  REPLACE  ...kaydı avusturyalı fizikçi ernst
+      metin  : mah
+      duyulan: maag
+  REPLACE  ...ernst mah a ait
+      metin  : mah mekaniğin
+      duyulan: maag mekani in
+  REPLACE  ...belirgin dönüş göstermiyordu ama
+      metin  : mah
+      duyulan: maag
+  REPLACE  ...ünlü olmayan genç fizikçiydi
+      metin  : kırkların
+      duyulan: ların
+  REPLACE  ...bilmece dolaşıyor tersine çalışan
+      metin  : fıskiye
+      duyulan: fiske ye
+  REPLACE  ...cam boruyu bükerek küçük
+      metin  : fıskiye
+      duyulan: fıstıya
+  REPLACE  ...damacananın içine suyun yerleştirdi
+      metin  : fıskiyenin
+      duyulan: fıstıyanın
+  REPLACE  ...ister tek çıkış yolu
+      metin  : fıskiyenin
+      duyulan: fıstıyanın
+  REPLACE  ...emmek yerine arkadan iterek
+      metin  : fıskiyeyi
+      duyulan: fıstıyayı
+  REPLACE  ...şimdi tek yapması gereken
+      metin  : fıskiyenin
+      duyulan: fıstıyanın
+  REPLACE  ...cam parçaları ve su
+      metin  : laboratuvara
+      duyulan: laboratuvarı
+  REPLACE  ...adıyla anılmaya başladı feynman
+      metin  : fıskiyesi
+      duyulan: fıstıyesi
+  REPLACE  ...çıkarmaya başlıyordu bu sonraki
+      metin  : onyıllarda
+      duyulan: yıllarda
+  REPLACE  ...neden anlaşamadığına bakalım normal
+      metin  : fıskiyede
+      duyulan: fıstıyede
+  REPLACE  ...miktarını kendisiyle birlikte götürür
+      metin  : fıskiye de
+      duyulan: fıstıyede
+  REPLACE  ...doğru gelir demek ki
+      metin  : fıskiye de
+      duyulan: fıstıyede
+  REPLACE  ...yön yoktur o halde
+      metin  : fıskiyeye
+      duyulan: fıstıyeye
+  REPLACE  ...yöne çeken kuvvet yaratır
+      metin  : öte
+      duyulan: ötte
+  REPLACE  ...ters yönde itme verir
+      metin  : i deal fıskiyede
+      duyulan: ideal fıstıyede
+  REPLACE  ...bu deneyler türlü anlaşamadı
+      metin  : seksenlerden
+      duyulan: lerden
+  REPLACE  ...kimi araştırmacı tersine çalışan
+      metin  : fıskiyenin
+      duyulan: fıstıyenin
+  REPLACE  ...aynı değildi bazı düzeneklerde
+      metin  : fıskiye
+      duyulan: fıstıye
+  REPLACE  ...tanıdık suçlusu vardı sürtünme
+      metin  : fıskiyeyi
+      duyulan: fıstıyeyi
+  REPLACE  ...sürtünme fıskiyeyi taşıyan yatak
+      metin  : conta
+      duyulan: konta
+  REPLACE  ...bu kısa ivmelenme anında
+      metin  : fıskiyeye
+      duyulan: fıstıyeye
+  REPLACE  ...olabilirdi de akışın kendisiydi
+      metin  : fıskiye
+      duyulan: fıstıye
+  INSERT   ...hangisini döndürdüğünü ayırmak zorlaşır
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...caltech te öğrenci olan
+      metin  : alehandro cenkins
+      duyulan: alejandro jenkins
+  REPLACE  ...sonuç sürtünmesiz ve ideal
+      metin  : fıskiyenin
+      duyulan: fıstıyenin
+  REPLACE  ...ama kapatmadı çünkü ideal
+      metin  : fıskiye
+      duyulan: fıstıye
+  REPLACE  ...fıskiye dönmez demek gerçek
+      metin  : fıskiye
+      duyulan: fıstıye
+  REPLACE  ...dünyada gerçek suyla gerçek
+      metin  : fıskiyenin
+      duyulan: fıstıyenin
+  REPLACE  ...görmek gerekiyor tersine çalışan
+      metin  : fıskiye
+      duyulan: fıstıye
+  ... ve 31 fark daha
+
+metinde olup DUYULMAYAN: 74 kelime | duyulup metinde OLMAYAN: 87
+bölme/birleşme farkı (hata değil, elendi): 7
+
+duyulan metin: bilim-2026-12-27.duyulan.txt

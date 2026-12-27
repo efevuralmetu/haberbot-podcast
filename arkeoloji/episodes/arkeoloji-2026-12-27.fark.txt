@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-27.mp3
+
+beklenen 3155 kelime | duyulan 3147 kelime | eşleşme %94.6
+sayı ifadesi: metinde 297, duyulanda 248  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...oturdular ve açız dediler
+      metin  : luksor
+      duyulan: luxor
+  REPLACE  ...akşam battığı tarafta çıplak
+      metin  : kireçtaşı
+      duyulan: kireştaşı
+  REPLACE  ...dar köy vardır bugün
+      metin  : deyr el
+      duyulan: deirel
+  DELETE   ...ve onların başındaki katipler
+      metin  : kuşak
+      duyulan: (YOK — atlanmış)
+  DELETE   ...öldü köyün kuruluşu muhtemelen
+      metin  : mö
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...başka hükümdarı koruyucu seçtiler
+      metin  : amenhotebi
+      duyulan: amenhotep i
+  REPLACE  ...köylüler önemli kararlarda tanrılaşmış
+      metin  : amenhotebin
+      duyulan: amenhotep in
+  INSERT   ...ramsesler çağında duvarların içinde
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...kendi mezarları vardı küçük
+      metin  : kerpiç
+      duyulan: karpiç
+  REPLACE  ...adama borçluyuz fransız arkeolog
+      metin  : bernar brüyer
+      duyulan: bernard brouillard
+  REPLACE  ...burada i talyan ernesto
+      metin  : skiaparelli
+      duyulan: schiapparelli
+  REPLACE  ...talyan ernesto skiaparelli çalışmış
+      metin  : kha
+      duyulan: da k
+  REPLACE  ...sokak ev ev açan
+      metin  : brüyer
+      duyulan: brouillard
+  INSERT   ...doğu arkeolojisi enstitüsü adına
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...neredeyze yıl sürdürdü ve
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...çevresini meter meter belgeledi
+      metin  : brüyer in
+      duyulan: brouillard ın
+  REPLACE  ...kuyu zamanla çöplüğe dönüştü
+      metin  : brüyer
+      duyulan: brouillard
+  REPLACE  ...da yassı kireçtaşı yongaları
+      metin  : papirüs
+      duyulan: papyrus
+  REPLACE  ...yongaları papirüs pahalıydı oysa
+      metin  : teb
+      duyulan: tep
+  REPLACE  ...çanaklarıyla evlerinin temelleriyle konuşur
+      metin  : deyr
+      duyulan: deir
+  INSERT   ...bölüyordu ustalar bu günün
+      metin  : (yok)
+      duyulan: inde
+  DELETE   ...museum da saklanan ve
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...in saltanatının yılına ait
+      metin  : kireçtaşı
+      duyulan: kireştaşı
+  REPLACE  ...yatakta kalıyor ertesi gün
+      metin  : mayalıyor
+      duyulan: biramayalıyor
+  REPLACE  ...günlük derdi arasındaki mesafe
+      metin  : deyr
+      duyulan: deir
+  REPLACE  ...karara varamadığında köylüler tanrılaşmış
+      metin  : amenhotebin
+      duyulan: amenhotep in
+  REPLACE  ...sebebi vardı mezar duvarlarına
+      metin  : hiyeroglif
+      duyulan: hiyeroklif
+  REPLACE  ...in saltanatının yılı yani
+      metin  : mö
+      duyulan: milatörü
+  REPLACE  ...taştı olaylar köyün katibi
+      metin  : amennakht
+      duyulan: amennak
+  REPLACE  ...papirüste günümüze ulaştı torino
+      metin  : grev
+      duyulan: greve
+  DELETE   ...indiler bu kez gidip
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...in görkemli anıt tapınağı
+      metin  : ramesseum
+      duyulan: ramesium
+  REPLACE  ...ve sonunda içeri girdiler
+      metin  : papirüs
+      duyulan: papyrus
+  REPLACE  ...ve susuzluktan buraya geldik
+      metin  : giyecek
+      duyulan: giycek
+  REPLACE  ...efendimiz firavuna yazın amirimiz
+      metin  : vezier
+      duyulan: vezir e
+  REPLACE  ...sonra ustalar yine aşağıdaydı
+      metin  : papirüse
+      duyulan: papyrus a
+  REPLACE  ...sınırına kadar geldikleri oldu
+      metin  : medjay
+      duyulan: mecay
+  REPLACE  ...denen polis kuvvetinin şefi
+      metin  : montumose
+      duyulan: montmoze
+  REPLACE  ...kaymaya başlayacaktı aslında bu
+      metin  : eğilim
+      duyulan: eylem
+  REPLACE  ...eğilim yeni de değildi
+      metin  : grevden
+      duyulan: greve den
+  ... ve 46 fark daha
+
+metinde olup DUYULMAYAN: 112 kelime | duyulup metinde OLMAYAN: 112
+bölme/birleşme farkı (hata değil, elendi): 37
+
+duyulan metin: arkeoloji-2026-12-27.duyulan.txt

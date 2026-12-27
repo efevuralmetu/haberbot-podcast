@@ -1,0 +1,109 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-27.mp3
+
+beklenen 4159 kelime | duyulan 4156 kelime | eşleşme %99.1
+sayı ifadesi: metinde 166, duyulanda 131  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...in law hans von
+      metin  : dohnanyi
+      duyulan: denanyi
+  REPLACE  ...his closest friend eberhard
+      metin  : bethge
+      duyulan: bethke
+  REPLACE  ...a reckoning of the
+      metin  : decade
+      duyulan: decades
+  REPLACE  ...of their own wickedness
+      metin  : against
+      duyulan: its
+  REPLACE  ...al out of them
+      metin  : por
+      duyulan: poor
+  REPLACE  ...collected and published by
+      metin  : bethge
+      duyulan: bethke
+  REPLACE  ...executed april at the
+      metin  : flossenbürg
+      duyulan: flossenburg
+  DELETE   ...ask this question exactly
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...motto comes from sapeer
+      metin  : aude
+      duyulan: oute
+  INSERT   ...a kind of apology
+      metin  : (yok)
+      duyulan: that
+  REPLACE  ...of intelligence the other
+      metin  : akhbar
+      duyulan: akbar
+  REPLACE  ...the other akhbar al
+      metin  : hamqa wa
+      duyulan: hamkawa
+  REPLACE  ...al hamqa wa al
+      metin  : mughaffalin
+      duyulan: mughafilin
+  REPLACE  ...the word for reason
+      metin  : aql
+      duyulan: aqil
+  REPLACE  ...tether a camel the
+      metin  : iqal
+      duyulan: aqil
+  REPLACE  ...calculating machine but a
+      metin  : brake
+      duyulan: break
+  REPLACE  ...a brake a moral
+      metin  : rein
+      duyulan: reign
+  REPLACE  ...hadith transmitted by al
+      metin  : tirmidhi
+      duyulan: termidi
+  REPLACE  ...notice that what is
+      metin  : set
+      duyulan: said
+  REPLACE  ...himself ibn al jawzi
+      metin  : too
+      duyulan: ii
+  REPLACE  ...or own lands nasreddin
+      metin  : hodja
+      duyulan: hoxha
+  REPLACE  ...nasreddin hodja in the
+      metin  : hodja
+      duyulan: hoxha
+  REPLACE  ...of the cauldron the
+      metin  : hodja
+      duyulan: hoxha
+  REPLACE  ...some time later the
+      metin  : hodja
+      duyulan: hoxha
+  REPLACE  ...a cauldron die the
+      metin  : hodja
+      duyulan: hoxha
+  REPLACE  ...of self deception the
+      metin  : tale
+      duyulan: tail
+  REPLACE  ...clothes nobody pays the
+      metin  : hodja
+      duyulan: hoxha
+  REPLACE  ...itself the turkish word
+      metin  : aptal
+      duyulan: abdul
+  REPLACE  ...from the arabic word
+      metin  : abdal an abdal
+      duyulan: abdul and abdul
+  REPLACE  ...this is wheer the
+      metin  : hodja
+      duyulan: hoxha
+  REPLACE  ...befoer but like the
+      metin  : hodja s
+      duyulan: hodges
+  REPLACE  ...or own mirror when
+      metin  : nasreddin
+      duyulan: nesreddin
+
+metinde olup DUYULMAYAN: 35 kelime | duyulup metinde OLMAYAN: 33
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: philosophy-2026-12-27.duyulan.txt

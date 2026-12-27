@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-27.mp3
+
+beklenen 3087 kelime | duyulan 3079 kelime | eşleşme %94.4
+sayı ifadesi: metinde 238, duyulanda 211  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...i mparatorluğu sahibini kaybetmişti
+      metin  : mö
+      duyulan: milosfönyö
+  REPLACE  ...mö yılının eylül ayında
+      metin  : dicle nin
+      duyulan: diçlenin
+  REPLACE  ...hem de düşündürüyordu çünkü
+      metin  : ahameniş i mparatorluğu nun
+      duyulan: ahmeniş imparatorluğunun
+  REPLACE  ...uzanan pers devletinin kralı
+      metin  : dareios
+      duyulan: darius
+  REPLACE  ...i ki yıl önce
+      metin  : mö
+      duyulan: melo te
+  REPLACE  ...yıl önce mö i
+      metin  : ssos
+      duyulan: stos
+  REPLACE  ...i ssos ta gelmişler
+      metin  : dareios
+      duyulan: darius
+  REPLACE  ...mısır ı ele geçirmişti
+      metin  : dareios
+      duyulan: darius
+  REPLACE  ...i mparatorluğun doğu eyaletlerinden
+      metin  : baktriya dan sogdiana dan arakhosia
+      duyulan: bakteriyadan sogdianadan arakosya
+  REPLACE  ...yanından süvari toplamış i
+      metin  : ssos
+      duyulan: stos
+  REPLACE  ...şeyi yeniden düşünmüştü i
+      metin  : ssos
+      duyulan: stos
+  REPLACE  ...seçti o ova bugünkü
+      metin  : irağın
+      duyulan: i ran
+  REPLACE  ...erbil e uzanan topraklarda
+      metin  : gaugamela
+      duyulan: gavgamela
+  REPLACE  ...yakın büyük şehrin adıyla
+      metin  : arbela
+      duyulan: arbella
+  REPLACE  ...oysa erbil yani eski
+      metin  : arbela
+      duyulan: arbella
+  REPLACE  ...savaş alanından hayli uzaktaydı
+      metin  : dareios
+      duyulan: darius
+  REPLACE  ...tam hızla dalabilmesi için
+      metin  : pürüzsüz
+      duyulan: hürütsüz
+  REPLACE  ...i skender in ordusu
+      metin  : dicle yi
+      duyulan: diçleyi
+  REPLACE  ...gökyüzünde ürpertici şey oldu
+      metin  : dolunay
+      duyulan: oğluna
+  REPLACE  ...bugün tarihini kesin biliyoruz
+      metin  : mö
+      duyulan: malotöyü
+  REPLACE  ...kral oturtulduğu bile olurdu
+      metin  : dareios
+      duyulan: zareyos
+  REPLACE  ...alınan pers keşif askerleri
+      metin  : dareios
+      duyulan: zareyos
+  REPLACE  ...güvenilir kaynak sayılan ve
+      metin  : ms
+      duyulan: emes ii
+  REPLACE  ...un anılarına dayanarak yazan
+      metin  : arrianos
+      duyulan: arianos
+  REPLACE  ...kuvvetinden belirgin biçimde kalabalıktı
+      metin  : arrianos
+      duyulan: arianos
+  REPLACE  ...mesele sayı değil süvariydi
+      metin  : dareios
+      duyulan: zareyos
+  REPLACE  ...süvarinin üstünlüğü kanatları sarmak
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...i skender in babası
+      metin  : i kinci filippos
+      duyulan: filipos
+  INSERT   ...un yanında yetişmiş yaşı
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...çok aktarılan sözlerinden oldu
+      metin  : arrianos
+      duyulan: arianos
+  REPLACE  ...sözlerinden oldu arrianos ve
+      metin  : plutarkhos
+      duyulan: plutarchos
+  REPLACE  ...hesap da vardı ve
+      metin  : arrianos
+      duyulan: arianos
+  REPLACE  ...önemlisi siyasi sorun vardı
+      metin  : dareios i ssos
+      duyulan: darius isos
+  REPLACE  ...yeni değildi daha önce
+      metin  : dareios i skender
+      duyulan: darius iskender
+  REPLACE  ...genç kral arasındaki mesafe
+      metin  : gaugamela
+      duyulan: gavgamela
+  REPLACE  ...yan etkisi de oldu
+      metin  : dareios
+      duyulan: darius
+  REPLACE  ...uykusuzdu makedonlar ize dinlenmişti
+      metin  : plutarkhos
+      duyulan: plutarchos
+  REPLACE  ...i skender in cevabı
+      metin  : dareios
+      duyulan: darius
+  INSERT   ...işleyen imparatorluk vardı öte
+      metin  : (yok)
+      duyulan: öte
+  REPLACE  ...dahinin cüretiyle kullanan kral
+      metin  : dareios
+      duyulan: darius
+  ... ve 87 fark daha
+
+metinde olup DUYULMAYAN: 146 kelime | duyulup metinde OLMAYAN: 146
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: tarih-2026-12-27.duyulan.txt
