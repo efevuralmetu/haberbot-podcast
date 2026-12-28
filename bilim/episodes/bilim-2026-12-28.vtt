@@ -1,0 +1,657 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:09.250
+Matematikçiler altmış yıl boyunca tek bir soruya cevap aradı: Sonsuz bir zemini tek bir şekil kaplayıp hiçbir zaman kendini tekrar etmeyebilir mi?
+
+2
+00:00:09.250 --> 00:00:11.460
+Cevabı bir üniversite bulmadı.
+
+3
+00:00:11.460 --> 00:00:16.550
+Kâğıttan şekiller kesip mutfak masasında oynayan emekli bir İngiliz buldu.
+
+4
+00:00:24.750 --> 00:00:27.920
+Banyonuzun duvarındaki fayanslara bir bakın.
+
+5
+00:00:27.920 --> 00:00:36.210
+Kare ya da altıgen, fark etmez: bir köşeden başlayıp sağa doğru kaydırdığınızda desen aynen kendini tekrar eder.
+
+6
+00:00:36.210 --> 00:00:39.220
+Yukarı kaydırdığınızda yine tekrar eder.
+
+7
+00:00:39.220 --> 00:00:43.670
+Bütün duvar, aslında küçük bir parçanın sonsuz kopyasıdır.
+
+8
+00:00:43.670 --> 00:00:47.000
+Matematikçiler buna periyodik döşeme der.
+
+9
+00:00:47.000 --> 00:00:50.970
+Şimdi tuhaf bir soru soralım: Tek bir şekil düşünün.
+
+10
+00:00:50.970 --> 00:01:01.820
+Öyle bir şekil ki onunla bütün sonsuz düzlemi boşluksuz ve üst üste bindirmeden kaplayabilesiniz, ama ne yaparsanız yapın desen hiçbir zaman kendini tekrar etmesin.
+
+11
+00:01:01.820 --> 00:01:04.030
+Böyle bir taş var mı?
+
+12
+00:01:04.030 --> 00:01:08.320
+Bu soru yarım yüzyıldan fazla matematikçilerin elinden kaçtı.
+
+13
+00:01:08.320 --> 00:01:16.450
+Sonunda cevabı bir üniversite laboratuvarında değil, İngiltere'nin kuzeyinde, emekli bir adamın mutfak masasında ortaya çıktı.
+
+14
+00:01:16.450 --> 00:01:19.620
+Hikâye 1961'de başlıyor.
+
+15
+00:01:19.620 --> 00:01:26.470
+Çin asıllı Amerikalı mantıkçı Hao Wang, kenarları renklendirilmiş kare karolarla bir oyun kurguladı.
+
+16
+00:01:26.470 --> 00:01:33.640
+Kural basitti: Karoları döndürmeden yan yana koyacaksınız ve birbirine değen kenarların rengi aynı olacak.
+
+17
+00:01:33.640 --> 00:01:37.770
+Bugün bu karolara onun adıyla Wang karoları deniyor.
+
+18
+00:01:37.770 --> 00:01:42.860
+Wang'ın asıl merakı oyunun kendisi değil, onun arkasındaki mantıktı.
+
+19
+00:01:42.860 --> 00:01:54.030
+Elinize sonlu sayıda böyle karo verildiğinde, bunlarla sonsuz düzlemin kaplanıp kaplanamayacağını kesin olarak söyleyen bir yöntem, yani adım adım işleyen bir algoritma var mıydı?
+
+20
+00:01:54.030 --> 00:01:56.240
+Wang bir tahminde bulundu.
+
+21
+00:01:56.240 --> 00:02:02.450
+Ona göre bir karo seti düzlemi kaplayabiliyorsa, mutlaka periyodik biçimde de kaplayabilirdi.
+
+22
+00:02:02.450 --> 00:02:06.420
+Bu tahmin doğru olsaydı, problem çözülmüş olurdu.
+
+23
+00:02:06.420 --> 00:02:14.870
+Çünkü bir bilgisayar hem tekrar eden desenleri hem de takılıp kalan dizilimleri sırayla deneyebilir, er ya da geç birine rastlardı.
+
+24
+00:02:14.870 --> 00:02:24.440
+Tahminin ardında sezgisel bir rahatlık vardı: Düzen ya bir yerde tıkanır ya da kendini tekrar eder; arada üçüncü bir yol olamaz gibi görünüyordu.
+
+25
+00:02:24.440 --> 00:02:26.330
+Üçüncü yol vardı.
+
+26
+00:02:26.330 --> 00:02:35.740
+Wang'ın Harvard'daki öğrencisi Robert Berger, 1964'te tamamladığı doktora tezinde bunun yanlış olduğunu gösterdi.
+
+27
+00:02:35.740 --> 00:02:42.270
+Berger, düzlemi kaplayabilen ama asla periyodik kaplayamayan bir Wang karosu seti inşa etti.
+
+28
+00:02:42.270 --> 00:02:49.120
+Matematikçiler bu tür setlere aperiyodik der: tekrarsızlık bir tercih değil, zorunluluktur.
+
+29
+00:02:49.120 --> 00:02:53.890
+Berger'in setinde tam 20 bin 426 farklı karo vardı.
+
+30
+00:02:53.890 --> 00:02:56.420
+Hantal ama devrimciydi.
+
+31
+00:02:56.420 --> 00:03:05.190
+Üstelik Berger bununla da yetinmedi: Hangi karo setinin düzlemi kaplayacağını genel olarak söyleyen bir algoritmanın var olamayacağını kanıtladı.
+
+32
+00:03:05.190 --> 00:03:09.480
+Bunu, Alan Turing'in ünlü durma problemine bağlayarak yaptı.
+
+33
+00:03:09.480 --> 00:03:18.410
+Kısacası karolar, ilke olarak bir bilgisayar kadar karmaşık hesap yapabiliyordu ve bazı soruların cevabı hiçbir hesapla önceden bilinemezdi.
+
+34
+00:03:18.410 --> 00:03:24.140
+Sonra bir yarış başladı; ama bu kez amaç daha büyüğünü değil, daha küçüğünü bulmaktı.
+
+35
+00:03:24.140 --> 00:03:28.910
+Berger kendi setini birkaç yıl içinde 104 karoya indirdi.
+
+36
+00:03:28.910 --> 00:03:37.520
+Matematikçi Raphael Robinson 1971'de karoların kenarlarına girinti ve çıkıntılar vererek işi 6 parçaya düşürdü.
+
+37
+00:03:37.520 --> 00:03:47.730
+Wang karoları cephesinde de daralma sürdü: 1996'da Jarkko Kari 14, kısa süre sonra Karel Culik 13 karoluk setler buldu.
+
+38
+00:03:47.730 --> 00:03:58.900
+2015'te Emmanuel Jeandel ve Michael Rao, bilgisayar destekli kapsamlı bir aramayla 11 karonun yeterli olduğunu ve daha azının işe yaramayacağını gösterdi.
+
+39
+00:03:58.900 --> 00:04:02.230
+Renkli karelerle inilebilecek dip burasıydı.
+
+40
+00:04:02.230 --> 00:04:10.040
+Ama asıl çarpıcı sıçrama, 1970'lerin ortasında, İngiliz matematik fizikçi Roger Penrose'dan geldi.
+
+41
+00:04:10.040 --> 00:04:18.170
+Penrose 1974 civarında aperiyodik bir set yayımladı, ardından bunu yalnızca iki şekle indirdi.
+
+42
+00:04:18.170 --> 00:04:28.220
+Bunlardan en bilineni, uçurtma ve ok diye adlandırılan iki dörtgendir; bir diğer versiyonu ise biri şişman biri ince iki eşkenar dörtgenden oluşur.
+
+43
+00:04:28.220 --> 00:04:39.390
+Penrose döşemeleri büyüleyicidir: Desen beş katlı bir simetrinin etrafında dönüp durur, yıldızlar ve güneşler belirir, ama hiçbir zaman bir kaydırmayla kendi üstüne oturmaz.
+
+44
+00:04:39.390 --> 00:04:47.360
+Her yerde altın oran gizlidir; örneğin geniş bir alanda uçurtmaların sayısının okların sayısına oranı altın orana yaklaşır.
+
+45
+00:04:47.360 --> 00:04:50.690
+Penrose döşemelerinin küçük bir hilesi vardı.
+
+46
+00:04:50.690 --> 00:04:59.620
+Şekillerin üzerine işaretler ya da kenarlarına çentikler konmadan, bu iki parça da sıradan, tekrar eden bir desen oluşturabiliyordu.
+
+47
+00:04:59.620 --> 00:05:05.030
+Aperiyodikliği zorlayan, şekillerin kendisi değil, onları birleştirme kurallarıydı.
+
+48
+00:05:05.030 --> 00:05:10.120
+Yine de iki parça, yirmi bin parçadan sonra neredeyse bir mucizeydi.
+
+49
+00:05:10.120 --> 00:05:17.770
+Geriye tek bir soru kaldı ve bu soru on yıllarca sabırla bekledi: İki olabiliyorsa, bir neden olmasın?
+
+50
+00:05:17.770 --> 00:05:22.540
+Bu varsayımsal tek parçaya zamanla bir ad takıldı: einstein.
+
+51
+00:05:22.540 --> 00:05:30.030
+Albert Einstein'la ilgisi yok; Almanca "ein Stein", yani "bir taş" ifadesinden gelen bir kelime oyunu.
+
+52
+00:05:30.030 --> 00:05:35.440
+Kelime oyununun Alman matematikçi Ludwig Danzer'e ait olduğu söylenir.
+
+53
+00:05:35.440 --> 00:05:39.410
+Pek çok matematikçi böyle bir taşın varlığından şüphe etti.
+
+54
+00:05:39.410 --> 00:05:54.260
+2010'da Joan Taylor ve Joshua Socolar, altıgen tabanlı tek bir karo önerdiler; tekrar etmeyen döşemeyi gerçekten zorluyordu ama ya üzerine çizilen işaretlere ve komşu olmayan taşlar arasındaki kurallara dayanıyordu,
+
+55
+00:05:54.260 --> 00:06:00.310
+ya da işaretsiz hâliyle birbirinden kopuk parçalardan oluşan bir şekle dönüşüyordu.
+
+56
+00:06:00.310 --> 00:06:10.520
+Bu, büyük bir adımdı ama herkesin kafasındaki temiz cevap değildi: tek parça, bağlantılı, işaretsiz, sadece biçimiyle kuralı dayatan bir taş.
+
+57
+00:06:10.520 --> 00:06:14.650
+O taş, uzmanların değil bir meraklının elinde bulunacaktı.
+
+58
+00:06:14.650 --> 00:06:20.060
+David Smith, Kuzey İngiltere'de, Yorkshire'da yaşayan emekli bir baskı teknisyeni.
+
+59
+00:06:20.060 --> 00:06:25.150
+Profesyonel bir matematikçi değil; ama şekillere karşı tutkusu olan biri.
+
+60
+00:06:25.150 --> 00:06:33.280
+Yıllardır kâğıt keser, bilgisayarda şekiller dener, matematiksel döşemelerle ilgili bir sosyal medya grubunda vakit geçirirdi.
+
+61
+00:06:33.280 --> 00:06:45.570
+2022 Kasımında yine böyle bir oyalanma sırasında, Kanada'daki Waterloo Üniversitesi'nden bilgisayar bilimci Craig Kaplan'ın yazdığı bir şekil oluşturma yazılımıyla uğraşıyordu.
+
+62
+00:06:45.570 --> 00:06:49.540
+Smith'in oynadığı parçalar ilginç bir kökene sahipti.
+
+63
+00:06:49.540 --> 00:06:58.310
+Düzlemi altıgenlerle kapladığınızı düşünün, sonra her altıgeni merkezinden kenarlarının ortalarına çizgiler çekerek altı eş uçurtmaya bölün.
+
+64
+00:06:58.310 --> 00:07:04.520
+Bu küçük uçurtmalardan birkaçını yan yana yapıştırarak oluşturulan şekillere çokluuçurtma deniyor.
+
+65
+00:07:04.520 --> 00:07:08.970
+Smith, sekiz uçurtmadan oluşan bir şekil üzerinde durdu.
+
+66
+00:07:08.970 --> 00:07:21.580
+Ekranda kopyalarını çevresine dizmeye çalıştı ve bir şeyin tuhaf olduğunu fark etti: Şekil boşluk bırakmadan dizilebiliyordu, ama ortaya çıkan desen bir türlü düzenli bir tekrara oturmuyordu.
+
+67
+00:07:21.580 --> 00:07:24.910
+Smith bu sezgiyi elle doğrulamaya girişti.
+
+68
+00:07:24.910 --> 00:07:32.240
+Şekli kartondan kesti, onlarca kopyasını çıkardı ve mutfak masasında bir yapboz gibi dizmeye başladı.
+
+69
+00:07:32.240 --> 00:07:37.010
+Masa genişledikçe desen de genişliyor, ama yine tekrar etmiyordu.
+
+70
+00:07:37.010 --> 00:07:41.460
+Şekil, kenarlarının sayısına göre on üç kenarlı bir çokgendi.
+
+71
+00:07:41.460 --> 00:07:44.630
+Smith ona bir ad verdi: şapka.
+
+72
+00:07:44.630 --> 00:07:52.440
+Gerçekten de bir yandan bakınca kenarı kıvrık bir fötr şapkayı andırıyor; kimine göre ise daha çok bir tişörtü.
+
+73
+00:07:52.440 --> 00:07:58.810
+Yine de bir şekli masaya bir avuç dizmek, onun sonsuza kadar tekrarsız gideceğini kanıtlamaz.
+
+74
+00:07:58.810 --> 00:08:06.460
+Belki biraz ileride kaçınılmaz bir tıkanma vardı; belki de çok büyük bir ölçekte desen gizlice kendini tekrar ediyordu.
+
+75
+00:08:06.460 --> 00:08:13.630
+Smith bunun sınırlarını biliyordu ve doğru kişiye yazdı: yazılımın sahibi Craig Kaplan'a.
+
+76
+00:08:13.630 --> 00:08:21.760
+Kaplan, mesajı açtığında ilk başta temkinliydi; bu alanda heyecan verici görünen pek çok aday sonradan bir yerde çökerdi.
+
+77
+00:08:21.760 --> 00:08:30.210
+Ama kendi programlarıyla şapkayı denediğinde, şekil her denemede daha büyük alanları sorunsuz biçimde, tekrar etmeden dolduruyordu.
+
+78
+00:08:30.210 --> 00:08:32.580
+Kaplan ekibi genişletti.
+
+79
+00:08:32.580 --> 00:08:42.470
+İngiltere'nin Cambridge kentinde çalışan yazılım geliştirici ve matematikçi Joseph Samuel Myers, döşemeleri bilgisayarla incelemek konusunda ustaydı.
+
+80
+00:08:42.470 --> 00:08:50.600
+Arkansas Üniversitesi'nden matematikçi Chaim Goodman-Strauss ise aperiyodik döşemeler üzerine on yıllardır çalışan bir isimdi.
+
+81
+00:08:50.600 --> 00:08:58.090
+Dördü birlikte, birkaç ay içinde, şapkanın gerçekten bir einstein olduğunu gösteren bir makale hazırladılar.
+
+82
+00:08:58.090 --> 00:09:07.180
+Makale 2023 Martında herkesin erişebileceği bir ön baskı olarak yayımlandı ve ilk yazar olarak David Smith'in adı yazıldı.
+
+83
+00:09:07.180 --> 00:09:11.150
+Haber, matematik dünyasının dışına da hızla taştı.
+
+84
+00:09:11.150 --> 00:09:20.720
+Çok geçmeden insanlar şapka desenli yorganlar diktiler, kurabiye kalıpları ürettiler, mutfak tezgâhlarına şapka şeklinde fayanslar döşediler.
+
+85
+00:09:20.720 --> 00:09:27.250
+Bir matematik probleminin bu kadar kısa sürede bu kadar elle tutulur hâle gelmesi az görülür.
+
+86
+00:09:27.250 --> 00:09:31.380
+Bunun nedeni basit: Herkes bir karoyu anlar.
+
+87
+00:09:31.380 --> 00:09:36.630
+Bir taşı alıp yanına bir başkasını koymak için denklem bilmek gerekmez.
+
+88
+00:09:36.630 --> 00:09:39.960
+Peki şapkanın tekrarsızlığı nereden geliyor?
+
+89
+00:09:39.960 --> 00:09:46.330
+Yakından bakınca şapkalar, kendiliğinden küçük gruplar hâlinde kümelenme eğilimi gösterir.
+
+90
+00:09:46.330 --> 00:09:53.980
+Ekip, bu kümeleri dört temel bloğa ayırdı ve onlara harflerle ad verdi: H, T, P ve F.
+
+91
+00:09:53.980 --> 00:10:02.590
+Bu bloklar, kendi aralarında belirli kurallara göre birleşebiliyor ve birleştiklerinde aynı dört bloğun daha büyük versiyonlarını oluşturuyordu.
+
+92
+00:10:02.590 --> 00:10:07.040
+Bu büyük bloklar yine birleşerek daha da büyüklerini doğuruyordu.
+
+93
+00:10:07.040 --> 00:10:12.930
+Her ölçekte aynı kalıp, bir öncekinin büyütülmüş hâli olarak yeniden ortaya çıkıyordu.
+
+94
+00:10:12.930 --> 00:10:20.740
+Bu tür bir yapı, Rus oyuncak bebekleri gibi iç içe geçen bir hiyerarşiye benzer ve tekrarsızlığın tipik imzasıdır.
+
+95
+00:10:20.740 --> 00:10:29.990
+Çünkü periyodik bir desen bir noktadan sonra büyüdükçe yeni bir şey üretmez, oysa bu hiyerarşi sonsuza kadar daha büyük bir ölçek ister.
+
+96
+00:10:29.990 --> 00:10:36.200
+Bir ayrıntı daha vardı, ve o ayrıntı kısa süre sonra tartışmanın merkezine oturacaktı.
+
+97
+00:10:36.200 --> 00:10:44.170
+Şapka döşemesinde taşların bir kısmı, aynada yansıtılmış hâliyle, yani ters çevrilmiş olarak yerleşmek zorundaydı.
+
+98
+00:10:44.170 --> 00:10:48.620
+Kartondan bir şapkayı masada çevirip arka yüzünü kullanmak gibi.
+
+99
+00:10:48.620 --> 00:10:59.150
+Bu ters şapkalar azınlıktaydı; geniş bir alanda yaklaşık her yedi düz şapkaya bir ters şapka düşüyordu ve bu oran da altın oranla doğrudan bağlantılıydı.
+
+100
+00:10:59.150 --> 00:11:02.960
+Smith'in masadaki keşfi büyük bir coşku yarattı.
+
+101
+00:11:02.960 --> 00:11:13.650
+Ama coşkuyla birlikte, bilimin her büyük iddiasına yöneltilen o kaçınılmaz soru da geldi: Bu kanıt gerçekten sağlam mı, ve bu taş gerçekten aranan taş mı?
+
+102
+00:11:13.650 --> 00:11:16.820
+İlk soru, kanıtın kendisiyle ilgiliydi.
+
+103
+00:11:16.820 --> 00:11:20.310
+Ekip aslında makalede iki ayrı kanıt sundu.
+
+104
+00:11:20.310 --> 00:11:24.600
+Birincisi az önce anlattığımız blok hiyerarşisine dayanıyordu.
+
+105
+00:11:24.600 --> 00:11:35.450
+Burada bilgisayar, şapkaların birbirine komşu olabileceği bütün yerel durumları tek tek taradı ve bunların hepsinin H, T, P ve F bloklarına ayrıştığını doğruladı.
+
+106
+00:11:35.450 --> 00:11:43.740
+Bu tür bilgisayar destekli kanıtlar matematikte artık olağan olsa da bazı insanlar için hâlâ biraz kara kutu gibi gelir.
+
+107
+00:11:43.740 --> 00:11:50.110
+İkinci kanıt ise çok daha zarifti ve bilgisayarın sayım gücüne neredeyse hiç dayanmıyordu.
+
+108
+00:11:50.110 --> 00:11:56.640
+Ekip şapkanın tek başına bir şekil olmadığını fark etti; aslında bir şekil ailesinin üyesiydi.
+
+109
+00:11:56.640 --> 00:12:04.770
+On dört kenarlı bir çokgen düşünün, kenarları iki farklı uzunlukta olsun; birine a, diğerine b diyelim.
+
+110
+00:12:04.770 --> 00:12:10.180
+a ile b'nin oranını değiştirdikçe şekil yavaşça biçim değiştirir.
+
+111
+00:12:10.180 --> 00:12:17.510
+Belirli bir oranda iki kenar aynı doğru üzerine düşüp birleşir ve şapka ortaya çıkar; on üç kenarın sebebi budur.
+
+112
+00:12:17.510 --> 00:12:24.840
+Oran tersine çevrildiğinde başka bir şekil belirir; Smith bunu da bulmuştu ve ona kaplumbağa adını vermişti.
+
+113
+00:12:24.840 --> 00:12:37.130
+Kenar uzunluklarından biri sıfıra indirildiğinde ise aile, bilindik ve sıkıcı biçimde periyodik döşenen şekillere, ekibin şerit ve kuyruklu yıldız diye adlandırdığı uç durumlara varır.
+
+114
+00:12:37.130 --> 00:12:40.620
+Burada güzel bir akıl yürütme devreye girer.
+
+115
+00:12:40.620 --> 00:12:50.670
+Ailenin aradaki üyeleri, düzlemi birebir aynı komşuluk düzeniyle kaplar; birinde taşların nasıl yan yana geldiğini biliyorsanız, ötekinde de bilirsiniz.
+
+116
+00:12:50.670 --> 00:12:54.320
+Şimdi şapkanın periyodik bir döşemesi olduğunu varsayın.
+
+117
+00:12:54.320 --> 00:13:00.370
+O zaman aynı desen, aile boyunca bütün şekillere taşınabilirdi, uç durumlara kadar.
+
+118
+00:13:00.370 --> 00:13:13.620
+Ekip, bu taşımanın ortaya çıkaracağı alan ve uzunluk ilişkilerinin birbiriyle çeliştiğini gösterdi; desenin tekrar etmesi için gereken düzenli oranlar, ailenin geometrisinin dayattığı irrasyonel oranlarla bağdaşmıyordu.
+
+119
+00:13:13.620 --> 00:13:15.350
+Varsayım çöktü.
+
+120
+00:13:15.350 --> 00:13:18.840
+Demek ki şapkanın periyodik bir döşemesi olamazdı.
+
+121
+00:13:18.840 --> 00:13:26.170
+Bu, matematikçilerin çok sevdiği türden bir kanıttı: kısa, sezgisel ve gizemi bir anda açıklayan.
+
+122
+00:13:26.170 --> 00:13:31.420
+İkinci soru ise daha felsefiydi ve doğrudan aynalı şapkalara yönelikti.
+
+123
+00:13:31.420 --> 00:13:41.950
+Bazı matematikçiler itiraz etti: Eğer bir döşemede şeklin hem kendisi hem de ayna görüntüsü kullanılıyorsa, buna gerçekten tek bir taş denebilir mi?
+
+124
+00:13:41.950 --> 00:13:51.840
+Matematikte bir şeklin aynadaki görüntüsü genellikle aynı şekil sayılır; tıpkı bir karton parçasını çevirmenin onu başka bir şeye dönüştürmemesi gibi.
+
+125
+00:13:51.840 --> 00:13:58.370
+Ama fiziksel dünyada sağ el eldiveni ile sol el eldiveni aynı kalıptan çıkmaz.
+
+126
+00:13:58.370 --> 00:14:05.380
+Örneğin bir fabrikada şapka şeklinde fayans üretmek isterseniz, iki ayrı kalıba ihtiyaç duyarsınız.
+
+127
+00:14:05.380 --> 00:14:13.670
+İtiraz kimsenin kanıtı yanlış bulmasından kaynaklanmıyordu; mesele, "tek taş" kavramının sınırlarının nereye çizileceğiydi.
+
+128
+00:14:13.670 --> 00:14:16.200
+Cevap şaşırtıcı bir hızla geldi.
+
+129
+00:14:16.200 --> 00:14:24.170
+İlk makaleden yalnızca birkaç ay sonra, 2023 yılının Mayıs ayında, aynı dörtlü ikinci bir ön baskı yayımladı.
+
+130
+00:14:24.170 --> 00:14:33.740
+Kahraman, yine aynı şekil ailesindendi: a ile b'nin birbirine eşit olduğu, on dört kenarının hepsi aynı uzunlukta olan çokgen.
+
+131
+00:14:33.740 --> 00:14:37.710
+Bu çokgen, ilk bakışta işe yaramaz görünüyordu.
+
+132
+00:14:37.710 --> 00:14:44.240
+Çünkü ayna görüntüsüyle birlikte kullanıldığında sıradan, tekrar eden bir desen oluşturabiliyordu.
+
+133
+00:14:44.240 --> 00:14:54.930
+Ama ekip, ayna görüntüsü yasaklandığında, yani yalnızca kaydırma ve döndürmeye izin verildiğinde, bu şeklin düzlemi sadece tekrarsız biçimde kaplayabildiğini gösterdi.
+
+134
+00:14:54.930 --> 00:14:57.780
+Ardından son bir dokunuş yaptılar.
+
+135
+00:14:57.780 --> 00:15:02.550
+Çokgenin düz kenarlarını hafifçe kıvrılmış eğrilere dönüştürdüler.
+
+136
+00:15:02.550 --> 00:15:12.120
+Bu eğriler öyle seçilmişti ki bir taş, kendi ayna görüntüsüyle hiçbir biçimde yan yana oturamıyordu; girinti ile çıkıntı birbirine uymuyordu.
+
+137
+00:15:12.120 --> 00:15:19.770
+Böylece ayna görüntüsü kurallar tarafından yasaklanmaya gerek kalmadan, şeklin kendisi tarafından dışarıda bırakılıyordu.
+
+138
+00:15:19.770 --> 00:15:28.540
+Sonuç, yalnızca tek bir yüzüyle, kendi kopyalarıyla, sonsuz düzlemi kaplayan ve bunu asla tekrar etmeden yapan bir taştı.
+
+139
+00:15:28.540 --> 00:15:33.150
+Ekip bu yeni şekle hayalet anlamına gelen spektre adını verdi.
+
+140
+00:15:33.150 --> 00:15:40.160
+Aynasız hayalet: Ne ayna görüntüsüne ihtiyaç duyar, ne çizilmiş işarete, ne de ek bir kurala.
+
+141
+00:15:40.160 --> 00:15:44.290
+Kuralın tamamı, şeklin sınır çizgisine kazınmıştır.
+
+142
+00:15:44.290 --> 00:15:50.180
+Bu, Wang'ın 1961'deki sorusuyla başlayan yolculuğun mantıksal sonuydu.
+
+143
+00:15:50.180 --> 00:15:58.790
+20 bin 426 karodan 104'e, oradan 6'ya, sonra Penrose'un ikisine ve nihayet tek bir taşa.
+
+144
+00:15:58.790 --> 00:16:12.680
+Şapka makalesi, titiz bir hakem değerlendirmesinden geçtikten sonra 2024'te kombinatorik alanında yayın yapan hakemli bir matematik dergisinde yayımlandı ve topluluk, kanıtı genel olarak kabul etti.
+
+145
+00:16:12.680 --> 00:16:15.210
+Peki bu sonuç neden önemli?
+
+146
+00:16:15.210 --> 00:16:19.660
+İlk bakışta yalnızca güzel bir bulmacanın çözümü gibi görünüyor.
+
+147
+00:16:19.660 --> 00:16:23.630
+Ama tekrarsız düzen, doğada da karşımıza çıkıyor.
+
+148
+00:16:23.630 --> 00:16:34.000
+1982'de İsrailli malzeme bilimci Dan Shechtman, bir alaşımda klasik kristalografiye göre imkânsız sayılan beş katlı bir simetri gözlemledi;
+
+149
+00:16:34.000 --> 00:16:41.490
+bu yapılar daha sonra yarı-kristal adını aldı ve Shechtman 2011'de Nobel Kimya Ödülü'nü kazandı.
+
+150
+00:16:41.490 --> 00:16:48.020
+Yarı-kristallerdeki atom düzeni, tıpkı Penrose döşemeleri gibi, düzenli ama tekrarsızdır.
+
+151
+00:16:48.020 --> 00:16:55.830
+Şapka ve spektre gibi tek taşlı yapıların, yeni malzemelerin tasarımına ilham verip veremeyeceği şimdilik bir soru işareti.
+
+152
+00:16:55.830 --> 00:17:03.000
+Bazı araştırma grupları, bu desenlere dayalı yüzeylerin mekanik ya da optik özelliklerini incelemeye başladı bile;
+
+153
+00:17:03.000 --> 00:17:11.930
+ama somut bir uygulamanın ortaya çıkıp çıkmayacağı henüz bilinmiyor ve bunu bir beklenti olarak söylemek gerekir, kesin bir vaat olarak değil.
+
+154
+00:17:11.930 --> 00:17:15.740
+Yine de belki de en kalıcı miras başka bir yerde.
+
+155
+00:17:15.740 --> 00:17:30.750
+Bu, bir problemi bilgisayar programlarıyla, uzun hesaplarla ve zarif kanıtlarla çözen profesyonellerin hikâyesi; ama aynı zamanda karton makas ve sabırla, o profesyonellere doğru soruyu getiren bir meraklının hikâyesi.
+
+156
+00:17:30.750 --> 00:17:38.080
+David Smith'in şekli kendisi kanıtlamadığını, kanıtın uzmanlar tarafından yapıldığını bizzat kendisi de vurguladı.
+
+157
+00:17:38.080 --> 00:17:43.650
+Ama o ilk adım, o "bu şekilde bir tuhaflık var" sezgisi, ondan geldi.
+
+158
+00:17:43.650 --> 00:17:49.060
+Matematiğin bazı kapıları hâlâ yalnızca dikkatle bakmayı bilen gözlere açılıyor.
+
+159
+00:17:49.060 --> 00:17:53.190
+Ve böylece banyonuzdaki o sıradan duvara geri dönüyoruz.
+
+160
+00:17:53.190 --> 00:18:03.400
+Onu kaplayan fayansın bir gün tek bir biçimden oluşup, duvarın bir ucundan öbür ucuna kadar hiçbir yerde kendini tekrar etmeyen bir desen çizmesi artık mümkün.
+
+161
+00:18:03.400 --> 00:18:10.410
+Sonsuz bir düzlemde, sonsuz sayıda aynı taş, ve yine de hiçbir yer bir başkasına tıpatıp benzemiyor.
+
+162
+00:18:10.410 --> 00:18:19.180
+Düzenle sürprizin bir arada var olabileceğinin belki de en sade kanıtı bu: bir avuç kenar, ve onların içine gizlenmiş sonsuzluk.
+
+163
+00:18:19.180 --> 00:18:22.350
+Nöron Bilim'de bugünkü bölümün sonuna geldik.
+
+164
+00:18:22.350 --> 00:18:25.360
+Yeni bir hikâyede yeniden buluşmak üzere.
