@@ -1,0 +1,52 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-28.mp3
+
+beklenen 2835 kelime | duyulan 2855 kelime | eşleşme %99.0
+sayı ifadesi: metinde 171, duyulanda 135  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...that the conjectuer was
+      metin  : (yok)
+      duyulan: not the same berger showed that the conjectuer was
+  REPLACE  ...shrinking continued in jarkko
+      metin  : kari
+      duyulan: khoury
+  REPLACE  ...and shortly afterward karel
+      metin  : culik
+      duyulan: kulik
+  REPLACE  ...found of in emmanuel
+      metin  : jeandel
+      duyulan: jandel
+  DELETE   ...came in the mid
+      metin  : seventies
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...pattern swirls around a
+      metin  : fivefold
+      duyulan: fold
+  REPLACE  ...joan taylor and joshua
+      metin  : socolar
+      duyulan: sokolar
+  INSERT   ...or without those markings
+      metin  : (yok)
+      duyulan: did
+  INSERT   ...named it the turtle
+      metin  : (yok)
+      duyulan: smith had found this too and named it the turtle
+  REPLACE  ...of the side lengths
+      metin  : is
+      duyulan: has
+  INSERT   ...this transfer contradicted another
+      metin  : (yok)
+      duyulan: that
+  REPLACE  ...dan shechtman observed a
+      metin  : fivefold
+      duyulan: fold
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron bulim
+
+metinde olup DUYULMAYAN: 10 kelime | duyulup metinde OLMAYAN: 30
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: science-2026-12-28.duyulan.txt

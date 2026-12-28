@@ -1,0 +1,76 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-28.mp3
+
+beklenen 1369 kelime | duyulan 1376 kelime | eşleşme %97.3
+sayı ifadesi: metinde 116, duyulanda 107  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...
+      metin  : mikelancelo
+      duyulan: michel ancelot
+  REPLACE  ...kimsenin görmediği figürü seçer
+      metin  : mikelancelo ya
+      duyulan: michel ancelot a
+  REPLACE  ...fikir yüzyıllardır dolaşıyor ve
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...çıktı amerikalı sosyal psikolog
+      metin  : caryl rusbult
+      duyulan: carol roosevelt
+  REPLACE  ...yaptığı çalışmalarla zaten tanınan
+      metin  : rusbult
+      duyulan: roosevelt
+  REPLACE  ...hatta geriliyor yılında stephen
+      metin  : drigotas rusbult
+      duyulan: dragostas roosevelt
+  REPLACE  ...bu soruya ad verdi
+      metin  : mikelancelo
+      duyulan: michel ancelot
+  REPLACE  ...burada partner devreye girer
+      metin  : rusbult
+      duyulan: roosevelt
+  REPLACE  ...dönüşen kısım partner ideal
+      metin  : benliğinizle
+      duyulan: benliğinizde
+  REPLACE  ...buna ideal benliğe doğru
+      metin  : hareket dedi
+      duyulan: hareketledi
+  REPLACE  ...anlaşılmayı hemen düzeltmek gerekiyor
+      metin  : mikelancelo
+      duyulan: mikelanselo
+  REPLACE  ...çiziyor antik yunan efsanesinde
+      metin  : pigmalyon
+      duyulan: pygmalion
+  REPLACE  ...ortaya çıkan figür tamamen
+      metin  : pigmalyon
+      duyulan: pygmalion
+  REPLACE  ...sorulmamıştır rusbult ve ekibi
+      metin  : mikelancelo
+      duyulan: mikelanselo
+  REPLACE  ...çalışmalarda araştırmacılar insanın kendi
+      metin  : ideali ile
+      duyulan: idealiyle
+  REPLACE  ...duygusundan gelir şöyle olmalıyım
+      metin  : mikelancelo
+      duyulan: el anselo
+  REPLACE  ...öbür taraftan bakalım çünkü
+      metin  : mikelancelo
+      duyulan: mikel anselo
+  INSERT   ...istiyorsanız ve o sakin
+      metin  : (yok)
+      duyulan: ize
+  REPLACE  ...bugüne dönük sonuç çıkıyor
+      metin  : mikelancelo
+      duyulan: michel ancelot
+  REPLACE  ...yaptığı sorusunu ortadan kaldırmaz
+      metin  : pigmalyon
+      duyulan: pygmalion
+  REPLACE  ...çıkarmak için kullanan kişi
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 25 kelime | duyulup metinde OLMAYAN: 30
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: psikoloji-2026-12-28.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-28.mp3
+
+beklenen 1954 kelime | duyulan 1949 kelime | eşleşme %94.3
+sayı ifadesi: metinde 158, duyulanda 137  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...dünya petrolünün
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kıyı arasındaki mesafe yaklaşık
+      metin  : kilometredir
+      duyulan: km dir
+  REPLACE  ...ın norveci der koyları
+      metin  : fiyort
+      duyulan: fjord
+  REPLACE  ...tam doğru değildir norvecin
+      metin  : fiyortlarını
+      duyulan: fjordlarını
+  REPLACE  ...şey batmış dağ silsilesidir
+      metin  : tekneyle
+      duyulan: tekne ile
+  REPLACE  ...a yalnızca denizden gidilir
+      metin  : hasab
+      duyulan: hasap
+  REPLACE  ...kuyusu böylesine kurak böylesine
+      metin  : sarp
+      duyulan: sert
+  REPLACE  ...kısmı kumzar da kısmı
+      metin  : hasab da
+      duyulan: hasap ta
+  REPLACE  ...kısmı hasab da küçük
+      metin  : topluluk da
+      duyulan: toplulukta
+  REPLACE  ...adası nda yaşar dilbilimci
+      metin  : kristina
+      duyulan: christina
+  REPLACE  ...yaşar dilbilimci kristina van
+      metin  : dör
+      duyulan: der
+  REPLACE  ...kristina van dör val
+      metin  : anonbi
+      duyulan: anombi
+  REPLACE  ...yazıya pek geçmemiş kuşaktan
+      metin  : kuşağa
+      duyulan: kuşağı
+  REPLACE  ...uzanan koy vardır hor
+      metin  : eş şam
+      duyulan: e sham
+  REPLACE  ...dağılmıştır bazılarına yine yalnızca
+      metin  : tekneyle
+      duyulan: tekne ile
+  REPLACE  ...durur yerel adı cezier
+      metin  : el maklab dır
+      duyulan: elmaklaptır
+  INSERT   ...adası diye tanır hikaye
+      metin  : (yok)
+      duyulan: lara
+  REPLACE  ...büyük isyanın ardından imparatorluğun
+      metin  : merkeziyle
+      duyulan: merkezi ile
+  REPLACE  ...bu istasyon için hor
+      metin  : eş şam
+      duyulan: e sham
+  INSERT   ...bu küçük ada seçildi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...bitmeyen sıcaklık ve tekdüzelik
+      metin  : demekti
+      duyulan: demektir
+  INSERT   ...ve ulaşım güçlüğü yüzünden
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...görünür ama koyun derinliklerinden
+      metin  : hasab limanına
+      duyulan: hasap limanı na
+  REPLACE  ...saatlerinde başka gerilim başlar
+      metin  : hasab
+      duyulan: hasap
+  REPLACE  ...olarak ziyaretçileer açık ama
+      metin  : boğazın hasab
+      duyulan: boğaz ın hasap
+  REPLACE  ...olgunlaştığı mevsimdi ve deniz
+      metin  : kenarındaki
+      duyulan: arasındaki
+  REPLACE  ...sigortaydı taze yenir kurutulur
+      metin  : ezilip
+      duyulan: dizilip
+  REPLACE  ...cebel harim in yamaçlarında
+      metin  : şıhuh
+      duyulan: şuhuh
+  REPLACE  ...dağlı kabilenin köyleri vardı
+      metin  : şıhuhlar
+      duyulan: şuhuhlar
+  REPLACE  ...eski ritmi derinden değiştirdi
+      metin  : umman ın yetmişlerden
+      duyulan: ummanın lerden
+  REPLACE  ...elektrik ve iş imkanları
+      metin  : hasab da
+      duyulan: hasapta
+  REPLACE  ...olarak kasabaya yerleşmeye başladı
+      metin  : kumzar
+      duyulan: kumzarda
+  DELETE   ...yerleşmeye başladı kumzar da
+      metin  : da durum
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...artık yılın büyük bölümünü
+      metin  : hasab da
+      duyulan: hasapta
+  REPLACE  ...edilen yeer dönüşüyor bu
+      metin  : değişimin
+      duyulan: temin
+  REPLACE  ...derin izi dilde görülür
+      metin  : hasab da
+      duyulan: hasapta
+  REPLACE  ...çarşıda televizyonda arapça konuşulur
+      metin  : kumzarice
+      duyulan: kumzar ıca
+  REPLACE  ...köye dönülen günlerde yaşar
+      metin  : kristina
+      duyulan: christina
+  REPLACE  ...günlerde yaşar kristina van
+      metin  : dör
+      duyulan: dörr
+  REPLACE  ...kristina van dör val
+      metin  : anonbi
+      duyulan: anonby
+  ... ve 12 fark daha
+
+metinde olup DUYULMAYAN: 62 kelime | duyulup metinde OLMAYAN: 67
+bölme/birleşme farkı (hata değil, elendi): 31
+
+duyulan metin: seyahat-2026-12-28.duyulan.txt

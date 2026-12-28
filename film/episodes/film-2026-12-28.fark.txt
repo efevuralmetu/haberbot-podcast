@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-28.mp3
+
+beklenen 1972 kelime | duyulan 2001 kelime | eşleşme %93.0
+sayı ifadesi: metinde 214, duyulanda 173  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...ayak basmamıştı adı luis
+      metin  : bunyuel
+      duyulan: buñuel
+  INSERT   ...adı luis bunyuel di
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...aragon un küçük kasabası
+      metin  : calanda
+      duyulan: kalanda
+  REPLACE  ...kasabası calanda da doğmuş
+      metin  : cizvit
+      duyulan: cisvud
+  REPLACE  ...gerçeküstücülerin arasına katılmıştı salvador
+      metin  : dali
+      duyulan: dalí
+  INSERT   ...kendi sesini bulmaya çalışmıştı
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...iyi yönetmen ödülünü getirmişti
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...sınırlarına çarpışını anlatıyordu yani
+      metin  : bunyuel
+      duyulan: buñuel
+  REPLACE  ...rejimi açısından da değildi
+      metin  : ellilerin
+      duyulan: lerin
+  REPLACE  ...anlaşmaları imzalanmış ülke birleşmiş
+      metin  : milletler e
+      duyulan: milletleer
+  REPLACE  ...sinemadan sorumlu genel müdür
+      metin  : hose munyoz fontan
+      duyulan: jose munoz fontán
+  REPLACE  ...büyük prestij olacağını düşünüyordu
+      metin  : bunyuel
+      duyulan: buñuel
+  REPLACE  ...kuşağı yetişmişti bunların başında
+      metin  : huan
+      duyulan: juan
+  REPLACE  ...bardem ve arkadaşlarının kurduğu
+      metin  : uninci
+      duyulan: uninchi
+  REPLACE  ...silvia pinal di pinal
+      metin  : bunyuel le
+      duyulan: buñuel ile
+  REPLACE  ...inanmadığını söylemekten hoşlanan yaşlı
+      metin  : gerçeküstücü bunyuel hulio alehandro
+      duyulan: gerçek üstücü buñuel julio alejandro
+  DELETE   ...i talyan azizesinden almıştı
+      metin  : viridiana
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...olmak üzeer olan genç
+      metin  : novis
+      duyulan: noviz
+  REPLACE  ...parasıyla desteklemiş amcası don
+      metin  : haime
+      duyulan: jaime
+  REPLACE  ...yi ziyarete gider don
+      metin  : haime
+      duyulan: jaime
+  REPLACE  ...bunu fazla açık buldu
+      metin  : bunyuel
+      duyulan: buñuel
+  REPLACE  ...buldu bunyuel sonu değiştirdi
+      metin  : ilerde
+      duyulan: ileride
+  INSERT   ...sansürcüler bunu fark etmedi
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...etmedi ilk aylarında madrid
+      metin  : de
+      duyulan: te
+  REPLACE  ...madrid de ve yakınlarındaki
+      metin  : malikanede
+      duyulan: malikhanede
+  REPLACE  ...pinal viridiana ydı don
+      metin  : haime
+      duyulan: jaime
+  REPLACE  ...vardı bu rey ile
+      metin  : bunyuel
+      duyulan: buñuel
+  REPLACE  ...ortaklığının başlangıcı olacaktı don
+      metin  : haime
+      duyulan: jaime
+  REPLACE  ...nin evlilik dışı oğlu
+      metin  : horhe
+      duyulan: jorge
+  REPLACE  ...dışı oğlu horhe yi
+      metin  : fransisko
+      duyulan: francisco
+  REPLACE  ...fransisko rabal oynuyordu rabal
+      metin  : nazarin in başrolünde
+      duyulan: nazar ının baş rolünde
+  REPLACE  ...törensel ağırlıkla ilerler don
+      metin  : haime
+      duyulan: jaime
+  REPLACE  ...adamın tereddüdünü izler don
+      metin  : haime
+      duyulan: jaime
+  REPLACE  ...üzereyken haber gelir don
+      metin  : haime
+      duyulan: jaime
+  REPLACE  ...rita nın atlama ipidir
+      metin  : bunyuel
+      duyulan: buñuel
+  REPLACE  ...dönmekten alıkoyar amcasının mirasını
+      metin  : horhe
+      duyulan: jorge
+  REPLACE  ...asıl kabusu bu iyilik
+      metin  : projesiyle
+      duyulan: projesi ile
+  REPLACE  ...bu iyilik projesiyle başlar
+      metin  : bunyuel
+      duyulan: buñuel
+  REPLACE  ...karşı acımasızdır i çlerinde
+      metin  : cüzamlı
+      duyulan: cüzanlı
+  REPLACE  ...bakışın nesneleri aynı sırada
+      metin  : horhe
+      duyulan: jorge
+  ... ve 48 fark daha
+
+metinde olup DUYULMAYAN: 105 kelime | duyulup metinde OLMAYAN: 133
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: film-2026-12-28.duyulan.txt

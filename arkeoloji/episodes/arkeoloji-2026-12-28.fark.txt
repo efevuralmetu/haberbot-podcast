@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-28.mp3
+
+beklenen 2342 kelime | duyulan 2372 kelime | eşleşme %93.4
+sayı ifadesi: metinde 292, duyulanda 210  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...aslan yarı insan ağustos
+      metin  : (yok)
+      duyulan: un
+  REPLACE  ...güney almanya da svabya
+      metin  : jurası
+      duyulan: curası
+  REPLACE  ...yaylasının arasından kıvrılarak akan
+      metin  : lone
+      duyulan: lohn
+  REPLACE  ...vadinin yamacında yerel halkın
+      metin  : holenştayn
+      duyulan: hollenstein
+  REPLACE  ...çobanların hayvanlarını barındırmasından alan
+      metin  : ştadel
+      duyulan: sadel
+  REPLACE  ...nden anatomi profesörü robert
+      metin  : vetsel
+      duyulan: wetzel
+  REPLACE  ...var sahadaki işleri ize
+      metin  : jeolog
+      duyulan: geolog
+  INSERT   ...otto fölzing yürütüyor kazı
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...beri sürüyor ve sezonuna
+      metin  : girmiş
+      duyulan: geçmiş
+  REPLACE  ...dünya hızla kararıyor almanya
+      metin  : ile polonya
+      duyulan: yla
+  REPLACE  ...askerlik çağrıları ulaşmaya başlamış
+      metin  : vetsel
+      duyulan: wetzel
+  REPLACE  ...mağaranın girişinden yaklaşık meter
+      metin  : içeride
+      duyulan: yerde
+  DELETE   ...tabanından kazılan toprağın büyük
+      metin  : kısmı
+      duyulan: (YOK — atlanmış)
+  INSERT   ...düşünmüyor gün sonra eylül
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...başlıyor fölzing askeer alınıyor
+      metin  : vetsel in
+      duyulan: wetzelin
+  REPLACE  ...lone vadisi ndeki çalışma
+      metin  : yarıda
+      duyulan: da
+  DELETE   ...ilgilenecek kimse yok parçalar
+      metin  : depoda
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yıllar geçiyor yıllar geçiyor
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...bu sessizliği bozuyor adı
+      metin  : yoahim
+      duyulan: yoham
+  REPLACE  ...yoahim han han svabya
+      metin  : jurası nın
+      duyulan: curasının
+  INSERT   ...tek tek gözden geçiriyor
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ulm müzesi nin deposuna
+      metin  : vetsel
+      duyulan: wetzel
+  REPLACE  ...vetsel ile fölzing in
+      metin  : ştadel
+      duyulan: fölzel
+  REPLACE  ...han kutuları açınca fazla
+      metin  : fildişi parçasıyla
+      duyulan: fil dişi parçası ile
+  REPLACE  ...resim yok kaç parçadan
+      metin  : oluştuğu
+      duyulan: olduğu
+  REPLACE  ...sarkan kollar figür yaklaşık
+      metin  : santimeter
+      duyulan: cm
+  REPLACE  ...açık bulmacanın sonraki halkası
+      metin  : seksenlerde
+      duyulan: lerde
+  REPLACE  ...seksenlerde geliyor i sviçreli
+      metin  : paleontolog elizabet şmit
+      duyulan: palyontolog elizabeth schmidt
+  REPLACE  ...kalan başka parçaları da
+      metin  : inceliyor
+      duyulan: görüyor
+  REPLACE  ...parçaları da inceliyor ve
+      metin  : figüer
+      duyulan: figuer
+  REPLACE  ...daha belirgin hale geliyor
+      metin  : şmit
+      duyulan: schmidt
+  REPLACE  ...insan başı değil büyük
+      metin  : kedigilin
+      duyulan: kedigelin
+  DELETE   ...heykeli değil aslan başlı
+      metin  : ve
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...birleşimi almanca konuşan dünyada
+      metin  : figüer lövenmenş
+      duyulan: figuer löwenmench
+  REPLACE  ...böyle yayılıyor ile arasında
+      metin  : ulm
+      duyulan: un
+  REPLACE  ...yapıştırıyor ve aradaki boşlukları
+      metin  : dolgu malzemesiyle
+      duyulan: bu malzemesi ile
+  REPLACE  ...oluşturuyor ortaya çıkan heykel
+      metin  : santimeter
+      duyulan: cm
+  REPLACE  ...ve bu boşluklar dolgu
+      metin  : malzemesiyle
+      duyulan: malzemesi ile
+  INSERT   ...malzemesiyle kapatılmış uzmanlar figürün
+      metin  : (yok)
+      duyulan: bu
+  INSERT   ...mağarada kalmış ya da
+      metin  : (yok)
+      duyulan: un
+  ... ve 52 fark daha
+
+metinde olup DUYULMAYAN: 94 kelime | duyulup metinde OLMAYAN: 104
+bölme/birleşme farkı (hata değil, elendi): 38
+
+duyulan metin: arkeoloji-2026-12-28.duyulan.txt

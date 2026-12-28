@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-28.mp3
+
+beklenen 3005 kelime | duyulan 3013 kelime | eşleşme %93.3
+sayı ifadesi: metinde 341, duyulanda 250  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...eylül
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...te dağa indi eylül
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...küçük kale kenti olan
+      metin  : södan
+      duyulan: söğdan
+  INSERT   ...da fransız ordusu kuşatılmış
+      metin  : (yok)
+      duyulan: i ki
+  INSERT   ...bitmiyordu i mparator napolyon
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...yanındaki alman devletlerinin birlikleri
+      metin  : moltke nin
+      duyulan: moltgen in
+  REPLACE  ...savunmaya hazırlandı şehrin etrafında
+      metin  : kırklarda
+      duyulan: larda
+  REPLACE  ...vardı bulvarlara top yerleştirildi
+      metin  : bua dö bulony
+      duyulan: bois de boulogne
+  INSERT   ...binlerce ulusal muhafız vardı
+      metin  : (yok)
+      duyulan: doğundokuz
+  REPLACE  ...birlikleri şehri yandan sardı
+      metin  : karargah
+      duyulan: carrarga
+  REPLACE  ...hükümetin kısmı kuşatmadan önce
+      metin  : luar
+      duyulan: loier
+  INSERT   ...şey değildi mongolfiye kardeşlerin
+      metin  : (yok)
+      duyulan: teki
+  REPLACE  ...aslında fotoğrafçılığıyla ünlü olan
+      metin  : nadar dı
+      duyulan: nadardy
+  REPLACE  ...nadar dı gerçek adı
+      metin  : feliks turnaşon
+      duyulan: felix tournachon
+  REPLACE  ...kuşatma başlar başlamaz arkadaşları
+      metin  : kamiy dartua
+      duyulan: camille d artois
+  REPLACE  ...arkadaşları kamiy dartua ve
+      metin  : jül dürüof
+      duyulan: jules durioff
+  REPLACE  ...birlikte balon kurdu ve
+      metin  : monmartr
+      duyulan: montmarter
+  REPLACE  ...kurdu ve monmartr tepesindeki
+      metin  : sen piyer meydanı na
+      duyulan: saint pierer meydanına
+  REPLACE  ...amaçları önce düşman hatlarını
+      metin  : yukarıdan
+      duyulan: yukardan
+  REPLACE  ...yeer inebilirlerdi eylül sabahı
+      metin  : dürüof
+      duyulan: durioff
+  REPLACE  ...eski ve yıpranmış balonla
+      metin  : sen piyer meydanı ndan
+      duyulan: saint pierer meydanından
+  REPLACE  ...ndan havalandı balonun adı
+      metin  : lö neptün
+      duyulan: le neptune
+  REPLACE  ...dışına çıkacak kadar yükselmişti
+      metin  : dürüof
+      duyulan: durioff
+  REPLACE  ...dürüof yaklaşık saat sonra
+      metin  : evrö
+      duyulan: evro
+  REPLACE  ...atölyelerdi ünlü balon yapımcısı
+      metin  : godar
+      duyulan: godard
+  REPLACE  ...orleon garı na yerleşti
+      metin  : dartua
+      duyulan: d artoua
+  REPLACE  ...na yerleşti dartua ile
+      metin  : gabriyel
+      duyulan: gabriel
+  REPLACE  ...edilmiyordu çünkü kuşatılmış şehirde
+      metin  : kumaş da
+      duyulan: kumaşta
+  REPLACE  ...nin içişleri bakanı leon
+      metin  : gambeta
+      duyulan: gambetta
+  REPLACE  ...çıkıp oraya gitmesi gerekiyordu
+      metin  : gambeta
+      duyulan: gambetta
+  REPLACE  ...gönüllü oldu ekim de
+      metin  : monmartr
+      duyulan: montmarter
+  REPLACE  ...ekim de monmartr daki
+      metin  : sen piyer meydanı nda
+      duyulan: saint pierer meydanında
+  REPLACE  ...nda toplanan kalabalığın önünde
+      metin  : arman barbes
+      duyulan: armand barbès
+  REPLACE  ...balonun sepetine yanında sekreteri
+      metin  : öjen
+      duyulan: özen
+  REPLACE  ...vardı aynı anda balon
+      metin  : jorj sand
+      duyulan: george sandt
+  REPLACE  ...açtı anlatılara göer kurşun
+      metin  : gambeta
+      duyulan: gambetta
+  REPLACE  ...kıyısına ağaçlara takılarak indi
+      metin  : gambeta
+      duyulan: gambetta
+  REPLACE  ...takılarak indi gambeta oradan
+      metin  : amiyen
+      duyulan: amiens
+  REPLACE  ...oradan amiyen e ardından
+      metin  : ruan
+      duyulan: rouen
+  REPLACE  ...e ardından ruan üzerinden
+      metin  : tur
+      duyulan: tor
+  ... ve 55 fark daha
+
+metinde olup DUYULMAYAN: 128 kelime | duyulup metinde OLMAYAN: 147
+bölme/birleşme farkı (hata değil, elendi): 41
+
+duyulan metin: tarih-2026-12-28.duyulan.txt

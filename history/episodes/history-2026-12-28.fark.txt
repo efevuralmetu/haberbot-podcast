@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: history-2026-12-28.mp3
+
+beklenen 4492 kelime | duyulan 4487 kelime | eşleşme %98.6
+sayı ifadesi: metinde 249, duyulanda 199  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...not al emperor napoleon
+      metin  : the
+      duyulan: iii
+  REPLACE  ...the government of national
+      metin  : defence
+      duyulan: defense
+  REPLACE  ...a wal moer than
+      metin  : kilometres
+      duyulan: kilometers
+  DELETE   ...long built in the
+      metin  : forties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...fascination ever since the
+      metin  : montgolfier
+      duyulan: mangolfier
+  REPLACE  ...known of them was
+      metin  : nadar
+      duyulan: nedard
+  REPLACE  ...as a photographer born
+      metin  : félix
+      duyulan: felix
+  REPLACE  ...born félix tournachon this
+      metin  : colourful
+      duyulan: colorful
+  REPLACE  ...friends camille dartois and
+      metin  : jules duruof
+      duyulan: injules duroff
+  REPLACE  ...of the of september
+      metin  : duruof
+      duyulan: duroff
+  DELETE   ...its basket weer roughly
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...range about hours later
+      metin  : duruof
+      duyulan: duroff
+  REPLACE  ...later duruof landed near
+      metin  : évreux
+      duyulan: avro
+  REPLACE  ...as the gaer d
+      metin  : austerlitz
+      duyulan: osterlitz
+  REPLACE  ...meanwhile dartois and gabriel
+      metin  : yon
+      duyulan: jan
+  REPLACE  ...volume of roughly cubic
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...letting out gas and
+      metin  : when
+      duyulan: went
+  REPLACE  ...the government of national
+      metin  : defence
+      duyulan: defense
+  REPLACE  ...barbès his secretary eugène
+      metin  : spuller
+      duyulan: spooler
+  REPLACE  ...it came down near
+      metin  : montdidier
+      duyulan: montadier
+  REPLACE  ...effort its victory at
+      metin  : coulmiers
+      duyulan: colmiers
+  REPLACE  ...directing the country s
+      metin  : defence
+      duyulan: defense
+  DELETE   ...paris in al some
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...a photographer named rené
+      metin  : dagron dagron
+      duyulan: daguerne daguerne
+  DELETE   ...microphotography in the late
+      metin  : fifties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...them visible when you
+      metin  : looked
+      duyulan: look
+  REPLACE  ...away the of november
+      metin  : dagron
+      duyulan: daguerne
+  REPLACE  ...captured the niépce carrying
+      metin  : dagron
+      duyulan: daguerne
+  REPLACE  ...territory under german occupation
+      metin  : dagron
+      duyulan: daguerer
+  REPLACE  ...weeks when they arrived
+      metin  : dagron
+      duyulan: daguerer
+  REPLACE  ...of a few squaer
+      metin  : centimetres
+      duyulan: centimeters
+  DELETE   ...the numbers of the
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...its pilot was paul
+      metin  : rolier
+      duyulan: rollier
+  REPLACE  ...northward when morning came
+      metin  : rolier
+      duyulan: rollier
+  REPLACE  ...snowy slope of mount
+      metin  : lifjel
+      duyulan: lifejel
+  REPLACE  ...of moer than a
+      metin  : kilometres
+      duyulan: kilometers
+  DELETE   ...them they carried some
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  DELETE   ...carried some and passengers
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...be over soon the
+      metin  : cafés
+      duyulan: cafes
+  REPLACE  ...cafés stayed open and
+      metin  : theatres
+      duyulan: theaters
+  ... ve 15 fark daha
+
+metinde olup DUYULMAYAN: 61 kelime | duyulup metinde OLMAYAN: 51
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: history-2026-12-28.duyulan.txt

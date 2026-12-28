@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-28.mp3
+
+beklenen 3260 kelime | duyulan 3269 kelime | eşleşme %94.1
+sayı ifadesi: metinde 431, duyulanda 282  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...nehri kıyısındaki ormanlık arazide
+      metin  : shiloh
+      duyulan: shilloh
+  REPLACE  ...bataryasının başında yaşında adamlarına
+      metin  : komut
+      duyulan: adım
+  REPLACE  ...ineceğini batı amerika nın
+      metin  : suyu
+      duyulan: duyu
+  INSERT   ...önce atılmıştı powel mart
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...sonra wisconsin e ardından
+      metin  : i linoy
+      duyulan: illinois
+  REPLACE  ...okulunda görmek isterken o
+      metin  : i linoy
+      duyulan: illinois
+  REPLACE  ...o i linoy college
+      metin  : wheaton
+      duyulan: wicom
+  INSERT   ...tatillerini su üstünde geçirdi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...nehri ni minnesota dan
+      metin  : meksika körfezi ne
+      duyulan: mexico körfezine
+  REPLACE  ...indi sonraki yıllarda ohio
+      metin  : i linoy
+      duyulan: illinois
+  REPLACE  ...ohio i linoy ve
+      metin  : dı moyn
+      duyulan: des moines
+  REPLACE  ...kabukları fosiller mineraller topladı
+      metin  : i linoy
+      duyulan: illinois
+  INSERT   ...ne üye oldu henüz
+      metin  : (yok)
+      duyulan: li
+  INSERT   ...doğa bilimci olarak görüyordu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...görüyordu savaş başladığında powel
+      metin  : i linoy
+      duyulan: illinois
+  REPLACE  ...ay içinde cepheye döndü
+      metin  : vicksburg
+      duyulan: wicksburg
+  REPLACE  ...kaldı savaştan sonra powel
+      metin  : i linoy
+      duyulan: illinois
+  REPLACE  ...jeoloji profesörü oldu ardından
+      metin  : i linoy
+      duyulan: illinois
+  REPLACE  ...aklını çelen en büyük
+      metin  : laboratuvardı
+      duyulan: laboratu vardı de
+  REPLACE  ...yıl yine oradaydı ağustos
+      metin  : longs
+      duyulan: de long s
+  INSERT   ...boşluğu doldurmaya karar verdi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...konusunda dolaşan söylentiler korkutucuydu
+      metin  : yeraltına
+      duyulan: yer
+  REPLACE  ...aşağı inecek yol boyunca
+      metin  : jeolojik
+      duyulan: geolojik
+  REPLACE  ...yükselti ölçecekti para kıttı
+      metin  : i linoy
+      duyulan: illinois
+  REPLACE  ...akademiden küçük destekler aldı
+      metin  : konger den
+      duyulan: kongreden
+  INSERT   ...görevini üstlenen oramel howland
+      metin  : (yok)
+      duyulan: donn un
+  REPLACE  ...dean ağır teknelerden adı
+      metin  : maid
+      duyulan: made
+  REPLACE  ...diğerininki no name yani
+      metin  : adsız dı
+      duyulan: atsızdı
+  INSERT   ...koluyla işaret veriyordu mayıs
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...sonra kayalar yükselmeye başladı
+      metin  : flaming
+      duyulan: fleming
+  REPLACE  ...i ngiliz şair robert
+      metin  : southey
+      duyulan: sautey
+  REPLACE  ...şair robert southey nin
+      metin  : lodoer
+      duyulan: lodor
+  REPLACE  ...ve ekip bu yeer
+      metin  : lodoer
+      duyulan: lodor u
+  REPLACE  ...kurtuldu arkadaşları ip ve
+      metin  : tekneyle
+      duyulan: tekne de
+  REPLACE  ...teknenin parçalarına ulaştıklarında de
+      metin  : viski
+      duyulan: whisky
+  REPLACE  ...mizahla yazdı temmuz başında
+      metin  : uinta vadisindeki
+      duyulan: wynter vadisi ndeki
+  REPLACE  ...temmuz ortasında green nehri
+      metin  : grand
+      duyulan: grant
+  REPLACE  ...nehri grand adı verilen
+      metin  : ana kolla
+      duyulan: anakol ile
+  REPLACE  ...nehri doğdu hemen ardından
+      metin  : cataract kanyonu nun
+      duyulan: gattaract kanyonunun
+  REPLACE  ...kayaların üstünden taşıdı sonra
+      metin  : glen
+      duyulan: glenn
+  ... ve 65 fark daha
+
+metinde olup DUYULMAYAN: 109 kelime | duyulup metinde OLMAYAN: 139
+bölme/birleşme farkı (hata değil, elendi): 43
+
+duyulan metin: biyografi-2026-12-28.duyulan.txt

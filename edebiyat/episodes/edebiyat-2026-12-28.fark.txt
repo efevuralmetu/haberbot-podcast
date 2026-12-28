@@ -1,0 +1,94 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-28.mp3
+
+beklenen 1813 kelime | duyulan 1826 kelime | eşleşme %95.7
+sayı ifadesi: metinde 232, duyulanda 190  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...köyden ses yükseldi ve
+      metin  : (yok)
+      duyulan: yılı
+  REPLACE  ...özellikle başlarına giydikleri kırmızı
+      metin  : börk
+      duyulan: bört
+  REPLACE  ...de yazmıştır ve bunları
+      metin  : hatayi
+      duyulan: hatayı
+  REPLACE  ...dünyasının içinde yetişir alevi
+      metin  : bektaşi
+      duyulan: bektaş ı
+  REPLACE  ...pir sultan ın deyişlerinde
+      metin  : hz ali ye i ki i mam a
+      duyulan: hazreti aliye imama
+  REPLACE  ...ya duyulan sevgi ve
+      metin  : yas
+      duyulan: yaz
+  REPLACE  ...bunun safevi hükümdarı şah
+      metin  : tahmasb
+      duyulan: tahmasp
+  REPLACE  ...şah sözcüğü aynı zamanda
+      metin  : hz
+      duyulan: hazır
+  INSERT   ...bu kelime masum değildir
+      metin  : (yok)
+      duyulan: teki
+  REPLACE  ...saz getirilir ozan teli
+      metin  : düzer
+      duyulan: düzel
+  REPLACE  ...vardır deyiş de aynı
+      metin  : kelimeyle
+      duyulan: kelime ile
+  REPLACE  ...anlatısını kurarken bu köklü
+      metin  : imgeyi
+      duyulan: imgayı
+  REPLACE  ...der burada sular bulanıklaşır
+      metin  : fuad
+      duyulan: fuat
+  INSERT   ...boratav birlikte kitap hazırladılar
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...sahtecilik sayılır ama alevi
+      metin  : bektaşi
+      duyulan: bektaşı
+  REPLACE  ...eğmemek anlamına gelmeye başlamıştır
+      metin  : deyiş
+      duyulan: değiş
+  REPLACE  ...kapalı topluluk içinde söylenen
+      metin  : deyişler
+      duyulan: değişler
+  REPLACE  ...araştırmacılar yunus emer ve
+      metin  : karacaoğlan la
+      duyulan: karatagoğlanla
+  REPLACE  ...taşımasıydı yunus un sevgisi
+      metin  : karacaoğlan ın
+      duyulan: karatagoğlanın
+  REPLACE  ...dönüştürdü halk müziği sanatçıları
+      metin  : deyişlerini
+      duyulan: değişlerini
+  INSERT   ...sahnelerinde dinlendi selda bağcan
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...acı biçimde yeniden yazıldı
+      metin  : (yok)
+      duyulan: kiki
+  INSERT   ...biçimde yeniden yazıldı temmuz
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...belki de cevap o
+      metin  : deyişin
+      duyulan: değişin
+  REPLACE  ...aralıkta gidip geliyor o
+      metin  : deyişin
+      duyulan: değişin
+  REPLACE  ...bellidir saz teline dokunur
+      metin  : deyişi
+      duyulan: değişi
+  REPLACE  ...sayısız insanın diline karışmıştır
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 30 kelime | duyulup metinde OLMAYAN: 31
+bölme/birleşme farkı (hata değil, elendi): 32
+
+duyulan metin: edebiyat-2026-12-28.duyulan.txt

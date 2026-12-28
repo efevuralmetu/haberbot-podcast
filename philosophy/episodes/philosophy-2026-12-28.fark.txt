@@ -1,0 +1,55 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-28.mp3
+
+beklenen 3522 kelime | duyulan 3519 kelime | eşleşme %99.5
+sayı ifadesi: metinde 117, duyulanda 97  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...stole from no i
+      metin  : harmed
+      duyulan: harm
+  INSERT   ...little moer each time
+      metin  : (yok)
+      duyulan: dut
+  REPLACE  ...this balance is called
+      metin  : qawam
+      duyulan: kawam
+  REPLACE  ...the prophet passes by
+      metin  : sa d
+      duyulan: saad
+  REPLACE  ...sa d ibn abi
+      metin  : waqqas
+      duyulan: waqas
+  REPLACE  ...what is this extravagance
+      metin  : sa d
+      duyulan: saad
+  REPLACE  ...in the surah al
+      metin  : isra tabdhir
+      duyulan: aisra tabdir
+  REPLACE  ...the hand to grasp
+      metin  : bread
+      duyulan: it
+  REPLACE  ...of the blessing pictuer
+      metin  : a dress
+      duyulan: address
+  REPLACE  ...nations environment programme in
+      metin  : tonnes
+      duyulan: tons
+  REPLACE  ...theer aer hands that
+      metin  : plowed
+      duyulan: ploughed
+  REPLACE  ...anatolia this is called
+      metin  : kanaat
+      duyulan: kanat
+  REPLACE  ...carries a similar feeling
+      metin  : mottainai
+      duyulan: modernai
+  REPLACE  ...today s episode of
+      metin  : nöron felsefe
+      duyulan: neuron felsophy
+
+metinde olup DUYULMAYAN: 18 kelime | duyulup metinde OLMAYAN: 16
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: philosophy-2026-12-28.duyulan.txt

@@ -1,0 +1,130 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-28.mp3
+
+beklenen 1934 kelime | duyulan 1947 kelime | eşleşme %97.6
+sayı ifadesi: metinde 247, duyulanda 188  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...sayılacak oyunun ilk odasında
+      metin  : sağa
+      duyulan: sağ
+  INSERT   ...adı metroid di ağustos
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...disk system yani famicom
+      metin  : disket sistemi ydi
+      duyulan: diskette sistemiydi
+  REPLACE  ...and development kısaca r
+      metin  : dbir
+      duyulan: d
+  REPLACE  ...geliştirme bölümü bölümün başında
+      metin  : gunpey
+      duyulan: gunpei
+  REPLACE  ...cebe sığan game watch
+      metin  : el
+      duyulan: l
+  REPLACE  ...parlayan yıldızı başka ekipti
+      metin  : şigeru
+      duyulan: shigeru
+  REPLACE  ...metroid in yapımcısı yokoi
+      metin  : ydi
+      duyulan: idi
+  REPLACE  ...de genç tasarımcı olan
+      metin  : yoşio
+      duyulan: yoshio
+  REPLACE  ...türkiye de bilinen adıyla
+      metin  : yaratık
+      duyulan: yaratıp
+  REPLACE  ...karanlığa tek başına göğüs
+      metin  : geren
+      duyulan: gelen
+  REPLACE  ...ridley dir ve bu
+      metin  : ad
+      duyulan: at
+  REPLACE  ...ve tüm bu teknik
+      metin  : hünerlerin
+      duyulan: ünerlerin
+  REPLACE  ...ekipten ortaya soru attı
+      metin  : yoşio
+      duyulan: yoshio
+  INSERT   ...uzay savaşçısı elbette erkek
+      metin  : (yok)
+      duyulan: nın
+  REPLACE  ...hiçbir yerde ima edilmeyecek
+      metin  : yalnızca
+      duyulan: ayrıca
+  REPLACE  ...ana beyin yok edilip
+      metin  : zebes
+      duyulan: zebesten
+  REPLACE  ...sürprizin gücünü anlamak için
+      metin  : atlantiğin
+      duyulan: atlantin in
+  INSERT   ...kuzey amerika ya ağustos
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ağustos nintendo nun oradaki
+      metin  : konsolu nes
+      duyulan: konsolun en esi
+  REPLACE  ...çevirmişti kaleye giren ana
+      metin  : beyin i
+      duyulan: beyni
+  REPLACE  ...söyledi başka kesim ize
+      metin  : seksenlerin
+      duyulan: lerin
+  INSERT   ...arkasındaki o karmakarışık haritadaydı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yükseğe zıplatan çizmeler buz
+      metin  : ışını
+      duyulan: ışığını
+  INSERT   ...deneyimi yıllar içinde inceltti
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...oyun geldi ardından mart
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...ilerleyen doğrusal aksiyon serisiydi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yapıyı bıraktı oyuncu artık
+      metin  : drakula
+      duyulan: dracula
+  INSERT   ...kez çıktığı kesin değil
+      metin  : (yok)
+      duyulan: li
+  REPLACE  ...yaşadı bağımsız geliştiricilerin dünyasında
+      metin  : binlerin
+      duyulan: lerin
+  INSERT   ...olan team cherry nin
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...a ne oldu seri
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...oyunun son ekranındaki o
+      metin  : sırra
+      duyulan: sıra
+  INSERT   ...ize uzun sessizliğe gömüldü
+      metin  : (yok)
+      duyulan: ki de
+  REPLACE  ...ilk oyundan yıl sonra
+      metin  : yoşio
+      duyulan: yoshio
+  INSERT   ...en çok satanı oldu
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...öğreniyordu kaybolmanın da haritası
+      metin  : olduğuydu
+      duyulan: olduydu
+  REPLACE  ...tahmin ettiğinizden bambaşka olabileceğiydi
+      metin  : nöron oyun da
+      duyulan: neuron oyunda
+
+metinde olup DUYULMAYAN: 32 kelime | duyulup metinde OLMAYAN: 45
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: oyun-2026-12-28.duyulan.txt

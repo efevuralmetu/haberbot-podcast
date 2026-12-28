@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-28.mp3
+
+beklenen 1954 kelime | duyulan 1975 kelime | eşleşme %95.7
+sayı ifadesi: metinde 296, duyulanda 234  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...emekli i ngiliz buldu
+      metin  : banyonuzun
+      duyulan: banyonunuzun
+  INSERT   ...bakın kaer ya da
+      metin  : (yok)
+      duyulan: altigen
+  INSERT   ...masasında ortaya çıktı hikaye
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...asıllı amerikalı mantıkçı hao
+      metin  : vang
+      duyulan: wang
+  REPLACE  ...yana koyacaksınız ve birbirine
+      metin  : değen
+      duyulan: deyen
+  REPLACE  ...bugün bu karolara adıyla
+      metin  : vang
+      duyulan: wang
+  REPLACE  ...adıyla vang karoları deniyor
+      metin  : vang
+      duyulan: wang
+  REPLACE  ...işleyen algoritma var mıydı
+      metin  : vang
+      duyulan: wang
+  REPLACE  ...seti düzlemi kaplayabiliyorsa mutlaka
+      metin  : periyodik
+      duyulan: periodik
+  REPLACE  ...gibi görünüyordu yol vardı
+      metin  : vang
+      duyulan: wang
+  INSERT   ...daki öğrencisi robert berger
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...düzlemi kaplayabilen ama asla
+      metin  : periyodik
+      duyulan: periodik
+  REPLACE  ...ama asla periyodik kaplayamayan
+      metin  : vang karosu
+      duyulan: wang karo su
+  REPLACE  ...içinde karoya indirdi matematikçi
+      metin  : raphael
+      duyulan: rafael
+  INSERT   ...indirdi matematikçi raphael robinson
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...vererek işi parçaya düşürdü
+      metin  : vang
+      duyulan: van
+  REPLACE  ...cephesinde de daralma sürdü
+      metin  : yarkko
+      duyulan: da yarko
+  REPLACE  ...çulik karoluk setler buldu
+      metin  : emanüel
+      duyulan: ki te emmanuel
+  REPLACE  ...emanüel jandel ve michael
+      metin  : rao
+      duyulan: rau
+  REPLACE  ...ama asıl çarpıcı sıçrama
+      metin  : yetmişlerin
+      duyulan: lerin
+  REPLACE  ...dan geldi penrose civarında
+      metin  : aperiyodik
+      duyulan: aperyodik
+  REPLACE  ...tekrar eden desen oluşturabiliyordu
+      metin  : aperiyodikliği
+      duyulan: aperyodikliği
+  REPLACE  ...parçaya zamanla ad takıldı
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...ad takıldı aynştayn albert
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...la ilgisi yok almanca
+      metin  : ayn ştayn
+      duyulan: einstein
+  REPLACE  ...kelime oyununun alman matematikçi
+      metin  : ludvig dantser e
+      duyulan: ludwig dantzeer
+  REPLACE  ...taşın varlığından şüphe etti
+      metin  : joan
+      duyulan: ki da john
+  REPLACE  ...joan taylor ve joshua
+      metin  : socolar
+      duyulan: sokolar
+  REPLACE  ...joshua socolar tabanlı tek
+      metin  : karo
+      duyulan: kara
+  REPLACE  ...medya grubunda vakit geçirirdi
+      metin  : kasımında
+      duyulan: ki kasım ında
+  REPLACE  ...parçalar ilginç kökene sahipti
+      metin  : düzlemi
+      duyulan: düzleme
+  REPLACE  ...kenarlarının sayısına göer kenarlı
+      metin  : çokgendi
+      duyulan: yendi
+  REPLACE  ...yandan bakınca kenarı kıvrık
+      metin  : fötr
+      duyulan: fötrü
+  REPLACE  ...üniversitesi nden matematikçi hayim
+      metin  : gudmın straus
+      duyulan: gudmund strauss
+  REPLACE  ...hayim gudmın straus ize
+      metin  : aperiyodik
+      duyulan: aperyodik
+  REPLACE  ...ay içinde şapkanın gerçekten
+      metin  : aynştayn
+      duyulan: einstein
+  REPLACE  ...tekrarsızlığın tipik imzasıdır çünkü
+      metin  : periyodik
+      duyulan: periodik
+  REPLACE  ...sundu az önce anlattığımız
+      metin  : blok
+      duyulan: blog
+  REPLACE  ...t p ve f
+      metin  : bloklarına
+      duyulan: bloglarına
+  REPLACE  ...şekil ailesinin üyesiydi kenarlı
+      metin  : çokgen
+      duyulan: çokken
+  ... ve 23 fark daha
+
+metinde olup DUYULMAYAN: 63 kelime | duyulup metinde OLMAYAN: 83
+bölme/birleşme farkı (hata değil, elendi): 7
+
+duyulan metin: bilim-2026-12-28.duyulan.txt
