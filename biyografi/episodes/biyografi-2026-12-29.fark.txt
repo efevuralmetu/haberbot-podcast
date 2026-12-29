@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-29.mp3
+
+beklenen 2379 kelime | duyulan 2381 kelime | eşleşme %94.0
+sayı ifadesi: metinde 322, duyulanda 216  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...hapishane mutfağında
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...vitrinde can simidi vardı
+      metin  : kauçuktan
+      duyulan: kavçuktan
+  REPLACE  ...rubber company yani roxbury
+      metin  : kauçuk şirketi nin
+      duyulan: kavçuk şirketinin
+  REPLACE  ...sorun valf değildi sorun
+      metin  : kauçuğun
+      duyulan: kavçuğun
+  REPLACE  ...bu malları gizlice gömüyordu
+      metin  : kauçuğu
+      duyulan: kavçuğu
+  REPLACE  ...kalanını belirleyecekti goodyear aralık
+      metin  : connecticudın
+      duyulan: connecticut ın
+  REPLACE  ...türü geliştirmiş ülkenin henüz
+      metin  : ithal
+      duyulan: i tal
+  INSERT   ...yapımı aletlerle övünmüştü charles
+      metin  : (yok)
+      duyulan: ı
+  REPLACE  ...aletlerle övünmüştü charles gençliğinde
+      metin  : philadelphia
+      duyulan: filadelfya
+  INSERT   ...dönüp babasının yanında çalıştı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...sessiz kahramanlarından olacaktı yoksulluğu
+      metin  : taşınmaları
+      duyulan: yaşınmaları
+  INSERT   ...yakın süer boyunca paylaşacaktı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...süer boyunca paylaşacaktı charles
+      metin  : philadelphia
+      duyulan: filadelfya
+  REPLACE  ...de kimya eğitimi ama
+      metin  : kauçuğun
+      duyulan: kavçuğun
+  REPLACE  ...kaprisli olduğunu anlamaya kararlıydı
+      metin  : kauçuk
+      duyulan: kavçuk
+  DELETE   ...özsuydu yerli halklar yüzyıllardır
+      metin  : top
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...gelen ad bile vermişti
+      metin  : yirmilerin
+      duyulan: lerin
+  REPLACE  ...yirmilerin sonunda amerika da
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...mallar erimeye başladı ve
+      metin  : otuzların
+      duyulan: ların
+  REPLACE  ...oldu goodyear borçlular hapishanesine
+      metin  : girdi
+      duyulan: geldi
+  REPLACE  ...anlatılara göer ailesinden ham
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...izin aldığı küçük köşede
+      metin  : kauçuğu
+      duyulan: kavçuğu
+  REPLACE  ...gerçekten de atölyeye döndü
+      metin  : clarissa
+      duyulan: calarissa
+  REPLACE  ...ve çocuklar sobanın başında
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...eline geçen her maddeyi
+      metin  : kauçuğa
+      duyulan: kavçoğa
+  REPLACE  ...sonrakine geçiyordu mürekkep kükürt
+      metin  : bileşikleri
+      duyulan: ayakları
+  REPLACE  ...lk umut verici sonuç
+      metin  : magnezyadan
+      duyulan: magneziyadan
+  REPLACE  ...magnezyum oksit tozundan geldi
+      metin  : kauçuğa
+      duyulan: kavçoğa
+  DELETE   ...mevsim değişti ayakkabılar yumuşadı
+      metin  : yapış
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...başka tesadüf ileri taşıdı
+      metin  : kauçuk
+      duyulan: kavçuk
+  DELETE   ...sürmüş sonra boyayı çıkarmak
+      metin  : için
+      duyulan: (YOK — atlanmış)
+  INSERT   ...yöntemi adını verdi ve
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...patentini aldı asitle işlenmiş
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...aile süer staten island
+      metin  : da
+      duyulan: ta
+  REPLACE  ...island da terk edilmiş
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...tek rehinciye gitti arkadaşları
+      metin  : kauçuktan
+      duyulan: kavçuktan
+  REPLACE  ...etmesi istendiğinde şöyle demişti
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...şöyle demişti kauçuk şapka
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...kauçuk şapka kauçuk palto
+      metin  : kauçuk
+      duyulan: kavçuk
+  REPLACE  ...kauçuk ayakkabı giymiş cebinde
+      metin  : kauçuk
+      duyulan: kavçuk
+  ... ve 93 fark daha
+
+metinde olup DUYULMAYAN: 132 kelime | duyulup metinde OLMAYAN: 136
+bölme/birleşme farkı (hata değil, elendi): 6
+
+duyulan metin: biyografi-2026-12-29.duyulan.txt

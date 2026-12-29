@@ -1,0 +1,127 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-29.mp3
+
+beklenen 1861 kelime | duyulan 1853 kelime | eşleşme %95.4
+sayı ifadesi: metinde 252, duyulanda 194  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...sahibi abdurrahman sami paşa
+      metin  : valilik yapmış devletin yüksek mevkilerinde bulunmuş sonunda maarif nazırlığına kadar yükselmiş adam
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...bu hikayenin anahtarı adı
+      metin  : gülarayiş
+      duyulan: gülaraiş
+  REPLACE  ...anahtarı adı gülarayiş hanım
+      metin  : biyografi
+      duyulan: biografi
+  REPLACE  ...konağın harem dairesine düşmek
+      metin  : gülarayiş
+      duyulan: gülaraiş
+  INSERT   ...dan gelmiş osmanlı devleti
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...köle ticaretini yasaklayan ferman
+      metin  : çıkarmıştı
+      duyulan: çıkardı
+  REPLACE  ...konak sohbetlerinden duyuyor i
+      metin  : lerde
+      duyulan: leride
+  INSERT   ...duvarlarının hemen ardında yaşanmakta
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...sefareti ne katip olarak
+      metin  : (yok)
+      duyulan: den e
+  REPLACE  ...kişi haklarının ülkesi orada
+      metin  : dickens ın
+      duyulan: dickinson
+  INSERT   ...dönüşten kısa süer sonra
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...geçenler macera anlamına geliyor
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...en ağır işleri yapıyor
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...konaktaki başka esir kızdan
+      metin  : ud
+      duyulan: ut
+  REPLACE  ...paşa oğlu satın alınmış
+      metin  : cariyeyle
+      duyulan: cariye ile
+  REPLACE  ...gayet olağan sayacağı şey
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...suç kelimelerini düşünmek gerekiyor
+      metin  : sergüzeşt
+      duyulan: sergüzeş
+  REPLACE  ...veren güçlü karakterler vardır
+      metin  : sergüzeşt
+      duyulan: sergüzeş
+  REPLACE  ...dili kimi eleştirmenler bu
+      metin  : sergüzeşt i
+      duyulan: sergüzeş te
+  REPLACE  ...bazı eleştirmenler de bu
+      metin  : sergüzeşt i
+      duyulan: sergüzeş te
+  REPLACE  ...istiyor dilber reddediyor bu
+      metin  : ret
+      duyulan: red
+  REPLACE  ...adını bilmediği yabancı olarak
+      metin  : romanın
+      duyulan: romamın
+  INSERT   ...olarak romanın bu sonu
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...merkezine pek alınmamış konu
+      metin  : ve
+      duyulan: veve
+  REPLACE  ...göstermenin bedeli oldu esaret
+      metin  : sergüzeşt te
+      duyulan: sergüzeşte
+  REPLACE  ...başına gelen felaket değil
+      metin  : romanın
+      duyulan: romamın
+  DELETE   ...ait olabileceği düzeni sorgulamak
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...masum edebi tercih sayılmıyordu
+      metin  : biyografi
+      duyulan: biografi
+  REPLACE  ...biyografi yazarlarına göer sezai
+      metin  : sergüzeşt
+      duyulan: sergüzeşten
+  INSERT   ...etkilenecekti ama baskı artıyordu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ülkede yeni hayat aramak
+      metin  : i kinci
+      duyulan: de
+  INSERT   ...döndü yeni yönetim ödüllendirdi
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...temsil ediyordu bu görevi
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...i sviçer de geçirdi
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...de pek parlak değildi
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...sami paşazade sezai nisan
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...vermenin ilk ciddi denemelerinden
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...açık anlatan olarak duruyor
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 44 kelime | duyulup metinde OLMAYAN: 40
+bölme/birleşme farkı (hata değil, elendi): 26
+
+duyulan metin: edebiyat-2026-12-29.duyulan.txt

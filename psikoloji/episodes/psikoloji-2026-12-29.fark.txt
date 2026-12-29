@@ -1,0 +1,52 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-29.mp3
+
+beklenen 1309 kelime | duyulan 1313 kelime | eşleşme %98.7
+sayı ifadesi: metinde 126, duyulanda 119  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  INSERT   ...kisi de yalan söylemiyordu
+      metin  : (yok)
+      duyulan: i kisi
+  REPLACE  ...tanıdık şimdi küçük deney
+      metin  : önereyim
+      duyulan: öneriyim
+  INSERT   ...tahmin değil ölçülmüş şey
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...michael ross ve fioer
+      metin  : sikoli
+      duyulan: sicoli
+  REPLACE  ...ve kolayca unutulur her
+      metin  : taraf da
+      duyulan: tarafta
+  REPLACE  ...değil yıllar sonra eugene
+      metin  : karuso
+      duyulan: caruso
+  REPLACE  ...görmediği yeer bilerek bakmaktır
+      metin  : karuso
+      duyulan: caruso
+  REPLACE  ...soru sorulduğunda cevap veriyor
+      metin  : ötekinin
+      duyulan: el tövtekinin
+  REPLACE  ...döndü arabanın lastiğini kim
+      metin  : değiştirtti
+      duyulan: değiştirdi
+  INSERT   ...zemin odur şey daha
+      metin  : (yok)
+      duyulan: i t
+  REPLACE  ...liste ya da not
+      metin  : tutma ile
+      duyulan: tutmayla
+  REPLACE  ...olacağına taşıyabilir ross ve
+      metin  : sikoli
+      duyulan: scully
+  REPLACE  ...yapılmış sürü emek bulunur
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 12 kelime | duyulup metinde OLMAYAN: 16
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: psikoloji-2026-12-29.duyulan.txt

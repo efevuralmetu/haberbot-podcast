@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-29.mp3
+
+beklenen 3017 kelime | duyulan 3049 kelime | eşleşme %94.8
+sayı ifadesi: metinde 317, duyulanda 206  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...alındığı anlatılır genç kral
+      metin  : i kinci layoş
+      duyulan: lajos
+  REPLACE  ...parlak dönemin adı matyas
+      metin  : korvin di
+      duyulan: corvindi da
+  REPLACE  ...almış sarayını i talyan
+      metin  : hümanistleriyle
+      duyulan: hümanistleri ile
+  REPLACE  ...talyan hümanistleriyle ve görkemli
+      metin  : kütüphaneyle
+      duyulan: kütüphane ile
+  DELETE   ...dan gelen yagellon hanedanından
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...peki olur anlamına gelen
+      metin  : kelimeyle
+      duyulan: kelime ile
+  INSERT   ...bununla da sınırlı kalmadı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...seferi için toplanan köylüler
+      metin  : cörc
+      duyulan: jörg
+  INSERT   ...de istekli olmadığı ülkeydi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ulaslo ölünce tahta oğlu
+      metin  : layoş
+      duyulan: lajos
+  REPLACE  ...soyluların umut bağladığı erdel
+      metin  : voyvodası
+      duyulan: voivodası
+  INSERT   ...oysa tehlike çok yakındaydı
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...seferini macaristan a yöneltmişti
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...önünde duran asıl settir
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...talya için birbirleriyle savaşıyordu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...papa miktar para yolladı
+      metin  : layoş
+      duyulan: lajos
+  REPLACE  ...layoş un eşi habsburglu
+      metin  : marya
+      duyulan: maria
+  REPLACE  ...sorunlarıyla boğuşuyordu kağıt üzerinde
+      metin  : layoş
+      duyulan: lajos
+  REPLACE  ...beklenmedik adamın omuzlarına yüklenmişti
+      metin  : pal
+      duyulan: paul
+  REPLACE  ...dünyadan elini eteğini çekip
+      metin  : fransisken
+      duyulan: fransızken
+  INSERT   ...çekip fransisken tarikatına girmişti
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...zorla kaloça yani kaloça
+      metin  : başpiskoposu
+      duyulan: başbiskoposu
+  REPLACE  ...gelen kuvvet çok küçüktü
+      metin  : layoş
+      duyulan: lioş
+  REPLACE  ...dediği başkentten yalnızca kişilik
+      metin  : maiyetle
+      duyulan: mayetle
+  INSERT   ...sultan süleyman ize nisan
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kaydedilmiştir ordu edirne den
+      metin  : filibe
+      duyulan: philibe
+  REPLACE  ...den filibe ye oradan
+      metin  : sofya
+      duyulan: sofia
+  REPLACE  ...temmuz gelmişti bu gecikme
+      metin  : macarlara
+      duyulan: macerlara
+  REPLACE  ...un ilk haftasında sıra
+      metin  : i loğa
+      duyulan: iloa
+  REPLACE  ...karışan bu geniş nehir
+      metin  : macar
+      duyulan: macer
+  REPLACE  ...giden yolun doğal kapısıydı
+      metin  : macar
+      duyulan: macer
+  REPLACE  ...da geri çekildi osmanlılar
+      metin  : ösek
+      duyulan: öcek
+  REPLACE  ...açıktı osmanlı ordusu artık
+      metin  : macar
+      duyulan: macer
+  REPLACE  ...topraklarının içindeydi bu sırada
+      metin  : macar
+      duyulan: macer
+  REPLACE  ...kristof frankopan ın birlikleriydi
+      metin  : bohemya
+      duyulan: bohemia
+  REPLACE  ...gören tahmin savaş günü
+      metin  : mohaç
+      duyulan: mohac
+  REPLACE  ...günü mohaç ta kadar
+      metin  : macar
+      duyulan: macer
+  REPLACE  ...ağustos un son günlerinde
+      metin  : macar
+      duyulan: macer
+  REPLACE  ...tanıklardan kraliyet şansölyesi i
+      metin  : ştvan brodariç
+      duyulan: stvan brodaric
+  REPLACE  ...i ştvan brodariç tir
+      metin  : brodariç
+      duyulan: brodaric
+  ... ve 58 fark daha
+
+metinde olup DUYULMAYAN: 96 kelime | duyulup metinde OLMAYAN: 125
+bölme/birleşme farkı (hata değil, elendi): 30
+
+duyulan metin: tarih-2026-12-29.duyulan.txt

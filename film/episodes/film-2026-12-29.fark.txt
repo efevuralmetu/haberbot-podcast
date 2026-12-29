@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-29.mp3
+
+beklenen 1911 kelime | duyulan 1919 kelime | eşleşme %92.4
+sayı ifadesi: metinde 222, duyulanda 166  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kez yeniden yazıyor adı
+      metin  : yoşikata
+      duyulan: yoshikata
+  REPLACE  ...adı yoşikata yoda yıllardır
+      metin  : kenci mizoguçi
+      duyulan: kenji mizoguchi
+  REPLACE  ...olduğunu çok iyi biliyor
+      metin  : mizoguçi
+      duyulan: mizoguchi
+  REPLACE  ...önce akira kurosawa nın
+      metin  : raşomon
+      duyulan: rashomon
+  REPLACE  ...o filmin yapımcısı da
+      metin  : daiei ydi
+      duyulan: dahiyeydi
+  REPLACE  ...daiei ydi stüdyonun patronu
+      metin  : masaiçi
+      duyulan: masaiji
+  REPLACE  ...patronu masaiçi nagata başta
+      metin  : raşomon
+      duyulan: rashomon
+  REPLACE  ...artık tek soru vardı
+      metin  : venediğe
+      duyulan: venedik e
+  REPLACE  ...sonraki filmi kim götürecek
+      metin  : kenci mizoguçi
+      duyulan: kenji mizoguchi
+  INSERT   ...görüyordu ama dünya tanımıyordu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ardına kadar açmaya gelmişti
+      metin  : mizoguçi
+      duyulan: mizoguchi
+  REPLACE  ...seçtiği kaynak yazarı ueda
+      metin  : akinari nin
+      duyulan: akinarinin da
+  REPLACE  ...nin yayımlanan doğaüstü öykü
+      metin  : derlemesiydi
+      duyulan: derlemesi idi
+  REPLACE  ...o tekinsiz geceleri çağrıştırıyordu
+      metin  : mizoguçi
+      duyulan: mizoguchi
+  REPLACE  ...bunlara de fransız yazar
+      metin  : gi dö mopasan ın
+      duyulan: guido mopasa nın
+  REPLACE  ...ne pahasına olursa olsun
+      metin  : şan
+      duyulan: shan
+  REPLACE  ...yoda ile romancı matsutaro
+      metin  : kavaguçi
+      duyulan: kawaguchi
+  REPLACE  ...zengin olmayı düşlüyor kayınbiraderi
+      metin  : tobey
+      duyulan: tobi
+  REPLACE  ...ize samuray olmak istiyor
+      metin  : zırh
+      duyulan: zıh
+  REPLACE  ...nun karısı miyagi yalnızca
+      metin  : ailesiyle
+      duyulan: ailesi ile
+  REPLACE  ...ailesiyle birlikte kalmak istiyor
+      metin  : tobey
+      duyulan: tobi
+  REPLACE  ...ohama ize kocasının hırsına
+      metin  : öfkeyle
+      duyulan: öfke ile
+  REPLACE  ...hırsına öfkeyle karşı koyuyor
+      metin  : mizoguçi
+      duyulan: mizoguchi
+  REPLACE  ...talepleri vardı nagata nın
+      metin  : daiei si
+      duyulan: dayaisi
+  REPLACE  ...karanlıkta bırakan son istemiyordu
+      metin  : tobey
+      duyulan: tobi
+  REPLACE  ...ile ohama nın hikayesi
+      metin  : mizoguçi
+      duyulan: mizoguchi
+  REPLACE  ...sinecekti filmde hem acımasız
+      metin  : yas
+      duyulan: yaz
+  REPLACE  ...bağışlanma vardı yoda yazdıkça
+      metin  : mizoguçi
+      duyulan: mizoguchi
+  REPLACE  ...bölümleri hala yazılıyordu ama
+      metin  : mizoguçi
+      duyulan: mizoguchi
+  REPLACE  ...güçlü araç vardı kazuo
+      metin  : miyagava
+      duyulan: miyagawa
+  REPLACE  ...kazuo miyagava adında kameraman
+      metin  : miyagava raşomon
+      duyulan: miyagawa ra shomon
+  REPLACE  ...ışığı oyuncuların titreştiren oydu
+      metin  : mizoguçi
+      duyulan: mizoguchi
+  REPLACE  ...hızı hareketin enerjisini severdi
+      metin  : mizoguçi
+      duyulan: mizoguchi
+  REPLACE  ...ortalarına doğru gelir gencuro
+      metin  : tobey
+      duyulan: tobi
+  REPLACE  ...yavaş yavaş doğaüstüne kayar
+      metin  : mizoguçi
+      duyulan: mizoguchi
+  REPLACE  ...doğaüstüne kayar mizoguçi ile
+      metin  : miyagava
+      duyulan: miyagawa
+  REPLACE  ...mizoguçi ile miyagava gerçek
+      metin  : dünyayla
+      duyulan: dünya ile
+  REPLACE  ...kadın belirir yanında yaşlı
+      metin  : hizmetçiyle
+      duyulan: hizmetçi ile
+  REPLACE  ...yanında yaşlı hizmetçiyle kadın
+      metin  : leydi
+      duyulan: lady
+  REPLACE  ...kendi konağına getirmesini ister
+      metin  : leydi
+      duyulan: lady
+  ... ve 53 fark daha
+
+metinde olup DUYULMAYAN: 111 kelime | duyulup metinde OLMAYAN: 125
+bölme/birleşme farkı (hata değil, elendi): 18
+
+duyulan metin: film-2026-12-29.duyulan.txt

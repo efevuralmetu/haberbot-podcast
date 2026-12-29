@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-29.mp3
+
+beklenen 1824 kelime | duyulan 1871 kelime | eşleşme %92.9
+sayı ifadesi: metinde 280, duyulanda 185  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kurulur ve deniz san
+      metin  : marko
+      duyulan: marco
+  REPLACE  ...her yıl milyonlarca kişi
+      metin  : venediği
+      duyulan: venedi yi
+  REPLACE  ...var kimi meşe kimi
+      metin  : kızılağaç
+      duyulan: kızılı ağaç
+  REPLACE  ...kanal ın ağzındaki santa
+      metin  : marya
+      duyulan: maria
+  REPLACE  ...fazla kazık çakıldığı anlatılır
+      metin  : venediğin
+      duyulan: venedi in
+  REPLACE  ...anakaradaki kasabaların halkı en
+      metin  : çok da
+      duyulan: çokta deki
+  REPLACE  ...yerlilerin bildiği yollardı önce
+      metin  : torçello
+      duyulan: torcello
+  INSERT   ...toplandı zamanla küçük ada
+      metin  : (yok)
+      duyulan: ü
+  REPLACE  ...zamanla küçük ada aşkın
+      metin  : köprüyle
+      duyulan: köprü ile
+  INSERT   ...süren sabırlı pazarlıkla geçti
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...devlet kurumu kuruldu venediklilerin
+      metin  : macistrato
+      duyulan: maçistrato
+  REPLACE  ...kuruldu venediklilerin macistrato alle
+      metin  : akkue
+      duyulan: accue
+  REPLACE  ...vardı lido pellestrina kiyocca
+      metin  : lagünü adriyatik
+      duyulan: lagün ü adriatik
+  REPLACE  ...deniz duvarları örüldü venediklilerin
+      metin  : muratsi
+      duyulan: muratzi
+  REPLACE  ...kadırgasıyla lido ağzına çıkar
+      metin  : adriyatiğe
+      duyulan: adriati ye
+  INSERT   ...tam olarak kabul etmedi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...gidiyordu günlerdir yağmur yağıyordu
+      metin  : adriyatiğin
+      duyulan: adriati nin
+  REPLACE  ...esen sıcak ve nemli
+      metin  : sirokko
+      duyulan: siroko
+  REPLACE  ...da çekilmedi su san
+      metin  : marko meydanı nı
+      duyulan: marco meydanını
+  REPLACE  ...salute deki ölçüm istasyonu
+      metin  : santimetreyi
+      duyulan: cm yi
+  REPLACE  ...düzenli gelen taşkınlara alışıktı
+      metin  : akkua
+      duyulan: acqua
+  INSERT   ...değiştirdi i talyan devleti
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...karşı karşıyaydı yüzyılın ortalarında
+      metin  : anakaradaki margera
+      duyulan: anakara daki marjera
+  REPLACE  ...altındaki toprak çöktü pompalama
+      metin  : yetmişlerde
+      duyulan: lerde
+  REPLACE  ...venedik denize göer ila
+      metin  : santimeter
+      duyulan: cm
+  REPLACE  ...küçük sayı ama san
+      metin  : marko meydanı nın
+      duyulan: marco meydanının
+  REPLACE  ...nın en alçak noktası
+      metin  : santimeter
+      duyulan: cm
+  REPLACE  ...başlıyor bazilikanın giriş revakı
+      metin  : santimetrede
+      duyulan: cm de
+  REPLACE  ...yılda onlarca taşkın arasındaki
+      metin  : farktır
+      duyulan: farklidir
+  REPLACE  ...gelir tek nota yaklaşık
+      metin  : santim
+      duyulan: cm
+  INSERT   ...nota yaklaşık santim nota
+      metin  : (yok)
+      duyulan: cm
+  INSERT   ...yaklaşık santim nota nota
+      metin  : (yok)
+      duyulan: cm
+  INSERT   ...renkli plastik çizmeler satılır
+      metin  : (yok)
+      duyulan: doniki
+  REPLACE  ...kısa fırtınayla birleşen gelgit
+      metin  : santimetreye
+      duyulan: cm ye
+  INSERT   ...gelgit santimetreye ulaştı bu
+      metin  : (yok)
+      duyulan: dan
+  REPLACE  ...vapurları kıyıya savurdu san
+      metin  : marko
+      duyulan: marco
+  REPLACE  ...musa bariyeri diyelim fikir
+      metin  : seksenlerde
+      duyulan: lerde
+  INSERT   ...fikir seksenlerde şekillendi inşaat
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kalkıyor böylece lagün saatliğine
+      metin  : adriyatik
+      duyulan: adriatic
+  REPLACE  ...katlanarak euro civarına çıktı
+      metin  : projeyle
+      duyulan: ki te proje ile
+  ... ve 33 fark daha
+
+metinde olup DUYULMAYAN: 65 kelime | duyulup metinde OLMAYAN: 105
+bölme/birleşme farkı (hata değil, elendi): 30
+
+duyulan metin: seyahat-2026-12-29.duyulan.txt

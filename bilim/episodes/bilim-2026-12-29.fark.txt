@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-29.mp3
+
+beklenen 2012 kelime | duyulan 2022 kelime | eşleşme %95.8
+sayı ifadesi: metinde 230, duyulanda 202  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...olmadığı halde dağılmayan birbirine
+      metin  : değince
+      duyulan: deyince
+  REPLACE  ...almanya da dresden deki
+      metin  : maks plank enstitüsünde
+      duyulan: max planck üniversitüsünde
+  REPLACE  ...sonrası araştırma yapan cliff
+      metin  : brangwynne
+      duyulan: brangwini
+  REPLACE  ...hocası hücer biyoloğu tony
+      metin  : hyman dı
+      duyulan: heamandı
+  DELETE   ...canlının nasıl kurulduğunu canlı
+      metin  : canlı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...canlı izlemeye olanak verir
+      metin  : embriyonun
+      duyulan: embryonun
+  REPLACE  ...i lk bölünmeden önce
+      metin  : embriyonun
+      duyulan: embryonun
+  REPLACE  ...başka şey mi oluyordu
+      metin  : brangwynne
+      duyulan: brangwinley
+  REPLACE  ...ve yuvarlak damlaya dönüşüyordu
+      metin  : embriyoyu
+      duyulan: embryoyu
+  REPLACE  ...yeer taşınmadığı ortaya çıktı
+      metin  : embriyonun
+      duyulan: embryonun
+  INSERT   ...buharlaşıp gitmesi gibi ekip
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yayımladı makalede fizikçi frank
+      metin  : yüliher de
+      duyulan: yuli herde
+  REPLACE  ...bölme anlamına gelir zar
+      metin  : içeriyi
+      duyulan: içeriği
+  REPLACE  ...zamandır biliniyordu en ünlüsü
+      metin  : çekirdekçik
+      duyulan: çekirdekcik
+  REPLACE  ...sonradan stres granülleri p
+      metin  : cisimcikleri
+      duyulan: cismcikleri
+  REPLACE  ...granülleri p cisimcikleri kahal
+      metin  : cisimcikleri
+      duyulan: cismcikleri
+  REPLACE  ...gibi başka benekler de
+      metin  : keşfedildi
+      duyulan: işledildi
+  REPLACE  ...neyin koruduğunu gerçekten açıklayamamıştı
+      metin  : brangwynne
+      duyulan: branwinne
+  REPLACE  ...gerçekten açıklayamamıştı brangwynne ve
+      metin  : hyman ın
+      duyulan: hima nın
+  REPLACE  ...eğilimiyle arada duruyor olabilirdi
+      metin  : brangwynne
+      duyulan: de branwinne
+  REPLACE  ...olabilirdi brangwynne kurbağa yumurtasındaki
+      metin  : çekirdekçiklerin
+      duyulan: çekirdekciklerin
+  DELETE   ...davrandığını kaynaşıp yuvarlaklaştığını gösterdi
+      metin  : yılı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...şekli işlevini belirler ama
+      metin  : doksanlardan
+      duyulan: lardan
+  REPLACE  ...örneğin glisin serin tirozin
+      metin  : glutamin
+      duyulan: glütamin
+  REPLACE  ...serin tirozin glutamin defalarca
+      metin  : yinelenir
+      duyulan: yenelenir
+  INSERT   ...damla oluşup oluşmayacağını belirliyor
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...için dönüm noktası oldu
+      metin  : teksas
+      duyulan: texas
+  REPLACE  ...noktadan bağlanabilen proteinleri deney
+      metin  : tüpünde
+      duyulan: tükünde
+  REPLACE  ...gibi aynı yıl yine
+      metin  : teksas
+      duyulan: texas
+  REPLACE  ...olan rna bağlayıcı proteinlerin
+      metin  : tüpte jel
+      duyulan: hüktecel
+  REPLACE  ...taşıyordu ve bu ada
+      metin  : ilerde
+      duyulan: ileride
+  REPLACE  ...şey karışık kalır eşiği
+      metin  : aştığınız
+      duyulan: açtığınız
+  REPLACE  ...tam olarak böyle açıklanıyordu
+      metin  : embriyonun
+      duyulan: embryonun
+  REPLACE  ...an çevrilmesi durdurulan haberci
+      metin  : rna
+      duyulan: rrna
+  REPLACE  ...de en güzel örneği
+      metin  : brangwynne
+      duyulan: brangwinley
+  INSERT   ...örneği brangwynne in ekibi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...iç içe diziliyor ribozom
+      metin  : rna
+      duyulan: rrna
+  INSERT   ...duvarları olmayan montaj hattı
+      metin  : (yok)
+      duyulan: kiki de
+  REPLACE  ...montaj hattı rosen ve
+      metin  : hyman ın
+      duyulan: hima nın
+  REPLACE  ...için ortak ad önerdi
+      metin  : biyomoleküler
+      duyulan: biomoleküler
+  ... ve 21 fark daha
+
+metinde olup DUYULMAYAN: 62 kelime | duyulup metinde OLMAYAN: 70
+bölme/birleşme farkı (hata değil, elendi): 12
+
+duyulan metin: bilim-2026-12-29.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-29.mp3
+
+beklenen 3326 kelime | duyulan 3337 kelime | eşleşme %96.5
+sayı ifadesi: metinde 388, duyulanda 331  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...ayak tabanına yakın küçük
+      metin  : riaçe
+      duyulan: riaça
+  INSERT   ...seçilen şekil daha var
+      metin  : (yok)
+      duyulan: i kinci
+  REPLACE  ...sıradan hurda olmadığını anlıyor
+      metin  : kıyıya
+      duyulan: kıyaya
+  REPLACE  ...ve ertesi gün reco
+      metin  : kalabriya
+      duyulan: calabria
+  REPLACE  ...hazine sandığıydı antik tunç
+      metin  : heykeller
+      duyulan: heykelleri
+  REPLACE  ...kulağa neredeyze çocukça gelen
+      metin  : yöntemdi
+      duyulan: yöntem
+  DELETE   ...doğru yükselmeye başladı bugün
+      metin  : b
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ağustos ta heykel yani
+      metin  : a
+      duyulan: ağ
+  REPLACE  ...heykelleri yakın tutarken tekne
+      metin  : sığlığa
+      duyulan: sığılığa
+  REPLACE  ...çıkarılmış boğulmuş savaşçıya benziyorlar
+      metin  : mariottini nin
+      duyulan: mariottinin
+  REPLACE  ...aynı duruşu paylaşıyordu ağırlık
+      metin  : bacağa
+      duyulan: bacağı
+  REPLACE  ...bu denge yunan heykelinin
+      metin  : arkaik
+      duyulan: arkayık
+  REPLACE  ...vardı ortada ne mızrak
+      metin  : bu
+      duyulan: a
+  REPLACE  ...başında ize saçları toplayan
+      metin  : bant
+      duyulan: band
+  REPLACE  ...vardı heykeller önce reco
+      metin  : kalabriya
+      duyulan: calabria
+  REPLACE  ...metali içeriden kemiriyordu uzmanlaşmış
+      metin  : laboratuvara
+      duyulan: laboratuva
+  INSERT   ...laboratuvara ihtiyaç vardı heykeller
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...öbür ucuna floransa ya
+      metin  : toskana
+      duyulan: toscana
+  REPLACE  ...uçlar kimyasal işlemler her
+      metin  : santimetrekaer
+      duyulan: santimeter kaer
+  REPLACE  ...lk büyük sürpriz yüzlerdeydi
+      metin  : a
+      duyulan: ağa
+  REPLACE  ...dudakların arasından ışık doğru
+      metin  : açıyla
+      duyulan: açığıyla
+  REPLACE  ...tenden farklı daha koyu
+      metin  : tonda
+      duyulan: tomda
+  INSERT   ...nin daha geç belki
+      metin  : (yok)
+      duyulan: lara
+  REPLACE  ...restorasyon bittiğinde heykeller aralık
+      metin  : floransa
+      duyulan: de florence
+  REPLACE  ...istedi romalılar da ama
+      metin  : kalabriya
+      duyulan: kalabria
+  REPLACE  ...çıkmıştı ve onların yeri
+      metin  : kalabriya ydı
+      duyulan: kalabriaydı
+  INSERT   ...görüş kabul edildi heykeller
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kabul edildi heykeller reco
+      metin  : kalabriya
+      duyulan: kalabria
+  REPLACE  ...kalabriya ya döndü ve
+      metin  : muzeo nasyonale
+      duyulan: museo nazionale
+  REPLACE  ...ve muzeo nasyonale della
+      metin  : manya greçya
+      duyulan: mania grecia
+  REPLACE  ...ve sicilya ya verilen
+      metin  : addı
+      duyulan: attı
+  REPLACE  ...üslubunda atinalı büyük usta
+      metin  : fidias
+      duyulan: fidyas
+  REPLACE  ...atinalıların maraton zaferinin anısına
+      metin  : delfi
+      duyulan: delphi
+  REPLACE  ...parçası olabilirdi başkaları argoslu
+      metin  : poliklitos
+      duyulan: polyklitos
+  REPLACE  ...talya nın kendi ustası
+      metin  : rhegionlu pitagoras
+      duyulan: regionlu pythagoras
+  REPLACE  ...pitagoras ın adını önerdi
+      metin  : regiyon
+      duyulan: region
+  REPLACE  ...önerdi regiyon bugünkü reco
+      metin  : kalabriya
+      duyulan: calabria
+  REPLACE  ...kısaca hatırlayalım teb kralı
+      metin  : oidipus
+      duyulan: oydipus
+  REPLACE  ...kara ve öfkeli savaşçı
+      metin  : tideus
+      duyulan: taydyus
+  REPLACE  ...yine yedilerden olan kahin
+      metin  : amfiaraos
+      duyulan: amphiaros
+  ... ve 32 fark daha
+
+metinde olup DUYULMAYAN: 75 kelime | duyulup metinde OLMAYAN: 79
+bölme/birleşme farkı (hata değil, elendi): 26
+
+duyulan metin: arkeoloji-2026-12-29.duyulan.txt

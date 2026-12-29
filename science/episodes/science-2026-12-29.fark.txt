@@ -1,0 +1,79 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-29.mp3
+
+beklenen 3022 kelime | duyulan 3019 kelime | eşleşme %99.3
+sayı ifadesi: metinde 102, duyulanda 85  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...young man named cliff
+      metin  : brangwynne
+      duyulan: bregwin
+  REPLACE  ...has been of biologists
+      metin  : favourite
+      duyulan: favorite
+  REPLACE  ...something else going what
+      metin  : brangwynne
+      duyulan: bregwin
+  REPLACE  ...science the physicist frank
+      metin  : jülicher
+      duyulan: juhlicher
+  REPLACE  ...granules p bodies and
+      metin  : cajal
+      duyulan: cajole
+  REPLACE  ...their boundaries intact what
+      metin  : brangwynne
+      duyulan: brangwen
+  REPLACE  ...mix with another in
+      metin  : brangwynne
+      duyulan: brangwen
+  DELETE   ...function but from the
+      metin  : nineties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...that calls these sticky
+      metin  : spots
+      duyulan: spot
+  REPLACE  ...year also in texas
+      metin  : steven
+      duyulan: stephen
+  REPLACE  ...of these principles in
+      metin  : brangwynne
+      duyulan: brangwen
+  DELETE   ...is a protein called
+      metin  : tdp
+      duyulan: (YOK — atlanmış)
+  INSERT   ...in a gene called
+      metin  : (yok)
+      duyulan: a
+  DELETE   ...wheer separate worlds touched
+      metin  : tdp
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...dresden formed droplets of
+      metin  : fus
+      duyulan: us
+  DELETE   ...als linked rna protein
+      metin  : hnrnp a
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...founded with hyman and
+      metin  : brangwynne
+      duyulan: brangwen
+  REPLACE  ...studies an alcohol called
+      metin  : hexanediol
+      duyulan: hexanadiol
+  REPLACE  ...the laboratory of robert
+      metin  : tjian
+      duyulan: tien
+  REPLACE  ...robert tjian and xavier
+      metin  : darzacq
+      duyulan: darzak
+  INSERT   ...directly in living cells
+      metin  : (yok)
+      duyulan: that
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron bielum
+
+metinde olup DUYULMAYAN: 22 kelime | duyulup metinde OLMAYAN: 19
+bölme/birleşme farkı (hata değil, elendi): 0
+
+duyulan metin: science-2026-12-29.duyulan.txt

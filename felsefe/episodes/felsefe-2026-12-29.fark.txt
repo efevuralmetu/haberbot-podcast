@@ -1,0 +1,88 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-29.mp3
+
+beklenen 1849 kelime | duyulan 1852 kelime | eşleşme %97.5
+sayı ifadesi: metinde 170, duyulanda 154  (sayı kaybı YOK)
+
+=== FARKLAR ===
+  REPLACE  ...navigasyon yarım saattir aynı
+      metin  : sokağı
+      duyulan: sokağa
+  INSERT   ...flynn ile vanessa lake
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...bu idealin adı vardı
+      metin  : autarkeia
+      duyulan: o tarkea
+  REPLACE  ...yani kendine yeterlilik aristoteles
+      metin  : nikomakhos
+      duyulan: nikomakos
+  DELETE   ...karşı taraf borçlu kalsın
+      metin  : i ki
+      duyulan: (YOK — atlanmış)
+  INSERT   ...waldo emerson oldu emerson
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...payını geri almalıdır emerson
+      metin  : ın
+      duyulan: un
+  REPLACE  ...ekmedik giydiğimiz gömleği biz
+      metin  : dokumadık
+      duyulan: dokunmadık
+  REPLACE  ...güven i yazan emerson
+      metin  : ın
+      duyulan: un
+  REPLACE  ...allah ize her şeyden
+      metin  : müstağnidir
+      duyulan: müstanidir
+  REPLACE  ...etrafında kavramı birlikte işledi
+      metin  : fakr
+      duyulan: fak
+  REPLACE  ...zıt gibi görünür emerson
+      metin  : ın
+      duyulan: un
+  REPLACE  ...insan allah a karşı
+      metin  : fakr
+      duyulan: fakir
+  INSERT   ...sanıldığı kadar büyük değildir
+      metin  : (yok)
+      duyulan: i kisi
+  REPLACE  ...araçtır peygamberin üstteki el
+      metin  : alttaki
+      duyulan: attaki
+  REPLACE  ...zaman karanlık çökünce gelir
+      metin  : oyuğa
+      duyulan: o yoğa
+  REPLACE  ...görür mesnevi de geçen
+      metin  : beyitte
+      duyulan: beytte
+  REPLACE  ...sırtından geçinmeyi açıkça kınar
+      metin  : istiğna
+      duyulan: istina
+  REPLACE  ...i skoç asıllı filozof
+      metin  : alıstır makintayır
+      duyulan: alastair macintyer da
+  REPLACE  ...da bu düğüme dokunur
+      metin  : makintayır
+      duyulan: macintyer
+  REPLACE  ...kenarında değil tam ortasındadır
+      metin  : makintayır
+      duyulan: macintyer
+  REPLACE  ...iyilik görmeyi unutmaya çalışıyordu
+      metin  : makintayır
+      duyulan: macintyer
+  REPLACE  ...belki de olgunluk emerson
+      metin  : ın
+      duyulan: un
+  REPLACE  ...yardım kültürü kurmak ve
+      metin  : makintayır
+      duyulan: macintayer
+  REPLACE  ...bu köprünün diğer adı
+      metin  : nöron felsefe de
+      duyulan: neuron felsefede
+
+metinde olup DUYULMAYAN: 26 kelime | duyulup metinde OLMAYAN: 30
+bölme/birleşme farkı (hata değil, elendi): 12
+
+duyulan metin: felsefe-2026-12-29.duyulan.txt

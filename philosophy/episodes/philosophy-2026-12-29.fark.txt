@@ -1,0 +1,79 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-29.mp3
+
+beklenen 2875 kelime | duyulan 2879 kelime | eşleşme %99.1
+sayı ifadesi: metinde 91, duyulanda 81  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...ideal had a name
+      metin  : autarkeia
+      duyulan: autarkia
+  REPLACE  ...sufficient we did not
+      metin  : sow
+      duyulan: sew
+  REPLACE  ...the quran s surah
+      metin  : fatir
+      duyulan: fadir
+  INSERT   ...is the self sufficient
+      metin  : (yok)
+      duyulan: be
+  REPLACE  ...those in need is
+      metin  : fuqara
+      duyulan: fukurah
+  REPLACE  ...fuqara the plural of
+      metin  : faqir
+      duyulan: fakir
+  REPLACE  ...and sufism in particular
+      metin  : developed
+      duyulan: develop
+  REPLACE  ...together around this verse
+      metin  : faqr
+      duyulan: fa ar
+  REPLACE  ...this verse faqr and
+      metin  : istighna faqr
+      duyulan: astigna fakir
+  REPLACE  ...of their own neediness
+      metin  : istighna
+      duyulan: astigna
+  REPLACE  ...self reliance looks like
+      metin  : istighna
+      duyulan: astigna
+  REPLACE  ...for help looks like
+      metin  : faqr
+      duyulan: fak
+  REPLACE  ...person should stand in
+      metin  : faqr
+      duyulan: fakir
+  REPLACE  ...befoer god and in
+      metin  : istighna
+      duyulan: astigna
+  REPLACE  ...down aristotle s great
+      metin  : souled
+      duyulan: soul
+  REPLACE  ...a couplet from the
+      metin  : masnavi
+      duyulan: mass navi
+  REPLACE  ...miss a fine distinction
+      metin  : faqr
+      duyulan: faker
+  REPLACE  ...that is precisely why
+      metin  : istighna
+      duyulan: astigna
+  REPLACE  ...why istighna stands beside
+      metin  : faqr
+      duyulan: failuer
+  REPLACE  ...a larger order this
+      metin  : acknowledgment
+      duyulan: acknowledgement
+  REPLACE  ...heer the concept of
+      metin  : faqr
+      duyulan: ator
+  REPLACE  ...today s episode of
+      metin  : nöron felsefe
+      duyulan: neuron felsophae
+
+metinde olup DUYULMAYAN: 23 kelime | duyulup metinde OLMAYAN: 26
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: philosophy-2026-12-29.duyulan.txt
