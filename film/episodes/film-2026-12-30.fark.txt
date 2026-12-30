@@ -1,0 +1,130 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-30.mp3
+
+beklenen 1801 kelime | duyulan 1810 kelime | eşleşme %96.4
+sayı ifadesi: metinde 246, duyulanda 195  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...aylarında tokyo nun batısındaki
+      metin  : çofu
+      duyulan: chofu
+  REPLACE  ...batısındaki çofu da bulunan
+      metin  : nikkatsu
+      duyulan: nikatsu
+  REPLACE  ...içinde doldurulmalıdır masadaki adam
+      metin  : seycun
+      duyulan: seijun
+  INSERT   ...sürede bu stüdyo için
+      metin  : (yok)
+      duyulan: a
+  REPLACE  ...de stüdyonun gözde yıldızlarından
+      metin  : co şişido
+      duyulan: choshishido
+  REPLACE  ...fabrika gibi düşünmek gerekir
+      metin  : nikkatsu
+      duyulan: nikatsu
+  REPLACE  ...çekecek biçimde perdeye taşımaktı
+      metin  : nikkatsu
+      duyulan: nikatsu
+  REPLACE  ...gençlik filmleri kabadayı hikayeleri
+      metin  : kovboy
+      duyulan: cowboy
+  REPLACE  ...yıl önce çektiği tokyo
+      metin  : nagaremono
+      duyulan: nagaer mono
+  REPLACE  ...nin çevresindeki genç yazarlardan
+      metin  : atsuşi
+      duyulan: atsushi
+  REPLACE  ...yazdılar jenerikte senarist olarak
+      metin  : haçiro guryu
+      duyulan: hachiro guryou
+  REPLACE  ...imzası olarak kullandıkları takma
+      metin  : addı
+      duyulan: attı
+  REPLACE  ...çıkan filmin japonca adı
+      metin  : koroşi
+      duyulan: koro shi
+  REPLACE  ...arasında gizli sıralama vardır
+      metin  : co şişido
+      duyulan: dokko shishido
+  REPLACE  ...ideal iskelet ana roldeki
+      metin  : co şişido
+      duyulan: go shishido
+  REPLACE  ...aynı zamanda taşan figürdü
+      metin  : ellilerde
+      duyulan: lerde
+  REPLACE  ...de hafifçe gülünç kazandırmıştı
+      metin  : nikkatsu
+      duyulan: nikatsu
+  REPLACE  ...için bu affedilmez hatadır
+      metin  : örgüt
+      duyulan: ölgüt
+  REPLACE  ...ama bu düello hiçbir
+      metin  : kovboy
+      duyulan: cowboy
+  REPLACE  ...kovboy filmine benzemez numara
+      metin  : koci nanbara
+      duyulan: koji nambara
+  REPLACE  ...o sırada ringe yaklaşan
+      metin  : figüer
+      duyulan: figuer
+  REPLACE  ...gibi okunur ama yazında
+      metin  : nikkatsu
+      duyulan: nikatsu
+  INSERT   ...vardı katil damgası haziran
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...zayıftı salonlardan çabuk çekildi
+      metin  : nikkatsu
+      duyulan: nikatsu
+  REPLACE  ...çekildi nikkatsu nun başkanı
+      metin  : kyusaku
+      duyulan: kyousaku
+  REPLACE  ...yeni iş beklerken sözleşmesinin
+      metin  : feshedildiğini
+      duyulan: fesedildiğini
+  REPLACE  ...telefonla ardından gelen kararla
+      metin  : nikkatsu ile
+      duyulan: nikatsu yla
+  REPLACE  ...gerekçe açıktı bu filmler
+      metin  : nikkatsu
+      duyulan: nikatsu
+  REPLACE  ...komitesi kurdular gösteriler yapıldı
+      metin  : nikkatsu
+      duyulan: nikatsu
+  REPLACE  ...çekilmek yerine mahkemeye gitti
+      metin  : nikkatsu
+      duyulan: nikatsu
+  REPLACE  ...büyük stüdyolar zarar ediyordu
+      metin  : nikkatsu
+      duyulan: nikatsu
+  INSERT   ...düzeni de dağılıyordu dava
+      metin  : (yok)
+      duyulan: in
+  INSERT   ...metrajlı film çekmesi ancak
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sanatçının belgesi haline geldi
+      metin  : seksenlerden
+      duyulan: lerden
+  REPLACE  ...yerde izlenebilir amerikalı yönetmen
+      metin  : cim carmuş
+      duyulan: jim carbush da
+  INSERT   ...tam olarak veda etmedi
+      metin  : (yok)
+      duyulan: de li
+  REPLACE  ...veda etmedi yaşlarının sonunda
+      metin  : pisutoru
+      duyulan: pisutoro
+  INSERT   ...almıştı seycun suzuki şubat
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yönetmen yıllık sessizlikle ödedi
+      metin  : nöron film de
+      duyulan: neuron filmde
+
+metinde olup DUYULMAYAN: 42 kelime | duyulup metinde OLMAYAN: 50
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: film-2026-12-30.duyulan.txt

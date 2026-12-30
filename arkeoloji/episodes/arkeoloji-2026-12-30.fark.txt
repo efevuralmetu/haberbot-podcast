@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2026-12-30.mp3
+
+beklenen 2673 kelime | duyulan 2683 kelime | eşleşme %96.0
+sayı ifadesi: metinde 370, duyulanda 307  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...kilo çeken bilezikler çıktı
+      metin  : i ki
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...var sabahları bu patikada
+      metin  : sis
+      duyulan: siz
+  REPLACE  ...yaklaşık meter yüksekliğe çıktığınızda
+      metin  : sis
+      duyulan: siz
+  INSERT   ...recia yani krallık sarmizegetusası
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...hazine olarak ama daklar
+      metin  : kendilerini
+      duyulan: kendilerine
+  REPLACE  ...ağıyla örülmüş kosteşti blidaru
+      metin  : piyatra roşiye bınitsa
+      duyulan: piatra roşie bınitza
+  REPLACE  ...bugün bu kale birlikte
+      metin  : orıştiye dağları ndaki
+      duyulan: oriştie dağlarındaki
+  INSERT   ...ndaki dak kaleleri adıyla
+      metin  : (yok)
+      duyulan: dan
+  REPLACE  ...demir alet maşa örs
+      metin  : çekiç
+      duyulan: çekic
+  REPLACE  ...yüzyılın sonunda dak tahtında
+      metin  : deçebal
+      duyulan: decebal
+  REPLACE  ...deçebal oturuyordu romalı tarihçi
+      metin  : kassius
+      duyulan: cassius
+  REPLACE  ...içinde saygı da sezilir
+      metin  : deçebal
+      duyulan: decebal li
+  REPLACE  ...çıktı trajan i spanya
+      metin  : kökenli
+      duyulan: kökenliği
+  REPLACE  ...miras kalan barış utançtı
+      metin  : dakya
+      duyulan: dakia
+  INSERT   ...savaş yıl daha sürdü
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yı koruyan kaleleer ulaştığında
+      metin  : deçebal
+      duyulan: decebal
+  REPLACE  ...bu barış ateşkesten ibaretti
+      metin  : deçebal
+      duyulan: decebal
+  REPLACE  ...etti trajan buna hazırlıklıydı
+      metin  : şam lı
+      duyulan: romalı
+  DELETE   ...dağlara yürüdü kaleler düştü
+      metin  : kosteşti blidaru piyatra roşiye
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...olarak duruyor başkent düştü
+      metin  : deçebal kuzeydoğuya
+      duyulan: decebal kuzey doğuya
+  INSERT   ...bu anın şaşırtıcı tanığı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...köyde ortaya çıktı tiberius
+      metin  : klaudius maksimus
+      duyulan: claudius maximus
+  REPLACE  ...mezar taşı yazıta göer
+      metin  : maksimus deçebal
+      duyulan: maximus decebal
+  REPLACE  ...adama uzanan süvari görülüyor
+      metin  : deçebal
+      duyulan: decebal
+  REPLACE  ...peki ya dak hazinesi
+      metin  : kassius
+      duyulan: cassius
+  REPLACE  ...dio burada hikaye anlatır
+      metin  : deçebal
+      duyulan: decebal
+  REPLACE  ...sargetia nehrinin yatağını esirleer
+      metin  : değiştirtmiş
+      duyulan: değiştirmiş
+  REPLACE  ...öldürülmüş ama kralın yakınlarından
+      metin  : bikilis
+      duyulan: kilis
+  REPLACE  ...trajan forumu nun ve
+      metin  : sütunun da
+      duyulan: sütünün de
+  REPLACE  ...başkentin adını da aldı
+      metin  : ulpiya trayana
+      duyulan: ulpia trajana
+  REPLACE  ...taş kaideler var kısmı
+      metin  : kireçtaşından
+      duyulan: kireştaşından
+  REPLACE  ...yapısı andezit güneş romenler
+      metin  : soarele
+      duyulan: suarele
+  REPLACE  ...daklar ve getler arasında
+      metin  : zalmoksis
+      duyulan: zalmoxis
+  REPLACE  ...tanrıya ya da kutsal
+      metin  : figüer
+      duyulan: figuer
+  REPLACE  ...getlerin ölümsüzlüğe inandığını ölenin
+      metin  : zalmoksis
+      duyulan: zalmoxis
+  REPLACE  ...ölçüde yüzyıldaki kazıların ve
+      metin  : kısmi
+      duyulan: kısmı
+  REPLACE  ...fırçasıyla çalışıldı sistematik kazılar
+      metin  : ellilerde
+      duyulan: lerde
+  REPLACE  ...ellilerde romanyalı arkeolog konstantin
+      metin  : daykoviçu
+      duyulan: dajković u
+  REPLACE  ...dikkatini çekmedi ta ki
+      metin  : doksanların
+      duyulan: ların
+  DELETE   ...ki doksanların sonuna kadar
+      metin  : romanya
+      duyulan: (YOK — atlanmış)
+  ... ve 32 fark daha
+
+metinde olup DUYULMAYAN: 78 kelime | duyulup metinde OLMAYAN: 83
+bölme/birleşme farkı (hata değil, elendi): 18
+
+duyulan metin: arkeoloji-2026-12-30.duyulan.txt

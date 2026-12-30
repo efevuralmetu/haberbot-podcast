@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2026-12-30.mp3
+
+beklenen 1827 kelime | duyulan 1842 kelime | eşleşme %92.3
+sayı ifadesi: metinde 266, duyulanda 172  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kapısında fransız komedi yazarının
+      metin  : molyer in
+      duyulan: molieer nin
+  REPLACE  ...bu valinin adı ahmet
+      metin  : vefik paşa ydı meclis te
+      duyulan: vefikpaşa idi mecliste
+  REPLACE  ...sözlüklerinden yazan dilci ve
+      metin  : molyer i
+      duyulan: molieer
+  REPLACE  ...yaşlarında çocuk dolaşıyordu adı
+      metin  : ahmed
+      duyulan: ahmet
+  REPLACE  ...elçi olarak gönderilen mustafa
+      metin  : reşid
+      duyulan: reşit
+  REPLACE  ...aile için dil bilmek
+      metin  : meslekten
+      duyulan: mestekten
+  REPLACE  ...dedesi yahya naci efendi
+      metin  : babıali
+      duyulan: baba ali
+  REPLACE  ...de kaynaklarda geçer yani
+      metin  : ahmed
+      duyulan: ahmet
+  REPLACE  ...evin çocuğuydu paris te
+      metin  : sen lui lisesi ne
+      duyulan: saint louis lisesine
+  REPLACE  ...klasiklerini okulun sıralarında okudu
+      metin  : molyer
+      duyulan: molieer
+  INSERT   ...sahnesine taşınacağını kimse bilemezdi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yı ilk elden öğreniyordu
+      metin  : ahmed
+      duyulan: ahmet
+  REPLACE  ...yaptı i ngilizceyi de
+      metin  : dağarcığına
+      duyulan: dağırcığına
+  INSERT   ...odası nda yükseldi ve
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...olan salnamenin hazırlanmasında çalıştı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...fransız şair lamartin mustafa
+      metin  : reşid
+      duyulan: reşit
+  REPLACE  ...için anadolu ya geldiğinde
+      metin  : ahmed
+      duyulan: ahmet
+  REPLACE  ...memuru bu adamın sohbeti
+      metin  : ahmed vefiğin
+      duyulan: ahmet vefik in
+  INSERT   ...kadar rahat dolaştığını gösterir
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...vala da üyelik yaptı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...karşı kendi devletinin onurunu
+      metin  : sertçe
+      duyulan: serçe
+  INSERT   ...hayatı boyunca peşini bırakmayacaktı
+      metin  : (yok)
+      duyulan: lı
+  REPLACE  ...boyunca peşini bırakmayacaktı yıllarda
+      metin  : darülfünun da
+      duyulan: darülfünün de
+  INSERT   ...tarih felsefesi dersleri verdi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...depremi şehri harap etmişti
+      metin  : ahmed
+      duyulan: ahmet
+  INSERT   ...bu ilk bursa macerası
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...türkçesine aktararak şeceer i
+      metin  : türki
+      duyulan: türkiy
+  REPLACE  ...nın ilk meclisi açıldığında
+      metin  : ahmed
+      duyulan: ahmet
+  DELETE   ...padişaha giden gizli ihbar
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yeniden bursa ya çıktı
+      metin  : ahmed vefik
+      duyulan: da ahmet befik
+  REPLACE  ...nın ortasında açtığı perdeydi
+      metin  : ahmed vefik
+      duyulan: ahmet befik
+  REPLACE  ...tiyatroydu ve o tiyatro
+      metin  : yıkılınca
+      duyulan: kılınca
+  REPLACE  ...lize yıllarından tanıdık yazar
+      metin  : molyer
+      duyulan: molièer
+  REPLACE  ...ama bursa seyircisinin izlediği
+      metin  : molyer
+      duyulan: molièer
+  REPLACE  ...fransız sarayının pudralı peruklu
+      metin  : molyer
+      duyulan: molièer
+  REPLACE  ...peruklu molyer i değildi
+      metin  : ahmed vefik paşa
+      duyulan: ahmet vefikpaşa
+  REPLACE  ...bursa dan önce atılmıştı
+      metin  : molyer
+      duyulan: molièer
+  INSERT   ...adıyla türkçeye uyarlamış oyun
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...bursa valiliğiydi ile arasında
+      metin  : molyer
+      duyulan: molièer
+  ... ve 29 fark daha
+
+metinde olup DUYULMAYAN: 77 kelime | duyulup metinde OLMAYAN: 92
+bölme/birleşme farkı (hata değil, elendi): 32
+
+duyulan metin: edebiyat-2026-12-30.duyulan.txt

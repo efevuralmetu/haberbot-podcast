@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-30.mp3
+
+beklenen 2814 kelime | duyulan 2825 kelime | eşleşme %93.8
+sayı ifadesi: metinde 318, duyulanda 230  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...doluyken dünyanın aradığı katil
+      metin  : morgda
+      duyulan: morda
+  INSERT   ...olan obon da eylül
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...geldi babasının adını verdiler
+      metin  : aleksandr
+      duyulan: alexander
+  REPLACE  ...adını verdiler aleksandr baba
+      metin  : aleksandr
+      duyulan: alexander
+  REPLACE  ...bu okuldan çıkıyordu küçük
+      metin  : aleksandr
+      duyulan: alexander
+  INSERT   ...o mektuplara borçluyuz yersen
+      metin  : (yok)
+      duyulan: te
+  INSERT   ...ama gözü paris teydi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...ve büyük hastane otel
+      metin  : dyö da
+      duyulan: dioda
+  REPLACE  ...da patolog viktor korni
+      metin  : in
+      duyulan: nin
+  REPLACE  ...paris te umut vardı
+      metin  : lui pastör
+      duyulan: louis pasteur
+  REPLACE  ...tedavi etmeye başlamıştı yersen
+      metin  : pastör ün
+      duyulan: pasteur un
+  REPLACE  ...laboratuvarına koştu aşı iğnelerini
+      metin  : pastör ün
+      duyulan: pasteur un
+  REPLACE  ...en yakın çalışma arkadaşı
+      metin  : emil ru
+      duyulan: emile roux
+  REPLACE  ...girmişti ve daha çıkmayacaktı
+      metin  : ru
+      duyulan: roux
+  REPLACE  ...ve yanına aldı yersen
+      metin  : pastör ün
+      duyulan: pasteur un
+  REPLACE  ...yersen pastör ün ekibinde
+      metin  : ru nun
+      duyulan: roux un
+  INSERT   ...ru nun asistanı oldu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yıl berlin e gidip
+      metin  : mikrobiyolojinin
+      duyulan: mikrobiolojinin
+  REPLACE  ...öteki büyük ustası robert
+      metin  : koh
+      duyulan: coe
+  REPLACE  ...işini paris e dönünce
+      metin  : ru
+      duyulan: roux
+  REPLACE  ...boğarak öldüren korkunç hastalıktı
+      metin  : ru
+      duyulan: roux
+  INSERT   ...serum tedavisinin önünü açacaktı
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...açacaktı sonunda paris te
+      metin  : pastör
+      duyulan: pasteur
+  REPLACE  ...için fransız vatandaşlığına geçti
+      metin  : ru
+      duyulan: roux
+  REPLACE  ...birlikte enstitüde verilen ilk
+      metin  : mikrobiyoloji
+      duyulan: mikrobioloji
+  INSERT   ...ilk mikrobiyoloji derslerini hazırladı
+      metin  : (yok)
+      duyulan: li
+  REPLACE  ...ve tam bu noktada
+      metin  : aleksandr
+      duyulan: alexander
+  INSERT   ...kendi gözüyle görmek istiyordu
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...nın deniz yolları şirketi
+      metin  : mesajri
+      duyulan: messageer
+  REPLACE  ...ve gemi doktoru oldu
+      metin  : ru başta
+      duyulan: roubaix ta
+  REPLACE  ...süer sonra kendini fransız
+      metin  : hindiçinisi nde
+      duyulan: hindiçin isimde
+  REPLACE  ...bugünkü vietnam ın güneyindeki
+      metin  : saygon
+      duyulan: saigon
+  REPLACE  ...saygon da buldu önce
+      metin  : saygon
+      duyulan: saigon
+  REPLACE  ...deki manila arasında ardından
+      metin  : saygon
+      duyulan: saigon
+  REPLACE  ...ardından saygon ile kuzeydeki
+      metin  : hayfong
+      duyulan: haiphong
+  REPLACE  ...yersen güvertede saatlerce durup
+      metin  : kıyıyı
+      duyulan: kıyı
+  REPLACE  ...gözü kıyı kasabasına takıldı
+      metin  : nha
+      duyulan: neyha
+  INSERT   ...ama henüz bunu bilmiyordu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ilk büyük yürüyüşüne çıktı
+      metin  : nha
+      duyulan: neyha
+  REPLACE  ...dan yola koyulup dağları
+      metin  : aştı
+      duyulan: açtı
+  ... ve 73 fark daha
+
+metinde olup DUYULMAYAN: 133 kelime | duyulup metinde OLMAYAN: 145
+bölme/birleşme farkı (hata değil, elendi): 23
+
+duyulan metin: biyografi-2026-12-30.duyulan.txt

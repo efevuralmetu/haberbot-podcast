@@ -1,0 +1,67 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-30.mp3
+
+beklenen 3633 kelime | duyulan 3643 kelime | eşleşme %99.1
+sayı ifadesi: metinde 164, duyulanda 135  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...single drop of water
+      metin  : someone
+      duyulan: anyone
+  REPLACE  ...moer than years old
+      metin  : eubulides
+      duyulan: eubelides
+  REPLACE  ...heap it does not
+      metin  : wel
+      duyulan: until
+  REPLACE  ...to be called the
+      metin  : sorites
+      duyulan: saurits
+  REPLACE  ...of or gaze wheer
+      metin  : eubulides
+      duyulan: you believe is
+  REPLACE  ...never to have left
+      metin  : königsberg
+      duyulan: konigsberg
+  INSERT   ...it without mercy the
+      metin  : (yok)
+      duyulan: of us thought that
+  REPLACE  ...s story comes back
+      metin  : because
+      duyulan: as
+  INSERT   ...which side i stand
+      metin  : (yok)
+      duyulan: derek of den
+  REPLACE  ...last verses of the
+      metin  : quran s surah az zalzalah
+      duyulan: qur an sura ah zalzala
+  REPLACE  ...if the hor of
+      metin  : judgment
+      duyulan: judgement
+  REPLACE  ...knowing that makes the
+      metin  : ant s answer
+      duyulan: ants answers
+  REPLACE  ...the story goes that
+      metin  : nasreddin hodja
+      duyulan: nasrid and hoxha
+  REPLACE  ...yogurt they asked the
+      metin  : hodja
+      duyulan: hoxha
+  REPLACE  ...into yogurt and the
+      metin  : hodja
+      duyulan: hoxha
+  REPLACE  ...s water problem by
+      metin  : kagan
+      duyulan: khagan
+  REPLACE  ...yourself the exception by
+      metin  : parfit
+      duyulan: parfitt
+  REPLACE  ...today s episode of
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 23 kelime | duyulup metinde OLMAYAN: 32
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: philosophy-2026-12-30.duyulan.txt

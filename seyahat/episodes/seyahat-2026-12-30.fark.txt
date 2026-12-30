@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-30.mp3
+
+beklenen 1804 kelime | duyulan 1802 kelime | eşleşme %94.5
+sayı ifadesi: metinde 163, duyulanda 142  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...kuzeyinde bugünkü kannur ve
+      metin  : kasaragod
+      duyulan: kasaragot
+  REPLACE  ...kasaragod bölgelerinde yaşayan yüzyıllardır
+      metin  : kesintisiz
+      duyulan: kesintisi
+  INSERT   ...bedenine indiği andır bölgede
+      metin  : (yok)
+      duyulan: ü
+  REPLACE  ...yaklaşır sonra kostüm gelir
+      metin  : bele
+      duyulan: böyle
+  REPLACE  ...kat kat etek bağlanır
+      metin  : göğse
+      duyulan: gövse
+  REPLACE  ...takılır en son ize
+      metin  : mudi
+      duyulan: moodie
+  REPLACE  ...mudi yani başlık bazı
+      metin  : teyyam larda
+      duyulan: teyamlarda
+  REPLACE  ...kalabalık ayağa kalkar bazı
+      metin  : teyyam lar
+      duyulan: teyamlar
+  REPLACE  ...lar ateşle doğrudan ilişkilidir
+      metin  : tiçamundi
+      duyulan: ticamundi
+  REPLACE  ...seferinde çekip çıkarır pottan
+      metin  : teyyam da
+      duyulan: teyamda
+  REPLACE  ...orada olduğunun kanıtıdır sonra
+      metin  : teyyam
+      duyulan: teyam
+  REPLACE  ...kardeşiyle aralarındaki miras kavgasını
+      metin  : teyyam
+      duyulan: teyam
+  REPLACE  ...kaçmaması gereken ayrıntı var
+      metin  : önünde
+      duyulan: ön önde
+  INSERT   ...dönüşün anlamına birazdan döneceğiz
+      metin  : (yok)
+      duyulan: en
+  REPLACE  ...yandığı bu topraklardan sahile
+      metin  : kannur
+      duyulan: kandur
+  REPLACE  ...liman kentine inmek gerekiyor
+      metin  : talasseri
+      duyulan: talassiri
+  REPLACE  ...diye yazdığı bu kent
+      metin  : teyyam
+      duyulan: teyam
+  INSERT   ...ticaret karakolu kurdu de
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...dönüştü kentin insanları bugün
+      metin  : talasseri
+      duyulan: talassiri
+  REPLACE  ...insanları bugün talasseri yi
+      metin  : kelimeyle
+      duyulan: kelime ile
+  INSERT   ...kek hikayesi fırında başlar
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...biscuit factory yani kraliyet
+      metin  : bisküvi
+      duyulan: biscuit
+  INSERT   ...kentte anlatılan hikayeye göer
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...anlatılan hikayeye göer yakınlardaki
+      metin  : ancarakandi
+      duyulan: anjarakandi
+  REPLACE  ...tamamladı anlatılana göer fransız
+      metin  : konyağı
+      duyulan: konya a
+  REPLACE  ...olarak kutlanır ve kraliyet
+      metin  : bisküvi
+      duyulan: biscuit
+  REPLACE  ...bambaşka kapıdan girer kileri
+      metin  : kunhikannan
+      duyulan: kunhikandan
+  REPLACE  ...adında beden eğitimi öğretmeni
+      metin  : seksenlerde
+      duyulan: lerde
+  REPLACE  ...cambaz yetiştirmesini istedi ve
+      metin  : kunhikannan
+      duyulan: kunhikandan
+  REPLACE  ...bu işe gönül verdi
+      metin  : talasseri
+      duyulan: de talat seri
+  REPLACE  ...gönül verdi talasseri yakınlarındaki
+      metin  : çirakkara da
+      duyulan: çırakkarada
+  INSERT   ...başladı öğrencilerinden pariyali kannan
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...malabar sirki ni kurdu
+      metin  : kunhikannan
+      duyulan: kunhikandan
+  REPLACE  ...babası olarak anılır ve
+      metin  : yüzyılın
+      duyulan: yılın
+  REPLACE  ...ve yüzyılın büyük bölümünde
+      metin  : hint
+      duyulan: hind
+  REPLACE  ...atılmak bütün gece davulun
+      metin  : ritmiyle
+      duyulan: ritmi ile
+  REPLACE  ...alıştığınız uzun taneli basmati
+      metin  : pirinciyle
+      duyulan: pirinci ile
+  REPLACE  ...basmati pirinciyle yapılmaz burada
+      metin  : kaima
+      duyulan: kaymağı
+  REPLACE  ...bölgenin müslüman topluluğu olan
+      metin  : mappila ların
+      duyulan: mapilaların
+  REPLACE  ...mappila ların mutfağından gelir
+      metin  : mappila lar
+      duyulan: mapilalar
+  ... ve 31 fark daha
+
+metinde olup DUYULMAYAN: 79 kelime | duyulup metinde OLMAYAN: 79
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: seyahat-2026-12-30.duyulan.txt

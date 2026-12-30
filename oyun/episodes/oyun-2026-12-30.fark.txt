@@ -1,0 +1,118 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-30.mp3
+
+beklenen 1766 kelime | duyulan 1773 kelime | eşleşme %96.6
+sayı ifadesi: metinde 227, duyulanda 175  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...saniyede ölen oyuncular yapan
+      metin  : langırt
+      duyulan: langert
+  REPLACE  ...jarvis ti şirketi yıllardır
+      metin  : langırt
+      duyulan: langert
+  INSERT   ...bip seslerine kulak veriyordu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...okumuş ardından atari nin
+      metin  : langırt
+      duyulan: langert
+  REPLACE  ...williams a geçmişti williams
+      metin  : ta langırt
+      duyulan: da langert
+  REPLACE  ...yazıyordu mikroişlemciler o yıllarda
+      metin  : langırtın
+      duyulan: langert ın
+  REPLACE  ...tam ortasındaydı konuşan ilk
+      metin  : langırtlardan
+      duyulan: langert lardan
+  REPLACE  ...ardından gelen firepower adlı
+      metin  : langırtta
+      duyulan: langert ta
+  REPLACE  ...dünyasını ekranın sınırlarından kurtardılar
+      metin  : uzay i stilacıları nda
+      duyulan: uza istilacılarında
+  REPLACE  ...uçtukça manzara akıyor dağların
+      metin  : silueti
+      duyulan: silüeti
+  REPLACE  ...haritada rastgele noktaya ışınlayan
+      metin  : hiperuzay
+      duyulan: hiperuza
+  REPLACE  ...ölçüde langırt geçmişinden geliyordu
+      metin  : langırtta
+      duyulan: langırta
+  REPLACE  ...ize tam aradığı şey
+      metin  : olduğuydu
+      duyulan: oldu
+  INSERT   ...paralarıyla verilecekti williams oyunu
+      metin  : (yok)
+      duyulan: in
+  REPLACE  ...süer oyalanırsanız ekranın kenarından
+      metin  : baiter
+      duyulan: biter
+  REPLACE  ...kabul edilir ve bu
+      metin  : williams ın
+      duyulan: williamson
+  INSERT   ...fikir çoktan büyümeye başlamıştı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...küçük şirketlerini kurdular adı
+      metin  : vid kidz
+      duyulan: vidkits
+  INSERT   ...bırakacak işi sonraki oyundu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kolun da defender daki
+      metin  : düğmeyle
+      duyulan: düğme ile
+  INSERT   ...yıllar sonra geri döndü
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yarışmasının acımasız sahnesine taşıdı
+      metin  : binlerde
+      duyulan: lerde
+  REPLACE  ...oyunlarının bütün soyağacını besledi
+      metin  : fin
+      duyulan: fifa ın
+  INSERT   ...fin stüdyosu housemarque ın
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...stüdyosu housemarque ın yayımladığı
+      metin  : resogun
+      duyulan: rezogun
+  REPLACE  ...duygusu hala işe yarıyordu
+      metin  : eugene jarvis
+      duyulan: yüce nejarvis
+  REPLACE  ...salon makinelerinden hiç kopmadı
+      metin  : doksanlarda
+      duyulan: larda
+  REPLACE  ...yarış oyunlarına yöneldi ve
+      metin  : cruis
+      duyulan: kruse
+  REPLACE  ...ve cruis n usa
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...daha büyük ilgi gördü
+      metin  : raw thrills
+      duyulan: kiki de roethreys
+  REPLACE  ...makineleri üretmeyi sürdürdü yani
+      metin  : langırt
+      duyulan: langert
+  INSERT   ...kırdı oyunculara harita verdi
+      metin  : (yok)
+      duyulan: dotonlara
+  INSERT   ...nereden geleceğini kestirdiğinizde aslında
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...bıraktığı izlerin üzerinde yürüyorsunuz
+      metin  : nöron oyun da
+      duyulan: neuron oyunda
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 36 kelime | duyulup metinde OLMAYAN: 48
+bölme/birleşme farkı (hata değil, elendi): 11
+
+duyulan metin: oyun-2026-12-30.duyulan.txt

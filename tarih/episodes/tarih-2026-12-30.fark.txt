@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2026-12-30.mp3
+
+beklenen 2975 kelime | duyulan 2969 kelime | eşleşme %92.6
+sayı ifadesi: metinde 356, duyulanda 256  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...savaşı kaybetmedi temmuz sabahı
+      metin  : konstanz
+      duyulan: konstans
+  REPLACE  ...temmuz sabahı konstanz da
+      metin  : bodenze
+      duyulan: bodenza
+  REPLACE  ...saman yığılıyor şehir aylardır
+      metin  : hristiyan dünyasının
+      duyulan: hıristiyan dünyası nın
+  REPLACE  ...ev sahipliği yapıyor kardinaller
+      metin  : piskoposlar
+      duyulan: psikoposlar
+  REPLACE  ...dan gelen vaiz adı
+      metin  : yan
+      duyulan: jan
+  REPLACE  ...rektörlük yapmış prag daki
+      metin  : beytüllahim şapeli nde
+      duyulan: beytullahim şapelinde
+  DELETE   ...şapeli nde halka latince
+      metin  : değil
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...adamı din adamlarının zenginliğini
+      metin  : endüljans
+      duyulan: endüljan
+  REPLACE  ...toplanmasını sert dille eleştirmiş
+      metin  : konstanz
+      duyulan: konstans
+  INSERT   ...haber bohemya ya ulaştığında
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...boyunca gerilim bohemya kralı
+      metin  : venseslas
+      duyulan: wenceslas
+  REPLACE  ...temmuz geldi o gün
+      metin  : prag
+      duyulan: prague
+  REPLACE  ...şehir kesiminde radikal vaiz
+      metin  : yan jelivski
+      duyulan: jan celivski
+  REPLACE  ...veriyor tarih bu olayı
+      metin  : prag
+      duyulan: prague
+  REPLACE  ...vakası olarak kaydedecekti kral
+      metin  : venseslas
+      duyulan: wenceslas
+  INSERT   ...öfkeden krize girdiği anlatılır
+      metin  : (yok)
+      duyulan: doğun
+  INSERT   ...krize girdiği anlatılır ağustos
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ağustos öldü çocuğu yoktu
+      metin  : bohemya
+      duyulan: bohemia
+  REPLACE  ...tahtının meşru varisi kardeşi
+      metin  : sigismund du
+      duyulan: sigismundtu
+  DELETE   ...verip kurtarmayan adam bohemyalıların
+      metin  : büyük
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...da yanındaydı çok geçmeden
+      metin  : husçulara
+      duyulan: hüsçülara
+  REPLACE  ...hristiyan halkın üzerine yürüyecekti
+      metin  : husçuların
+      duyulan: hüsçüların
+  DELETE   ...ne de bu kadar
+      metin  : büyük
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...tek gözlü adam yan
+      metin  : jijka
+      duyulan: cica
+  DELETE   ...az ve dağınık gözlerinden
+      metin  : gençliğinde
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...geçmişti bazı anlatılara göer
+      metin  : töton
+      duyulan: da tötön
+  REPLACE  ...lehlerin ve litvanyalıların yanında
+      metin  : grünvald
+      duyulan: grünwald
+  REPLACE  ...bu kesin değil ama
+      metin  : jijka
+      duyulan: cica
+  REPLACE  ...zırhlı şövalyelerin nasıl yenilebileceğini
+      metin  : dikkatle
+      duyulan: hizmetle
+  REPLACE  ...a geldi ve kral
+      metin  : venseslas
+      duyulan: wenceslas
+  REPLACE  ...pencereden atma olayından sonra
+      metin  : prag
+      duyulan: praga
+  REPLACE  ...çatışmalarda öne çıktı ama
+      metin  : prag ın
+      duyulan: praga nın
+  REPLACE  ...kardeşiyle uzlaşmanın yollarını arıyordu
+      metin  : jijka
+      duyulan: cica
+  REPLACE  ...birlikte güneye çekildi orada
+      metin  : lujnitse
+      duyulan: lüjnitse
+  REPLACE  ...yaklaştığına adil dünyanın kurulacağına
+      metin  : inanıyordu
+      duyulan: deniyordu
+  REPLACE  ...bu insanlara taborlular dendi
+      metin  : jijka
+      duyulan: cica
+  REPLACE  ...savaşı şövalyenin savaşıydı tepeden
+      metin  : tırnağa
+      duyulan: tırnağı
+  INSERT   ...savaş atının üzerinde mızrağıyla
+      metin  : (yok)
+      duyulan: nala
+  REPLACE  ...yıllar donatmak servet gerektiriyordu
+      metin  : jijka
+      duyulan: cica
+  REPLACE  ...da bilinen şeydi ama
+      metin  : jijka
+      duyulan: cica
+  ... ve 111 fark daha
+
+metinde olup DUYULMAYAN: 168 kelime | duyulup metinde OLMAYAN: 176
+bölme/birleşme farkı (hata değil, elendi): 29
+
+duyulan metin: tarih-2026-12-30.duyulan.txt

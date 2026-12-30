@@ -1,0 +1,100 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-30.mp3
+
+beklenen 2560 kelime | duyulan 2556 kelime | eşleşme %98.9
+sayı ifadesi: metinde 111, duyulanda 77  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...the french surgeon alexis
+      metin  : carrel
+      duyulan: carrol
+  REPLACE  ...head of a pin
+      metin  : carrel
+      duyulan: carrol
+  REPLACE  ...it might live forever
+      metin  : carrel
+      duyulan: carrol
+  REPLACE  ...the rooms weer scrupulously
+      metin  : cleaned
+      duyulan: clean
+  REPLACE  ...dies but according to
+      metin  : carrel
+      duyulan: carrol
+  REPLACE  ...lives for about years
+      metin  : carrel
+      duyulan: carrol
+  REPLACE  ...running the experiment because
+      metin  : carrel
+      duyulan: carrol
+  REPLACE  ...because carrel had succeeded
+      metin  : carrel
+      duyulan: carrol
+  REPLACE  ...alive as long as
+      metin  : carrel
+      duyulan: carrol
+  REPLACE  ...the cultuer was fed
+      metin  : carrel
+      duyulan: carrol
+  DELETE   ...cells in the late
+      metin  : fifties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...late fifties at the
+      metin  : wistar
+      duyulan: wister
+  REPLACE  ...with his colleague paul
+      metin  : moorhead
+      duyulan: morehead
+  REPLACE  ...conditions could multiply forever
+      metin  : carrel
+      duyulan: carel
+  DELETE   ...won acceptance in the
+      metin  : seventies
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the australian immunologist macfarlane
+      metin  : burnet
+      duyulan: burnett
+  DELETE   ...other in the early
+      metin  : seventies
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...chromosome is left uncopied
+      metin  : scientists
+      duyulan: let s
+  DELETE   ...name given in the
+      metin  : thirties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...thirties by the geneticist
+      metin  : hermann
+      duyulan: herman
+  REPLACE  ...tools in medicine what
+      metin  : carrel
+      duyulan: carel
+  DELETE   ...is active in roughly
+      metin  : to
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...large bodied creatures this
+      metin  : brake
+      duyulan: break
+  REPLACE  ...disease called myelodysplastic syndrome
+      metin  : in
+      duyulan: and
+  REPLACE  ...an elixir of youth
+      metin  : carrel
+      duyulan: carol
+  REPLACE  ...divisions to work with
+      metin  : telomeer
+      duyulan: wheer
+  REPLACE  ...this story is why
+      metin  : carrel
+      duyulan: carel
+  REPLACE  ...of what happened in
+      metin  : carrel
+      duyulan: carel
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron billim
+
+metinde olup DUYULMAYAN: 30 kelime | duyulup metinde OLMAYAN: 26
+bölme/birleşme farkı (hata değil, elendi): 0
+
+duyulan metin: science-2026-12-30.duyulan.txt
