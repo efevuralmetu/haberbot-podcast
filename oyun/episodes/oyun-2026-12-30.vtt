@@ -1,0 +1,645 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:11.010
+1980 sonbaharında Chicago'daki fuarda işletmeciler bu makineye bakıp hemen arkalarını döndü: bir oyun kolu, beş düğme, ilk on saniyede ölen oyuncular.
+
+2
+00:00:11.010 --> 00:00:16.740
+Onu yapan langırt programcısı ise kimsenin oynayamayacağı bir oyun yaptığını düşünüyordu.
+
+3
+00:00:16.740 --> 00:00:22.630
+Birkaç ay sonra o "imkânsız" makine, salonların en uzun kuyruğunu toplayan oyun oldu.
+
+4
+00:00:30.830 --> 00:00:43.760
+1980 yılının başında Chicago'nun kuzeyinde, Williams Electronics adlı bir şirketin binasında, 25 yaşında bir programcı ekranın karşısında oturuyor ve bir sorunla boğuşuyordu.
+
+5
+00:00:43.760 --> 00:00:46.290
+Adı Eugene Jarvis'ti.
+
+6
+00:00:46.290 --> 00:00:51.540
+Şirketi on yıllardır langırt makineleri üretiyordu ve bu işte çok iyiydi.
+
+7
+00:00:51.540 --> 00:00:53.910
+Ama dünya değişiyordu.
+
+8
+00:00:53.910 --> 00:01:05.080
+Barlarda, oyun salonlarında, alışveriş merkezlerinin köşelerinde insanlar artık çelik bilyelerin çarpma sesine değil, ekrandan gelen elektronik bip seslerine kulak veriyordu.
+
+9
+00:01:05.080 --> 00:01:13.370
+1978'de Japonya'dan gelen Space Invaders, yani Uzay İstilacıları, bütün sektörü sarsmıştı.
+
+10
+00:01:13.370 --> 00:01:17.340
+Williams'ın yöneticileri de bu pastadan pay almak istiyordu.
+
+11
+00:01:17.340 --> 00:01:19.710
+Jarvis bu işe yabancı değildi.
+
+12
+00:01:19.710 --> 00:01:28.000
+California'da Berkeley'de bilgisayar bilimi okumuş, ardından Atari'nin langırt bölümünde çalışmış, oradan Williams'a geçmişti.
+
+13
+00:01:28.000 --> 00:01:32.290
+Williams'ta langırt makinelerinin içindeki yazılımı yazıyordu.
+
+14
+00:01:32.290 --> 00:01:39.620
+Mikroişlemciler o yıllarda langırtın beynine dönüşmeye başlamıştı ve Jarvis bu dönüşümün tam ortasındaydı.
+
+15
+00:01:39.620 --> 00:01:49.830
+Konuşan ilk langırtlardan biri sayılan Gorgar'ın, yani iri bir canavarın kükreyip birkaç kelimeyle oyuncuya meydan okuduğu makinenin yazılımında onun da emeği vardı.
+
+16
+00:01:49.830 --> 00:01:57.960
+Ardından gelen Firepower adlı langırtta ise birden fazla bilyenin aynı anda masaya düştüğü çılgın anları kodlamıştı.
+
+17
+00:01:57.960 --> 00:02:04.970
+Şimdi önünde boş bir ekran vardı ve şirketin beklentisi açıktı: Uzay İstilacıları gibi bir şey yap.
+
+18
+00:02:04.970 --> 00:02:08.300
+O dönemde bu çok olağan bir talepti.
+
+19
+00:02:08.300 --> 00:02:14.190
+Başarılı bir oyunun ardından onlarca benzeri piyasaya çıkıyor, kimse bunu ayıp saymıyordu.
+
+20
+00:02:14.190 --> 00:02:17.360
+Jarvis de işe tam olarak böyle başladı.
+
+21
+00:02:17.360 --> 00:02:21.810
+Ekranın altında bir top, yukarıdan dizi dizi inen düşmanlar...
+
+22
+00:02:21.810 --> 00:02:24.820
+Ama kısa sürede bu fikirden sıkıldı.
+
+23
+00:02:24.820 --> 00:02:30.550
+Kendi anlatımına göre, birinin yaptığı şeyi tekrar yapmanın hiçbir heyecanı yoktu.
+
+24
+00:02:30.550 --> 00:02:40.120
+Ekip, bir süre Atari'nin Asteroids adlı oyunundaki serbest uçuş hissini, Uzay İstilacıları'nın dalga dalga gelen düşmanlarıyla birleştirmeyi denedi.
+
+25
+00:02:40.120 --> 00:02:45.370
+Sinemalarda yeni gösterilmiş Yıldız Savaşları'nın uzay çatışmaları da akıllarındaydı.
+
+26
+00:02:45.370 --> 00:02:49.820
+Jarvis'in yanında bu süreçte en önemli ortağı Larry DeMar'dı.
+
+27
+00:02:49.820 --> 00:02:58.590
+İkisi birlikte, o güne kadar pek az oyunun denediği bir şey yaptılar: oyun dünyasını ekranın sınırlarından kurtardılar.
+
+28
+00:02:58.590 --> 00:03:03.200
+Uzay İstilacıları'nda her şey tek bir sabit ekranda olup biterdi.
+
+29
+00:03:03.200 --> 00:03:10.690
+Jarvis'in gemisi ise sağa ya da sola uçtukça manzara akıyor, dağların silueti arkada kayıyordu.
+
+30
+00:03:10.690 --> 00:03:17.220
+Dünya, ekranın kaç katı genişliğinde bir şeritti ve uçtukça kendi etrafında dönüyordu.
+
+31
+00:03:17.220 --> 00:03:20.390
+Fakat bu yeni özgürlük bir sorun doğurdu.
+
+32
+00:03:20.390 --> 00:03:24.840
+Oyuncu ekranda görmediği bir yerde neler olduğunu nereden bilecekti?
+
+33
+00:03:24.840 --> 00:03:29.610
+Çözüm, ekranın üst kısmına yerleştirilen küçücük bir haritaydı.
+
+34
+00:03:29.610 --> 00:03:32.300
+Jarvis buna tarayıcı diyordu.
+
+35
+00:03:32.300 --> 00:03:40.910
+Bütün dünyayı minyatür noktalar halinde gösteriyor, düşmanların nerede toplandığını, nereye koşmanız gerektiğini bir bakışta anlatıyordu.
+
+36
+00:03:40.910 --> 00:03:48.240
+Bugün neredeyse her oyunda gördüğümüz köşedeki mini haritanın en erken ve en etkili örneklerinden biri buydu.
+
+37
+00:03:48.240 --> 00:03:50.930
+Yine de oyunda eksik bir şey vardı.
+
+38
+00:03:50.930 --> 00:03:55.700
+Gemi uçuyor, düşmanlar patlıyordu ama oyuncu ne için savaşıyordu?
+
+39
+00:03:55.700 --> 00:04:02.710
+Jarvis'in cevabı, oyunun ruhunu belirleyen fikir oldu: gezegenin yüzeyinde dolaşan küçük insanlar.
+
+40
+00:04:02.710 --> 00:04:10.200
+Yukarıdan inen yaratıklar, yani oyundaki adıyla iniş araçları, bu insanları yakalayıp göğe doğru taşıyordu.
+
+41
+00:04:10.200 --> 00:04:20.090
+Bir yaratık kurbanını ekranın tepesine kadar çıkarmayı başarırsa, ikisi birleşip mutant denen, çok daha hızlı ve saldırgan bir düşmana dönüşüyordu.
+
+42
+00:04:20.090 --> 00:04:26.460
+Oyuncu ise yaratığı vurup düşen insanı havada yakalayabilir, onu nazikçe yere bırakabilirdi.
+
+43
+00:04:26.460 --> 00:04:35.230
+Ve eğer bütün insanlar kaybedilirse gezegenin kendisi infilak ediyor, geride yalnızca mutantlarla dolu bir boşluk kalıyordu.
+
+44
+00:04:35.230 --> 00:04:40.320
+Bu tek fikir, sıradan bir atış oyununu ahlaki bir telaşa dönüştürdü.
+
+45
+00:04:40.320 --> 00:04:45.090
+Artık sadece puan için değil, birilerini kurtarmak için uçuyordunuz.
+
+46
+00:04:45.090 --> 00:04:50.180
+Oyunun adı da buradan geliyordu: Defender, yani Savunucu.
+
+47
+00:04:50.180 --> 00:04:55.270
+Ama bu savunucunun kumandaları, salonlardaki hiçbir makineye benzemiyordu.
+
+48
+00:04:55.270 --> 00:05:02.760
+Defender'ın kontrol panelinin önüne geçen bir oyuncu, karşısında yalnızca yukarı ve aşağı hareket eden bir kol buluyordu.
+
+49
+00:05:02.760 --> 00:05:06.730
+Gemiyi ileri itmek için ayrı bir itki düğmesi vardı.
+
+50
+00:05:06.730 --> 00:05:09.260
+Geri dönmek için bir başkası.
+
+51
+00:05:09.260 --> 00:05:11.950
+Ateş etmek için bir üçüncüsü.
+
+52
+00:05:11.950 --> 00:05:17.200
+Ekrandaki bütün düşmanları bir anda silen akıllı bomba için dördüncüsü.
+
+53
+00:05:17.200 --> 00:05:23.410
+Ve son çare olarak, gemiyi haritada rastgele bir noktaya ışınlayan hiperuzay için beşincisi.
+
+54
+00:05:23.410 --> 00:05:25.620
+Bir kol ve beş düğme.
+
+55
+00:05:25.620 --> 00:05:33.430
+Oyun kolunu sağa sola itip tek düğmeye basmaya alışmış bir kuşak için bu, bir uçağın kokpitine oturmak gibiydi.
+
+56
+00:05:33.430 --> 00:05:38.040
+Jarvis'in bu tercihi bir ölçüde langırt geçmişinden geliyordu.
+
+57
+00:05:38.040 --> 00:05:44.250
+Langırtta oyuncunun iki eli de sürekli meşguldür, refleks ile karar aynı saniyede birleşir.
+
+58
+00:05:44.250 --> 00:05:47.900
+Jarvis aynı yoğunluğu ekrana taşımak istiyordu.
+
+59
+00:05:47.900 --> 00:05:57.150
+Geri dönüş düğmesi, geminin burnunu tek bir dokunuşla tersine çeviriyor, oyuncuya iki yönlü bir dünyada savaşmanın gerçek hissini veriyordu.
+
+60
+00:05:57.150 --> 00:06:03.200
+Üstelik geminin bir ataleti vardı; itkiyi bıraktığınızda hemen durmuyor, kayıp gidiyordu.
+
+61
+00:06:03.200 --> 00:06:09.730
+Bütün bunlar oyunu ustalaşması zor ama ustalaşınca büyüleyici bir alete dönüştürüyordu.
+
+62
+00:06:09.730 --> 00:06:19.460
+Oyun, 1980 Ekim'inde Chicago'da düzenlenen ve salon makinesi işletmecilerinin her yıl toplandığı büyük fuarda ilk kez sergilenecekti.
+
+63
+00:06:19.460 --> 00:06:21.990
+Bu fuar, sektörün kalbiydi.
+
+64
+00:06:21.990 --> 00:06:29.960
+Makine satın alacak dağıtımcılar ve işletmeciler orada yeni oyunları deniyor, hangisinin para kazandıracağına karar veriyordu.
+
+65
+00:06:29.960 --> 00:06:34.570
+Jarvis ve ekibi son haftaları neredeyse uyumadan geçirdi.
+
+66
+00:06:34.570 --> 00:06:41.100
+Anlatılanlara göre oyunun bazı parçaları, fuarın açılışına saatler kala hâlâ yazılıyordu.
+
+67
+00:06:41.100 --> 00:06:46.830
+Makine sergi alanına yetişti ama ekibin yorgunluğu, oyunun kendisi kadar gerçekti.
+
+68
+00:06:46.830 --> 00:06:49.360
+Ve sonra fuar açıldı.
+
+69
+00:06:49.360 --> 00:06:57.650
+Defender'ın başına gelen ziyaretçiler kolu tuttu, düğmelere baktı, birkaç saniye içinde gemilerini kaybetti ve uzaklaştı.
+
+70
+00:06:57.650 --> 00:07:01.300
+Pek çoğu için oyun anlaşılmaz derecede zordu.
+
+71
+00:07:01.300 --> 00:07:07.510
+Kimi işletmeciler, bu makinenin salonlardaki sıradan müşteriyi korkutup kaçıracağını düşündü.
+
+72
+00:07:07.510 --> 00:07:15.800
+Aynı fuarda başka bir oyun ise tam tersi bir izlenim bırakıyordu: Namco'nun sarı, yuvarlak, sevimli kahramanı Pac-Man.
+
+73
+00:07:15.800 --> 00:07:21.210
+Tek bir kolla oynanan, herkesin ilk denemede kavrayabileceği bir labirent oyunu.
+
+74
+00:07:21.210 --> 00:07:28.540
+Fuar koridorlarındaki genel kanı, Defender'ın fazla karmaşık, Pac-Man'in ise tam aradığı şey olduğuydu.
+
+75
+00:07:28.540 --> 00:07:33.310
+Jarvis için bu bir hayal kırıklığıydı ama asıl sınav fuar değildi.
+
+76
+00:07:33.310 --> 00:07:38.080
+Asıl sınav, gerçek oyuncuların gerçek bozuk paralarıyla verilecekti.
+
+77
+00:07:38.080 --> 00:07:43.810
+Williams oyunu 1981'in başlarında piyasaya sürdü ve olan oldu.
+
+78
+00:07:43.810 --> 00:07:48.420
+Salonlarda Defender makinelerinin önünde kuyruklar oluşmaya başladı.
+
+79
+00:07:48.420 --> 00:07:53.990
+Oyuncular sıralarını belli etmek için bozuk paralarını ekranın alt kenarına diziyordu.
+
+80
+00:07:53.990 --> 00:07:59.720
+Fuarda insanları ürküten o zorluk, salonda bir meydan okumaya dönüşmüştü.
+
+81
+00:07:59.720 --> 00:08:06.890
+Birkaç saniyede ölmek, insanı vazgeçirmiyor, tam tersine bir jeton daha atmaya kışkırtıyordu.
+
+82
+00:08:06.890 --> 00:08:10.060
+Bu durum işletmecilerin de işine geliyordu.
+
+83
+00:08:10.060 --> 00:08:17.550
+Defender'da acemi bir oyuncunun turu çok kısa sürüyordu, bu da makinenin saatte daha fazla para kazanması demekti.
+
+84
+00:08:17.550 --> 00:08:21.360
+Jarvis oyuncunun oyalanmasına da izin vermiyordu.
+
+85
+00:08:21.360 --> 00:08:33.010
+Bir dalgada fazla uzun süre oyalanırsanız, ekranın kenarından baiter denen, yani kışkırtıcı anlamına gelen, küçük ve inanılmaz hızlı düşmanlar çıkıp peşinize düşüyordu.
+
+86
+00:08:33.010 --> 00:08:36.980
+Saklanmak, beklemek, güvenli bir köşe aramak yoktu.
+
+87
+00:08:36.980 --> 00:08:39.830
+Oyun sizi durmadan ileri itiyordu.
+
+88
+00:08:39.830 --> 00:08:45.080
+Ama kuyruktakilerin bir kısmı bu acımasızlığın içinde bir ustalık keşfetti.
+
+89
+00:08:45.080 --> 00:08:51.450
+Usta oyuncular saatlerce tek jetonla oynayabiliyor, makinenin etrafında seyirci toplanıyordu.
+
+90
+00:08:51.450 --> 00:08:57.340
+Yeni başlayanlar için bir duvar olan beş düğme, ustalar için bir enstrümana dönüşmüştü.
+
+91
+00:08:57.340 --> 00:09:04.830
+Defender, oyuncuların birbirini izleyerek öğrendiği, salonun sosyal bir sahneye dönüştüğü oyunlardan biri oldu.
+
+92
+00:09:04.830 --> 00:09:07.680
+Rakamlar da bu başarıyı doğruladı.
+
+93
+00:09:07.680 --> 00:09:14.850
+Defender'ın 55 binden fazla makine sattığı kabul edilir ve bu, onu Williams'ın en çok satan salon oyunu yaptı.
+
+94
+00:09:14.850 --> 00:09:23.620
+Kazandırdığı toplam gelir için, yıllar boyunca atılan bütün jetonlar hesaba katıldığında 1 milyar doları aştığı sıkça dile getirilir.
+
+95
+00:09:23.620 --> 00:09:29.670
+Fuarda burun kıvrılan makine, altın çağın en kazançlı oyunlarından birine dönüşmüştü.
+
+96
+00:09:29.670 --> 00:09:32.680
+Başarının yankısı evlere de ulaştı.
+
+97
+00:09:32.680 --> 00:09:40.650
+Atari, oyunun ev versiyonlarının haklarını aldı ve Defender, Atari 2600 gibi dönemin konsollarına uyarlandı.
+
+98
+00:09:40.650 --> 00:09:52.780
+Bu uyarlamalar, salondaki makinenin gücüne yetişemeyen donanımlar yüzünden ister istemez sadeleştirildi ama oyunun adı artık oyun salonuna hiç girmemiş insanların bile tanıdığı bir isimdi.
+
+99
+00:09:52.780 --> 00:09:56.910
+Williams bu başarının üzerine hemen bir devam oyunu istedi.
+
+100
+00:09:56.910 --> 00:10:03.440
+Ama Jarvis'in kafasında, şirketin koridorlarının dar geldiği bir fikir çoktan büyümeye başlamıştı.
+
+101
+00:10:03.440 --> 00:10:11.410
+1981'de Eugene Jarvis ve Larry DeMar, Williams'tan ayrılıp kendi küçük şirketlerini kurdular.
+
+102
+00:10:11.410 --> 00:10:14.900
+Adı Vid Kidz'di, yani kabaca Video Çocukları.
+
+103
+00:10:14.900 --> 00:10:21.590
+İkisi artık Williams'ın kadrolu çalışanı değil, onun için oyun tasarlayan bağımsız bir stüdyoydu.
+
+104
+00:10:21.590 --> 00:10:28.600
+Bu düzen, onlara hem özgürlük hem de yaptıkları işin karşılığını daha doğrudan alma imkânı veriyordu.
+
+105
+00:10:28.600 --> 00:10:36.570
+Oyun sektöründe yaratıcıların büyük şirketlerden ayrılıp kendi stüdyolarını kurması o yıllarda yeni yeni görülen bir şeydi.
+
+106
+00:10:36.570 --> 00:10:42.460
+İlk işleri, Defender'ın devamı olan Stargate, yani Yıldız Kapısı oldu.
+
+107
+00:10:42.460 --> 00:10:46.750
+Yıldız Kapısı, Defender'ın dünyasını alıp daha da yoğunlaştırdı.
+
+108
+00:10:46.750 --> 00:10:52.960
+Yeni düşmanlar, yeni tehlikeler ve bir de haritanın uzak noktalarına geçit açan bir kapı...
+
+109
+00:10:52.960 --> 00:10:58.690
+Kontrol paneline altıncı bir düğme ekleniyordu: gemiyi görünmez kılan bir kalkan.
+
+110
+00:10:58.690 --> 00:11:05.380
+Yani Jarvis, beş düğmenin çok fazla olduğu eleştirilerine bir düğme daha ekleyerek cevap vermişti.
+
+111
+00:11:05.380 --> 00:11:11.750
+Oyun da salonlarda iyi iş çıkardı ve Defender'ın ustalarına yeni bir meydan okuma sundu.
+
+112
+00:11:11.750 --> 00:11:16.520
+Fakat Jarvis ve DeMar'ın asıl iz bırakacak işi bir sonraki oyundu.
+
+113
+00:11:16.520 --> 00:11:24.810
+1982'de piyasaya çıkan Robotron: 2084, Defender'ın ruhunu tamamen farklı bir kalıba döktü.
+
+114
+00:11:24.810 --> 00:11:29.260
+Bu kez kaydırılan bir dünya, karmaşık bir düğme dizisi yoktu.
+
+115
+00:11:29.260 --> 00:11:35.950
+Tek bir ekran, ortada küçük bir kahraman ve dört bir yandan üzerine akan yüzlerce robot vardı.
+
+116
+00:11:35.950 --> 00:11:45.040
+Oyunun hikâyesine göre 2084 yılında insanlığın kendi yarattığı robotlar isyan etmiş, insan ırkını yok etmeye girişmişti.
+
+117
+00:11:45.040 --> 00:11:52.850
+Ekranda ise son insan ailesi, yani bir anne, bir baba ve küçük bir çocuk, panik içinde koşuşturuyordu.
+
+118
+00:11:52.850 --> 00:11:56.180
+Robotron'u devrimci yapan şey kontrolüydü.
+
+119
+00:11:56.180 --> 00:11:59.030
+Makinenin üzerinde iki kol vardı.
+
+120
+00:11:59.030 --> 00:12:05.240
+Soldaki kol kahramanı hareket ettiriyor, sağdaki kol ise ateşin yönünü belirliyordu.
+
+121
+00:12:05.240 --> 00:12:09.850
+Yani bir yöne koşarken bambaşka bir yöne ateş edebiliyordunuz.
+
+122
+00:12:09.850 --> 00:12:15.100
+Bu basit gibi görünen fikir, oyuncuya inanılmaz bir hareket özgürlüğü veriyordu.
+
+123
+00:12:15.100 --> 00:12:24.190
+Geri geri kaçarken peşinizdeki robot sürüsünü biçebiliyor, bir köşeden diğerine süzülürken etrafınızda bir ateş çemberi örebiliyordunuz.
+
+124
+00:12:24.190 --> 00:12:30.240
+Burada dikkatli bir dinleyici, Defender ile Robotron arasındaki derin bağı fark edecektir.
+
+125
+00:12:30.240 --> 00:12:35.330
+Defender'ın kalbi, gezegenin yüzeyindeki insanları kurtarma telaşıydı.
+
+126
+00:12:35.330 --> 00:12:40.100
+Robotron'da da aynı duygu vardı, hatta daha da keskinleşmişti.
+
+127
+00:12:40.100 --> 00:12:45.830
+Son insan ailesinin üyelerine dokunduğunuzda onları kurtarıyor, puan kazanıyordunuz.
+
+128
+00:12:45.830 --> 00:12:51.560
+Ama bazı robotlar bu insanları yakalayıp onları akıl almaz yaratıklara dönüştürüyordu.
+
+129
+00:12:51.560 --> 00:12:57.450
+Bu, Defender'daki yaratıkların insanları mutanta çevirmesinin doğrudan bir yankısıydı.
+
+130
+00:12:57.450 --> 00:13:06.540
+Jarvis aynı hikâyeyi, kurtarmak ile kaybetmek arasındaki o gergin ipi, bu kez tek bir ekranın kapalı alanında yeniden anlatıyordu.
+
+131
+00:13:06.540 --> 00:13:11.150
+İki kolun da Defender'daki beş düğmeyle ilginç bir ilişkisi vardı.
+
+132
+00:13:11.150 --> 00:13:14.960
+Defender'da karmaşıklık oyuncuyu ilk anda ürkütmüştü.
+
+133
+00:13:14.960 --> 00:13:19.730
+Robotron'da ise yoğunluk artmış ama kontrol sadeleşmişti.
+
+134
+00:13:19.730 --> 00:13:26.580
+İki kol, ilk bakışta herkesin kavrayabileceği bir şeydi: biri ayakların, diğeri silahın.
+
+135
+00:13:26.580 --> 00:13:31.030
+Zorluk artık panelden değil, ekrandaki kaostan geliyordu.
+
+136
+00:13:31.030 --> 00:13:38.360
+Jarvis, Defender'dan sonra oyuncunun dikkatini tamamen ekrandaki tehlikeye nasıl yönlendireceğini öğrenmiş gibiydi.
+
+137
+00:13:38.360 --> 00:13:42.650
+Robotron'un etkisi, kendi döneminin çok ötesine uzandı.
+
+138
+00:13:42.650 --> 00:13:50.300
+Bugün iki kollu atış oyunları diye ayrı bir türden söz ediyorsak, bu türün temel taşlarından biri Robotron'dur.
+
+139
+00:13:50.300 --> 00:13:54.430
+Jarvis'in kendisi de bu fikre yıllar sonra geri döndü.
+
+140
+00:13:54.430 --> 00:14:03.360
+1990'da Williams için tasarladığı Smash TV, aynı iki kollu kontrolü bir televizyon yarışmasının acımasız sahnesine taşıdı.
+
+141
+00:14:03.360 --> 00:14:12.770
+2000'lerde ise Geometry Wars gibi oyunlar, neon ışıklarıyla parlayan ekranlarında Robotron'un mirasını yeni bir kuşağa tanıttı.
+
+142
+00:14:12.770 --> 00:14:19.620
+Günümüz konsollarındaki iki analog çubuklu kumandalar, bu tarz oyunların neredeyse doğal evi haline geldi.
+
+143
+00:14:19.620 --> 00:14:23.270
+Defender'ın mirası da bir o kadar kalıcı oldu.
+
+144
+00:14:23.270 --> 00:14:32.360
+Ekranın ötesine uzanan, oyuncuyu bir harita üzerinden yönlendiren dünyalar, yan kaydırmalı atış oyunlarının bütün bir soyağacını besledi.
+
+145
+00:14:32.360 --> 00:14:39.530
+Fin stüdyosu Housemarque'ın 2013'te yayımladığı Resogun, Defender'a açıkça selam veren bir oyundu.
+
+146
+00:14:39.530 --> 00:14:49.260
+Kendi etrafında dönen bir dünyada uçuyor, düşmanları vururken bir yandan da tutsak insanları kurtarıp güvenli bir noktaya taşımaya çalışıyordunuz.
+
+147
+00:14:49.260 --> 00:14:56.110
+Otuz yıldan fazla zaman geçmişti ama o küçük insanları gökyüzünde yakalama duygusu hâlâ işe yarıyordu.
+
+148
+00:14:56.110 --> 00:15:00.880
+Eugene Jarvis'in kendi yolculuğu da salon makinelerinden hiç kopmadı.
+
+149
+00:15:00.880 --> 00:15:08.530
+1990'larda yarış oyunlarına yöneldi ve Cruis'n USA ile salonlarda bir kez daha büyük ilgi gördü.
+
+150
+00:15:08.530 --> 00:15:18.100
+2001'de Raw Thrills adlı şirketi kurdu ve oyun salonlarının ev konsollarına karşı eridiği bir çağda bile salon makineleri üretmeyi sürdürdü.
+
+151
+00:15:18.100 --> 00:15:29.910
+Yani langırt makinelerinin yazılımıyla başlayan bir kariyer, onlarca yıl boyunca aynı yerde, insanların ayakta durup ekrana eğildiği, bozuk para attığı o fiziksel mekânda devam etti.
+
+152
+00:15:29.910 --> 00:15:38.040
+Geriye dönüp bakınca Defender'ın hikâyesi, bir taklit olarak başlayan bir projenin nasıl kendi kimliğini bulduğunun hikâyesidir.
+
+153
+00:15:38.040 --> 00:15:46.330
+Jarvis, Uzay İstilacıları'nın bir kopyasını yapması beklenirken ekranın sınırlarını kırdı, oyunculara bir harita verdi,
+
+154
+00:15:46.330 --> 00:15:53.660
+onlara kurtarılacak insanlar bıraktı ve onları hiç kimsenin cesaret edemediği kadar karmaşık bir kokpite oturttu.
+
+155
+00:15:53.660 --> 00:15:56.190
+Fuarda kimse buna inanmadı.
+
+156
+00:15:56.190 --> 00:16:02.720
+Ama salonlardaki kuyruklar, oyuncuların sanıldığından çok daha fazlasını kaldırabileceğini gösterdi.
+
+157
+00:16:02.720 --> 00:16:07.330
+Robotron ise aynı tutkuyu sadeleştirip bir türün kapısını araladı.
+
+158
+00:16:07.330 --> 00:16:19.620
+Bugün iki çubuklu bir kumandayı elinize alıp bir robot sürüsünün içinden geri geri kaçarken ateş ettiğinizde, ya da köşedeki küçük haritaya bakıp bir sonraki tehlikenin nereden geleceğini kestirdiğinizde,
+
+159
+00:16:19.620 --> 00:16:27.590
+aslında 1980'in Chicago'sunda uykusuz geceler geçiren bir mühendisin bıraktığı izlerin üzerinde yürüyorsunuz.
+
+160
+00:16:27.590 --> 00:16:30.760
+Nöron Oyun'da bugünkü bölümün sonuna geldik.
+
+161
+00:16:30.760 --> 00:16:34.250
+Yeni bir hikâyede yeniden buluşmak üzere.
