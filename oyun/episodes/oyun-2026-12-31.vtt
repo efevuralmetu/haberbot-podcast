@@ -1,0 +1,593 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.210
+1997 baharında Atlanta'da bir turnuvanın büyük ödülü ne para ne de kupaydı.
+
+2
+00:00:06.210 --> 00:00:10.980
+Ödül, oyunun yaratıcısının garajındaki kırmızı Ferrari'ydi.
+
+3
+00:00:10.980 --> 00:00:15.430
+Bir yıl önce aynı oyun, onu yapan ekibi neredeyse dağıtmıştı.
+
+4
+00:00:23.630 --> 00:00:33.680
+1995 yılında Teksas'ın Mesquite kasabasında, sıradan bir ofis binasında, oyun tarihinin en ünlü ekiplerinden biri dağılmak üzereydi.
+
+5
+00:00:33.680 --> 00:00:41.010
+id Software birkaç yıl önce Wolfenstein 3D ve Doom ile bilgisayar oyunlarının yönünü değiştirmişti.
+
+6
+00:00:41.010 --> 00:00:45.300
+Şimdi herkes aynı soruyu soruyordu: Sırada ne var?
+
+7
+00:00:45.300 --> 00:00:48.790
+Cevap, adı deprem anlamına gelen Quake'ti.
+
+8
+00:00:48.790 --> 00:00:52.280
+Ama bu oyun, onu yapanları da sarsacaktı.
+
+9
+00:00:52.280 --> 00:00:57.210
+Doom ne kadar etkileyici olsa da aslında bir göz yanılmasıydı.
+
+10
+00:00:57.210 --> 00:01:05.500
+Haritalar düz bir zemin planı üzerine kurulmuştu; iki odayı üst üste koyamazdınız, köprünün altından geçemezdiniz.
+
+11
+00:01:05.500 --> 00:01:09.310
+Canavarlar ise her açıdan çizilmiş düz resimlerdi.
+
+12
+00:01:09.310 --> 00:01:13.760
+Teknik ekibin başı John Carmack bu sınırı aşmak istiyordu.
+
+13
+00:01:13.760 --> 00:01:24.450
+Dünyanın gerçekten üç boyutlu olmasını, her şeyin çokgenlerden oluşmasını, oyuncunun dilediği yöne bakabilmesini, ışığın duvarlara gerçekten düşmesini istiyordu.
+
+14
+00:01:24.450 --> 00:01:30.660
+Bunu o günlerin ev bilgisayarlarında, saniyede onlarca kare hızında yapmak gerekiyordu.
+
+15
+00:01:30.660 --> 00:01:35.910
+Sıradan bir teknik hedef değildi bu; neredeyse imkânsız bir hedefti.
+
+16
+00:01:35.910 --> 00:01:39.560
+Carmack işi çözmek için kendini koda gömdü.
+
+17
+00:01:39.560 --> 00:01:48.810
+Dünyayı, bilgisayarın hangi duvarın önde, hangisinin arkada olduğunu çabucak hesaplayabileceği biçimde parçalara bölen bir yöntem kullandı.
+
+18
+00:01:48.810 --> 00:01:58.220
+Hangi odadan hangi odanın görülebileceğini önceden hesaplayıp kaydetti, böylece oyun ekranda görünmeyecek hiçbir şeyi çizmekle uğraşmayacaktı.
+
+19
+00:01:58.220 --> 00:02:04.110
+Işıklandırmayı da önceden hesaplayıp duvarların üzerine ince bir gölge katmanı gibi serdi.
+
+20
+00:02:04.110 --> 00:02:15.120
+Kod hızlandırma konusunda tanınmış bir uzman olan Michael Abrash, Microsoft'tan ayrılıp id'ye katıldı ve motorun en ağır kısımlarını Carmack'la birlikte satır satır inceltti.
+
+21
+00:02:15.120 --> 00:02:18.930
+Ortaya çıkan motor, döneminin çok ötesindeydi.
+
+22
+00:02:18.930 --> 00:02:22.900
+Sorun şuydu: motor hazır olana kadar oyun yoktu.
+
+23
+00:02:22.900 --> 00:02:25.910
+Ve motor bir türlü hazır olmuyordu.
+
+24
+00:02:25.910 --> 00:02:30.520
+Tasarımın başındaki John Romero'nun kafasında bambaşka bir Quake vardı.
+
+25
+00:02:30.520 --> 00:02:39.610
+İlk fikir, elinde dev bir çekiç taşıyan, Quake adında bir kahramanın yakın dövüş ağırlıklı, fantastik bir dünyada geçen macerasıydı.
+
+26
+00:02:39.610 --> 00:02:44.540
+Romero, yeni motorun yeni bir oyun türünü de getirmesi gerektiğine inanıyordu.
+
+27
+00:02:44.540 --> 00:02:51.390
+Ama aylar geçtikçe motor üzerinde çalışmak isteyen tasarımcılar ellerinde test edecek bir şey bulamadı.
+
+28
+00:02:51.390 --> 00:02:56.000
+Sabır tükendi, takvim kaydı, para ve enerji eriyip gitti.
+
+29
+00:02:56.000 --> 00:03:05.090
+Sonunda ekip, en güvenli yolu seçti: Doom'un kanıtlanmış formülüne, yani koridorlarda canavarlarla silahla çatışmaya geri dönmek.
+
+30
+00:03:05.090 --> 00:03:08.740
+Bu kararın izleri bitmiş oyunun her yerinde görülür.
+
+31
+00:03:08.740 --> 00:03:17.350
+Quake'te askeri üsler, ortaçağ kaleleri, Lovecraft'ın karanlık öykülerini andıran tapınaklar ve büyülü boyutlar yan yana durur.
+
+32
+00:03:17.350 --> 00:03:24.040
+Haritaları farklı tasarımcılar kendi zevklerine göre yaptığı için bölümler birbirinden kopuk hissettirir.
+
+33
+00:03:24.040 --> 00:03:28.010
+Renkler kahverengi, gri ve pas tonlarında boğulur.
+
+34
+00:03:28.010 --> 00:03:37.580
+Müziğini ise Nine Inch Nails'in kurucusu Trent Reznor yaptı; melodiden çok uğultuya, endüstriyel bir kâbusa benzeyen sesler.
+
+35
+00:03:37.580 --> 00:03:42.830
+Bir bakıma oyunun kasvetli havası, onu yapan ekibin ruh halinin aynasıydı.
+
+36
+00:03:42.830 --> 00:03:51.600
+Son aylar, bugün sektörün "crunch" dediği türden, yani kapanmaya günler kala gece gündüz çalışılan bir yorgunluk dönemiydi.
+
+37
+00:03:51.600 --> 00:03:53.650
+Ekip ofiste uyuyordu.
+
+38
+00:03:53.650 --> 00:03:59.060
+Carmack ile Romero arasındaki çatlak artık gizlenemeyecek kadar büyümüştü.
+
+39
+00:03:59.060 --> 00:04:08.470
+Carmack, Romero'nun oyunu bitirmeye değil başka işlere zaman ayırdığını düşünüyordu; Romero ise teknoloji uğruna tasarımın feda edildiğini görüyordu.
+
+40
+00:04:08.470 --> 00:04:19.320
+Quake, 22 Haziran 1996'da paylaşılan sürüm olarak, yani ilk bölümü ücretsiz dağıtılan, gerisi satın alınan bir oyun olarak yayınlandı.
+
+41
+00:04:19.320 --> 00:04:22.650
+Eleştirmenler teknik başarıya hayran kaldı.
+
+42
+00:04:22.650 --> 00:04:25.820
+Ama ekip için bu bir zafer gecesi değildi.
+
+43
+00:04:25.820 --> 00:04:29.470
+Aynı yılın ağustosunda Romero şirketten ayrıldı.
+
+44
+00:04:29.470 --> 00:04:37.920
+id Software'in kuruluş kadrosu, o güne kadar birlikte inşa ettikleri her şeyin en parlak anında birbirinden koptu.
+
+45
+00:04:37.920 --> 00:04:42.050
+Oysa Quake'in asıl hikâyesi tam bu noktada başlıyordu.
+
+46
+00:04:42.050 --> 00:04:46.500
+Çünkü Carmack'ın motoru yalnızca güzel odalar çizmekle kalmamıştı.
+
+47
+00:04:46.500 --> 00:04:51.750
+İçine, kimsenin tam olarak ne işe yarayacağını kestiremediği kapılar açmıştı.
+
+48
+00:04:51.750 --> 00:04:54.440
+Bu kapıların ilki internetti.
+
+49
+00:04:54.440 --> 00:05:06.410
+Doom döneminde başka oyuncularla oynamak isteyenler ya aynı ağa bağlı bilgisayarlarda, ya modemle doğrudan birbirini arayarak, ya da üçüncü taraf hizmetlerle uğraşarak bir araya gelebiliyordu.
+
+50
+00:05:06.410 --> 00:05:16.620
+Quake ise bir sunucuya bağlanmanın, kimin ev sahibi olduğuna bakmaksızın uzak bir bilgisayarda kurulmuş bir dünyaya girmenin yolunu doğrudan oyunun içine yerleştirdi.
+
+51
+00:05:16.620 --> 00:05:25.870
+Daha oyun çıkmadan, 1996 şubatında yayınlanan bir deneme sürümüyle oyuncular çok oyunculu modu sınamaya başlamıştı bile.
+
+52
+00:05:25.870 --> 00:05:28.080
+Ama bir sorun vardı.
+
+53
+00:05:28.080 --> 00:05:35.090
+Quake'in ağ kodu, aynı binadaki bilgisayarları birbirine bağlayan yerel ağlar düşünülerek yazılmıştı.
+
+54
+00:05:35.090 --> 00:05:40.180
+O düzende oyuncunun bilgisayarı neredeyse hiçbir şeye kendi karar vermiyordu.
+
+55
+00:05:40.180 --> 00:05:48.150
+Tuşa bastığınızda bu bilgi sunucuya gidiyor, sunucu ne olduğunu hesaplıyor ve sonucu size geri gönderiyordu.
+
+56
+00:05:48.150 --> 00:05:52.760
+Yerel ağda bu gidiş geliş göz açıp kapayıncaya kadar sürer.
+
+57
+00:05:52.760 --> 00:06:01.050
+Ama 1996'da insanların çoğu internete evdeki telefon hattına bağlı, cızırtılı modemlerle bağlanıyordu.
+
+58
+00:06:01.050 --> 00:06:09.500
+Bilginin gidip gelmesi, oyuncular arasında "ping" diye bilinen gecikme, 200 ila 300 milisaniyeyi rahatlıkla bulabiliyordu.
+
+59
+00:06:09.500 --> 00:06:15.230
+Bu, ileri tuşuna bastığınızda karakterinizin ancak bir an sonra kımıldaması demekti.
+
+60
+00:06:15.230 --> 00:06:20.320
+Oyun buz üstünde yürümek gibiydi; her hareketiniz bir adım geriden geliyordu.
+
+61
+00:06:20.320 --> 00:06:24.290
+Bu durum oyuncu topluluğunda ilginç bir sınıf ayrımı da doğurdu.
+
+62
+00:06:24.290 --> 00:06:33.380
+Üniversite ağlarında ya da şirketlerin hızlı hatlarında oynayan şanslı azınlık, modemle bağlanan çoğunluğa karşı ezici bir üstünlüğe sahipti.
+
+63
+00:06:33.380 --> 00:06:40.390
+Topluluk bu iki grubu biraz alaycı lakaplarla, "düşük pingliler" ve "yüksek pingliler" diye ayırıyordu.
+
+64
+00:06:40.390 --> 00:06:48.360
+Carmack, kişisel notlarını herkesin okuyabileceği biçimde paylaştığı metin dosyalarında bu sorunu açık açık tartıştı.
+
+65
+00:06:48.360 --> 00:06:55.690
+Çözümü, aralık 1996'da ücretsiz olarak dağıtılan QuakeWorld, yani Quake Dünyası oldu.
+
+66
+00:06:55.690 --> 00:07:07.500
+Buradaki temel fikir basit ama devrimciydi: Oyuncunun bilgisayarı artık sunucunun cevabını beklemeden, kendi hareketinin sonucunu tahmin edecek ve ekranda hemen gösterecekti.
+
+67
+00:07:07.500 --> 00:07:12.750
+Sunucunun kesin cevabı geldiğinde de gerekirse küçük bir düzeltme yapılacaktı.
+
+68
+00:07:12.750 --> 00:07:21.680
+Bugün neredeyse her çevrim içi oyunun kullandığı bu istemci tarafı tahmin yöntemi, böylece geniş bir oyuncu kitlesinin hayatına girdi.
+
+69
+00:07:21.680 --> 00:07:29.170
+Quake Dünyası ayrıca oyuncuların açık sunucuları tek bir listede bulmasını sağlayan bir ana sunucu sistemi de getirdi.
+
+70
+00:07:29.170 --> 00:07:36.980
+Modemli bir genç, artık başka bir şehirdeki ya da başka bir ülkedeki rakibiyle akıcı biçimde karşılaşabiliyordu.
+
+71
+00:07:36.980 --> 00:07:39.830
+Bu akıcılık oyunun kendisini de değiştirdi.
+
+72
+00:07:39.830 --> 00:07:45.880
+Quake'in fizik kurallarındaki küçük tuhaflıklar, oyuncuların elinde birer ustalık alanına dönüştü.
+
+73
+00:07:45.880 --> 00:07:55.130
+Ayağınızın dibine roket atıp patlamanın itişiyle havalanmak, yani roket zıplaması, ulaşılamaz sanılan çıkıntılara erişmenin yolu oldu.
+
+74
+00:07:55.130 --> 00:08:05.500
+Havadayken fareyle yön değiştirip zıplamaları art arda bağlayarak normal koşu hızının üstüne çıkmak, topluluğun "tavşan zıplaması" dediği teknik haline geldi.
+
+75
+00:08:05.500 --> 00:08:09.470
+Bunların hiçbiri tasarımcıların planladığı şeyler değildi.
+
+76
+00:08:09.470 --> 00:08:15.840
+Oyuncular motorun sınırlarını kurcalayarak, yapımcıların bile tam bilmediği bir oyunu keşfediyordu.
+
+77
+00:08:15.840 --> 00:08:20.130
+İkinci kapı, Quake'in oyunları kaydetme özelliğiydi.
+
+78
+00:08:20.130 --> 00:08:29.060
+Oyun, bir maçı ya da bölümü video olarak değil, oyuncunun her hareketini ve olayın akışını içeren küçük bir dosya olarak kaydedebiliyordu.
+
+79
+00:08:29.060 --> 00:08:34.790
+Bu kayıt sonradan oynatıldığında oyun motoru sahneyi baştan yeniden kuruyordu.
+
+80
+00:08:34.790 --> 00:08:42.280
+Üstelik bu kayıtlar düzenlenebiliyordu; kameranın açısını değiştirmek, sahnelere yeni bakış noktaları eklemek mümkündü.
+
+81
+00:08:42.280 --> 00:08:49.610
+Ekim 1996'da Rangers adlı bir oyuncu grubu, bu imkânı bambaşka bir amaçla kullandı.
+
+82
+00:08:49.610 --> 00:08:54.860
+Diary of a Camper, yani Bir Kampçının Günlüğü adlı kısa bir film yayınladılar.
+
+83
+00:08:54.860 --> 00:09:05.230
+Bir köşede pusuya yatıp rakip bekleyen bir oyuncunun başına gelenleri anlatan, ekrana yazıyla düşülen diyalogları olan, birkaç dakikalık mizahi bir hikâyeydi.
+
+84
+00:09:05.230 --> 00:09:10.960
+Teknik olarak bir oyun kaydıydı, ama artık oyun oynamıyordu; hikâye anlatıyordu.
+
+85
+00:09:10.960 --> 00:09:16.850
+Bir Kampçının Günlüğü, oyun motoruyla çekilmiş ilk filmlerden biri olarak tarihe geçti.
+
+86
+00:09:16.850 --> 00:09:23.860
+Birkaç yıl içinde bu türe makine ve sinema kelimelerinin birleşiminden türetilen "machinima" adı verildi.
+
+87
+00:09:23.860 --> 00:09:32.150
+Oyuncular kendi oyuncu kadrolarını, kendi stüdyolarını, kendi film dillerini yaratıyordu ve bunun için tek ihtiyaçları Quake'ti.
+
+88
+00:09:32.150 --> 00:09:36.120
+Aynı kayıt sistemi üçüncü bir topluluğu da doğurdu.
+
+89
+00:09:36.120 --> 00:09:43.450
+Kayıt dosyası, bir oyuncunun bir bölümü nasıl bitirdiğinin hile yapılamayacak kadar ayrıntılı bir kanıtıydı.
+
+90
+00:09:43.450 --> 00:09:50.300
+Oyuncular bölümleri en kısa sürede bitirmek için yarışmaya, kayıtlarını birbirlerine göndermeye başladı.
+
+91
+00:09:50.300 --> 00:09:54.910
+Bu yarışın bir zirvesi 1997 yazında geldi.
+
+92
+00:09:54.910 --> 00:10:07.200
+Bir grup oyuncu, Quake done Quick, yani Hızlıca Bitirilmiş Quake adını verdikleri bir projeyle oyunun tamamını en zor seviyede, akıl almaz bir hızla bitirdiklerini gösteren bir kayıt yayınladı.
+
+93
+00:10:07.200 --> 00:10:17.410
+Bu kayıt sadece bir rekor değil, aynı zamanda bir gösteriydi: roket zıplamaları, duvar köşelerinden sekmeler, düşmanların arasından kılpayı sıyrılışlar.
+
+94
+00:10:17.410 --> 00:10:22.660
+İzleyenler, aylarca oynadıkları oyunu ilk kez görüyormuş gibi oluyordu.
+
+95
+00:10:22.660 --> 00:10:34.630
+Bu türden kayıtları arşivlemek için 1998'de kurulan ve sonradan bütün oyunları kapsayacak biçimde büyüyen hız koşusu arşivi de ilk adımlarını Quake kayıtlarıyla attı.
+
+96
+00:10:34.630 --> 00:10:42.440
+Böylece Quake'in çıkışından yalnızca bir yıl sonra, oyunun etrafında birbirinden çok farklı iki kültür filizlenmişti:
+
+97
+00:10:42.440 --> 00:10:49.290
+Oyun motorunu kamera olarak kullanan film yapımcıları ve onu kronometreyle yenmeye çalışan hız koşucuları.
+
+98
+00:10:49.290 --> 00:10:54.220
+Ama üçüncüsü, en gürültülü olanı, hâlâ sahneye çıkmayı bekliyordu.
+
+99
+00:10:54.220 --> 00:10:59.790
+Ve bu sahne, kırmızı bir spor arabanın parladığı bir fuar salonu olacaktı.
+
+100
+00:10:59.790 --> 00:11:05.520
+John Carmack, Doom'un getirdiği kazançla kendine bir tutku edinmişti: Ferrari'ler.
+
+101
+00:11:05.520 --> 00:11:13.010
+Kodla geçen uzun gecelerin ödülünü bu arabalarda buluyordu ve onları kendi zevkine göre kurcalamaktan da geri durmuyordu.
+
+102
+00:11:13.010 --> 00:11:20.660
+Garajındaki arabalardan biri, kırmızı bir 1987 model Ferrari 328 GTS idi.
+
+103
+00:11:20.660 --> 00:11:32.310
+1997 baharında id Software, Microsoft'un da desteğiyle, adına Red Annihilation, yani Kızıl İmha dedikleri bir Quake turnuvası duyurdu.
+
+104
+00:11:32.310 --> 00:11:35.640
+Ödül, işte o kırmızı Ferrari'ydi.
+
+105
+00:11:35.640 --> 00:11:40.730
+Carmack kendi arabasını, oyununu en iyi oynayan kişiye verecekti.
+
+106
+00:11:40.730 --> 00:11:44.700
+Duyuru oyuncu topluluğunda büyük bir heyecan yarattı.
+
+107
+00:11:44.700 --> 00:11:49.150
+Binlerce oyuncu internet üzerinden yapılan eleme maçlarına katıldı.
+
+108
+00:11:49.150 --> 00:11:56.960
+Quake Dünyası'nın açtığı yol sayesinde, ülkenin dört bir yanındaki oyuncular evlerinden çıkmadan birbirleriyle kapışabiliyordu.
+
+109
+00:11:56.960 --> 00:12:09.570
+Elemelerden sıyrılan son 16 oyuncu, 1997 yazında Atlanta'da düzenlenen E3 fuarına, yani oyun dünyasının o dönemki en büyük vitrinine davet edildi.
+
+110
+00:12:09.570 --> 00:12:15.940
+Kızıl İmha turnuvasının favorilerinden biri Kaliforniyalı genç bir oyuncuydu: Dennis Fong.
+
+111
+00:12:15.940 --> 00:12:20.870
+Oyun dünyasında onu herkes takma adıyla, Thresh olarak tanıyordu.
+
+112
+00:12:20.870 --> 00:12:27.880
+Thresh, Doom döneminde de turnuvalarda öne çıkmış, adı efsaneleşmeye başlamış bir isimdi.
+
+113
+00:12:27.880 --> 00:12:30.730
+Tarzı hem hızlı hem de hesaplıydı.
+
+114
+00:12:30.730 --> 00:12:39.340
+Haritadaki zırhların ve güçlendirmelerin ne zaman yeniden belireceğini aklında tutar, rakibini bu kaynaklardan uzak tutarak boğardı.
+
+115
+00:12:39.340 --> 00:12:47.950
+Bu, Quake'in ilk bakışta çılgın bir silah düellosu gibi görünen maçlarının aslında satranç kadar strateji gerektirdiğinin kanıtıydı.
+
+116
+00:12:47.950 --> 00:12:51.760
+Atlanta'daki salonda maçlar büyük ekranlara yansıtıldı.
+
+117
+00:12:51.760 --> 00:13:02.130
+Seyirciler, bir zamanlar yalnızca yatak odalarında ve yurt odalarında yaşanan bu rekabeti, ilk kez bir kalabalığın içinde, gözlerinin önünde izliyordu.
+
+118
+00:13:02.130 --> 00:13:07.220
+Finalde Thresh'in karşısında Tom Kimzey, oyun adıyla Entropy vardı.
+
+119
+00:13:07.220 --> 00:13:09.590
+Final tek taraflı geçti.
+
+120
+00:13:09.590 --> 00:13:14.840
+Thresh rakibine neredeyse hiç nefes aldırmadan, ezici bir farkla kazandı.
+
+121
+00:13:14.840 --> 00:13:17.530
+Kırmızı Ferrari artık onundu.
+
+122
+00:13:17.530 --> 00:13:21.980
+Bu sahnenin ağırlığını anlamak için o yılları hatırlamak gerekir.
+
+123
+00:13:21.980 --> 00:13:28.350
+Bilgisayar oyunları hâlâ büyük ölçüde çocuk oyuncağı, en iyi ihtimalle bir hobi olarak görülüyordu.
+
+124
+00:13:28.350 --> 00:13:35.520
+Bir oyun turnuvasının ödülünün gerçek bir Ferrari olması, gazetelerin ve televizyonların dikkatini çekti.
+
+125
+00:13:35.520 --> 00:13:45.090
+Thresh sonradan profesyonel olarak oyun oynayan ilk kişilerden biri olarak anılacak, oyunculuğun bir meslek olabileceği fikrinin yüzü haline gelecekti.
+
+126
+00:13:45.090 --> 00:13:54.980
+Kendisi de daha sonra oyuncuların birbirleriyle iletişim kurmasını kolaylaştıran yazılımlar geliştiren şirketler kurarak oyun dünyasının iş tarafına geçti.
+
+127
+00:13:54.980 --> 00:13:59.110
+Kızıl İmha bir ilk değildi, ama bir dönüm noktasıydı.
+
+128
+00:13:59.110 --> 00:14:11.080
+Aynı yıl, Angel Munoz adlı bir girişimci, oyun turnuvalarını profesyonel bir lig düzenine sokmak amacıyla Cyberathlete Professional League, yani Siber Atlet Profesyonel Ligi'ni kurdu.
+
+129
+00:14:11.080 --> 00:14:15.050
+Bu ligin ilk büyük turnuvalarında da sahnede Quake vardı.
+
+130
+00:14:15.050 --> 00:14:22.700
+Para ödüllü, sponsorlu, seyircili, kuralları belirli müsabakalar fikri, Quake'in arenalarında şekillendi.
+
+131
+00:14:22.700 --> 00:14:31.470
+Bugün stadyumları dolduran, milyonlarca kişinin canlı izlediği elektronik spor dünyası, köklerini büyük ölçüde bu yıllara dayandırır.
+
+132
+00:14:31.470 --> 00:14:34.640
+Diğer iki kültür de kendi yolunda büyüdü.
+
+133
+00:14:34.640 --> 00:14:44.690
+Bir Kampçının Günlüğü ile başlayan oyun motoru filmciliği, yıllar içinde başka oyunlara taşındı ve kendi izleyici kitlesini, kendi festivallerini yarattı.
+
+134
+00:14:44.690 --> 00:14:54.900
+Oyun motorlarının bir film aracı olarak kullanılması fikri, bugün televizyon dizilerinin sanal setlerinde çekilmesine kadar uzanan bir çizginin ilk halkalarından biriydi.
+
+135
+00:14:54.900 --> 00:15:00.630
+Hızlıca Bitirilmiş Quake'in mirası ise belki en tatlı biçimde, bir isimde yaşıyor.
+
+136
+00:15:00.630 --> 00:15:12.760
+Bugün her yıl hayır kurumları için milyonlarca dolar toplayan ve dünyanın en çok izlenen hız koşusu maratonu olan etkinliğin adı Games Done Quick, yani Hızlıca Bitirilmiş Oyunlar.
+
+137
+00:15:12.760 --> 00:15:18.170
+Bu isim, 1997'deki o Quake kaydına doğrudan bir selamdır.
+
+138
+00:15:18.170 --> 00:15:20.860
+Burada dikkat çeken bir ironi var.
+
+139
+00:15:20.860 --> 00:15:27.230
+Quake'i yapan ekip, oyunun ne olacağı konusunda bir türlü anlaşamamış, sonunda dağılmıştı.
+
+140
+00:15:27.230 --> 00:15:31.360
+Tasarımı bölük pörçüktü, hikâyesi neredeyse yoktu.
+
+141
+00:15:31.360 --> 00:15:42.530
+Ama Carmack'ın inatla kurduğu motor ve id Software'in oyunu herkesin kurcalayabileceği bir oyun alanı olarak açık bırakması, yapımcıların hayal bile etmediği şeylerin önünü açtı.
+
+142
+00:15:42.530 --> 00:15:51.620
+Oyunun kendisi kimsenin tam olarak istediği gibi olmamıştı; ama oyuncular ondan kendi oyunlarını, kendi filmlerini, kendi sporlarını çıkardılar.
+
+143
+00:15:51.620 --> 00:15:58.470
+Quake'i yapan ekip dağılmıştı, ama oyunun etrafında oyuncuların kurduğu topluluklar dağılmadı.
+
+144
+00:15:58.470 --> 00:16:04.840
+Yani o kırmızı Ferrari, bir garajdan çıkıp bir gencin eline geçen bir arabadan fazlasıydı.
+
+145
+00:16:04.840 --> 00:16:11.370
+Oyunun artık yalnızca yapımcıların değil, onu oynayanların da malı olduğunu gösteren bir simgeydi.
+
+146
+00:16:11.370 --> 00:16:19.340
+Ekranın başındaki bir gencin, bir gün bir sahnede, alkışlar arasında ödülünü alabileceğinin ilk büyük işaretiydi.
+
+147
+00:16:19.340 --> 00:16:22.510
+Nöron Oyun'da bugünkü bölümün sonuna geldik.
+
+148
+00:16:22.510 --> 00:16:25.520
+Yeni bir hikâyede yeniden buluşmak üzere.
