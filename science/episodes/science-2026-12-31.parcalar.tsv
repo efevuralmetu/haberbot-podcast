@@ -1,0 +1,198 @@
+sira	karakter	saniye	kar_sn	metin
+1	62	3.680	16.85	You have four colored pencils and a map, any map of the worl
+2	79	4.320	18.29	The rule is simple: no two countries that share a border may
+3	115	6.720	17.11	Even a child can understand it, yet proving that it always w
+4	204	10.720	19.03	In the end, the proof came not from a human being but from a
+5	50	3.840	13.02	It is the autumn of eighteen fifty-two, in London.
+6	88	4.960	17.74	A young man has spread a map of England across his desk and 
+7	91	5.440	16.73	A county is one of England's administrative regions, roughly
+8	40	2.880	13.89	The young man's name is Francis Guthrie.
+9	62	3.680	16.85	He has studied law, but he has a keen interest in mathematic
+10	139	7.680	18.10	He has set himself a simple rule: two counties that share a 
+11	46	3.680	12.50	As he colors, something catches his attention.
+12	47	3.200	14.69	Four colors are enough to finish the whole map.
+13	23	1.920	11.98	He never needs a fifth.
+14	55	3.040	18.09	At first glance, there's nothing surprising about that.
+15	118	6.240	18.91	But Guthrie can't stop himself from asking the question nagg
+16	149	8.480	17.57	Could every map one could possibly draw on paper, no matter 
+17	114	6.080	18.75	Francis explains the question to his brother Frederick, who 
+18	54	3.680	14.67	Frederick takes it to his teacher, Augustus De Morgan.
+19	65	3.520	18.47	De Morgan is one of the most respected mathematicians of his
+20	186	10.240	18.16	He takes the question seriously the moment he hears it, and 
+21	138	7.680	17.97	In the letter, he explains that a student has brought him a 
+22	117	6.720	17.41	Hamilton's reply is brief and uninterested: he has no intent
+23	39	2.240	17.41	Notice how innocent the question looks.
+24	51	4.000	12.75	No derivatives, no integrals, no fearsome formulas.
+25	48	3.040	15.79	You could explain it to a child in five minutes.
+26	121	7.200	16.81	And it is precisely this innocence that will turn it into on
+27	75	4.480	16.74	First, let's pin down the rules of the problem, because the 
+28	149	9.120	16.34	Every country must be a single piece; that is, no country ma
+29	143	7.680	18.62	If two countries touch at only a single point, meeting at th
+30	44	2.720	16.18	Being neighbors means sharing a border line.
+31	12	1.760	6.82	So why four?
+32	14	1.440	9.72	Why not three?
+33	63	3.360	18.75	Because maps where three colors aren't enough are easy to dr
+34	73	4.800	15.21	Look at Europe: Luxembourg is surrounded by Belgium, France,
+35	66	3.680	17.93	Each of these four countries shares a border with the other 
+36	106	6.560	16.16	Belgium touches France, France touches Germany, Germany touc
+37	99	5.920	16.72	Since all four are mutual neighbors, you have no choice but 
+38	39	3.200	12.19	So four colors are sometimes necessary.
+39	59	3.840	15.36	The real question is whether four colors are always enough.
+40	38	2.080	18.27	Here's something even more intriguing.
+41	91	5.600	16.25	Try drawing a map on paper in which five countries each shar
+42	90	5.280	17.05	No matter how hard you try, the fifth country will always fa
+43	138	7.520	18.35	This observation seems to promise an immediate shortcut: if 
+44	39	3.680	10.60	Unfortunately, that reasoning is wrong.
+45	110	5.920	18.58	The absence of five mutually neighboring countries does not 
+46	133	7.520	17.69	In a complicated map, the trouble may arise not in a single 
+47	40	3.360	11.90	Fix one spot, and you may break another.
+48	70	4.320	16.20	Over time, mathematicians stripped the question of the map a
+49	100	5.920	16.89	Replace each country with a point, and join the points of an
+50	62	3.520	17.61	What emerges is a network whose lines never cross one anothe
+51	49	4.160	11.78	In mathematics, such a network is called a graph.
+52	194	10.240	18.95	The question now becomes: can we take any graph that can be 
+53	61	4.640	13.15	The geography disappears, and what remains is pure structure
+54	65	4.320	15.05	For about twenty-five years, the question drifted around qui
+55	163	9.280	17.56	Then, in eighteen seventy-eight, the English mathematician A
+56	86	4.320	19.91	and the following year he published a short paper explaining
+57	19	1.440	13.19	That was the spark.
+58	75	4.000	18.75	Before long, someone would step forward and announce that he
+59	35	2.400	14.58	That someone was Alfred Bray Kempe.
+60	55	3.520	15.62	He was not a mathematician by profession, but a lawyer.
+61	93	5.760	16.15	Yet he was devoted to mathematics with a serious passion, es
+62	112	6.400	17.50	In eighteen seventy-nine, he published a proof of the four c
+63	89	5.600	15.89	The proof was elegant and convincing, and for a long time no
+64	116	6.720	17.26	Two years later, Kempe was elected a Fellow of the Royal Soc
+65	100	6.080	16.45	Understanding Kempe's idea is essential to understanding his
+66	60	3.520	17.05	He begins with a fact inherited from the eighteenth century.
+67	162	8.800	18.41	Leonhard Euler's famous formula for polyhedra leads to this 
+68	93	4.640	20.04	A map in which every country has six or more neighbors simpl
+69	37	2.240	16.52	This is the cornerstone of the proof.
+70	49	3.200	15.31	Now comes a clever trick of reasoning in reverse.
+71	63	3.360	18.75	Suppose there are maps that cannot be colored with four colo
+72	62	3.520	17.61	From among them, let's pick the one with the fewest countrie
+73	65	3.680	17.66	We know this map contains a country with five or fewer neigh
+74	50	3.200	15.62	Let's temporarily erase that country from the map.
+75	104	5.600	18.57	Because the remaining map has one fewer country, it can, by 
+76	18	1.600	11.25	So let's color it.
+77	67	3.520	19.03	Then we put the erased country back and try to find a color 
+78	134	8.480	15.80	If we can, then the smallest uncolorable map is actually col
+79	150	8.480	17.69	If the country we put back has three or fewer neighbors, the
+80	66	4.160	15.87	The difficulty begins when the country has four or five neig
+81	94	5.120	18.36	If all four neighbors carry four different colors, there is 
+82	49	3.200	15.31	This is where Kempe's ingenious insight comes in.
+83	70	4.480	15.62	Suppose one of the neighbors is red, and the one opposite it
+84	124	6.560	18.90	Starting from the red neighbor, let's look at a connected ch
+85	33	2.400	13.75	Today we call this a Kempe chain.
+86	150	8.000	18.75	If you turn every red within this chain to green and every g
+87	170	8.800	19.32	If this chain does not reach the green neighbor on the oppos
+88	124	5.760	21.53	If the chain does reach the green neighbor, it forms a ring 
+89	111	5.440	20.40	Then the chain between the colors of those two neighbors can
+90	35	3.360	10.42	In every case, a color is freed up.
+91	78	4.160	18.75	The four-neighbor case is solved this way, and this part is 
+92	52	3.040	17.11	The truly critical moment is the five-neighbor case.
+93	70	4.480	15.62	Five neighbors share four colors, which means one color is u
+94	126	7.360	17.12	Here Kempe proposed performing two separate chain swaps one 
+95	50	3.360	14.88	On a first reading, the reasoning seemed flawless.
+96	36	2.880	12.50	And so it remained for eleven years.
+97	105	6.080	17.27	Then, in eighteen ninety, the English mathematician Percy Jo
+98	63	3.360	18.75	Kempe had assumed the two swaps were independent of each oth
+99	109	5.600	19.46	But because the first swap changed the colors on the map, it
+100	171	9.440	18.11	The two chains could wind through each other, so that after 
+101	66	3.360	19.64	Heawood showed that this could happen with a concrete exampl
+102	24	2.720	8.82	The proof had collapsed.
+103	38	2.400	15.83	Two things need to be kept apart here.
+104	58	3.840	15.10	Kempe's proof was wrong, but his method was not worthless.
+105	114	6.400	17.81	In the same paper, Heawood used Kempe chains to prove conclu
+106	49	3.040	16.12	The five color theorem has stood firm ever since.
+107	88	4.960	17.74	Kempe, for his part, accepted the error and openly admitted 
+108	155	9.280	16.70	This was exactly how science is supposed to work: a claim is
+109	216	13.280	16.27	Around the same time, another proof, put forward by the Scot
+110	83	5.440	15.26	And so, by the end of the nineteenth century, the picture ha
+111	47	2.880	16.32	Everyone believed that four colors were enough.
+112	47	2.880	16.32	No one had found a map for which they were not.
+113	26	1.920	13.54	But no one could prove it.
+114	91	4.960	18.35	The gap lay between four and five, and that small gap would 
+115	123	6.720	18.30	Yet two ideas survived the wreckage of Kempe's collapsed pro
+116	111	6.080	18.26	The first was unavoidability: showing that every map must co
+117	75	5.600	13.39	Kempe's list was very short: a country with three, four, or 
+118	184	9.440	19.49	The second was reducibility: showing that each piece on the 
+119	74	4.480	16.52	If a piece is reducible, it cannot appear in the smallest un
+120	109	7.360	14.81	The solution, then, was clear, at least on paper: find an un
+121	60	3.520	17.05	The five-neighbor country on Kempe's list was not reducible.
+122	44	3.840	11.46	Larger, more complex pieces had to be tried.
+123	121	6.880	17.59	In nineteen thirteen, the American mathematician George Davi
+124	107	5.600	19.11	Philip Franklin showed that every map with at most twenty-fi
+125	56	3.840	14.58	That limit rose step by step over the following decades.
+126	128	6.240	20.51	But the list that would cover every map could never quite be
+127	42	2.400	17.50	The answer to that question was very long.
+128	101	5.440	18.57	So long, in fact, that it had reached a point where the huma
+129	175	8.640	20.25	In the middle of the twentieth century, the German mathemati
+130	107	5.920	18.07	To build an unavoidable set, he developed a method based on 
+131	44	2.880	15.28	Today it is known as the discharging method.
+132	28	2.400	11.67	Roughly, it works like this.
+133	149	8.000	18.62	Each country is given a charge according to how many neighbo
+134	73	4.960	14.72	Then, following set rules, the charge is shifted from countr
+135	168	8.960	18.75	When the shifting is done, at least one country must still c
+136	127	6.560	19.36	Heesch estimated that a few thousand configurations would be
+137	99	5.280	18.75	But he could not get the large amount of computer time he ne
+138	111	5.760	19.27	One of the people who attended Heesch's lectures was Wolfgan
+139	129	6.880	18.75	In the early nineteen seventies, at the University of Illino
+140	57	3.520	16.19	Their approach did not rest on raw computing power alone.
+141	51	3.360	15.18	They were almost in conversation with the computer.
+142	129	7.840	16.45	They would try out discharging rules, study the troublesome 
+143	105	5.600	18.75	Appel would later recall that the machine sometimes suggeste
+144	118	6.400	18.44	In the summer of nineteen seventy-six, Appel and Haken annou
+145	31	2.240	13.84	Their proof had two main parts.
+146	130	6.880	18.90	The first was an unavoidable set of one thousand nine hundre
+147	72	4.640	15.52	Most of this part was checked by hand, by drawing thousands 
+148	162	8.160	19.85	The second part was showing that each of those one thousand 
+149	160	8.800	18.18	For each configuration, every possible colouring was tried o
+150	103	6.080	16.94	These calculations took more than twelve hundred hours in to
+151	50	3.360	14.88	The proof was published in nineteen seventy-seven.
+152	146	7.200	20.28	The mathematics department at the University of Illinois pro
+153	22	1.920	11.46	So was this a triumph?
+154	49	2.880	17.01	For some mathematicians, it was a disappointment.
+155	106	5.920	17.91	In mathematics, a proof is a line of reasoning that convince
+156	120	6.240	19.23	But at the heart of this proof was a vast calculation that n
+157	162	8.480	19.10	In an influential paper written in nineteen seventy-nine, th
+158	130	7.520	17.29	In his view, we now believed a theorem was true partly becau
+159	83	4.160	19.95	Other critics raised a more concrete worry: what if there wa
+160	39	2.240	17.41	What if the machine had made a mistake?
+161	33	2.240	14.73	These worries were not unfounded.
+162	91	4.960	18.35	In the years that followed, small errors were found in the p
+163	127	7.040	18.04	Appel and Haken fixed them, and in nineteen eighty-nine they
+164	88	5.280	16.67	None of the errors put the result in danger, but the air of 
+165	42	2.560	16.41	Real relief came about twenty years later.
+166	141	8.480	16.63	In the mid-nineteen nineties, a team made up of Neil Roberts
+167	58	3.200	18.12	They followed the same strategy but simplified everything.
+168	111	6.080	18.26	The unavoidable set shrank to six hundred thirty-three confi
+169	169	8.480	19.93	They used the computer to check both that the set was unavoi
+170	140	7.200	19.44	Appel and Haken's calculation, which had taken more than twe
+171	44	2.880	15.28	The proof had been independently reproduced.
+172	95	5.600	16.96	Much like repeating an experiment in science, this step went
+173	95	5.920	16.05	Even so, the deepest question was still open: how can we be 
+174	37	2.720	13.60	The answer came in two thousand five.
+175	133	7.680	17.32	Georges Gonthier, a French computer scientist working at Mic
+176	88	4.480	19.64	gave a complete formal proof of the four colour theorem in a
+177	47	2.880	16.32	Software of this kind does more than calculate.
+178	99	6.560	15.09	It checks every logical step of a proof one by one, going al
+179	147	7.520	19.55	What you have to trust is no longer a vast and complicated c
+180	177	8.960	19.75	With Gonthier's work, the question Guthrie asked while colou
+181	72	4.320	16.67	The legacy of the four color theorem reaches far beyond maps
+182	170	10.240	16.60	In practice, mapmakers never really needed it; real maps usu
+183	73	4.480	16.29	The theorem's true impact was on mathematics itself, on its 
+184	142	7.520	18.88	The idea that a computer could be a legitimate part of a pro
+185	210	11.520	18.23	Johannes Kepler's seventeenth-century conjecture on the pack
+186	19	1.760	10.80	in twenty fourteen.
+187	116	7.840	14.80	Today, mathematicians are encoding vast areas of mathematics
+188	132	7.520	17.55	We are entering an era in which artificial intelligence syst
+189	114	6.240	18.27	Where these developments will take mathematics is still uncl
+190	135	6.880	19.62	But the question at the heart of the debate remains the same
+191	84	4.960	16.94	The four color theorem was what first forced us to confront 
+192	150	7.680	19.53	Even today, no one has managed to find an elegant proof that
+193	67	4.960	13.51	Perhaps no such proof exists; perhaps one day someone will f
+194	124	6.560	18.90	The one thing we know for certain is this: what a young man 
+195	23	2.400	9.58	Four colors are enough.
+196	58	3.200	18.12	We have come to the end of today's episode of Nöron Bilim.
+197	35	2.400	14.58	Until we meet again in a new story.
