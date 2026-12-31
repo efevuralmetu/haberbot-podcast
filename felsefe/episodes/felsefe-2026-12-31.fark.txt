@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2026-12-31.mp3
+
+beklenen 2514 kelime | duyulan 2536 kelime | eşleşme %95.7
+sayı ifadesi: metinde 261, duyulanda 223  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...elde havlu duruyor bu
+      metin  : düzeneği
+      duyulan: düzeneyi tasarlayan kişi bu ibrikten su akmaya başlıyor su bitince figür öbür elini uzatıyor bu düzeneyi
+  REPLACE  ...tasarlayan kişi artuklu hükümdarı
+      metin  : nasırüddin
+      duyulan: nasır ı din
+  REPLACE  ...kafalarını sallıyorlar davula vuruyorlar
+      metin  : flütten
+      duyulan: fülütten
+  REPLACE  ...karşısındakine göer değişen işler
+      metin  : dekart
+      duyulan: de descartes
+  REPLACE  ...bunu yapabilirken makine yapamazdı
+      metin  : dekart
+      duyulan: descartes
+  INSERT   ...gerçekten hazırladı alan turing
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...doğru tahmin etme şansının
+      metin  : (yok)
+      duyulan: i
+  REPLACE  ...sürdüğü bilinç itirazıydı makine
+      metin  : sone
+      duyulan: sona
+  REPLACE  ...çok geçmeden ortaya çıktı
+      metin  : cozef vayzenbaum
+      duyulan: da kozef weizenbaum
+  REPLACE  ...ailenden daha bahset diyordu
+      metin  : vayzenbaum
+      duyulan: weizenbaum
+  REPLACE  ...kendisinden odadan çıkmasını istedi
+      metin  : bronz
+      duyulan: bronze
+  REPLACE  ...öneriydi dışarıdan ayırt edemiyorsan
+      metin  : içeriye
+      duyulan: içeriğe
+  REPLACE  ...anayasanın içine oda yerleştirdi
+      metin  : kaliforniya
+      duyulan: de california
+  REPLACE  ...şey vardı o yıllarda
+      metin  : yale de
+      duyulan: yaade
+  REPLACE  ...yıllarda yale de roger
+      metin  : schank
+      duyulan: schenck
+  REPLACE  ...anlatan senaryo bilgisi vardı
+      metin  : elinde
+      duyulan: elimde
+  REPLACE  ...ngilizce yazılmış yani searle
+      metin  : ün
+      duyulan: nin
+  REPLACE  ...biçimdeki işareti al ve
+      metin  : deliğe
+      duyulan: deliye
+  REPLACE  ...çince bilen insanlar var
+      metin  : deliğe
+      duyulan: deliye
+  INSERT   ...iyi yazılmış searle de
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...edildiğini bile bilmiyor searle
+      metin  : e
+      duyulan: leer
+  REPLACE  ...araç olduğunu söyler searle
+      metin  : ün
+      duyulan: nin
+  REPLACE  ...hedefi bu iddiaydı searle
+      metin  : ün
+      duyulan: nin
+  REPLACE  ...sepetlerden oluşan bütündür searle
+      metin  : ün
+      duyulan: nin
+  REPLACE  ...bütündür searle ün cevabı
+      metin  : hamleyle
+      duyulan: hamle ile
+  REPLACE  ...adamdır yine de searle
+      metin  : e
+      duyulan: le
+  REPLACE  ...itirazıydı sorun odanın dünyayla
+      metin  : bağı
+      duyulan: bağ
+  REPLACE  ...alır dizi işareti daha
+      metin  : deliğe
+      duyulan: deliye
+  REPLACE  ...söylemeye yaklaşmaz mı searle
+      metin  : ün
+      duyulan: nin
+  REPLACE  ...boruları ve vanalar olsun
+      metin  : kural
+      duyulan: kur an
+  REPLACE  ...değil borularda hiç değil
+      metin  : searle e
+      duyulan: siyerle
+  REPLACE  ...bu son cümle searle
+      metin  : ün
+      duyulan: in
+  REPLACE  ...programı çalıştırmak olup olmadığıydı
+      metin  : searle e
+      duyulan: siyerle
+  INSERT   ...düşünmezdi tartışma hiç bitmedi
+      metin  : (yok)
+      duyulan: da
+  DELETE   ...ve patricia churchland searle
+      metin  : e
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...için yanılıyor olabilir searle
+      metin  : ün
+      duyulan: nin
+  INSERT   ...yalnızca biçimdir odanın kapısı
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...beri kapalı duruyor ama
+      metin  : içeride
+      duyulan: içerde
+  INSERT   ...ve şam arasında yaşamış
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...yaşamış ölmüş düşünür var
+      metin  : ebu nasr el farabi
+      duyulan: (YOK — atlanmış)
+  ... ve 26 fark daha
+
+metinde olup DUYULMAYAN: 76 kelime | duyulup metinde OLMAYAN: 100
+bölme/birleşme farkı (hata değil, elendi): 14
+
+duyulan metin: felsefe-2026-12-31.duyulan.txt

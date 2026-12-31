@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2026-12-31.mp3
+
+beklenen 1743 kelime | duyulan 1746 kelime | eşleşme %96.6
+sayı ifadesi: metinde 214, duyulanda 155  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...para ne de kupaydı
+      metin  : ödül
+      duyulan: odudu sudün
+  REPLACE  ...ekibi neredeyze dağıtmıştı yılında
+      metin  : teksas
+      duyulan: texas
+  REPLACE  ...ünlü ekiplerinden dağılmak üzereydi
+      metin  : id
+      duyulan: ad
+  REPLACE  ...boyutlu olmasını her şeyin
+      metin  : çokgenlerden
+      duyulan: çokkenlerden
+  REPLACE  ...abrash microsoft tan ayrılıp
+      metin  : id ye
+      duyulan: ideye
+  REPLACE  ...lk fikir elinde dev
+      metin  : çekiç
+      duyulan: çekiş
+  REPLACE  ...müziğini ize inch nails
+      metin  : in
+      duyulan: ın
+  REPLACE  ...dönemiydi ekip ofiste uyuyordu
+      metin  : carmack
+      duyulan: jarmack
+  REPLACE  ...artık gizlenemeyecek kadar büyümüştü
+      metin  : carmack
+      duyulan: jarmack
+  INSERT   ...edildiğini görüyordu quake haziran
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ağustosunda romero şirketten ayrıldı
+      metin  : id
+      duyulan: ed
+  REPLACE  ...bu noktada başlıyordu çünkü
+      metin  : carmack
+      duyulan: jarmack
+  REPLACE  ...kapılar açmıştı bu kapıların
+      metin  : ilki
+      duyulan: ilk
+  REPLACE  ...oynamak isteyenler ya aynı
+      metin  : ağa
+      duyulan: ağ
+  INSERT   ...kapayıncaya kadar sürer ama
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...gidip gelmesi oyuncular arasında
+      metin  : ping
+      duyulan: pink
+  REPLACE  ...diye bilinen gecikme ila
+      metin  : milisaniyeyi
+      duyulan: ms yi
+  REPLACE  ...ancak an sonra kımıldaması
+      metin  : demekti
+      duyulan: demektir
+  REPLACE  ...düşük pingliler ve yüksek
+      metin  : pingliler
+      duyulan: pingiler
+  INSERT   ...açık tartıştı çözümü aralık
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kendisini de değiştirdi quake
+      metin  : in
+      duyulan: inin
+  DELETE   ...tam bilmediği oyunu keşfediyordu
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  INSERT   ...noktaları eklemek mümkündü ekim
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...imkanı bambaşka amaçla kullandı
+      metin  : diary
+      duyulan: deary
+  REPLACE  ...sinema kelimelerinin birleşiminden türetilen
+      metin  : machinima
+      duyulan: maçinima
+  REPLACE  ...bunun için tek ihtiyaçları
+      metin  : quake ti
+      duyulan: ku ekti
+  REPLACE  ...grup oyuncu quake done
+      metin  : quick
+      duyulan: quake
+  REPLACE  ...köşelerinden sekmeler düşmanların arasından
+      metin  : kılpayı
+      duyulan: kılı payı
+  INSERT   ...türden kayıtları arşivlemek için
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ve sonradan bütün oyunları
+      metin  : kapsayacak
+      duyulan: kapseyecek
+  REPLACE  ...tutku edinmişti ferrari ler
+      metin  : kodla
+      duyulan: cod la
+  REPLACE  ...da desteğiyle adına red
+      metin  : annihilation
+      duyulan: anihilation
+  REPLACE  ...işte o kırmızı ferrari
+      metin  : ydi
+      duyulan: idi
+  DELETE   ...yazında atlanta da düzenlenen
+      metin  : eüç
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...thresh in karşısında tom
+      metin  : kimzey
+      duyulan: kimsey
+  REPLACE  ...cyberathlete professional league yani
+      metin  : siber atlet
+      duyulan: cyber athlete
+  REPLACE  ...kendi yolunda büyüdü kampçının
+      metin  : günlüğü ile
+      duyulan: günlüğüyle
+  INSERT   ...bitirilmiş oyunlar bu isim
+      metin  : (yok)
+      duyulan: deki
+  REPLACE  ...oyunlar bu isim o
+      metin  : quake
+      duyulan: quay
+  REPLACE  ...hikayesi neredeyze yoktu ama
+      metin  : carmack
+      duyulan: karmak
+  ... ve 2 fark daha
+
+metinde olup DUYULMAYAN: 43 kelime | duyulup metinde OLMAYAN: 47
+bölme/birleşme farkı (hata değil, elendi): 9
+
+duyulan metin: oyun-2026-12-31.duyulan.txt

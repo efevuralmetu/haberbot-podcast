@@ -1,0 +1,124 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-30.mp3
+
+beklenen 1316 kelime | duyulan 1319 kelime | eşleşme %94.7
+sayı ifadesi: metinde 219, duyulanda 118  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...askeri hedefleri vurmasının ardından
+      metin  : küba
+      duyulan: cuba
+  REPLACE  ...programıyla bağlantılı olduğunu açıkladı
+      metin  : küba
+      duyulan: cuba
+  REPLACE  ...açıkladı küba yönetimi ize
+      metin  : tesiste
+      duyulan: tesisle
+  REPLACE  ...herhangi silah bulunmadığını savundu
+      metin  : küba
+      duyulan: cuba
+  REPLACE  ...aşamasının son olmadığını ve
+      metin  : küba
+      duyulan: cuba a
+  REPLACE  ...verirse çok daha güçlü
+      metin  : saldırıyla
+      duyulan: saldırı ile
+  REPLACE  ...ayrıca i ran ın
+      metin  : küba
+      duyulan: cuba
+  REPLACE  ...bm genel sekreteri antonio
+      metin  : guteres
+      duyulan: guterres
+  REPLACE  ...riskine karşı uyardı ve
+      metin  : küba
+      duyulan: cuba
+  REPLACE  ...kuzey koer lideri kim
+      metin  : cong
+      duyulan: kong
+  REPLACE  ...ukrayna abd arabuluculuğuyla abu
+      metin  : dabi
+      duyulan: dhabi
+  REPLACE  ...in iç meselesi olduğunu
+      metin  : yineledi
+      duyulan: yeniledi
+  REPLACE  ...nin içinde ize güney
+      metin  : appalachian
+      duyulan: apalaçan
+  INSERT   ...temsilciler meclisi nde ize
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...nın lisans vermeden önce
+      metin  : konger ye
+      duyulan: kongreye
+  REPLACE  ...atacağını açıkladı google saldırganın
+      metin  : ceminay
+      duyulan: gemini
+  REPLACE  ...güvenlik gerekçesiyle kamuya açılmayan
+      metin  : ceminay carbon da
+      duyulan: gemini karbonda
+  REPLACE  ...ize ile aralık arasında
+      metin  : claude
+      duyulan: clo
+  REPLACE  ...claude desktop uygulamasında kullanıcıların
+      metin  : onundan
+      duyulan: undan
+  REPLACE  ...ve eski apple yöneticisi
+      metin  : tang tan
+      duyulan: tanktan
+  REPLACE  ...york borsalarında dow jones
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...düştü çip hisselerindeki düşüşe
+      metin  : micron
+      duyulan: mikron
+  REPLACE  ...dolar civarında abd ham
+      metin  : petrolü
+      duyulan: petrol
+  REPLACE  ...ize güçlü gün yaşandı
+      metin  : bist
+      duyulan: beste
+  REPLACE  ...sosyal güvenlik bakanı vedat
+      metin  : işıkhan ın
+      duyulan: işıkağ nın
+  INSERT   ...net asgari ücret ocak
+      metin  : (yok)
+      duyulan: den
+  INSERT   ...son toplantısında politika faizini
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...enflasyon öngörüyor merkez bankası
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...kurultayı hakkında verdiği mutlak
+      metin  : butlan
+      duyulan: mutlan
+  REPLACE  ...kesinleşti bu kararla göreve
+      metin  : iade
+      duyulan: yade
+  REPLACE  ...isimleer kapıyı kapattığı bildiriliyor
+      metin  : chp
+      duyulan: thp
+  REPLACE  ...salıcı seçilmesi durumunda yeni
+      metin  : parti ile
+      duyulan: partiyle
+  REPLACE  ...çıkıyor savcılık esas hakkındaki
+      metin  : mütalaasında
+      duyulan: mütalasında
+  REPLACE  ...istedi sanıklar ocak ta
+      metin  : mütalaaya
+      duyulan: mütalaya
+  INSERT   ...ize sonraki duruşma ocak
+      metin  : (yok)
+      duyulan: ye
+  REPLACE  ...sürüyor gündemi sizin için
+      metin  : nöron
+      duyulan: neuron
+  INSERT   ...kalın yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 37 kelime | duyulup metinde OLMAYAN: 44
+bölme/birleşme farkı (hata değil, elendi): 19
+
+duyulan metin: gundem-2026-12-30.duyulan.txt

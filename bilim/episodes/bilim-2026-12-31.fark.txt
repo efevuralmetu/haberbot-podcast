@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2026-12-31.mp3
+
+beklenen 1979 kelime | duyulan 1995 kelime | eşleşme %96.3
+sayı ifadesi: metinde 333, duyulanda 243  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...frederick e anlatıyor frederick
+      metin  : de
+      duyulan: te
+  INSERT   ...ve aynı gün ekim
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...dilimleri gibi merkezde buluşuyorsa
+      metin  : bunlar
+      duyulan: her
+  REPLACE  ...çizilir avrupa ya bakın
+      metin  : lüksemburg
+      duyulan: lüksenburg
+  REPLACE  ...almanya belçika ya değiyor
+      metin  : lüksemburg
+      duyulan: lüksenburg
+  REPLACE  ...görünür karşılıklı komşu olamıyorsa
+      metin  : renk de
+      duyulan: renkte
+  REPLACE  ...kesmeyen ağ çıkar bu
+      metin  : ağa
+      duyulan: ağ
+  REPLACE  ...biçimde renkle boyayabilir miyiz
+      metin  : coğrafya
+      duyulan: koğrafya
+  INSERT   ...sessiz sedasız dolaştı sonra
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sordu ve ertesi yıl
+      metin  : zorluğun
+      duyulan: zorluğu
+  INSERT   ...geometriye ciddi tutkuyla bağlıydı
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yüzyıldan kalma gerçekle başlıyor
+      metin  : leonhard oyler in çokyüzlüler
+      duyulan: leonhart oyların çok yüzlüler
+  INSERT   ...öyle de kaldı sonra
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...ngiliz matematikçi percy john
+      metin  : heawood
+      duyulan: haywood
+  REPLACE  ...takas yeni çakışma yaratıyordu
+      metin  : heawood
+      duyulan: haywood
+  REPLACE  ...ama yöntemi değersiz değildi
+      metin  : heawood
+      duyulan: haywood
+  REPLACE  ...skoç fizikçi peter guthrie
+      metin  : tait
+      duyulan: tate
+  REPLACE  ...tait in sunduğu başka
+      metin  : kanıt da
+      duyulan: kanıtla
+  REPLACE  ...akıbete uğradı danimarkalı matematikçi
+      metin  : yulius
+      duyulan: julius
+  INSERT   ...danimarkalı matematikçi yulius petersen
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...karmaşık parçalar denemek gerekiyordu
+      metin  : (yok)
+      duyulan: te
+  DELETE   ...amerikalı matematikçi george david
+      metin  : birkhoff
+      duyulan: (YOK — atlanmış)
+  INSERT   ...fikri sistemli hale getirdi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...sorunun cevabı çok uzundu
+      metin  : öyle
+      duyulan: örşle
+  REPLACE  ...yüzyılın ortasında alman matematikçi
+      metin  : haynrih heş
+      duyulan: heinrich hesch
+  REPLACE  ...sayısına göer yük veriliyor
+      metin  : oyler in
+      duyulan: oyların
+  REPLACE  ...parçalardan benzemek zorunda kalıyor
+      metin  : heş
+      duyulan: hesch
+  REPLACE  ...civarında olacağını tahmin etti
+      metin  : ve
+      duyulan: hesch in
+  REPLACE  ...ve son adımı atamadı
+      metin  : heş
+      duyulan: hesch
+  REPLACE  ...ya göç etmiş olan
+      metin  : volfgang
+      duyulan: wolfgang
+  REPLACE  ...kenneth appel ile birlikte
+      metin  : yetmişlerin
+      duyulan: lerin
+  INSERT   ...aşkın süer aldı kanıt
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...hesap duruyordu felsefeci thomas
+      metin  : timoçko
+      duyulan: timochko da
+  REPLACE  ...gibi makinenin güvenilirliğine dayanarak
+      metin  : inanıyorduk
+      duyulan: inanıyordu
+  REPLACE  ...yıllarda küçük hatalar bulundu
+      metin  : appel
+      duyulan: apel
+  INSERT   ...haken bunları düzeltti ve
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yaklaşık yıl sonra geldi
+      metin  : doksanların
+      duyulan: ların
+  INSERT   ...liste parçaya boşaltma kuralları
+      metin  : (yok)
+      duyulan: ye
+  REPLACE  ...inceleyip çalıştırabileceği biçimde açıktı
+      metin  : appel
+      duyulan: apel
+  INSERT   ...olacağız bu sorunun cevabı
+      metin  : (yok)
+      duyulan: te
+  ... ve 12 fark daha
+
+metinde olup DUYULMAYAN: 48 kelime | duyulup metinde OLMAYAN: 68
+bölme/birleşme farkı (hata değil, elendi): 10
+
+duyulan metin: bilim-2026-12-31.duyulan.txt

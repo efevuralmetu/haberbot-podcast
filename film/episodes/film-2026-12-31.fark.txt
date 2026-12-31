@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2026-12-31.mp3
+
+beklenen 2431 kelime | duyulan 2425 kelime | eşleşme %94.7
+sayı ifadesi: metinde 290, duyulanda 231  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...ancak yıl sonra okunacaktı
+      metin  : (yok)
+      duyulan: nın
+  REPLACE  ...sonra okunacaktı sonunda universal
+      metin  : stüdyosunun
+      duyulan: studios un
+  REPLACE  ...imzalı roman vardı bu
+      metin  : ad
+      duyulan: at
+  REPLACE  ...ad aslında yazarın robert
+      metin  : wade
+      duyulan: waite
+  REPLACE  ...ın ortak takma adıydı
+      metin  : romanın
+      duyulan: romamın
+  REPLACE  ...evil yani kötülüğün rozeti
+      metin  : ydi
+      duyulan: idi
+  REPLACE  ...rozeti ydi yapımcı albert
+      metin  : zugsmith
+      duyulan: zuxmit
+  REPLACE  ...ama yıldızın isteğini geri
+      metin  : çevirmek de
+      duyulan: çevirmekte
+  REPLACE  ...istemediler böylece oyuncu olarak
+      metin  : çağrılan
+      duyulan: çağırılan
+  REPLACE  ...uyuşturucu soruşturmalarını yürüten ramon
+      metin  : migel
+      duyulan: miguel
+  REPLACE  ...yeni evlenmiş amerikalı karısı
+      metin  : susan la balayındadır
+      duyulan: suzanla balay ındadır
+  REPLACE  ...kasabasının adı los robles
+      metin  : tı
+      duyulan: ti
+  REPLACE  ...in sahil semti venice
+      metin  : te
+      duyulan: de
+  REPLACE  ...kıyısında i talya daki
+      metin  : venediğin
+      duyulan: venice in
+  INSERT   ...ve eğlence iskeleleri yaptırmıştı
+      metin  : (yok)
+      duyulan: leer
+  REPLACE  ...inandırıcı sınır kasabası oluşturuyordu
+      metin  : quinlan ı
+      duyulan: kinlanı
+  REPLACE  ...gün saatler sürüyordu ortaya
+      metin  : topallayan
+      duyulan: toparlayan
+  REPLACE  ...nefes alan dev çıktı
+      metin  : quinlan
+      duyulan: kinlan
+  REPLACE  ...nasıl kanıta dönüştüğünü öğrenecekti
+      metin  : quinlan
+      duyulan: kinlan
+  REPLACE  ...ve sürpriz konuklar tamamladı
+      metin  : quinlan ın
+      duyulan: kinlanın
+  REPLACE  ...ın sadık yardımcısı pete
+      metin  : menzies i cozef
+      duyulan: menziyesi kozef
+  REPLACE  ...ailesinin reisi joe amca
+      metin  : grandi yi
+      duyulan: grandy i
+  REPLACE  ...amca grandi yi akim
+      metin  : tamiroff
+      duyulan: tamirov
+  REPLACE  ...alçılı kol sahnede kostümlerle
+      metin  : kadraj
+      duyulan: kadraç
+  REPLACE  ...kadraj açılarıyla gizlendi marlene
+      metin  : ditrih
+      duyulan: dietrich
+  REPLACE  ...stüdyoya bile sormadan getirmişti
+      metin  : universal
+      duyulan: üniversal
+  REPLACE  ...sormadan getirmişti universal yöneticileri
+      metin  : ditrih
+      duyulan: dietrich
+  REPLACE  ...görüntü yönetmeni russel metty
+      metin  : yle
+      duyulan: ile
+  REPLACE  ...arabaya inşaat zengini rudy
+      metin  : linnekar
+      duyulan: linecar
+  REPLACE  ...yola çıkıyor ve kamera
+      metin  : yukarıdan
+      duyulan: yukardan
+  REPLACE  ...sonra kalabalık caddede vargas
+      metin  : la susan
+      duyulan: ile suzan
+  REPLACE  ...el arabaları turistler polisler
+      metin  : kadrajın
+      duyulan: kadracın
+  REPLACE  ...da yaklaştırıyor sınır kapısında
+      metin  : araba da çift de
+      duyulan: arabada çifte
+  REPLACE  ...tarafına geçiyor vargas ile
+      metin  : susan
+      duyulan: suzan
+  REPLACE  ...durumda ardından film hank
+      metin  : quinlan
+      duyulan: queen lan
+  REPLACE  ...yerden bakacak biçimde yerleştiriyor
+      metin  : quinlan
+      duyulan: queen lan
+  REPLACE  ...da ilk andan zehirli
+      metin  : quinlan
+      duyulan: queen lan
+  REPLACE  ...kurbanın kızının sevgilisi olan
+      metin  : sançez
+      duyulan: sanchez
+  REPLACE  ...sançez adında genç meksikalı
+      metin  : sançez
+      duyulan: sanchez
+  REPLACE  ...sonra aynı kutunun içinde
+      metin  : dinamit
+      duyulan: dinamik
+  ... ve 41 fark daha
+
+metinde olup DUYULMAYAN: 96 kelime | duyulup metinde OLMAYAN: 100
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: film-2026-12-31.duyulan.txt

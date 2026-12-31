@@ -1,0 +1,67 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2026-12-31.mp3
+
+beklenen 1242 kelime | duyulan 1243 kelime | eşleşme %98.4
+sayı ifadesi: metinde 118, duyulanda 105  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...çaresizlik değil umuttu yılında
+      metin  : pennsylvania
+      duyulan: pensilvanya
+  REPLACE  ...ait martin seligman ve
+      metin  : stiven
+      duyulan: stephen
+  REPLACE  ...öğrenilmiş çaresizlik adını verdiler
+      metin  : ad
+      duyulan: at
+  REPLACE  ...insan çalışmalarına da taşındı
+      metin  : yetmişlerde
+      duyulan: lerde
+  REPLACE  ...bu sefer de çabalamadı
+      metin  : kuram
+      duyulan: kur an
+  REPLACE  ...onlarca yıl sonra geldi
+      metin  : stiven
+      duyulan: stephen
+  REPLACE  ...yer alan bu bölgeye
+      metin  : ventromedial
+      duyulan: ventromedyal
+  REPLACE  ...bu bölgeye ventromedial prefrontal
+      metin  : korteks
+      duyulan: cortex
+  INSERT   ...aşağı doğru frenlediğini gösterdi
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...bulgular yarım asırlık hikayeyi
+      metin  : tersyüz
+      duyulan: ters
+  INSERT   ...etti mayer ve seligman
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...açıkça kabul ettiler özgün
+      metin  : kuram
+      duyulan: kuran
+  INSERT   ...donma tepkisini bastırıyordu yani
+      metin  : (yok)
+      duyulan: deki
+  REPLACE  ...köpekler umudu öğrenmişti bu
+      metin  : tersyüz
+      duyulan: ters
+  REPLACE  ...beyne gönderdikleri mesajda yatıyor
+      metin  : davranışım
+      duyulan: davranışın
+  REPLACE  ...değiştirdi bu adımları görünür
+      metin  : kılmak da
+      duyulan: kılmakta
+  REPLACE  ...içinde insan çoğu zaman
+      metin  : donup
+      duyulan: donuk
+  REPLACE  ...küçük gerçek eylemlerle besleniyor
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 16 kelime | duyulup metinde OLMAYAN: 19
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: psikoloji-2026-12-31.duyulan.txt

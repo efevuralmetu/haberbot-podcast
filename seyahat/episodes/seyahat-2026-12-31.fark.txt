@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2026-12-31.mp3
+
+beklenen 2538 kelime | duyulan 2545 kelime | eşleşme %96.8
+sayı ifadesi: metinde 232, duyulanda 183  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...pazar sabahı ize stornoway
+      metin  : de
+      duyulan: da
+  REPLACE  ...şeridine gider gal dilinde
+      metin  : tarşker
+      duyulan: tarşger
+  REPLACE  ...eski evlerinin de kalbiydi
+      metin  : gal
+      duyulan: gol
+  REPLACE  ...yavaş dışarı çıkardı i
+      metin  : sle
+      duyulan: ste
+  REPLACE  ...lewis in batı kıyısındaki
+      metin  : arnol
+      duyulan: arnold
+  INSERT   ...ilk günkü haliyle korunuyor
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...turba yanıyor ve gözleriniz
+      metin  : dumana
+      duyulan: dumağına
+  REPLACE  ...uzanır adanın batısında loh
+      metin  : roag
+      duyulan: roak
+  REPLACE  ...almaz derecede eskidir lewis
+      metin  : gnaysı
+      duyulan: gneiss i
+  INSERT   ...ve taşların dibini gömdü
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...taşların dibini gömdü adayı
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...satın alan james matheson
+      metin  : ın
+      duyulan: un
+  REPLACE  ...edene kadar yalnızca ev
+      metin  : işiydi
+      duyulan: işi idi
+  REPLACE  ...ev işiydi o kişi
+      metin  : harris in
+      duyulan: harrison
+  REPLACE  ...toprak sahibi olan dunmoer
+      metin  : kontu
+      duyulan: contu
+  REPLACE  ...dunmoer kontu nun eşi
+      metin  : kontes
+      duyulan: contess
+  REPLACE  ...catherine murray oldu adada
+      metin  : leydi
+      duyulan: lady
+  REPLACE  ...leydi dunmoer olarak hatırlanır
+      metin  : harrisli
+      duyulan: da harrison li
+  REPLACE  ...harrisli dokumacılara kocasının ailesinin
+      metin  : ekose
+      duyulan: ecos e
+  REPLACE  ...sonuç öyle beğenildi ki
+      metin  : kontes
+      duyulan: contess
+  REPLACE  ...ceketleri için ideal bulundu
+      metin  : ıslak
+      duyulan: islak
+  REPLACE  ...sıcak ve kuru tutuyordu
+      metin  : kontes
+      duyulan: contess
+  REPLACE  ...teknik bilgisini geliştirmek için
+      metin  : harrisli
+      duyulan: harrison li
+  REPLACE  ...kız kardeşi marion ve
+      metin  : kirsti macleod
+      duyulan: kirste mcleod
+  REPLACE  ...kayalardaki liken gal dilinde
+      metin  : crotal
+      duyulan: krotal
+  REPLACE  ...ele geçirirdi gal dilinde
+      metin  : luağ
+      duyulan: luh a
+  INSERT   ...doldurmaya başladı bunun üzerine
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...basılıyor asıl güvence ize
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...bu dokumacıların büyük bölümü
+      metin  : yirmilerden
+      duyulan: lerden
+  REPLACE  ...duyulabilir kulübenin kapısı aralıksa
+      metin  : içeride
+      duyulan: içerde
+  REPLACE  ...sözü gibi gelebilir ama
+      metin  : harris in
+      duyulan: harrison
+  REPLACE  ...ize susar cumartesi akşamı
+      metin  : lewis
+      duyulan: louis
+  REPLACE  ...derin inancın küçük işaretidir
+      metin  : lewis
+      duyulan: louis
+  REPLACE  ...da pazar gününün yani
+      metin  : rab
+      duyulan: rabbin
+  REPLACE  ...gelenek adada güçlü olan
+      metin  : presbiteryen
+      duyulan: presbyterian
+  INSERT   ...olan presbiteryen kiliselerinden özellikle
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yoğun olduğu yer dış
+      metin  : hebridler dir
+      duyulan: hebritlerdir
+  REPLACE  ...çoğu zaman galce isim
+      metin  : üstte
+      duyulan: üste
+  REPLACE  ...lewis in adı galce
+      metin  : lyoas
+      duyulan: lewis
+  REPLACE  ...lyoas harris in adı
+      metin  : na herağ
+      duyulan: nahera
+  ... ve 10 fark daha
+
+metinde olup DUYULMAYAN: 50 kelime | duyulup metinde OLMAYAN: 60
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: seyahat-2026-12-31.duyulan.txt

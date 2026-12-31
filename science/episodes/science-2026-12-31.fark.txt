@@ -1,0 +1,97 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2026-12-31.mp3
+
+beklenen 2931 kelime | duyulan 2927 kelime | eşleşme %98.9
+sayı ifadesi: metinde 232, duyulanda 179  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...another over time mathematicians
+      metin  : stripped
+      duyulan: strip
+  REPLACE  ...that someone was alfred
+      metin  : bray kempe
+      duyulan: brekempe
+  REPLACE  ...in it years later
+      metin  : kempe
+      duyulan: cayley
+  REPLACE  ...prestigious scientific institution understanding
+      metin  : kempe
+      duyulan: cayley
+  REPLACE  ...english mathematician percy john
+      metin  : heawood
+      duyulan: haywood
+  REPLACE  ...created a new clash
+      metin  : heawood
+      duyulan: haywood
+  REPLACE  ...in the same paper
+      metin  : heawood
+      duyulan: haywood
+  REPLACE  ...the danish mathematician julius
+      metin  : petersen
+      duyulan: peterson
+  REPLACE  ...the german mathematician heinrich
+      metin  : heesch
+      duyulan: hich
+  REPLACE  ...a country to its
+      metin  : neighbours
+      duyulan: neighbors
+  REPLACE  ...according to how many
+      metin  : neighbours
+      duyulan: neighbors
+  REPLACE  ...the configurations the list
+      metin  : heesch
+      duyulan: hich
+  REPLACE  ...the people who attended
+      metin  : heesch
+      duyulan: hich
+  REPLACE  ...s lectures was wolfgang
+      metin  : haken
+      duyulan: hacken
+  DELETE   ...america in the early
+      metin  : seventies
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...the university of illinois
+      metin  : haken
+      duyulan: hacken
+  REPLACE  ...and his colleague kenneth
+      metin  : appel
+      duyulan: apple
+  REPLACE  ...summer of appel and
+      metin  : haken
+      duyulan: hacken
+  REPLACE  ...haken announced their result
+      metin  : colours
+      duyulan: colors
+  REPLACE  ...each configuration every possible
+      metin  : colouring
+      duyulan: coloring
+  REPLACE  ...be rescued by swapping
+      metin  : colours
+      duyulan: colors
+  REPLACE  ...in the philosopher thomas
+      metin  : tymoczko
+      duyulan: timochko
+  DELETE   ...later in the mid
+      metin  : nineties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...answer came in georges
+      metin  : gonthier
+      duyulan: gontier
+  REPLACE  ...again and again with
+      metin  : gonthier
+      duyulan: gontier
+  REPLACE  ...question guthrie asked while
+      metin  : colouring
+      duyulan: coloring
+  INSERT   ...verified formally as wel
+      metin  : (yok)
+      duyulan: did
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: neuron balim
+
+metinde olup DUYULMAYAN: 29 kelime | duyulup metinde OLMAYAN: 27
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: science-2026-12-31.duyulan.txt

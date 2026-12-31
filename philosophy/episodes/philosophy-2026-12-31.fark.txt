@@ -1,0 +1,58 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2026-12-31.mp3
+
+beklenen 3977 kelime | duyulan 3980 kelime | eşleşme %99.4
+sayı ifadesi: metinde 120, duyulanda 101  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...we aer in the
+      metin  : artuqid
+      duyulan: artukid
+  REPLACE  ...the artuqid palace at
+      metin  : diyarbakır
+      duyulan: diyarbakir
+  REPLACE  ...was ismail ibn al
+      metin  : razzaz
+      duyulan: razaz
+  REPLACE  ...the service of the
+      metin  : artuqid
+      duyulan: artukid
+  REPLACE  ...for artificial intelligence research
+      metin  : then
+      duyulan: even
+  REPLACE  ...years at yale roger
+      metin  : schank
+      duyulan: schenk
+  REPLACE  ...man the rulebook the
+      metin  : papers
+      duyulan: numbers
+  REPLACE  ...and died in abu
+      metin  : nasr
+      duyulan: nasir
+  REPLACE  ...place the man in
+      metin  : searle
+      duyulan: cyril
+  REPLACE  ...fair ibn sina and
+      metin  : searle
+      duyulan: cyril
+  REPLACE  ...the same place for
+      metin  : searle
+      duyulan: cyril
+  REPLACE  ...independent of matter so
+      metin  : searle
+      duyulan: cyril
+  DELETE   ...brazil in the early
+      metin  : fifties
+      duyulan: (YOK — atlanmış)
+  DELETE   ...little late in the
+      metin  : twenties
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today s episode of
+      metin  : nöron felsefe
+      duyulan: noron felsife
+
+metinde olup DUYULMAYAN: 16 kelime | duyulup metinde OLMAYAN: 14
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: philosophy-2026-12-31.duyulan.txt

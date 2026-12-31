@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2026-12-31.mp3
+
+beklenen 2734 kelime | duyulan 2748 kelime | eşleşme %92.8
+sayı ifadesi: metinde 333, duyulanda 222  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...eylül
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...çıkamadı şili nin ortasında
+      metin  : and
+      duyulan: ant
+  REPLACE  ...and dağları nın eteklerinden
+      metin  : pasifiğe
+      duyulan: pasifi ye
+  REPLACE  ...yolların kenarında kerpiç evler
+      metin  : nyuble
+      duyulan: nüble
+  INSERT   ...denen bu bölgede eylül
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...bu bölgede eylül san
+      metin  : i gnasyo
+      duyulan: ignacio
+  REPLACE  ...erkek çocuk doğdu adını
+      metin  : viktor lidyo
+      duyulan: victor lidio
+  REPLACE  ...geçim alırdı annesi amanda
+      metin  : martines
+      duyulan: martinez
+  REPLACE  ...ailenin asıl direğiydi damarlarında
+      metin  : mapuçe
+      duyulan: mapuca
+  REPLACE  ...şarkıları söyleyenlerden de amanda
+      metin  : ydı viktor
+      duyulan: idi victor
+  REPLACE  ...konservatuvarda değil mutfakta tarlada
+      metin  : yas
+      duyulan: yaz
+  REPLACE  ...söylenirdi acı çekiyorsa da
+      metin  : viktor
+      duyulan: victor
+  REPLACE  ...aile santiago nun güneyindeki
+      metin  : lonken
+      duyulan: lonquén
+  REPLACE  ...erken yaşta tarlaya girdi
+      metin  : viktor
+      duyulan: victor
+  REPLACE  ...satıyordu çocuklar okula gidebildi
+      metin  : viktor
+      duyulan: victor
+  REPLACE  ...hala evdeydi sonra o
+      metin  : direk
+      duyulan: direkt
+  REPLACE  ...sonra o direk yıkıldı
+      metin  : viktor
+      duyulan: victor
+  REPLACE  ...yıkıldı viktor yaşındayken amanda
+      metin  : martines
+      duyulan: martinez
+  REPLACE  ...kaldı orada kilize müziğini
+      metin  : gregoryen
+      duyulan: gregorian
+  REPLACE  ...yerden çıkageldi askerlikten dönen
+      metin  : viktor
+      duyulan: victor
+  REPLACE  ...kez büyük sahneyi tattı
+      metin  : karl
+      duyulan: carl
+  INSERT   ...sessizliği kullanmayı öğrendi ve
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kendi oyunlarını sahnelemeye başladı
+      metin  : alehandro siveking
+      duyulan: alejandro sveking
+  REPLACE  ...siveking in animas de
+      metin  : dia klaro
+      duyulan: diaglaro
+  REPLACE  ...taşıyordu ve bu dünyayı
+      metin  : viktor
+      duyulan: victor
+  REPLACE  ...övgü aldı ödüller kazandı
+      metin  : altmışlarda
+      duyulan: larda
+  REPLACE  ...hayatına önemli insan girdi
+      metin  : joan
+      duyulan: john
+  REPLACE  ...dı londra doğumlu dansçıydı
+      metin  : joan
+      duyulan: john
+  REPLACE  ...ediyor dans dersleri veriyordu
+      metin  : viktor
+      duyulan: victor
+  REPLACE  ...viktor la üniversitede tanıştılar
+      metin  : joan
+      duyulan: john
+  REPLACE  ...evlendiler ve kızları oldu
+      metin  : viktor
+      duyulan: victor
+  REPLACE  ...annesinin adını verdi amanda
+      metin  : joan
+      duyulan: john
+  INSERT   ...müzikle değil bilinçli arayışla
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...tutmuş ezgileri sahneye taşıyordu
+      metin  : viktor
+      duyulan: victor
+  REPLACE  ...bu çevrede violeta parra
+      metin  : yla
+      duyulan: ile
+  REPLACE  ...binlerce türkü toplayan sanatçıydı
+      metin  : viktor
+      duyulan: victor
+  REPLACE  ...kendi sesini aramaya cesaretlendirdi
+      metin  : viktor
+      duyulan: victor
+  REPLACE  ...ilk şarkılarını yazmaya başladı
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...nın çocukları isabel ve
+      metin  : anhel
+      duyulan: angel
+  REPLACE  ...anhel mekan açtılar adı
+      metin  : penya
+      duyulan: pena
+  ... ve 88 fark daha
+
+metinde olup DUYULMAYAN: 128 kelime | duyulup metinde OLMAYAN: 155
+bölme/birleşme farkı (hata değil, elendi): 35
+
+duyulan metin: biyografi-2026-12-31.duyulan.txt
