@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2027-01-01.mp3
+
+beklenen 2793 kelime | duyulan 2787 kelime | eşleşme %95.1
+sayı ifadesi: metinde 357, duyulanda 270  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...ölüm tarihini bekliyordu kurtarıcıları
+      metin  : kilometer
+      duyulan: km
+  REPLACE  ...sıra siyah mercedes in
+      metin  : pistte
+      duyulan: piste
+  DELETE   ...geniş gövdeli yeni airbus
+      metin  : aüç
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...bagajlarında silah ve el
+      metin  : bombasıyla
+      duyulan: bombası ile
+  REPLACE  ...mürettebat vardır kaptan pilot
+      metin  : mişel bakos
+      duyulan: michel bacos
+  REPLACE  ...koltuklarından kalkar i kisi
+      metin  : alman dır
+      duyulan: almanda
+  REPLACE  ...devrimci hücreler in üyeleri
+      metin  : vilfrid
+      duyulan: wilfried
+  REPLACE  ...üyeleri vilfrid böze ile
+      metin  : brijit kulman
+      duyulan: brigitte kullman
+  REPLACE  ...militanlardır böze kokpite girer
+      metin  : kulman
+      duyulan: kullman
+  REPLACE  ...şafak sökmeden önce airbus
+      metin  : viktorya
+      duyulan: victoria
+  REPLACE  ...beri devlet başkanı i
+      metin  : di
+      duyulan: ddi
+  INSERT   ...rozetini gururla takmıştı ama
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...gün içinde en az
+      metin  : ek silahlı
+      duyulan: eksilahlı militant
+  REPLACE  ...sunar ama çevresindeki uganda
+      metin  : askerleri ile
+      duyulan: askerleriyle
+  DELETE   ...yankı taşır rehineler arasında
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...bunlardan kolundaki kamp numarasını
+      metin  : vilfrid
+      duyulan: wilfried
+  REPLACE  ...serbestçe gidebileceklerini söyler kaptan
+      metin  : mişel
+      duyulan: michel
+  INSERT   ...açıklar başka türlüsünü düşünmemiştir
+      metin  : (yok)
+      duyulan: don
+  REPLACE  ...de başbakan i zak
+      metin  : rabin in
+      duyulan: rabbinin
+  REPLACE  ...seçeneğin araştırılmasında ısrar eder
+      metin  : rabin
+      duyulan: rabbin
+  REPLACE  ...rabin ize temkinlidir uganda
+      metin  : kilometer
+      duyulan: km
+  REPLACE  ...srail şirketi inşa etmiştir
+      metin  : solel boneh
+      duyulan: sol el bone
+  REPLACE  ...yla iyi ilişkilerin sürdüğü
+      metin  : altmışlarda
+      duyulan: larda
+  REPLACE  ...savaş uçakları sovyet yapımı
+      metin  : mig ler
+      duyulan: mikler
+  DELETE   ...hatları yavaş yavaş belirir
+      metin  : c
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ye taşıyacak mesafe yaklaşık
+      metin  : kilometredir
+      duyulan: km dir
+  REPLACE  ...srail de büyümüş harvard
+      metin  : da
+      duyulan: ta
+  REPLACE  ...satırlar vardır entebbe deki
+      metin  : terminal
+      duyulan: terminel
+  REPLACE  ...dayanır uganda askerleri i
+      metin  : di
+      duyulan: ddi
+  REPLACE  ...amin in siyah mercedes
+      metin  : le
+      duyulan: ile
+  REPLACE  ...gelir operasyonun adı yıldırım
+      metin  : harekatı dır herküllerin
+      duyulan: harekatıdır herkullerin
+  REPLACE  ...kabul etmiştir operasyondan sonra
+      metin  : herküllerin
+      duyulan: herkullerin
+  REPLACE  ...boğuşur bazıları uyumaya çalışır
+      metin  : herküller
+      duyulan: herkuller
+  INSERT   ...temmuz gecesi yerel saatle
+      metin  : (yok)
+      duyulan: ü
+  REPLACE  ...terminale doğru ilerler i
+      metin  : çeride
+      duyulan: çerde
+  REPLACE  ...mercedes ini beyaz mercedes
+      metin  : le
+      duyulan: ile
+  REPLACE  ...sürmez kaçıranların salondakileri öldürülür
+      metin  : vilfrid
+      duyulan: wilfrid
+  REPLACE  ...öldürülür vilfrid böze de
+      metin  : brijit kulman
+      duyulan: brigitte kullman
+  INSERT   ...ve kaosun bedeli ağırdır
+      metin  : (yok)
+      duyulan: doğun
+  REPLACE  ...kaosun bedeli ağırdır yaşındaki
+      metin  : jan jak maymoni
+      duyulan: john jack maimone
+  ... ve 37 fark daha
+
+metinde olup DUYULMAYAN: 93 kelime | duyulup metinde OLMAYAN: 89
+bölme/birleşme farkı (hata değil, elendi): 29
+
+duyulan metin: tarih-2027-01-01.duyulan.txt

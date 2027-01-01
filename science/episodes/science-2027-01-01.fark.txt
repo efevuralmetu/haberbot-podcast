@@ -1,0 +1,40 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2027-01-01.mp3
+
+beklenen 2758 kelime | duyulan 2758 kelime | eşleşme %99.6
+sayı ifadesi: metinde 102, duyulanda 80  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...released in turkey as
+      metin  : orman çetesi
+      duyulan: ormancetesi
+  REPLACE  ...and don t understand
+      metin  : and
+      duyulan: then
+  REPLACE  ...of calgary and elizabeth
+      metin  : macdonald
+      duyulan: mcdonald
+  REPLACE  ...and drawing their observations
+      metin  : macdonald
+      duyulan: mcdonald
+  REPLACE  ...auroras scientists called them
+      metin  : subauroral
+      duyulan: suboral
+  INSERT   ...raining down from space
+      metin  : (yok)
+      duyulan: bea
+  DELETE   ...single sharp line at
+      metin  : point
+      duyulan: (YOK — atlanmış)
+  DELETE   ...steve at roughly to
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...today s episode of
+      metin  : nöron bilim
+      duyulan: noron billim
+
+metinde olup DUYULMAYAN: 10 kelime | duyulup metinde OLMAYAN: 8
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: science-2027-01-01.duyulan.txt

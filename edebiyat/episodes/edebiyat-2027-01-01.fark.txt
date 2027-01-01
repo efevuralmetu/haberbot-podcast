@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: edebiyat-2027-01-01.mp3
+
+beklenen 1925 kelime | duyulan 1952 kelime | eşleşme %93.4
+sayı ifadesi: metinde 325, duyulanda 209  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...kitabın kağıtlarında yaşıyordu ve
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...sızan ateş ahşap kaplamalara
+      metin  : sıçrıyor
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yerden toplamıştı orta çağ
+      metin  : vakayinameleri
+      duyulan: vakainameleri
+  REPLACE  ...haliyle yani eski i
+      metin  : ngilizceyle
+      duyulan: ngilizce ile
+  INSERT   ...metinler torunu bu koleksiyonu
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...taşınmış sonunda geçici olarak
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...e yazdığı varsayılan mektup
+      metin  : judith
+      duyulan: cudit
+  REPLACE  ...sıkışmış dizelik şiir bugün
+      metin  : beyovulf
+      duyulan: beowulf
+  REPLACE  ...gecelik entarisi ve koca
+      metin  : peruğuyla
+      duyulan: peru yla
+  REPLACE  ...parlamentoya sunulan rapora göer
+      metin  : koleksiyondaki
+      duyulan: koleksyondaki
+  REPLACE  ...bile bugün bizi ürpertiyor
+      metin  : beyovulf
+      duyulan: beowulf
+  REPLACE  ...ürpertiyor beyovulf eski i
+      metin  : ngilizceyle
+      duyulan: ngilizce ile
+  DELETE   ...tek el yazması var
+      metin  : bu
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...da geçiyor danimarka kralı
+      metin  : hrotgar
+      duyulan: hurotgar
+  REPLACE  ...svecin güneyinde yaşadığı düşünülen
+      metin  : geat
+      duyulan: geyhat
+  REPLACE  ...halkından genç savaşçı geliyor
+      metin  : beyovulf
+      duyulan: beowulf
+  REPLACE  ...savaşçı geliyor beyovulf grendel
+      metin  : le
+      duyulan: ile
+  REPLACE  ...kralı olmuşken son kez
+      metin  : ejderhayla
+      duyulan: ejderha ile
+  REPLACE  ...vardı elyazmasının ilk sayfasında
+      metin  : laurence nowel
+      duyulan: lawrence novel
+  REPLACE  ...ciltteki bu bölüme bugün
+      metin  : nowel elyazması
+      duyulan: novel el yazması
+  REPLACE  ...bugün nowel elyazması deniyor
+      metin  : nowel
+      duyulan: novel
+  INSERT   ...gerçekten kaydeden ilk kişi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...el yazmalarının kataloğunu hazırlayan
+      metin  : humfrey
+      duyulan: humphrey
+  REPLACE  ...latince notunda bu metni
+      metin  : beyovulf
+      duyulan: beowulf
+  REPLACE  ...sayfalar yıllarca korunmadan kaldı
+      metin  : cotton
+      duyulan: te coton
+  REPLACE  ...müzesi ne devredildi ama
+      metin  : beyovulf
+      duyulan: beowulf
+  REPLACE  ...i şte bu noktada
+      metin  : hikayeye
+      duyulan: hikaye
+  REPLACE  ...hikayeye beklenmedik giriyor grimur
+      metin  : yonsson
+      duyulan: jonsson
+  REPLACE  ...i zlanda da doğmuş
+      metin  : kopenhag da
+      duyulan: kopenhak ta
+  INSERT   ...danimarka tacına bağlıydı torkelin
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...daki arşivleri kütüphaneleri dolaştı
+      metin  : wanley
+      duyulan: vanley
+  INSERT   ...çekici av olamazdı torkelin
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...i ki yıl sonra
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...da aynıysa o harfin
+      metin  : seksenlerde
+      duyulan: lerde
+  REPLACE  ...demek bu önemli çünkü
+      metin  : seksenlerden
+      duyulan: lerden
+  INSERT   ...dağılmaya devam etti ancak
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...nin el yazmaları sorumlusu
+      metin  : frederic
+      duyulan: frederich
+  REPLACE  ...harfi ve kelimeyi taşıyor
+      metin  : beyovulf
+      duyulan: beowulf
+  REPLACE  ...ye düşmüş danimarka eseri
+      metin  : hrotgar
+      duyulan: protgar
+  REPLACE  ...eski i ngilizceydi kahramanı
+      metin  : geat ti
+      duyulan: g attı
+  ... ve 46 fark daha
+
+metinde olup DUYULMAYAN: 85 kelime | duyulup metinde OLMAYAN: 115
+bölme/birleşme farkı (hata değil, elendi): 19
+
+duyulan metin: edebiyat-2027-01-01.duyulan.txt

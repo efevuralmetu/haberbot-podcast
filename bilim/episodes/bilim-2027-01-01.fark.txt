@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2027-01-01.mp3
+
+beklenen 1916 kelime | duyulan 1917 kelime | eşleşme %96.4
+sayı ifadesi: metinde 195, duyulanda 165  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: kiki da
+  REPLACE  ...olduğunu tam olarak bilmiyoruz
+      metin  : kanada
+      duyulan: canada
+  REPLACE  ...bilmiyoruz kanada nın alberta
+      metin  : eyaletinde
+      duyulan: ialetinde
+  INSERT   ...paylaşıyor birbirlerine ipuçları veriyordu
+      metin  : (yok)
+      duyulan: ki
+  REPLACE  ...ad meselesini grup üyesi
+      metin  : chris ratzlaff
+      duyulan: kris ratslav
+  INSERT   ...oldukça beklenmedik öneriyle çözdü
+      metin  : (yok)
+      duyulan: kiki
+  REPLACE  ...takmak daha tanıdık kılar
+      metin  : ratzlaff
+      duyulan: ratslav
+  REPLACE  ...demeyi önerdi öneri tuttu
+      metin  : mor şeridin
+      duyulan: morsherid in
+  REPLACE  ...da aynı yıllarda aralandı
+      metin  : calgary
+      duyulan: jalgari
+  REPLACE  ...uçuş merkezi nden elizabeth
+      metin  : macdonald
+      duyulan: mcdonald
+  REPLACE  ...yararlanmaya önem veren araştırmacılardı
+      metin  : macdonald
+      duyulan: mcdonald
+  REPLACE  ...yurttaş bilimi projesinin kurucularındandı
+      metin  : calgary
+      duyulan: jalgari
+  REPLACE  ...buluşmada amatör fotoğrafçılar araştırmacılara
+      metin  : mor şeridin
+      duyulan: morsherid in
+  REPLACE  ...yani daha kuzeye odaklanmasıydı
+      metin  : steve
+      duyulan: stevie
+  REPLACE  ...katmanlarından parlıyordu artık elde
+      metin  : ad
+      duyulan: at
+  REPLACE  ...içinde gerçekte neler olup
+      metin  : bittiğiydi
+      duyulan: bittiydi
+  REPLACE  ...daha sıcaktı dahası yaklaşık
+      metin  : kilometer
+      duyulan: km
+  REPLACE  ...batıya doğru saniyede yaklaşık
+      metin  : kilometer
+      duyulan: km
+  REPLACE  ...dar ve çok hızlı
+      metin  : iyon
+      duyulan: ion
+  REPLACE  ...kutup ışığı bölgesinin görülen
+      metin  : iyon
+      duyulan: ion
+  INSERT   ...gösteriyordu bu ilk bulgular
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yeni bilim bu arada
+      metin  : şeridin
+      duyulan: sheridan
+  REPLACE  ...yıl calgary üniversitesi nden
+      metin  : bea gayardo lakur
+      duyulan: beya gayar dolakur
+  REPLACE  ...ışıklarının nasıl oluştuğunu hatırlayalım
+      metin  : güneş
+      duyulan: güneşten
+  REPLACE  ...incelediğinde bambaşka şey buldular
+      metin  : mor şeridin
+      duyulan: moer sheridan
+  REPLACE  ...keskin çizgilerden oluşmuyordu görünür
+      metin  : tayfın
+      duyulan: typh ın
+  REPLACE  ...daha da zorlaştırıyordu kesintisiz
+      metin  : tayf
+      duyulan: typh
+  REPLACE  ...hala açık duran kısmı
+      metin  : steve in
+      duyulan: steven
+  REPLACE  ...sıradan kutup ışığı gibi
+      metin  : yukarıdan
+      duyulan: yukardan
+  REPLACE  ...gibi yukarıdan yağan elektronlarla
+      metin  : oluştuğuydu
+      duyulan: oluştuydu
+  REPLACE  ...daha alçakta yaklaşık ila
+      metin  : kilometer
+      duyulan: km
+  REPLACE  ...yoğun parçacık yağmuruna bağlanamıyorlar
+      metin  : kaliforniya
+      duyulan: california
+  REPLACE  ...aday olarak düşünmek gerekiyor
+      metin  : mor şeridin
+      duyulan: mooer sheridan
+  REPLACE  ...ve molekülleri olağanüstü ısıtıyor
+      metin  : ısınan
+      duyulan: isınan
+  REPLACE  ...kesintisiz tayf üretebildiği için
+      metin  : steve in
+      duyulan: steven
+  REPLACE  ...dünya nın üst atmosferi
+      metin  : uzay ile
+      duyulan: uzayla
+  REPLACE  ...sızarken koşullar belli eşiği
+      metin  : aştığında
+      duyulan: açtığında
+  REPLACE  ...fark edenler ilk fotoğraflayanlar
+      metin  : ad
+      duyulan: at
+  REPLACE  ...bilinmeyene karşı takındığı o
+      metin  : sade
+      duyulan: sadece
+  REPLACE  ...ne olduğunu bilmediğin şeye
+      metin  : ad
+      duyulan: at
+  ... ve 2 fark daha
+
+metinde olup DUYULMAYAN: 47 kelime | duyulup metinde OLMAYAN: 55
+bölme/birleşme farkı (hata değil, elendi): 12
+
+duyulan metin: bilim-2027-01-01.duyulan.txt

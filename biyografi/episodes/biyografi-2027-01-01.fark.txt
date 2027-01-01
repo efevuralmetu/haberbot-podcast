@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2027-01-01.mp3
+
+beklenen 3056 kelime | duyulan 3097 kelime | eşleşme %95.3
+sayı ifadesi: metinde 588, duyulanda 317  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...izinsiz uçuş cezası bekliyordu
+      metin  : vecihi
+      duyulan: veccihi
+  REPLACE  ...ikmal yollarını not etmek
+      metin  : ön
+      duyulan: ötön
+  REPLACE  ...kumandada yaşında pilot var
+      metin  : vecihi
+      duyulan: veccihi
+  REPLACE  ...bütün yük pilota kalıyor
+      metin  : vecihi
+      duyulan: veccihi
+  REPLACE  ...hava zaferi olarak geçer
+      metin  : vecihi
+      duyulan: veccihi
+  REPLACE  ...gümrükte çalışan memurdu ve
+      metin  : vecihi
+      duyulan: veccihi
+  REPLACE  ...sonra üsküdar da büyüttü
+      metin  : vecihi
+      duyulan: veccihi
+  REPLACE  ...ali bey bacağını kaybetti
+      metin  : vecihi
+      duyulan: veccihi
+  REPLACE  ...dek soğutacak kazaydı bu
+      metin  : vecihi
+      duyulan: veccihi
+  INSERT   ...pilotluk eğitimine başladı mayıs
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...sadece gün sonra ekim
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...burada yaklaşık ay kaldı
+      metin  : (yok)
+      duyulan: nin
+  DELETE   ...yollarında yürüyerek osmanlı hatlarına
+      metin  : ulaştı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...şehrin hava savunmasıyla görevli
+      metin  : bölüğe
+      duyulan: bölüye
+  REPLACE  ...ayakta kaldı yazında vecihi
+      metin  : uşak ta konuşlu
+      duyulan: uşakta konuştu
+  INSERT   ...küçük hava birliğine katıldı
+      metin  : (yok)
+      duyulan: doğun
+  INSERT   ...hava birliğine katıldı ağustos
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...bez kanatları kolayca delebiliyordu
+      metin  : (yok)
+      duyulan: doron
+  INSERT   ...kanatları kolayca delebiliyordu ocak
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...görebilen gözünden uçağıydı eylül
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...gözlemci teğmen basri bey
+      metin  : le
+      duyulan: ile
+  INSERT   ...da ileri meydanlara taşındı
+      metin  : (yok)
+      duyulan: doğun
+  INSERT   ...ileri meydanlara taşındı eylül
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...indi o gün meydanı
+      metin  : fiilen
+      duyulan: filen
+  REPLACE  ...uçakların onarıldığı atölye kurulmuştu
+      metin  : vecihi
+      duyulan: veccihi
+  REPLACE  ...kullanıldı ne varsa o
+      metin  : vecihi
+      duyulan: veccihi
+  REPLACE  ...parça kurdular uçağın adı
+      metin  : vecihi k vi
+      duyulan: veccihi kvt
+  INSERT   ...saatte kilometreyi aşabilecekti yapımı
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...sonra saat sularında vecihi
+      metin  : k vi nın
+      duyulan: kavidi nin
+  INSERT   ...ülke çapında anıldı ama
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...subay artık sivildi vecihi
+      metin  : k vi nın
+      duyulan: kavetiğinin
+  INSERT   ...baş deneme pilotu oldu
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...deneme pilotu oldu ankara
+      metin  : ile
+      duyulan: yla
+  INSERT   ...çıkan anlaşmazlıklar yüzünden fabrika
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...yapıyordu yeni uçağı vecihi
+      metin  : xiv
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...trene yükletip çekoslovakya nın
+      metin  : başkenti prag
+      duyulan: başkentiyi prague
+  REPLACE  ...başkenti prag a gönderdi
+      metin  : prag
+      duyulan: prague
+  INSERT   ...uçuş testleri yapıldı nisan
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...testleri yapıldı nisan vecihi
+      metin  : xiv
+      duyulan: (YOK — atlanmış)
+  ... ve 49 fark daha
+
+metinde olup DUYULMAYAN: 66 kelime | duyulup metinde OLMAYAN: 106
+bölme/birleşme farkı (hata değil, elendi): 39
+
+duyulan metin: biyografi-2027-01-01.duyulan.txt

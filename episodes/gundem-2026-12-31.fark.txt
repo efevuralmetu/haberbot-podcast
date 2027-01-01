@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2026-12-31.mp3
+
+beklenen 1282 kelime | duyulan 1293 kelime | eşleşme %94.3
+sayı ifadesi: metinde 213, duyulanda 118  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...görüşmelerini ocak ayında abu
+      metin  : dabi
+      duyulan: dhabi
+  REPLACE  ...ve kapsamlı çözüm istediğini
+      metin  : yineledi
+      duyulan: yeniledi
+  REPLACE  ...birleşik arap emirlikleri nin
+      metin  : arabuluculuğuyla
+      duyulan: ara buluculuğuyla er
+  REPLACE  ...ve kasım da abu
+      metin  : dabi
+      duyulan: dhabi
+  REPLACE  ...gecesi başkent havana nın
+      metin  : kazablanka
+      duyulan: tablanka
+  REPLACE  ...nın kazablanka semtindeki askeri
+      metin  : tersaneyi
+      duyulan: tershaneyi
+  INSERT   ...çıktığını aktardı bu saldırı
+      metin  : (yok)
+      duyulan: deki
+  REPLACE  ...görülüyor ada yıldır süren
+      metin  : yakıt ablukası
+      duyulan: yakı tablokası
+  REPLACE  ...nın bm büyükelçisi ernesto
+      metin  : soberón guzmán
+      duyulan: soberon guzman
+  REPLACE  ...söyledi abd büyükelçisi mike
+      metin  : waltz
+      duyulan: walt
+  REPLACE  ...savundu bm genel sekreteri
+      metin  : antónio
+      duyulan: antonio
+  REPLACE  ...küba dışişleri bakanı bruno
+      metin  : rodrigez
+      duyulan: rodriguez
+  REPLACE  ...ama aynı zamanda havana
+      metin  : ile
+      duyulan: yla
+  REPLACE  ...iyi görüşmeler yürüttüklerini belirtti
+      metin  : cbs
+      duyulan: gbs
+  REPLACE  ...yürüttüklerini belirtti cbs kanalının
+      metin  : yetkiliye
+      duyulan: yetkiliğe
+  REPLACE  ...yalnızca yapay zekaya bırakamayacak
+      metin  : abd
+      duyulan: pabd
+  REPLACE  ...da twin metals şirketinin
+      metin  : superior
+      duyulan: süperyor
+  REPLACE  ...metals şirketinin superior ulusal
+      metin  : ormanı ndaki
+      duyulan: ormanındaki i ki
+  REPLACE  ...dan alınan cevapların sayısının
+      metin  : mikroskobik
+      duyulan: mikroskopik
+  INSERT   ...spacex hisseleri işlem sırasında
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...ve halihazırda kullanıma açık
+      metin  : ceminay hydrogen
+      duyulan: gemini hidrojen
+  REPLACE  ...açık ceminay hydrogen ile
+      metin  : ceminay carbon
+      duyulan: gemini karbon
+  REPLACE  ...ait kodları ele geçirdi
+      metin  : alphabet
+      duyulan: alfabet
+  REPLACE  ...tasarımlarını doğrudan etkileyecek yapay
+      metin  : zekayla
+      duyulan: zeka ile
+  REPLACE  ...yüksek mahkemesi yargılamalarda yapay
+      metin  : zekayla
+      duyulan: zeka ile
+  REPLACE  ...güvenceler getirdi hindistan da
+      metin  : delhi
+      duyulan: deli
+  REPLACE  ...yüksek mahkemesi de yapay
+      metin  : zekayla
+      duyulan: zeka ile
+  REPLACE  ...üste gün değer kaybetti
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...kapattı dow jones yaklaşık
+      metin  : gerileyerek
+      duyulan: gerilerek
+  REPLACE  ...düştü nasdaq da kaybetti
+      metin  : düşüşte
+      duyulan: düşüş de
+  REPLACE  ...piyasalar üzerinde baskı oluşturdu
+      metin  : esenpi
+      duyulan: s p
+  INSERT   ...türü ham petrolün varili
+      metin  : (yok)
+      duyulan: den
+  DELETE   ...varili fazla değer kaybederek
+      metin  : dolar
+      duyulan: (YOK — atlanmış)
+  DELETE   ...geriledi yurt içi piyasalarda
+      metin  : dolar lira
+      duyulan: (YOK — atlanmış)
+  INSERT   ...son toplantısında politika faizini
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...aylık liraya çıkarıldı türk
+      metin  : i ş
+      duyulan: a iş
+  INSERT   ...etmişti motorlu taşıtlar vergisi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kurultay ın iptaline ilişkin
+      metin  : temyiz
+      duyulan: temiz
+  REPLACE  ...iptaline ilişkin temyiz başvurusunu
+      metin  : dörde
+      duyulan: e
+  REPLACE  ...parti yönetiminin eylül ayında
+      metin  : temyizden
+      duyulan: temizden
+  ... ve 8 fark daha
+
+metinde olup DUYULMAYAN: 47 kelime | duyulup metinde OLMAYAN: 62
+bölme/birleşme farkı (hata değil, elendi): 12
+
+duyulan metin: gundem-2026-12-31.duyulan.txt

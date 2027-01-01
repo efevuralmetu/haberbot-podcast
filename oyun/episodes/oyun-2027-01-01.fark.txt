@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2027-01-01.mp3
+
+beklenen 1615 kelime | duyulan 1631 kelime | eşleşme %94.4
+sayı ifadesi: metinde 234, duyulanda 165  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...olan alım satım bugün
+      metin  : serbestti
+      duyulan: serbesti
+  REPLACE  ...steepler adlı bilgisayar şirketiydi
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...ailesi için neredeyze ulaşılamaz
+      metin  : lükstü
+      duyulan: lüksdü
+  REPLACE  ...ürünü bulan kişi viktor
+      metin  : savyuk
+      duyulan: saviuk
+  REPLACE  ...kişi viktor savyuk tu
+      metin  : savyuğun
+      duyulan: saviuk un
+  REPLACE  ...vardı ne de satış
+      metin  : ağı
+      duyulan: ağa
+  REPLACE  ...aile için bilinmeyen şeydi
+      metin  : savyuğun
+      duyulan: saviuk un
+  INSERT   ...parçasını açıklamak gerekiyor nintendo
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...çapında dev başarıya dönüştü
+      metin  : seksenlerin
+      duyulan: lerin
+  REPLACE  ...üretmeye başlamıştı bu kopyalar
+      metin  : lisanssızdı
+      duyulan: lisansızdı
+  REPLACE  ...ve fiyatının çok satılabiliyordu
+      metin  : steepler
+      duyulan: stapler
+  INSERT   ...çok satılabiliyordu steepler eylül
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ayrı bölüm kurdu ve
+      metin  : savyuk
+      duyulan: saviuk
+  REPLACE  ...ürünü tayvan da üretilen
+      metin  : micro genius
+      duyulan: mikrogenius
+  REPLACE  ...rusya ya yeni adla
+      metin  : dendy
+      duyulan: dendi
+  REPLACE  ...dendy adıyla girdi sonradan
+      metin  : dendy classic
+      duyulan: dendi klasik
+  INSERT   ...yapısıyla tanıdık famicom kopyasıydı
+      metin  : (yok)
+      duyulan: i ki
+  REPLACE  ...ve zarif adam anlamındaki
+      metin  : sözcüğü
+      duyulan: sözcüyü
+  INSERT   ...çıkıp dönemin adına dönüşecekti
+      metin  : (yok)
+      duyulan: nin
+  REPLACE  ...dönemin adına dönüşecekti sonunda
+      metin  : dendy
+      duyulan: dendi
+  REPLACE  ...bu sahne henüz başlangıçtı
+      metin  : steepler ın
+      duyulan: staplerin
+  REPLACE  ...gelişigüzel dizilmiş ürünler olarak
+      metin  : steepler
+      duyulan: stapler
+  REPLACE  ...gerekiyordu o fil oldu
+      metin  : dendy
+      duyulan: dendi
+  INSERT   ...artık yerli karakteer sahipti
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...daha sade model çıkardı
+      metin  : dendy
+      duyulan: dendi
+  REPLACE  ...kullanımı ve düşen fiyatıyla
+      metin  : dendy
+      duyulan: dendi
+  INSERT   ...yanındaki evleer girdi nisan
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...evleer girdi nisan gelindiğinde
+      metin  : steepler
+      duyulan: stapler
+  REPLACE  ...rubleye ulaşmıştı şirket satış
+      metin  : ağını
+      duyulan: anı
+  REPLACE  ...ve ardından başka şehirlerde
+      metin  : dendy
+      duyulan: dendi
+  REPLACE  ...karar vermeye çalışan babalar
+      metin  : dendy
+      duyulan: dendi
+  INSERT   ...ama elle tutulur örneğiydi
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...gelindiğinde tablo baş döndürücüydü
+      metin  : steepler dendy
+      duyulan: stapler dendi
+  REPLACE  ...rusya daki oyun pazarının
+      metin  : yetmişinden
+      duyulan: inden
+  REPLACE  ...olursa olsun şurası açıktı
+      metin  : dendy
+      duyulan: dendi
+  REPLACE  ...adıyla seslenildiği gibi ama
+      metin  : steepler ın
+      duyulan: stapler in
+  INSERT   ...televizyon programını yapmak eylül
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...programını yapmak eylül kanalında
+      metin  : dendy
+      duyulan: dendi
+  REPLACE  ...dendy novaya realnost yani
+      metin  : dendy
+      duyulan: dendi
+  ... ve 35 fark daha
+
+metinde olup DUYULMAYAN: 74 kelime | duyulup metinde OLMAYAN: 92
+bölme/birleşme farkı (hata değil, elendi): 5
+
+duyulan metin: oyun-2027-01-01.duyulan.txt

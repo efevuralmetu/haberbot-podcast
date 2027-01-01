@@ -1,0 +1,82 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2027-01-01.mp3
+
+beklenen 3914 kelime | duyulan 3914 kelime | eşleşme %99.2
+sayı ifadesi: metinde 133, duyulanda 116  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...has learned by heart
+      metin  : since
+      duyulan: this
+  REPLACE  ...monastic settlement known as
+      metin  : kellia
+      duyulan: kelia
+  REPLACE  ...the monk evagrius describes
+      metin  : is
+      duyulan: as
+  REPLACE  ...into turkish kasal and
+      metin  : ajz kasal
+      duyulan: ajezah kal
+  REPLACE  ...and the spirit unwilling
+      metin  : ajz
+      duyulan: ajez
+  REPLACE  ...a very subtle distinction
+      metin  : ajz
+      duyulan: ajez
+  REPLACE  ...point this subject is
+      metin  : tawakkul tawakkul
+      duyulan: tawakkal tawakkal
+  REPLACE  ...god in other words
+      metin  : tawakkul
+      duyulan: tawakkal
+  REPLACE  ...the book of his
+      metin  : ihya
+      duyulan: eia
+  REPLACE  ...his ihya devoted to
+      metin  : tawakkul
+      duyulan: tawakkol
+  REPLACE  ...the age le droit
+      metin  : à la paresse
+      duyulan: le paris
+  REPLACE  ...a kind of madness
+      metin  : machines
+      duyulan: workers
+  REPLACE  ...oblomov its hero ilya
+      metin  : ilyich
+      duyulan: ilya
+  REPLACE  ...a nobleman living in
+      metin  : saint
+      duyulan: st
+  REPLACE  ...oblomov his childhood friend
+      metin  : stolz
+      duyulan: stoltz
+  REPLACE  ...forever chasing after business
+      metin  : stolz
+      duyulan: stoltz
+  REPLACE  ...published the critic nikolai
+      metin  : dobrolyubov
+      duyulan: dobrolubov
+  REPLACE  ...gentleness he looks at
+      metin  : stolz
+      duyulan: stoltz
+  REPLACE  ...curious triangle forms between
+      metin  : lafargue
+      duyulan: lefargue
+  REPLACE  ...lafargue russel and oblomov
+      metin  : lafargue
+      duyulan: lefargue
+  REPLACE  ...a dressing gown in
+      metin  : saint
+      duyulan: st
+  REPLACE  ...laziness means respecting the
+      metin  : body s
+      duyulan: bodies
+  REPLACE  ...today s episode of
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 28 kelime | duyulup metinde OLMAYAN: 26
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: philosophy-2027-01-01.duyulan.txt

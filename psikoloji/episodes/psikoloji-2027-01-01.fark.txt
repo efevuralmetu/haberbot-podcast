@@ -1,0 +1,55 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2027-01-01.mp3
+
+beklenen 1495 kelime | duyulan 1497 kelime | eşleşme %98.9
+sayı ifadesi: metinde 160, duyulanda 143  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...uzatmıyordu arananların neredeyze yarısı
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...kaldı yani kişiden yalnızca
+      metin  : dördü
+      duyulan: ü
+  INSERT   ...yanıtlamış olanlarda bu oran
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...şey sorulmadığında kişiden ancak
+      metin  : dördü
+      duyulan: ü
+  REPLACE  ...çok durduğu açıklama tutarlılık
+      metin  : ihtiyacıyla
+      duyulan: ihtiyacı ile
+  INSERT   ...kendimize sorsak ne olur
+      metin  : (yok)
+      duyulan: kiki
+  REPLACE  ...sorsak ne olur yılında
+      metin  : i linoy üniversitesi nde
+      duyulan: illinois üniversitesinde
+  REPLACE  ...senay dolores albarasin ve
+      metin  : kenci noguçi
+      duyulan: kenji noguchi
+  REPLACE  ...anlamlı kelimeler türetmeleri istendi
+      metin  : sonuç
+      duyulan: son
+  REPLACE  ...verirsiniz ve cevabı veren
+      metin  : sizseniz
+      duyulan: sizsiniz
+  REPLACE  ...cevap onlarındı sonrasında gelen
+      metin  : davranış da
+      duyulan: davranışta
+  INSERT   ...bu akşam telefonu saat
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...çoğu zaman cevabı evettir
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...verdiğim sözü tutacak mıyım
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 14 kelime | duyulup metinde OLMAYAN: 17
+bölme/birleşme farkı (hata değil, elendi): 1
+
+duyulan metin: psikoloji-2027-01-01.duyulan.txt

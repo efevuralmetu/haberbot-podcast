@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2027-01-01.mp3
+
+beklenen 1943 kelime | duyulan 1919 kelime | eşleşme %93.0
+sayı ifadesi: metinde 180, duyulanda 147  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  DELETE   ...düzlük yeniden suya gömülüyor
+      metin  : i ki
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...deniz suyu ile kuzeydeki
+      metin  : nehirlerin
+      duyulan: nehrin
+  REPLACE  ...döner yerliler bu düzlüğe
+      metin  : rann
+      duyulan: ran
+  REPLACE  ...pakistan sınırına dayanan büyük
+      metin  : rann
+      duyulan: ran
+  REPLACE  ...rann doğuda ize küçük
+      metin  : rann
+      duyulan: ran
+  REPLACE  ...kalan kuç hindistan ın
+      metin  : gucarat
+      duyulan: gujarat
+  REPLACE  ...çevrilidir dolunay gecelerinde büyük
+      metin  : rann ın
+      duyulan: ranın
+  REPLACE  ...kış kurulan çadır kenti
+      metin  : rann
+      duyulan: ran
+  REPLACE  ...surlarla çevrili kasaba durur
+      metin  : lakpat
+      duyulan: lakhpat
+  REPLACE  ...ettiğiniz şey sessizliktir yaklaşık
+      metin  : kilometer
+      duyulan: km
+  REPLACE  ...kuç un güçlü komutanı
+      metin  : fateh
+      duyulan: fatih
+  REPLACE  ...kuç u yöneten rao
+      metin  : lakpatci den
+      duyulan: lakhpatçı dan
+  REPLACE  ...dolaşıyor oysa zamanlar burası
+      metin  : sind
+      duyulan: sint
+  REPLACE  ...zamanlar burası sind ile
+      metin  : gucarat
+      duyulan: gujarat
+  REPLACE  ...anlatılan eski söze göer
+      metin  : lakhpadın
+      duyulan: lakhpat ın
+  INSERT   ...iyi anlatır sonra haziran
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...sarsıldı büyük kuç depremi
+      metin  : rann ın
+      duyulan: rao nun
+  REPLACE  ...yapmamıştı set nehir suyunun
+      metin  : lakhpada
+      duyulan: lakhpat a
+  REPLACE  ...yavaş yavaş boşaldı bugün
+      metin  : lakpat
+      duyulan: lakhpat
+  INSERT   ...yazmaları saklanıyor özenli restorasyonu
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...oyulmuş ince işçiliğiyle pir
+      metin  : gavs
+      duyulan: gavz
+  REPLACE  ...işçiliğiyle pir gavs muhammed
+      metin  : ın
+      duyulan: in
+  REPLACE  ...öğrenmiş insanların hikayesidir küçük
+      metin  : rann da
+      duyulan: randa
+  REPLACE  ...ortasına doğru yola çıkar
+      metin  : agariyalardır
+      duyulan: agaryalardır
+  REPLACE  ...yaklaşık ay sürecek çalışma
+      metin  : mevsimi
+      duyulan: mevsimli
+  REPLACE  ...önce yeer kuyu kazılır
+      metin  : rann ın
+      duyulan: rağ nın
+  REPLACE  ...su pompayla çekilir ve
+      metin  : toprağı
+      duyulan: toprağa
+  REPLACE  ...yüzeyinden yansıyarak gözleri yorar
+      metin  : agariyalar
+      duyulan: agaryalar
+  REPLACE  ...tan çıkar ve küçük
+      metin  : rann ın
+      duyulan: ranın
+  REPLACE  ...sağlayanlar genellikle üretenler değildir
+      metin  : agariya
+      duyulan: agaria
+  REPLACE  ...toprak meselesi çözülmedi küçük
+      metin  : rann ın
+      duyulan: ranın
+  INSERT   ...rann ın büyük bölümü
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...kulübeler ve kuyular yeniden
+      metin  : deniz
+      duyulan: denizaltında
+  REPLACE  ...her şeye yeniden başlanır
+      metin  : kuç un
+      duyulan: küçün
+  REPLACE  ...un öbür ucunda büyük
+      metin  : rann ın
+      duyulan: ranın
+  REPLACE  ...çayırlarından sayılan bu düzlük
+      metin  : rann ın
+      duyulan: ranın
+  REPLACE  ...toprağının kenarında mevsimlik yağmurlarla
+      metin  : yeşeren
+      duyulan: yaşaran
+  REPLACE  ...yeşeren otlaktır burada yaşayan
+      metin  : maldhariler
+      duyulan: maldariler
+  REPLACE  ...sürülerini bu otlarla besliyor
+      metin  : cat
+      duyulan: çet
+  REPLACE  ...mutva gibi topluluklar çoğunlukla
+      metin  : sind den
+      duyulan: sint
+  ... ve 47 fark daha
+
+metinde olup DUYULMAYAN: 108 kelime | duyulup metinde OLMAYAN: 100
+bölme/birleşme farkı (hata değil, elendi): 21
+
+duyulan metin: seyahat-2027-01-01.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2027-01-01.mp3
+
+beklenen 1759 kelime | duyulan 1750 kelime | eşleşme %95.0
+sayı ifadesi: metinde 172, duyulanda 126  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...sinemacılar bu ana sihirli
+      metin  : saat der
+      duyulan: saatler
+  REPLACE  ...olan whiskey gap yani
+      metin  : viski geçidi ydi
+      duyulan: whisky geçidiydi
+  REPLACE  ...geniş planlarda uzakta kayalık
+      metin  : dağlar ın siluetini
+      duyulan: dağların silüetini
+  REPLACE  ...yoktur bu coğrafya hatasını
+      metin  : terrence
+      duyulan: terence
+  REPLACE  ...genişliğiydi malick o sırada
+      metin  : otuzlarının
+      duyulan: larının
+  INSERT   ...yapmış sinemaya geç gelmiş
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...yapımcılığını bert ve harold
+      metin  : şnayder
+      duyulan: schneider
+  REPLACE  ...üstlenmiş paramount stüdyosu da
+      metin  : dağıtımı
+      duyulan: dağıtıma
+  INSERT   ...takvimi de sıkıştırılmıştı hikaye
+      metin  : (yok)
+      duyulan: da
+  DELETE   ...ölür bil sevgilisi abby
+      metin  : yi
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...dikkat çekmemek için abby
+      metin  : yi
+      duyulan: i
+  REPLACE  ...gezici işçinin arasına karışır
+      metin  : bil i
+      duyulan: bootabilly
+  REPLACE  ...i richard geer abby
+      metin  : yi
+      duyulan: i
+  INSERT   ...çiftçinin adı hiç geçmez
+      metin  : (yok)
+      duyulan: bil
+  REPLACE  ...duruyor filmi farklı kılan
+      metin  : malick
+      duyulan: malik
+  REPLACE  ...ve insan yüzlerini koymasıydı
+      metin  : malick
+      duyulan: malik
+  REPLACE  ...çekecek yapay aydınlatmayı en
+      metin  : aza
+      duyulan: azza
+  REPLACE  ...en aza indireceklerdi almendros
+      metin  : barselona
+      duyulan: barcelona
+  REPLACE  ...göç etmiş fransa da
+      metin  : erik
+      duyulan: eric
+  REPLACE  ...da erik romer ve
+      metin  : fransuva trüfo
+      duyulan: françois truffaut
+  REPLACE  ...ortasında tek başına yükselen
+      metin  : viktorya
+      duyulan: victoria
+  REPLACE  ...kaynağı olarak da andrew
+      metin  : wyeth in
+      duyulan: wheaton
+  REPLACE  ...tavşanı kovalamak göer savurganlıktı
+      metin  : malick
+      duyulan: malik
+  REPLACE  ...çeviriyordu takvim kaymaya para
+      metin  : hızla
+      duyulan: hızlı
+  REPLACE  ...ölmez aksine iyileşiyor gibidir
+      metin  : bil in
+      duyulan: bu mitelin
+  REPLACE  ...bakışlarla ve mesafelerle anlatılır
+      metin  : malick
+      duyulan: malik
+  REPLACE  ...çekirgelerin ardından ateş gelir
+      metin  : çiftçi ile
+      duyulan: çiftçiyle
+  REPLACE  ...başka sorun çıktı fransuva
+      metin  : trüfo nun
+      duyulan: truffaut un
+  REPLACE  ...deneyimli görüntü yönetmenlerinden haskel
+      metin  : wexler
+      duyulan: vexler
+  REPLACE  ...yönetmenlerinden haskel wexler geldi
+      metin  : wexler ın
+      duyulan: vexlerin
+  REPLACE  ...etti film vizyona girdiğinde
+      metin  : wexler ın
+      duyulan: vexlerin
+  REPLACE  ...yönetmeni olarak yer aldı
+      metin  : wexler
+      duyulan: vexler
+  REPLACE  ...linda yı oynayan linda
+      metin  : manz
+      duyulan: mans
+  REPLACE  ...oyunculuk eğitimi almamış kızdı
+      metin  : malick
+      duyulan: malik
+  REPLACE  ...değiştireceğini bilmiyordu çekimler bittiğinde
+      metin  : malick
+      duyulan: malik
+  REPLACE  ...asıl çekim yeri oldu
+      metin  : malick
+      duyulan: malik
+  REPLACE  ...daha sonra bu filmin
+      metin  : malick
+      duyulan: malik
+  REPLACE  ...kurguladıkları filmler arasında en
+      metin  : zoru
+      duyulan: zor
+  REPLACE  ...en zoru olduğunu söyleyecekti
+      metin  : malick
+      duyulan: malik
+  REPLACE  ...linda manz ı kayıt
+      metin  : stüdyosuna
+      duyulan: stüdyosunu
+  ... ve 18 fark daha
+
+metinde olup DUYULMAYAN: 72 kelime | duyulup metinde OLMAYAN: 67
+bölme/birleşme farkı (hata değil, elendi): 12
+
+duyulan metin: film-2027-01-01.duyulan.txt

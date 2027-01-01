@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2027-01-01.mp3
+
+beklenen 2525 kelime | duyulan 2523 kelime | eşleşme %96.5
+sayı ifadesi: metinde 250, duyulanda 208  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...
+      metin  : öğle
+      duyulan: öyle
+  REPLACE  ...düşünüyor asır önce buna
+      metin  : öğle
+      duyulan: öyle
+  REPLACE  ...yüzyılda mısır çölünde yaşamış
+      metin  : kelia
+      duyulan: keliya
+  REPLACE  ...evagrius lakap da takar
+      metin  : öğle
+      duyulan: öyle
+  REPLACE  ...saati civarında yani bizim
+      metin  : saatimizle
+      duyulan: saatimizde
+  REPLACE  ...sevap olduğunu hatırlayıveriyor yani
+      metin  : akedia
+      duyulan: akedya
+  REPLACE  ...bu çöl tecrübesini batı
+      metin  : hristiyanlığına
+      duyulan: hıristiyanlığına
+  REPLACE  ...arasında bulunmuş olan yohannes
+      metin  : kassianus
+      duyulan: kasianus
+  REPLACE  ...manastırlar için yazdığı kurallarda
+      metin  : akediaya
+      duyulan: akedyaya
+  REPLACE  ...ayrı kitap ayırır ama
+      metin  : kassianus
+      duyulan: kasianus
+  REPLACE  ...yazdıklarında ilginç kayma başlar
+      metin  : akedia
+      duyulan: akedya
+  REPLACE  ...gregorius listeyi yeniden düzenler
+      metin  : akediayı
+      duyulan: akedya yı
+  REPLACE  ...yavaş başka bürünür yüzyılda
+      metin  : tomas akuinas
+      duyulan: thomas aquinas
+  REPLACE  ...tomas akuinas hala eski
+      metin  : derinliğiyle
+      duyulan: derinliği ile
+  REPLACE  ...ağırlık isteksizlik dante de
+      metin  : i lahi komedya da
+      duyulan: ilahi komediyada
+  REPLACE  ...incelir ruhun boşluğu anlamındaki
+      metin  : akedia
+      duyulan: akedya
+  REPLACE  ...istemediği için yapmayan insan
+      metin  : öteki
+      duyulan: yüteki
+  REPLACE  ...türkçeye yerleşmiştir kesel ve
+      metin  : acz
+      duyulan: az
+  REPLACE  ...ağır ruh isteksiz anlamında
+      metin  : acz
+      duyulan: ağaca
+  REPLACE  ...yetirememektir yapamamaktır buhari ve
+      metin  : müslim in
+      duyulan: müslümin
+  REPLACE  ...müslim in aktardığı duada
+      metin  : hazreti
+      duyulan: hz
+  REPLACE  ...çok ince ayrım taşır
+      metin  : acz
+      duyulan: ağac
+  REPLACE  ...kullanılmayan güç zamanla gerçek
+      metin  : acze
+      duyulan: agze
+  DELETE   ...allah a bırakmak sonucu
+      metin  : o na
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...anlamı var bu soru
+      metin  : üşengeçliğe
+      duyulan: üşengeçliye
+  REPLACE  ...sözü anar tartışma uzar
+      metin  : taraf da
+      duyulan: tarafta
+  INSERT   ...ve bunu kadeer yüklemek
+      metin  : (yok)
+      duyulan: öte
+  DELETE   ...yüksek sesle ilan edecekti
+      metin  : yıl
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...çıkmaya başlar yazarın adı
+      metin  : pol lafarg dır
+      duyulan: paul lafarque dir
+  INSERT   ...damadıdır yazıların toplandığı kitapçık
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...anlayışına atılmış tokat gibidir
+      metin  : lö drua a
+      duyulan: le droit à
+  REPLACE  ...pares yani tembellik hakkı
+      metin  : lafarg
+      duyulan: lafarque
+  REPLACE  ...çalışma hakkı talep etmişlerdi
+      metin  : lafarg
+      duyulan: lafarque
+  REPLACE  ...de daha çok çalışıyordur
+      metin  : lafarg
+      duyulan: lafarque
+  REPLACE  ...tutmak gerekir bu kışkırtmadır
+      metin  : lafarg
+      duyulan: lafarque
+  INSERT   ...göstermeye devam ediyoruz yarım
+      metin  : (yok)
+      duyulan: yıl
+  INSERT   ...ngiliz sesle soran çıkar
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...john maynard keynes de
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...karakter sessizce yatağında yatmaktadır
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yatağında yatmaktadır rus yazar
+      metin  : i van gonçarov
+      duyulan: ivan goncharov
+  ... ve 21 fark daha
+
+metinde olup DUYULMAYAN: 70 kelime | duyulup metinde OLMAYAN: 72
+bölme/birleşme farkı (hata değil, elendi): 11
+
+duyulan metin: felsefe-2027-01-01.duyulan.txt

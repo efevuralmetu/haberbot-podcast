@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2027-01-01.mp3
+
+beklenen 2613 kelime | duyulan 2609 kelime | eşleşme %95.4
+sayı ifadesi: metinde 297, duyulanda 253  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...ömrünün yılını aramaya verdi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...doğanın işi değildir bugün
+      metin  : herodion
+      duyulan: herodiyon
+  REPLACE  ...yeri seçmesinin nedeni vardı
+      metin  : m ö
+      duyulan: sönö
+  REPLACE  ...karar verdi i nşaat
+      metin  : m ö
+      duyulan: li
+  REPLACE  ...kuzeyde kudüs seçilebilir tarihçi
+      metin  : josefus
+      duyulan: josephus
+  REPLACE  ...merdivenle çıkıldığını yazar ama
+      metin  : josefus
+      duyulan: josephus
+  REPLACE  ...koşturacak tek cümleyle ilgilidir
+      metin  : josefus herodes in
+      duyulan: josephus herodos un
+  REPLACE  ...ve yahudi eski eserleri
+      metin  : herodes in
+      duyulan: herodos un
+  REPLACE  ...kaybolmuş yazıları gelir yani
+      metin  : josefus
+      duyulan: josephus
+  REPLACE  ...dayanır bu anlatıya göer
+      metin  : herodes m ö
+      duyulan: herodos
+  REPLACE  ...ayları acı içinde geçmişti
+      metin  : josefus
+      duyulan: josephus
+  REPLACE  ...a uzun yolculuk başladı
+      metin  : josefus
+      duyulan: josephus
+  REPLACE  ...ardından kralın muhafızları geliyordu
+      metin  : josefus
+      duyulan: josephus
+  REPLACE  ...alayın başında kralın oğlu
+      metin  : arkelaos
+      duyulan: arkelaus
+  REPLACE  ...zamanda iktidarın devrildiğinin ilanıydı
+      metin  : josefus
+      duyulan: josephus
+  REPLACE  ...kilometer yol katetti ve
+      metin  : herodion
+      duyulan: herodiyon
+  REPLACE  ...dikkat edilmesi gereken nokta
+      metin  : josefus
+      duyulan: josephus
+  REPLACE  ...söylediği kadar ne söylemediğidir
+      metin  : herodion
+      duyulan: herodiyon
+  INSERT   ...en yüksek noktasında yatmalıydı
+      metin  : (yok)
+      duyulan: lı
+  REPLACE  ...fransisken rahip ve arkeolog
+      metin  : vircilyo korbo
+      duyulan: virgilio corbo
+  REPLACE  ...noktaların hiçbiri lahit çıkarmadı
+      metin  : korbo
+      duyulan: corbo
+  REPLACE  ...çıkarmadı korbo nun kazıları
+      metin  : herodion
+      duyulan: herodiyon
+  REPLACE  ...masada da olduğu gibi
+      metin  : herodion
+      duyulan: herodiyon
+  REPLACE  ...çıkacağını birazdan göreceğiz kudüs
+      metin  : m s
+      duyulan: eme es
+  REPLACE  ...ama isyan orada bitmedi
+      metin  : herodion
+      duyulan: herodiyon
+  REPLACE  ...gibi kaleler direnmeyi sürdürdü
+      metin  : josefus
+      duyulan: josephus
+  REPLACE  ...a göer roma komutanı
+      metin  : lukilyus
+      duyulan: lucilius
+  REPLACE  ...valisi olarak geldiğinde önce
+      metin  : herodion
+      duyulan: herodiyon
+  REPLACE  ...ve ünlü kuşatmasından önceydi
+      metin  : herodion
+      duyulan: herodiyon
+  REPLACE  ...karşılaşması yıl sonra geldi
+      metin  : m s
+      duyulan: mms
+  REPLACE  ...yıldızın oğlu anlamındaki bar
+      metin  : kohba
+      duyulan: kofba
+  REPLACE  ...bu döneme ait belgelerde
+      metin  : herodion
+      duyulan: herodiyon
+  REPLACE  ...işlevi gördüğü anlaşılır bar
+      metin  : kohba
+      duyulan: kofba
+  REPLACE  ...bar kohba nın adamları
+      metin  : herodion
+      duyulan: herodiyon
+  REPLACE  ...askerler tepenin eteklerini sardığında
+      metin  : içerdekiler
+      duyulan: içeridekiler
+  REPLACE  ...değişmedi bar kohba isyanı
+      metin  : m s
+      duyulan: emsiyiz
+  REPLACE  ...yılında kanlı şekilde bastırıldı
+      metin  : herodion un
+      duyulan: herodiyonun
+  REPLACE  ...yer tahrip oldu arkeologları
+      metin  : herodion
+      duyulan: herodiyon
+  REPLACE  ...takıntısı haline geldi ehud
+      metin  : netser
+      duyulan: netzer
+  REPLACE  ...eriha daki kış saraylarını
+      metin  : kayserya
+      duyulan: kayseriya
+  ... ve 39 fark daha
+
+metinde olup DUYULMAYAN: 89 kelime | duyulup metinde OLMAYAN: 88
+bölme/birleşme farkı (hata değil, elendi): 21
+
+duyulan metin: arkeoloji-2027-01-01.duyulan.txt
