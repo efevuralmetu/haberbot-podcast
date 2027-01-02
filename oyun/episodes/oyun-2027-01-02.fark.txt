@@ -1,0 +1,103 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: oyun-2027-01-02.mp3
+
+beklenen 1798 kelime | duyulan 1800 kelime | eşleşme %97.3
+sayı ifadesi: metinde 215, duyulanda 168  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...teknisyeninin yazdığı müzik oldu
+      metin  : doksanların
+      duyulan: ların
+  REPLACE  ...arasında paylaşılıyordu yanda oyuncuları
+      metin  : ejderhalı
+      duyulan: ejderhali
+  REPLACE  ...yani ejderha görevi serisini
+      metin  : yuci
+      duyulan: yuji
+  REPLACE  ...kişi ize akira toriyama
+      metin  : ydı
+      duyulan: idi
+  REPLACE  ...çok okunan çizerlerinden squaer
+      metin  : in
+      duyulan: ın
+  REPLACE  ...süer önce japon oyun
+      metin  : dergisine
+      duyulan: dergisini
+  REPLACE  ...konuşulan şeyler grafik teknolojisini
+      metin  : aştı
+      duyulan: açtı
+  REPLACE  ...squaer bu birlikteliğe hemen
+      metin  : ad
+      duyulan: at
+  REPLACE  ...yönetmen koltuğunda kişi vardı
+      metin  : takaşi
+      duyulan: takashi
+  REPLACE  ...kişi vardı takaşi tokita
+      metin  : yoşinori
+      duyulan: yoshinori
+  REPLACE  ...kırmızı saçlı hiç konuşmayan
+      metin  : crono
+      duyulan: krono
+  REPLACE  ...düşmanlar haritanın üzerinde görünüyordu
+      metin  : savaş da
+      duyulan: savaşta
+  REPLACE  ...birleştirip ortak saldırılar yapabiliyordu
+      metin  : lukka
+      duyulan: luka
+  REPLACE  ...saldırılar yapabiliyordu lukka nın
+      metin  : ateşiyle crono
+      duyulan: ateşi ile chrono
+  INSERT   ...oyunun çıkışına aylar kala
+      metin  : (yok)
+      duyulan: ün
+  INSERT   ...ne hissedecekti cevap mart
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...dönüştüren şey oyuncuların son
+      metin  : jeneriği
+      duyulan: jeneriyi
+  REPLACE  ...bütün güç ve eşyalarla
+      metin  : hikayeye
+      duyulan: hikaye
+  REPLACE  ...görmediğiniz sonların peşine düşebiliyordunuz
+      metin  : kato
+      duyulan: cato
+  REPLACE  ...hikayenin ortasında sessiz kahraman
+      metin  : crono
+      duyulan: chrono
+  INSERT   ...içinde defalarca yeniden çıktı
+      metin  : (yok)
+      duyulan: ki de
+  REPLACE  ...ekledi böylece sonların sayısı
+      metin  : dörde
+      duyulan: e
+  INSERT   ...hikayeyle bu dünyaya döndü
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...büyük olayın habercisi oldu
+      metin  : (yok)
+      duyulan: ki te
+  INSERT   ...insanlar akira toriyama mart
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...dragon bal yani ejderha
+      metin  : topu ile
+      duyulan: topuyla
+  REPLACE  ...var bunların hepsini ilk
+      metin  : o
+      duyulan: oy
+  REPLACE  ...karşı kazanılmış yarış oldu
+      metin  : nöron oyun de
+      duyulan: neuron oyunda
+  INSERT   ...hikayede yeniden buluşmak üzeer
+      metin  : (yok)
+      duyulan: altyazı m k
+
+metinde olup DUYULMAYAN: 28 kelime | duyulup metinde OLMAYAN: 37
+bölme/birleşme farkı (hata değil, elendi): 11
+
+duyulan metin: oyun-2027-01-02.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: biyografi-2027-01-02.mp3
+
+beklenen 3042 kelime | duyulan 3083 kelime | eşleşme %95.9
+sayı ifadesi: metinde 417, duyulanda 284  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...ölmedi bugün dünyanın yanındaki
+      metin  : laboratuvarlarda
+      duyulan: laboratuarlarda
+  REPLACE  ...iç savaştan önce beyaz
+      metin  : lacks
+      duyulan: lax
+  REPLACE  ...beyaz lacks ailesinin tütün
+      metin  : çiftliğiydi
+      duyulan: çiftliydi
+  INSERT   ...loretta pleasant tı ağustos
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...henrietta diyordu zamanla bu
+      metin  : ad da hennie ye
+      duyulan: atta henny e
+  REPLACE  ...nın payına büyükbabası tommy
+      metin  : lacks
+      duyulan: lucks
+  REPLACE  ...da yaşıyordu kuzeni david
+      metin  : lacks
+      duyulan: lucks
+  REPLACE  ...kuzeni david lacks herkes
+      metin  : day
+      duyulan: die
+  INSERT   ...başlıyordu henrietta henüz yaşındayken
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...lawrence ı doğurdu babası
+      metin  : day di
+      duyulan: daydı da
+  INSERT   ...daha zaman aldı nisan
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...evine para göndermeye başlamıştı
+      metin  : (yok)
+      duyulan: in
+  INSERT   ...olmuştu çocuklar ardına geldi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...geldi david yani herkesin
+      metin  : sonny dediği
+      duyulan: son idiği
+  INSERT   ...sonny dediği oğlan doğdu
+      metin  : (yok)
+      duyulan: da
+  INSERT   ...oğlan doğdu deborah geldi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...doktorların tavsiyesiyle elsie maryland
+      metin  : deki
+      duyulan: eki
+  REPLACE  ...o dönemin resmi adıyla
+      metin  : zenciler
+      duyulan: zenceler
+  INSERT   ...gitti elsie bu hastanede
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...etmesini vasiyet etmişti ocak
+      metin  : day
+      duyulan: de dye
+  REPLACE  ...tuvaletler su çeşmeleri ayrıydı
+      metin  : koğuşlar
+      duyulan: kovuşlar
+  REPLACE  ...genç jinekolog olan howard
+      metin  : jones
+      duyulan: johns
+  REPLACE  ...rahim ağzında yani rahmin
+      metin  : vajinaya
+      duyulan: vaginaya
+  REPLACE  ...dokunulunca kolayca kanayan şeydi
+      metin  : jones
+      duyulan: johns
+  REPLACE  ...kanserin yalnızca kalan erken
+      metin  : biçimi ile
+      duyulan: biçimiyle
+  REPLACE  ...laboratuvarının başındaki adamla george
+      metin  : gey le işbirliği
+      duyulan: gay ile iş
+  REPLACE  ...le işbirliği yaptı george
+      metin  : gey
+      duyulan: gay
+  REPLACE  ...sonra duruyor ve ölüyordu
+      metin  : gey
+      duyulan: gay
+  INSERT   ...denemelerin parçası olacaktı şubat
+      metin  : (yok)
+      duyulan: de
+  INSERT   ...gündelik kuralı haline gelmemişti
+      metin  : (yok)
+      duyulan: vite
+  INSERT   ...kuralı haline gelmemişti şubat
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...konuldu ve asistan tarafından
+      metin  : gey
+      duyulan: gay
+  REPLACE  ...yerleştirdi besleyici sıvıyı ekledi
+      metin  : gey
+      duyulan: gay
+  REPLACE  ...geçti duracak gibi görünmüyorlardı
+      metin  : gey
+      duyulan: gay
+  REPLACE  ...çok acılı geçti renkliler
+      metin  : koğuşunda
+      duyulan: kovuşunda
+  REPLACE  ...hastaneye gelip kan verdi
+      metin  : day
+      duyulan: gay
+  REPLACE  ...penceresine el sallamıştı henrietta
+      metin  : lacks
+      duyulan: lux
+  INSERT   ...sallamıştı henrietta lacks ekim
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...kaybetti ölümünden sonra doktorlar
+      metin  : day den
+      duyulan: daydan
+  ... ve 46 fark daha
+
+metinde olup DUYULMAYAN: 73 kelime | duyulup metinde OLMAYAN: 104
+bölme/birleşme farkı (hata değil, elendi): 23
+
+duyulan metin: biyografi-2027-01-02.duyulan.txt

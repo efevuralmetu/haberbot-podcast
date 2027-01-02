@@ -1,0 +1,58 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: philosophy-2027-01-02.mp3
+
+beklenen 3679 kelime | duyulan 3677 kelime | eşleşme %99.5
+sayı ifadesi: metinde 123, duyulanda 105  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...out to sea the
+      metin  : steppes
+      duyulan: steps
+  REPLACE  ...a quiet life in
+      metin  : königsberg
+      duyulan: konigsberg
+  DELETE   ...heart journal across hospitals
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...in baghdad and in
+      metin  : tus
+      duyulan: tuss
+  REPLACE  ...and remembrance of god
+      metin  : in
+      duyulan: and
+  REPLACE  ...his great work the
+      metin  : ihya
+      duyulan: ahya
+  REPLACE  ...and narrated by al
+      metin  : tirmidhi
+      duyulan: turmidi
+  REPLACE  ...umar as umar advanced
+      metin  : toward
+      duyulan: towards
+  REPLACE  ...to turn back abu
+      metin  : ubaidah
+      duyulan: ubaydah
+  REPLACE  ...that night he sees
+      metin  : khidr
+      duyulan: keter
+  REPLACE  ...khidr in a dream
+      metin  : khidr
+      duyulan: keter
+  REPLACE  ...answer ever came then
+      metin  : khidr
+      duyulan: keter
+  REPLACE  ...from the pen of
+      metin  : søren
+      duyulan: cern
+  REPLACE  ...than anyone in the
+      metin  : risale i nur
+      duyulan: rasail inur
+  REPLACE  ...today s episode of
+      metin  : nöron felsefe
+      duyulan: noron felsife
+
+metinde olup DUYULMAYAN: 18 kelime | duyulup metinde OLMAYAN: 16
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: philosophy-2027-01-02.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: psikoloji-2027-01-02.mp3
+
+beklenen 1425 kelime | duyulan 1429 kelime | eşleşme %96.8
+sayı ifadesi: metinde 209, duyulanda 164  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...
+      metin  : (yok)
+      duyulan: de
+  DELETE   ...tuttuğunuzda yüzünüzdeki kaslar farkında
+      metin  : olmadan gülümsemeyi
+      duyulan: (YOK — atlanmış)
+  INSERT   ...değiştirebilir mi bu deney
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...bu deney alman psikolog
+      metin  : frits ştrak
+      duyulan: fritz schittrach
+  REPLACE  ...frits ştrak ve meslektaşı
+      metin  : leonard
+      duyulan: leonhard
+  REPLACE  ...leonard martin ile zabine
+      metin  : ştepper
+      duyulan: schreper
+  DELETE   ...üstelik katılımcılar neyin ölçüldüğünü
+      metin  : bilmediği için
+      duyulan: (YOK — atlanmış)
+  INSERT   ...yeni değildi charles darwin
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...veriyor duygu ardından geliyordu
+      metin  : psikologlar
+      duyulan: pesikologlar
+  DELETE   ...ders kitaplarına girdi popüler
+      metin  : psikoloji
+      duyulan: (YOK — atlanmış)
+  INSERT   ...sonra psikolojide deprem başladı
+      metin  : (yok)
+      duyulan: kibin
+  DELETE   ...krizi denildi ve sıra
+      metin  : kalem
+      duyulan: (YOK — atlanmış)
+  INSERT   ...kalem deneyine de geldi
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...geldi hollandalı psikolog erik
+      metin  : yan vahenmakers
+      duyulan: jan wahenmarkers
+  REPLACE  ...aynı kurallara uyduğu protokolle
+      metin  : ştrak
+      duyulan: sztrak
+  REPLACE  ...kat fazlası üstelik protokol
+      metin  : ştrak
+      duyulan: sztrak
+  REPLACE  ...ettiği fikri yanılsamaydı ama
+      metin  : frits ştrak
+      duyulan: fritz sztrak
+  REPLACE  ...orijinal çalışmada kamera yoktu
+      metin  : ştrak
+      duyulan: sztrak
+  REPLACE  ...bedenden gelen ince sinyallerin
+      metin  : kendiliğinden
+      duyulan: özelliğinden
+  INSERT   ...ve test edildi de
+      metin  : (yok)
+      duyulan: ki de
+  REPLACE  ...test edildi de i
+      metin  : srailli
+      duyulan: srail i
+  REPLACE  ...araştırmacılar tom noah yakov
+      metin  : şul
+      duyulan: shul
+  DELETE   ...kayboldu tek çalışma kesin
+      metin  : hüküm
+      duyulan: (YOK — atlanmış)
+  INSERT   ...birlikte bakarsak ne görürüz
+      metin  : (yok)
+      duyulan: da
+  DELETE   ...ne coşkulu ne de
+      metin  : yıkıcıydı
+      duyulan: (YOK — atlanmış)
+  INSERT   ...de en öğretici halkası
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...halkası geldi yine coles
+      metin  : un
+      duyulan: ın
+  REPLACE  ...yana koydu grup kalemi
+      metin  : dişleriyle
+      duyulan: yüzleriyle
+  REPLACE  ...fikri geriye kalan daha
+      metin  : mütevazı
+      duyulan: bazı
+  INSERT   ...gerçek etkiyle ne yapabiliriz
+      metin  : (yok)
+      duyulan: mert şu
+  REPLACE  ...eden çöküntünün üzerine gülümseme
+      metin  : yapıştırmak
+      duyulan: bastırmak
+  REPLACE  ...kayarken dengenin kararsız kaldığı
+      metin  : anlar
+      duyulan: yer
+  INSERT   ...ağırlık bile yönü belirleyebilir
+      metin  : (yok)
+      duyulan: ki deki
+  REPLACE  ...çıktı dudakları yalnızca yana
+      metin  : çekmek
+      duyulan: kaymak
+  DELETE   ...de gülümseriz ve an
+      metin  : sonra
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...nefesi yavaşlatmak ve özellikle
+      metin  : verme
+      duyulan: hızlanma
+  INSERT   ...harekete geçirmeye yardım eder
+      metin  : (yok)
+      duyulan: ki te
+  DELETE   ...döngüsel iç çekme dediği
+      metin  : alıştırmadan geldi
+      duyulan: (YOK — atlanmış)
+  INSERT   ...en öğretici uyarısını taşıyor
+      metin  : (yok)
+      duyulan: tiki
+  REPLACE  ...istekli yaptığını öne süren
+      metin  : çalışma
+      duyulan: adama
+  ... ve 6 fark daha
+
+metinde olup DUYULMAYAN: 39 kelime | duyulup metinde OLMAYAN: 45
+bölme/birleşme farkı (hata değil, elendi): 2
+
+duyulan metin: psikoloji-2027-01-02.duyulan.txt

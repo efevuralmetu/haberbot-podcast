@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: seyahat-2027-01-02.mp3
+
+beklenen 2313 kelime | duyulan 2323 kelime | eşleşme %94.2
+sayı ifadesi: metinde 220, duyulanda 183  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...içeride kimin sözü geçiyor
+      metin  : tsotsil
+      duyulan: tzotzil
+  REPLACE  ...burnunuza ilk gelen koku
+      metin  : reçine
+      duyulan: reçini
+  REPLACE  ...meksika nın en güneyindeki
+      metin  : çiapas
+      duyulan: chiapas
+  REPLACE  ...vadileer çöktüğü kasabadayız san
+      metin  : huan çamula
+      duyulan: juan chamula
+  REPLACE  ...san huan çamula kısaca
+      metin  : çamula
+      duyulan: chamula
+  REPLACE  ...bölgenin tarihi şehri san
+      metin  : kristobal
+      duyulan: cristobal
+  REPLACE  ...san kristobal de las
+      metin  : kasas
+      duyulan: casas
+  REPLACE  ...kasas a kısaca san
+      metin  : kristobal
+      duyulan: cristobal
+  REPLACE  ...san kristobal a yaklaşık
+      metin  : kilometer
+      duyulan: km
+  REPLACE  ...yaklaşık kilometer uzaklıkta halkı
+      metin  : tsotsil
+      duyulan: sotsil
+  REPLACE  ...köy kilisesi gibi duruyor
+      metin  : cephesi
+      duyulan: cepesi
+  REPLACE  ...kilisenin resmi adı san
+      metin  : huan
+      duyulan: juan
+  REPLACE  ...san huan bautista yani
+      metin  : vaftizci
+      duyulan: váftizci
+  REPLACE  ...yani vaftizci yahya kilisesi
+      metin  : chamulalar
+      duyulan: çamulalar
+  REPLACE  ...kasabanın asıl sahibi de
+      metin  : vaftizci
+      duyulan: váftizci
+  REPLACE  ...çökmüş kimi alçak sesle
+      metin  : tzotzilce
+      duyulan: tızotzilce
+  REPLACE  ...yapılmıyor anlatılanlara göer san
+      metin  : kristobal
+      duyulan: cristobal
+  REPLACE  ...dizilişin amacı kadın şifacı
+      metin  : tzotzilcede
+      duyulan: zotzilce de
+  REPLACE  ...buğdaydan damıtılan sert içki
+      metin  : tzotzilcede
+      duyulan: tzotsilce de
+  REPLACE  ...gazlı içecek içen kişi
+      metin  : geğirir geğirmek
+      duyulan: geyirir geyirmek
+  REPLACE  ...bu kurala büyük özenle
+      metin  : uyuluyor chamulalara
+      duyulan: uyguluyor çamulalara
+  REPLACE  ...duvarları kalmış eski san
+      metin  : sebastián
+      duyulan: sebastian
+  REPLACE  ...toprak tümseklerin başına dikilmiş
+      metin  : ahşap haçlar
+      duyulan: ahşa paçlar
+  REPLACE  ...bu dağların inancı ve
+      metin  : özerkliği
+      duyulan: özertliği
+  REPLACE  ...aşağıdaki şehir oldu san
+      metin  : kristobal
+      duyulan: cristobal
+  REPLACE  ...ocak sabaha karşı san
+      metin  : kristobal
+      duyulan: cristobal
+  REPLACE  ...alıyorlar savaşçıların büyük çoğunluğu
+      metin  : çiapas ın
+      duyulan: çiyapasın
+  REPLACE  ...çiapas ın yerli halklarından
+      metin  : tsotsil tseltal
+      duyulan: totsil celtağ
+  REPLACE  ...mayaları aynı sabah san
+      metin  : kristobal
+      duyulan: cristobal
+  REPLACE  ...kristobal in yanı sıra
+      metin  : ocosingo
+      duyulan: okosingo
+  REPLACE  ...en tanınan oluyor subkomandante
+      metin  : markos
+      duyulan: marcos
+  REPLACE  ...geçiyor en kanlı çatışmalar
+      metin  : ocosingo
+      duyulan: okosingo
+  REPLACE  ...tepeleri bombalıyor zapatistalar san
+      metin  : kristobal
+      duyulan: cristobal
+  REPLACE  ...ormana ve dağlara dağılıyor
+      metin  : ocak ta
+      duyulan: son ocakta
+  REPLACE  ...ocak ta devlet başkanı
+      metin  : karlos
+      duyulan: carlos
+  REPLACE  ...gergin olduğunda yatıyor san
+      metin  : kristobal
+      duyulan: cristobal de
+  REPLACE  ...kuruldu ve yüzyıllar boyunca
+      metin  : yaylanın ladino
+      duyulan: yaylan ın lladino
+  INSERT   ...çok önce de patlamıştı
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...yakın yerde agustina gomez
+      metin  : çeçeb
+      duyulan: çeçep
+  REPLACE  ...nın dini görevlilerinden pedro
+      metin  : dias kuskat
+      duyulan: díaz cuscat
+  ... ve 46 fark daha
+
+metinde olup DUYULMAYAN: 97 kelime | duyulup metinde OLMAYAN: 103
+bölme/birleşme farkı (hata değil, elendi): 23
+
+duyulan metin: seyahat-2027-01-02.duyulan.txt

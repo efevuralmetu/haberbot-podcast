@@ -1,0 +1,70 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: science-2027-01-02.mp3
+
+beklenen 3044 kelime | duyulan 3053 kelime | eşleşme %99.1
+sayı ifadesi: metinde 115, duyulanda 92  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...serbian engineer and mathematician
+      metin  : milanković
+      duyulan: milankovitch
+  REPLACE  ...physicists roberto benzi alfonso
+      metin  : sutera
+      duyulan: suterra
+  REPLACE  ...time in belgium catherine
+      metin  : nicolis
+      duyulan: nicholas
+  REPLACE  ...belgium catherine nicolis and
+      metin  : grégoier nicolis
+      duyulan: gregoier nicholas
+  REPLACE  ...s own inner turbulence
+      metin  : weather
+      duyulan: whether
+  DELETE   ...a name stochastic resonance
+      metin  : stochastic
+      duyulan: (YOK — atlanmış)
+  INSERT   ...themselves carbon dioxide feedbacks
+      metin  : (yok)
+      duyulan: when due to athen nurit
+  INSERT   ...part of the equation
+      metin  : (yok)
+      duyulan: as
+  REPLACE  ...for the climate actually
+      metin  : described
+      duyulan: describes
+  REPLACE  ...example of the marble
+      metin  : and
+      duyulan: in
+  REPLACE  ...quickly in in france
+      metin  : stéphan
+      duyulan: stéphane
+  REPLACE  ...france stéphan fauve and
+      metin  : françois heslot
+      duyulan: francois heslaut
+  INSERT   ...comes almost its own
+      metin  : (yok)
+      duyulan: as
+  REPLACE  ...the university of missouri
+      metin  : saint
+      duyulan: st
+  REPLACE  ...down the nerve john
+      metin  : douglass
+      duyulan: douglas
+  REPLACE  ...example was the study
+      metin  : moss s
+      duyulan: mosses
+  REPLACE  ...whisper david russel lon
+      metin  : wilkens
+      duyulan: wilkins
+  REPLACE  ...published in and attila
+      metin  : priplata
+      duyulan: proplata
+  REPLACE  ...today s episode of
+      metin  : nöron
+      duyulan: neuron
+
+metinde olup DUYULMAYAN: 19 kelime | duyulup metinde OLMAYAN: 24
+bölme/birleşme farkı (hata değil, elendi): 4
+
+duyulan metin: science-2027-01-02.duyulan.txt

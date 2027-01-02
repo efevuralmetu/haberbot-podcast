@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: film-2027-01-02.mp3
+
+beklenen 2102 kelime | duyulan 2103 kelime | eşleşme %95.6
+sayı ifadesi: metinde 204, duyulanda 162  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...küçük habeer takılır haberde
+      metin  : maryland de
+      duyulan: mariland a
+  REPLACE  ...adam gözüyle bakılır ama
+      metin  : altmışların
+      duyulan: ların
+  REPLACE  ...yalnızlığından kendini suçlayan peder
+      metin  : karras
+      duyulan: carras de
+  REPLACE  ...aylarca orada kalır warner
+      metin  : stüdyosu
+      duyulan: studios u
+  REPLACE  ...ve en iyi yönetmen
+      metin  : oscar larını
+      duyulan: oskarlarını
+  REPLACE  ...kendini gösterir anne chris
+      metin  : macneil
+      duyulan: mcneil
+  REPLACE  ...chris macneil rolü ellen
+      metin  : burstyn
+      duyulan: burstein
+  REPLACE  ...oyun gibi görebilmelidir peder
+      metin  : karras
+      duyulan: carras
+  REPLACE  ...peder karras için başlangıçta
+      metin  : stacy keach le
+      duyulan: stacey keech ile
+  REPLACE  ...friedkin tiyatro yazarıyla jason
+      metin  : la
+      duyulan: ile
+  REPLACE  ...la tanışınca fikrini değiştirir
+      metin  : ın
+      duyulan: in
+  REPLACE  ...ta kendisi olduğuna inanır
+      metin  : keach
+      duyulan: keech
+  REPLACE  ...yaşlı ve bilge peder
+      metin  : merrin
+      duyulan: marin
+  REPLACE  ...de i sveçli oyuncu
+      metin  : maks fon südov
+      duyulan: max fonsudov
+  REPLACE  ...maks fon südov getirilir
+      metin  : fon südov
+      duyulan: fonsudov
+  REPLACE  ...o sırada henüz yaşındadır
+      metin  : yetmişlerindeki
+      duyulan: lerindeki
+  REPLACE  ...uzak yerde başlar peder
+      metin  : merrin
+      duyulan: marin
+  INSERT   ...heykeliyle karşılaştığı açılış bölümü
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...karşılaştığı açılış bölümü gerçekten
+      metin  : irağın
+      duyulan: i ran ın
+  REPLACE  ...stüdyoda yangın çıkar alevler
+      metin  : macneil
+      duyulan: mcneil
+  REPLACE  ...ciddi lanetten söz edilmektedir
+      metin  : friedkin
+      duyulan: fridkin
+  REPLACE  ...küçük rolde de görünen
+      metin  : cizvit
+      duyulan: jiswitt
+  REPLACE  ...görünen cizvit rahibi thomas
+      metin  : bermingham
+      duyulan: birmingham
+  REPLACE  ...seti şeytandan arındırmasını ister
+      metin  : bermingham
+      duyulan: birmingham
+  REPLACE  ...tek sebebi yangın değildir
+      metin  : friedkin
+      duyulan: fridkin
+  REPLACE  ...sonunda dolar dolaylarına tırmanır
+      metin  : friedkin
+      duyulan: fridkin
+  REPLACE  ...konuşulan olay ize peder
+      metin  : dyer ı
+      duyulan: değeri
+  REPLACE  ...olan william o malley
+      metin  : le
+      duyulan: ile
+  REPLACE  ...duygusunun dorukta olması gerekmektedir
+      metin  : friedkin
+      duyulan: fridkin
+  REPLACE  ...kırgınlıktan çok şaşkınlıkla anlatmış
+      metin  : friedkin
+      duyulan: fridkin
+  REPLACE  ...atıp savurduğu sahnede ellen
+      metin  : burstyn
+      duyulan: burstein
+  REPLACE  ...halatı çekerek yeer fırlatacaktır
+      metin  : burstyn
+      duyulan: burstein
+  REPLACE  ...gerçek acının sesidir ve
+      metin  : friedkin
+      duyulan: fridkin
+  REPLACE  ...o çekimi filmde kullanır
+      metin  : burstyn
+      duyulan: burstein
+  REPLACE  ...dönmesi için linda blair
+      metin  : in
+      duyulan: ın
+  REPLACE  ...iblis sesinin linda blair
+      metin  : e
+      duyulan: a
+  REPLACE  ...için arjantinli besteci lalo
+      metin  : şifrin
+      duyulan: schifrin
+  REPLACE  ...lalo şifrin le çalışır
+      metin  : şifrin
+      duyulan: schifrin
+  REPLACE  ...deneme izleyicilerini fazlasıyla korkutmuştur
+      metin  : şifrin
+      duyulan: schifrin
+  REPLACE  ...daha fazla ürküteceğine inanmaktadır
+      metin  : şifrin
+      duyulan: schifrin
+  ... ve 23 fark daha
+
+metinde olup DUYULMAYAN: 71 kelime | duyulup metinde OLMAYAN: 79
+bölme/birleşme farkı (hata değil, elendi): 11
+
+duyulan metin: film-2027-01-02.duyulan.txt

@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: tarih-2027-01-02.mp3
+
+beklenen 3196 kelime | duyulan 3198 kelime | eşleşme %94.7
+sayı ifadesi: metinde 384, duyulanda 287  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...neredeyze değecek kadar alçaktan
+      metin  : rur un
+      duyulan: ruhun
+  REPLACE  ...atıyor bilyeler batmadan kez
+      metin  : sekip leğenin
+      duyulan: sekipleyenin
+  DELETE   ...sanırdı oysa bu oyun
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...deneyiydi adamın adı barnes
+      metin  : wallis ti
+      duyulan: wallace idi
+  REPLACE  ...saygın mühendisti savaştan önce
+      metin  : ryüz
+      duyulan: rüiz
+  REPLACE  ...ardından wellington bombardıman uçağının
+      metin  : gövdesini
+      duyulan: gövdesine
+  REPLACE  ...darbeyle nasıl felç edebilirdi
+      metin  : wallis
+      duyulan: wallace
+  REPLACE  ...almanya nın sanayi kalbi
+      metin  : rur
+      duyulan: ruh
+  REPLACE  ...tutuyordu en büyükleri möne
+      metin  : ydi
+      duyulan: idi
+  REPLACE  ...su birikiyordu daha doğuda
+      metin  : rur
+      duyulan: ruh
+  REPLACE  ...eder barajı ize yaklaşık
+      metin  : metreküple
+      duyulan: meter küple
+  REPLACE  ...meter patlarsa su adeta
+      metin  : çekiç
+      duyulan: çekiş
+  REPLACE  ...sorun bombayı oraya nasıl
+      metin  : götüreceğiydi
+      duyulan: götürecekti
+  REPLACE  ...nasıl götüreceğiydi i şte
+      metin  : bilyeler
+      duyulan: bilgeler
+  INSERT   ...ilerleme yönünün tersine döndürülürse
+      metin  : (yok)
+      duyulan: he
+  REPLACE  ...kullanılmayan küçük baraj olan
+      metin  : nant ı gro
+      duyulan: nantigro
+  REPLACE  ...patlatılan görece küçük yük
+      metin  : beton
+      duyulan: ve ton
+  REPLACE  ...kapı dolaştı sonunda şubat
+      metin  : hava kurmay
+      duyulan: te havakurmay
+  REPLACE  ...vardı barajlar en çok
+      metin  : ilkbaharın
+      duyulan: ilk abharın
+  INSERT   ...tarihe işaret ediyordu mayıs
+      metin  : (yok)
+      duyulan: ün
+  INSERT   ...araya gelmemişti bile mart
+      metin  : (yok)
+      duyulan: ün
+  REPLACE  ...nin doğusundaki lincolnshier da
+      metin  : scampton
+      duyulan: skempton
+  INSERT   ...genç yaşına rağmen gibson
+      metin  : (yok)
+      duyulan: den
+  REPLACE  ...amerikalı da vardı joe
+      metin  : mccarthy
+      duyulan: mccarty
+  REPLACE  ...kimisi alman savaş gemisi
+      metin  : tirpits
+      duyulan: tirpitz
+  REPLACE  ...saldıracaklarını söylüyordu kimisi denizaltı
+      metin  : üslerine
+      duyulan: üstlerine
+  REPLACE  ...gizli eğitim sahasına dönüştü
+      metin  : derbyshier
+      duyulan: derbisayr
+  REPLACE  ...benzer hale geliyordu böylece
+      metin  : mürettebat
+      duyulan: mürettemat
+  INSERT   ...bütün çabayı boşa çıkarabilirdi
+      metin  : (yok)
+      duyulan: toz
+  REPLACE  ...çözüm son derece sade
+      metin  : geometriyle
+      duyulan: geometri ile
+  REPLACE  ...göz deliğinden bakıyor kule
+      metin  : çiviyle
+      duyulan: çivi ile
+  REPLACE  ...yakın süer vardı değiştirilmiş
+      metin  : lancaster lar scampton
+      duyulan: lancasterlar stikhampton
+  INSERT   ...gibi son dakikaya sıkışmıştı
+      metin  : (yok)
+      duyulan: don
+  REPLACE  ...sıkışmıştı mayıs öğleden sonra
+      metin  : scampton
+      duyulan: stikhampton
+  REPLACE  ...öğleden sonra scampton daki
+      metin  : brifing
+      duyulan: briefing
+  REPLACE  ...barajlarının maketleri duruyordu barnes
+      metin  : wallis
+      duyulan: valis
+  INSERT   ...lancaster o akşam saat
+      metin  : (yok)
+      duyulan: u
+  DELETE   ...ve elektrik direkleri tuzaktı
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...elektrik hattına takılıp düştü
+      metin  : byers ın
+      duyulan: byerson
+  REPLACE  ...uçaksavar ateşiyle denize çakıldı
+      metin  : rice
+      duyulan: riege
+  ... ve 64 fark daha
+
+metinde olup DUYULMAYAN: 109 kelime | duyulup metinde OLMAYAN: 120
+bölme/birleşme farkı (hata değil, elendi): 35
+
+duyulan metin: tarih-2027-01-02.duyulan.txt

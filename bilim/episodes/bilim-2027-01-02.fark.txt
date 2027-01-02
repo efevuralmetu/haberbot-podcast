@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: bilim-2027-01-02.mp3
+
+beklenen 2053 kelime | duyulan 2052 kelime | eşleşme %96.4
+sayı ifadesi: metinde 214, duyulanda 175  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...mühendisler
+      metin  : yıldır
+      duyulan: yüzyıldır
+  REPLACE  ...saat vardı bu saatin
+      metin  : zembereği
+      duyulan: zembereyi
+  REPLACE  ...sırp mühendis ve matematikçi
+      metin  : milankoviç dünya nın
+      duyulan: milankovic dünyanın
+  REPLACE  ...ama sorun vardı ve
+      metin  : küçük
+      duyulan: bu
+  REPLACE  ...doğru zamanı gösteriyordu ama
+      metin  : zembereği
+      duyulan: zembereyi
+  INSERT   ...böylesine dev sonuç doğurabilirdi
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...benzi alfonso sutera ve
+      metin  : ancelo
+      duyulan: angelo
+  REPLACE  ...da katrin nikolis ile
+      metin  : gregvar
+      duyulan: gregoier
+  REPLACE  ...şeyi gürültüyü hikayenin kahramanı
+      metin  : yapıyordu
+      duyulan: oldu
+  REPLACE  ...çukuru olan arazide duran
+      metin  : bilye
+      duyulan: bilge
+  REPLACE  ...bilye gibi hayal edebilirsiniz
+      metin  : bilye
+      duyulan: bilge
+  DELETE   ...yörüngedeki değişim bu araziyi
+      metin  : çok
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...öbürü ama bu eğilme
+      metin  : bilyeyi
+      duyulan: bilgeyi
+  REPLACE  ...aşırmaya tek başına yetmez
+      metin  : bilye
+      duyulan: bilge
+  REPLACE  ...atmosferin sonu gelmeyen rastgele
+      metin  : kıpırtıları
+      duyulan: tekmeleri
+  REPLACE  ...gelmeyen rastgele kıpırtıları bunlar
+      metin  : bilyeyi
+      duyulan: bilgeyi
+  REPLACE  ...tekmeler doğru büyüklükte olduğunda
+      metin  : bilye
+      duyulan: bilge
+  DELETE   ...iklim biliminde hala tartışılan
+      metin  : açık
+      duyulan: (YOK — atlanmış)
+  INSERT   ...buz tabakalarının kendi dinamikleri
+      metin  : (yok)
+      duyulan: red
+  REPLACE  ...ki iklim için çizilen
+      metin  : bu tablo
+      duyulan: adlo
+  DELETE   ...uyarı belli düzeyi aşmazsa
+      metin  : hücer
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...yavaş artıralım gürültü çok
+      metin  : azsa
+      duyulan: assa
+  DELETE   ...tepe noktalarında çukurdayken gürültünün
+      metin  : yukarı
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...ki çukurlu bilye örneğine
+      metin  : dönersek
+      duyulan: bahsetsek
+  REPLACE  ...dans etmeye başlar yarım
+      metin  : periyotta
+      duyulan: periyodta
+  REPLACE  ...periyotta çukura öbür yarım
+      metin  : periyotta
+      duyulan: periyodta
+  REPLACE  ...değildir ritmi yakalayan şey
+      metin  : rastgeleliğin
+      duyulan: bu geleliğin
+  INSERT   ...gösterimler kısa sürede geldi
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...geldi fransa da stefan
+      metin  : fov
+      duyulan: faux
+  REPLACE  ...fov ve fransuva eslo
+      metin  : şmit
+      duyulan: schmidt
+  REPLACE  ...devreyle bu etkiyi gözlemledi
+      metin  : şmit
+      duyulan: schmidt
+  DELETE   ...aşınca çıkışını konumdan diğerine
+      metin  : çeviren
+      duyulan: (YOK — atlanmış)
+  INSERT   ...anahtar gibi çalışan devredir
+      metin  : (yok)
+      duyulan: i ki
+  REPLACE  ...gördüler asıl dikkat çeken
+      metin  : deney
+      duyulan: dene
+  INSERT   ...dikkat çeken deney ize
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...geldi bruce mcnamara kurt
+      metin  : wiesenfeld
+      duyulan: wiesenfeldt
+  REPLACE  ...mcnamara kurt wiesenfeld ve
+      metin  : rajarshi roy
+      duyulan: rajar shiroi
+  REPLACE  ...rajarshi roy halka lazer
+      metin  : denen
+      duyulan: denilen
+  REPLACE  ...sistemdir araştırmacılar lazeer zayıf
+      metin  : periyodik
+      duyulan: periodik
+  DELETE   ...gürültü oranının önce yükselip
+      metin  : sonra
+      duyulan: (YOK — atlanmış)
+  ... ve 33 fark daha
+
+metinde olup DUYULMAYAN: 69 kelime | duyulup metinde OLMAYAN: 69
+bölme/birleşme farkı (hata değil, elendi): 3
+
+duyulan metin: bilim-2027-01-02.duyulan.txt

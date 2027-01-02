@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: felsefe-2027-01-02.mp3
+
+beklenen 2488 kelime | duyulan 2485 kelime | eşleşme %96.6
+sayı ifadesi: metinde 232, duyulanda 206  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...yanında annesi parmaklarının arasında
+      metin  : tespih tespih
+      duyulan: tesbih tesbih
+  REPLACE  ...sesle sormadığı soruyu sorayım
+      metin  : tespihini
+      duyulan: tesbihini
+  REPLACE  ...eden böyle şey sormak
+      metin  : yasın
+      duyulan: yazın
+  REPLACE  ...eğer dua istenen sonucu
+      metin  : doğuruyorsa
+      duyulan: doğruyorsa
+  INSERT   ...dile getirilmişti immanuel kant
+      metin  : (yok)
+      duyulan: te
+  REPLACE  ...en kapsamlısı harvard tıp
+      metin  : fakültesi nden kardiyolog
+      duyulan: fakültesinden kardiolog
+  INSERT   ...herbert benson ın yönettiği
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yayımlanan çalışmadır hastanede kalp
+      metin  : baypas
+      duyulan: bypass
+  DELETE   ...ya da edilmeyebileceği bildirildi
+      metin  : i kinci
+      duyulan: (YOK — atlanmış)
+  INSERT   ...grupta da hastaların yaklaşık
+      metin  : (yok)
+      duyulan: si
+  INSERT   ...da hastaların yaklaşık ve
+      metin  : (yok)
+      duyulan: i
+  INSERT   ...bilen hastalarda komplikasyon oranı
+      metin  : (yok)
+      duyulan: a
+  REPLACE  ...başlangıcından önce belirlenmişse annenin
+      metin  : tespihi
+      duyulan: tesbihi
+  REPLACE  ...belayı dua ile geri
+      metin  : çevirmek de
+      duyulan: çevirmekte
+  REPLACE  ...kaderin parçasıdır ve bunu
+      metin  : benzetmeyle
+      duyulan: benzetme ile
+  REPLACE  ...kendisinin halkasıdır bu fikir
+      metin  : peygamber e
+      duyulan: peygambeer
+  REPLACE  ...hayattaki en çarpıcı örneklerinden
+      metin  : hazreti
+      duyulan: hz
+  REPLACE  ...ın kaderine kaçıyoruz geri
+      metin  : dönmek de
+      duyulan: dönmekte
+  INSERT   ...ki gazali den yaklaşık
+      metin  : (yok)
+      duyulan: yıl
+  REPLACE  ...talyan ilahiyatçı ve filozof
+      metin  : tomas akuinas
+      duyulan: thomas aquinas
+  REPLACE  ...neredeyze aynı cevaba ulaştı
+      metin  : akuinas
+      duyulan: aquinas
+  REPLACE  ...cevaba ulaştı akuinas summa
+      metin  : teologiye
+      duyulan: theologiae
+  REPLACE  ...içine işlenmiş iplik gibidir
+      metin  : akuinas
+      duyulan: aquinas
+  REPLACE  ...fransız matematikçi ve düşünür
+      metin  : blez paskal
+      duyulan: biles pascal
+  REPLACE  ...tekrarlayan insandır gazali nin
+      metin  : akuinas
+      duyulan: aquinas
+  REPLACE  ...nin akuinas ın ve
+      metin  : paskal
+      duyulan: pascal
+  REPLACE  ...sebeptir ilaçlar sebeptir annenin
+      metin  : tespihi
+      duyulan: tesbihi
+  REPLACE  ...annenin tespihi de sebeptir
+      metin  : hiçbiri
+      duyulan: hiç
+  REPLACE  ...kabul edileceği anlamına gelmez
+      metin  : sebep
+      duyulan: sebeb
+  REPLACE  ...kaymaya başlar eğer dua
+      metin  : ilişkiyze
+      duyulan: ilişki ize
+  REPLACE  ...benim sana gönderdiğim elçidir
+      metin  : seni
+      duyulan: beni
+  REPLACE  ...sezgi yüzyılda kopenhag da
+      metin  : sören kirkegor ın
+      duyulan: söyleyen kyrkegor un
+  REPLACE  ...ama dua edeni değiştirir
+      metin  : kirkegor
+      duyulan: kyrkegor
+  REPLACE  ...yüzyılda fransız filozof simon
+      metin  : vey dile
+      duyulan: weydil e
+  REPLACE  ...en yüksek derecesine ulaştığında
+      metin  : duayla
+      duyulan: dua ile
+  INSERT   ...kbal oldu i kbal
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...kararlılık dediği şey simon
+      metin  : vey
+      duyulan: wey
+  REPLACE  ...in dikkat dediği şey
+      metin  : i kbal
+      duyulan: iqbal
+  REPLACE  ...gazali nin kalkanı ve
+      metin  : akuinas
+      duyulan: aquinas
+  REPLACE  ...olduğunu ne zaman fark
+      metin  : edeceğidir nöron felsefe de
+      duyulan: edecektir neuron felsefede
+  ... ve 1 fark daha
+
+metinde olup DUYULMAYAN: 49 kelime | duyulup metinde OLMAYAN: 54
+bölme/birleşme farkı (hata değil, elendi): 17
+
+duyulan metin: felsefe-2027-01-02.duyulan.txt

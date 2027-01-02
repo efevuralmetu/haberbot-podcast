@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium.en
+  cihaz: CUDA
+çözümleniyor: history-2027-01-02.mp3
+
+beklenen 4760 kelime | duyulan 4752 kelime | eşleşme %97.9
+sayı ifadesi: metinde 250, duyulanda 188  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...s name was barnes
+      metin  : wallis
+      duyulan: wallace
+  DELETE   ...giant airship called the
+      metin  : r
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...hit its factories by
+      metin  : wallis
+      duyulan: wallace
+  REPLACE  ...of them was the
+      metin  : möhne
+      duyulan: moni
+  REPLACE  ...a stone wal roughly
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...roughly metres high and
+      metin  : and metres
+      duyulan: meters
+  DELETE   ...and behind it lay
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...it lay and cubic
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...larger at around cubic
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...that an ordinary bomb
+      metin  : dropped
+      duyulan: drop
+  REPLACE  ...be useless heer but
+      metin  : wallis
+      duyulan: wallace
+  REPLACE  ...the wal a few
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...the marbles came in
+      metin  : wallis
+      duyulan: wallace
+  REPLACE  ...the depths in early
+      metin  : wallis
+      duyulan: wallace
+  REPLACE  ...year in wales at
+      metin  : nant y gro
+      duyulan: nantigro
+  DELETE   ...of nonsense in harris
+      metin  : s
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...weapon was a waste
+      metin  : wallis
+      duyulan: wallace
+  REPLACE  ...was a cylinder about
+      metin  : point metres
+      duyulan: meters
+  REPLACE  ...point metres long and
+      metin  : point metres
+      duyulan: meters
+  INSERT   ...cylinder from either side
+      metin  : (yok)
+      duyulan: that
+  DELETE   ...was given a number
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  DELETE   ...had flown moer than
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...hours befoer the raid
+      metin  : rumours
+      duyulan: rumors
+  REPLACE  ...darkness from thousands of
+      metin  : metres
+      duyulan: meters
+  DELETE   ...up the pilots of
+      metin  : and
+      duyulan: (YOK — atlanmış)
+  REPLACE  ...towered wal resembled the
+      metin  : möhne lancasters
+      duyulan: meaux lancaster s
+  REPLACE  ...flying could also be
+      metin  : practized
+      duyulan: practiced
+  REPLACE  ...blue goggles combined the
+      metin  : colours
+      duyulan: colors
+  REPLACE  ...with the bomb itself
+      metin  : wallis
+      duyulan: wallace
+  REPLACE  ...during test drops at
+      metin  : reculver
+      duyulan: recolver
+  REPLACE  ...it was released just
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...of a little over
+      metin  : and kilometres
+      duyulan: kilometers
+  REPLACE  ...kilometres an hor roughly
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...the wal a few
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...the whole effort worthless
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...with a wingspan of
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...aircraft was at exactly
+      metin  : metres
+      duyulan: meters
+  REPLACE  ...scale models of the
+      metin  : möhne
+      duyulan: mona
+  REPLACE  ...of the möhne and
+      metin  : sorpe
+      duyulan: sorpa
+  REPLACE  ...nothing else now barnes
+      metin  : wallis
+      duyulan: wallace
+  ... ve 49 fark daha
+
+metinde olup DUYULMAYAN: 98 kelime | duyulup metinde OLMAYAN: 88
+bölme/birleşme farkı (hata değil, elendi): 4
+
+duyulan metin: history-2027-01-02.duyulan.txt

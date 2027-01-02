@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: arkeoloji-2027-01-02.mp3
+
+beklenen 3096 kelime | duyulan 3155 kelime | eşleşme %94.4
+sayı ifadesi: metinde 305, duyulanda 244  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  REPLACE  ...süredir krallığın kalbi olan
+      metin  : anuradhapura tahtta
+      duyulan: anuratapura tahta
+  REPLACE  ...gelmeyen eşten doğmuştu küçüğü
+      metin  : moggallana
+      duyulan: mogallana
+  REPLACE  ...tarihçesinin devam cildi olan
+      metin  : çulavamsa
+      duyulan: chulavamsa
+  REPLACE  ...yani küçük kronik küçük
+      metin  : kroniğe
+      duyulan: kroni ye
+  REPLACE  ...geçirdi babasını zindana attırdı
+      metin  : moggallana
+      duyulan: mogallana
+  REPLACE  ...duvarın içinde can verdi
+      metin  : kaşyapa
+      duyulan: kaş yapı
+  REPLACE  ...baba katiliydi ve kardeşi
+      metin  : moggallana
+      duyulan: mogalyana
+  REPLACE  ...inşa edecekti küçük kronik
+      metin  : kaşyapa nın
+      duyulan: kaş yapının
+  REPLACE  ...saray kurdurdu ve orada
+      metin  : kroniğin
+      duyulan: kronik in
+  REPLACE  ...buradan başlar ve burası
+      metin  : sigiriya
+      duyulan: sigirya
+  REPLACE  ...okumak mümkün kayanın doğal
+      metin  : eğimine
+      duyulan: eğmine
+  REPLACE  ...lanka nın önde gelen
+      metin  : arkeoloğu
+      duyulan: arkeologu
+  REPLACE  ...parıltı taşıdığını herkes görebilir
+      metin  : kaşyapa
+      duyulan: kaşapa
+  REPLACE  ...dönüştü adanın yanından insanlar
+      metin  : kayaya
+      duyulan: kaya
+  INSERT   ...yıllarca süren çalışmanın sonunda
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...yazılmış aralarında sanskritçe ve
+      metin  : tamilce
+      duyulan: tamilçe
+  REPLACE  ...dönemin de payı var
+      metin  : alick
+      duyulan: da alic
+  REPLACE  ...adında i ngiliz mühendis
+      metin  : oyuğa
+      duyulan: oyua
+  INSERT   ...her zaman mutlu değil
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...değil kimliği belirsiz birileri
+      metin  : oyuğa
+      duyulan: oyua
+  REPLACE  ...tahrip etti restoratörler büyük
+      metin  : emekle
+      duyulan: emekli
+  REPLACE  ...olsun ağır cezası olan
+      metin  : suç
+      duyulan: süer
+  REPLACE  ...nın saltanatının son gününde
+      metin  : kaşyapa sigiriya
+      duyulan: kaş yapa sigirya
+  REPLACE  ...yıl boyunca bekledi kardeşi
+      metin  : moggallana
+      duyulan: mogalyana
+  REPLACE  ...geri döneceğini biliyordu küçük
+      metin  : kroniğe
+      duyulan: kroni ye
+  REPLACE  ...yerleştirdiği de anlatılır pidurangala
+      metin  : sigiriya
+      duyulan: sigirya
+  REPLACE  ...beklenen gün geldi yılında
+      metin  : moggallana
+      duyulan: mogalyana
+  REPLACE  ...yapmaz yalnızca anlatır küçük
+      metin  : kroniğin
+      duyulan: kronik in
+  REPLACE  ...ya tür tanıdığı söylenebilir
+      metin  : moggallana
+      duyulan: mogallana
+  REPLACE  ...lk işlerinden başkenti yeniden
+      metin  : anuradhapura
+      duyulan: anuradapura
+  REPLACE  ...yenilgiye uğramış saltanatın sembolüydü
+      metin  : moggallana
+      duyulan: mogallana
+  REPLACE  ...merkezi zamanla güneye kaydı
+      metin  : anuradhapura
+      duyulan: anuradapura
+  REPLACE  ...önemini yitirdi sonra başkent
+      metin  : polonnaruva ya
+      duyulan: polonaruvaya
+  REPLACE  ...nüfus azaldı yüzyıldan sonra
+      metin  : sigiriya
+      duyulan: sigirya
+  REPLACE  ...hiçbiri kalmadı yüzyıllar boyunca
+      metin  : sigiriya
+      duyulan: sigirya
+  INSERT   ...ngiliz yönetimi altındayken gerçekleşti
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...geçirdi forbes un notları
+      metin  : sigiriya
+      duyulan: sigirya
+  REPLACE  ...sonraki yıllarda gezginler ve
+      metin  : maceraperestler kayaya
+      duyulan: macera perestler kaya
+  REPLACE  ...ama asıl dönüm noktası
+      metin  : doksanlarda
+      duyulan: larda
+  REPLACE  ...doksanlarda dönemin arkeoloji komiseri
+      metin  : h c
+      duyulan: hegel j sirie
+  ... ve 13 fark daha
+
+metinde olup DUYULMAYAN: 60 kelime | duyulup metinde OLMAYAN: 71
+bölme/birleşme farkı (hata değil, elendi): 71
+
+duyulan metin: arkeoloji-2027-01-02.duyulan.txt

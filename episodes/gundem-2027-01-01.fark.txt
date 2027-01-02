@@ -1,0 +1,134 @@
+ASR modeli yükleniyor: medium
+  cihaz: CUDA
+çözümleniyor: gundem-2027-01-01.mp3
+
+beklenen 1280 kelime | duyulan 1285 kelime | eşleşme %94.1
+sayı ifadesi: metinde 253, duyulanda 128  !!! SAYI KAYBI OLABİLİR
+
+=== FARKLAR ===
+  INSERT   ...dair haberler petrol fiyatlarını
+      metin  : (yok)
+      duyulan: nın
+  INSERT   ...petrol fiyatlarını son gününde
+      metin  : (yok)
+      duyulan: ye
+  REPLACE  ...ran dışişleri bakanı abbas
+      metin  : arakçi
+      duyulan: arakçı
+  REPLACE  ...boğazı nı yeniden gemi
+      metin  : trafiğine
+      duyulan: trafiğini
+  REPLACE  ...bakanı ile temas kurdu
+      metin  : doha
+      duyulan: doğa
+  REPLACE  ...ın gündemindeki diğer kriz
+      metin  : küba
+      duyulan: cuba
+  REPLACE  ...yetkilileer göer hedefler deniz
+      metin  : tersanesi ile
+      duyulan: tersanesiyle
+  REPLACE  ...füze programına ait tesislerdi
+      metin  : küba
+      duyulan: cuba
+  REPLACE  ...kesti trump aralık ta
+      metin  : konger ye
+      duyulan: kongreye
+  REPLACE  ...daki büyükelçiliği ve guantanamo
+      metin  : üssünü
+      duyulan: üstünü
+  REPLACE  ...birbirini ihlallerle suçluyor ortodoks
+      metin  : noeli
+      duyulan: noely
+  REPLACE  ...havai fişek gösterileriyle karşılandı
+      metin  : sidney
+      duyulan: sydney
+  REPLACE  ...üzerinde havai fişekler patladı
+      metin  : öte
+      duyulan: edete
+  REPLACE  ...kongo cumhuriyeti nin başkenti
+      metin  : kinşasa
+      duyulan: kinshasa
+  INSERT   ...sel felaketinde can kaybının
+      metin  : (yok)
+      duyulan: e
+  REPLACE  ...şirketin test ortamına sızarak
+      metin  : ceminay
+      duyulan: gemini
+  REPLACE  ...sızarak ceminay ailesine ait
+      metin  : hydrogen
+      duyulan: hidrojen
+  REPLACE  ...ailesine ait hydrogen ve
+      metin  : carbon
+      duyulan: karbon
+  REPLACE  ...piyasası kurulu na yani
+      metin  : sec e
+      duyulan: ssc
+  REPLACE  ...yapay zeka çiplerinde jeopolitik
+      metin  : rekabet de
+      duyulan: rekabette
+  REPLACE  ...tarafında microsoft kendi geliştirdiği
+      metin  : maia
+      duyulan: maya
+  REPLACE  ...geliştirdiği maia çipinin artık
+      metin  : copilot
+      duyulan: kopyalot
+  INSERT   ...yaygınlaşıyor çinli huawei ize
+      metin  : (yok)
+      duyulan: da
+  REPLACE  ...model cephesinde alibaba nın
+      metin  : qwen
+      duyulan: kuwen
+  REPLACE  ...düzenleme yapmaya imkan tanıyan
+      metin  : qwen image nokta
+      duyulan: kuwen
+  REPLACE  ...modelini geliştiricileer sundu çinli
+      metin  : openbmb
+      duyulan: openbnb
+  REPLACE  ...hem dinleyip hem konuşabilen
+      metin  : minicpm o nokta
+      duyulan: mini cpmo
+  INSERT   ...olarak yayımladı küresel piyasalar
+      metin  : (yok)
+      duyulan: yı
+  REPLACE  ...son işlem gününde ana
+      metin  : endeks de
+      duyulan: endekste
+  REPLACE  ...endeks de yaklaşık geriledi
+      metin  : esenpi
+      duyulan: s p
+  REPLACE  ...yine de yıllık bazda
+      metin  : tablo olumlu esenpi
+      duyulan: tabloğulumlu s p yı
+  INSERT   ...son gününde sıçradı ve
+      metin  : (yok)
+      duyulan: yı
+  INSERT   ...gününde sıçradı ve yaklaşık
+      metin  : (yok)
+      duyulan: lik
+  REPLACE  ...güney koer gece yarısı
+      metin  : itibarıyla
+      duyulan: itibariyle
+  INSERT   ...ithalatına uyguladığı gümrük vergisini
+      metin  : (yok)
+      duyulan: e
+  INSERT   ...gününde yükselişle ayrıştı bist
+      metin  : (yok)
+      duyulan: e
+  DELETE   ...seviyesinde işlem gördü gram
+      metin  : da
+      duyulan: (YOK — atlanmış)
+  INSERT   ...önceki yıla göer yaklaşık
+      metin  : (yok)
+      duyulan: luk
+  INSERT   ...çıkan bu ortak tutumun
+      metin  : (yok)
+      duyulan: de
+  REPLACE  ...çok sayıda tarife ve
+      metin  : harç da
+      duyulan: harçla
+  ... ve 10 fark daha
+
+metinde olup DUYULMAYAN: 51 kelime | duyulup metinde OLMAYAN: 56
+bölme/birleşme farkı (hata değil, elendi): 13
+
+duyulan metin: gundem-2027-01-01.duyulan.txt
